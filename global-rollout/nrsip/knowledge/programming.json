@@ -1,0 +1,4806 @@
+{
+  "domain": "programming",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "prog-001",
+      "text": "Python uses significant whitespace to delimit blocks, which makes indentation part of the program\u2019s syntax rather than optional style.",
+      "confidence": 0.96,
+      "tags": [
+        "python",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-002",
+      "text": "JavaScript runs in every major browser and on servers via runtimes like Node.js, using a single-threaded event loop with asynchronous I/O for concurrency.",
+      "confidence": 0.95,
+      "tags": [
+        "javascript",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-003",
+      "text": "Rust enforces memory safety without a garbage collector by tracking ownership and lifetimes at compile time, preventing many classes of use-after-free bugs.",
+      "confidence": 0.97,
+      "tags": [
+        "rust",
+        "memory-safety"
+      ]
+    },
+    {
+      "id": "prog-004",
+      "text": "Go uses goroutines and channels as its primary concurrency primitives, with a runtime scheduler multiplexing goroutines onto OS threads.",
+      "confidence": 0.96,
+      "tags": [
+        "go",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-005",
+      "text": "C++ offers both low-level control and high-level abstractions; RAII pairs resource acquisition with object lifetime for deterministic cleanup.",
+      "confidence": 0.95,
+      "tags": [
+        "c++",
+        "raii"
+      ]
+    },
+    {
+      "id": "prog-006",
+      "text": "Java compiles to bytecode executed by the JVM, which can optimize hot code via just-in-time compilation after observing runtime behavior.",
+      "confidence": 0.96,
+      "tags": [
+        "java",
+        "jvm"
+      ]
+    },
+    {
+      "id": "prog-007",
+      "text": "TypeScript is a structural type system superset of JavaScript that erases types at compile time, emitting plain JavaScript for execution.",
+      "confidence": 0.97,
+      "tags": [
+        "typescript",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-008",
+      "text": "Object-oriented programming bundles data with behavior using classes or prototypes, emphasizing encapsulation, inheritance, and polymorphism.",
+      "confidence": 0.94,
+      "tags": [
+        "oop",
+        "paradigms"
+      ]
+    },
+    {
+      "id": "prog-009",
+      "text": "Functional programming favors pure functions and immutable data to make behavior easier to reason about and parallelize.",
+      "confidence": 0.94,
+      "tags": [
+        "functional",
+        "paradigms"
+      ]
+    },
+    {
+      "id": "prog-010",
+      "text": "Concurrent programs coordinate multiple tasks; parallelism means tasks literally run at the same time on multiple cores, which is only one concurrency strategy.",
+      "confidence": 0.95,
+      "tags": [
+        "concurrent",
+        "parallelism"
+      ]
+    },
+    {
+      "id": "prog-011",
+      "text": "Arrays store elements in contiguous memory, giving O(1) index access but O(n) insertion or deletion in the middle for typical contiguous layouts.",
+      "confidence": 0.96,
+      "tags": [
+        "arrays",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-012",
+      "text": "Binary search requires a sorted sequence and repeatedly halves the search space, achieving O(log n) comparisons in the usual RAM model.",
+      "confidence": 0.97,
+      "tags": [
+        "searching",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-013",
+      "text": "Hash tables map keys to values using a hash function and collision resolution, yielding average O(1) expected lookup when well configured.",
+      "confidence": 0.95,
+      "tags": [
+        "hash-tables",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-014",
+      "text": "Trees model hierarchical data; balanced binary search trees keep height logarithmic in n, supporting efficient search and range operations.",
+      "confidence": 0.95,
+      "tags": [
+        "trees",
+        "data-structures"
+      ]
+    },
+    {
+      "id": "prog-015",
+      "text": "Graphs consist of vertices and edges; breadth-first search explores layer by layer while depth-first search goes deep before backtracking.",
+      "confidence": 0.96,
+      "tags": [
+        "graphs",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-016",
+      "text": "Merge sort divides the input, sorts halves recursively, and merges in linear time per level, giving O(n log n) time in typical analyses.",
+      "confidence": 0.96,
+      "tags": [
+        "sorting",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-017",
+      "text": "Quicksort partitions around a pivot and recurses; average time is O(n log n) but worst-case O(n\u00b2) on adversarial or unlucky pivots without mitigations.",
+      "confidence": 0.95,
+      "tags": [
+        "sorting",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-018",
+      "text": "Dynamic programming solves overlapping subproblems by memoizing or tabulating results, turning exponential recursions into polynomial time when applicable.",
+      "confidence": 0.96,
+      "tags": [
+        "dynamic-programming",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-019",
+      "text": "HTTP is a stateless request\u2013response protocol; each message has a method, path, headers, and optional body, typically over TCP.",
+      "confidence": 0.97,
+      "tags": [
+        "http",
+        "web"
+      ]
+    },
+    {
+      "id": "prog-020",
+      "text": "REST styles web APIs around resources identified by URLs and manipulated with standard HTTP verbs, using representations such as JSON.",
+      "confidence": 0.94,
+      "tags": [
+        "rest",
+        "web"
+      ]
+    },
+    {
+      "id": "prog-021",
+      "text": "GraphQL lets clients request exactly the fields they need in a single query, with a server-defined schema and type system.",
+      "confidence": 0.95,
+      "tags": [
+        "graphql",
+        "web"
+      ]
+    },
+    {
+      "id": "prog-022",
+      "text": "WebSockets provide a full-duplex channel over a single long-lived connection, unlike HTTP\u2019s typical request\u2013response pattern.",
+      "confidence": 0.96,
+      "tags": [
+        "websocket",
+        "web"
+      ]
+    },
+    {
+      "id": "prog-023",
+      "text": "SQL is a declarative language for querying relational databases; the optimizer chooses execution plans for equivalent queries.",
+      "confidence": 0.95,
+      "tags": [
+        "sql",
+        "databases"
+      ]
+    },
+    {
+      "id": "prog-024",
+      "text": "Database indexes trade extra storage and write cost for faster reads by maintaining auxiliary structures such as B-trees.",
+      "confidence": 0.96,
+      "tags": [
+        "indexing",
+        "databases"
+      ]
+    },
+    {
+      "id": "prog-025",
+      "text": "ACID transactions provide Atomicity, Consistency, Isolation, and Durability guarantees when committing groups of operations.",
+      "confidence": 0.95,
+      "tags": [
+        "transactions",
+        "databases"
+      ]
+    },
+    {
+      "id": "prog-026",
+      "text": "Continuous integration merges code frequently and runs automated builds and tests on each change to catch regressions early.",
+      "confidence": 0.94,
+      "tags": [
+        "ci-cd",
+        "devops"
+      ]
+    },
+    {
+      "id": "prog-027",
+      "text": "Continuous delivery automates release pipelines so software can be deployed reliably, often with staged promotions and approvals.",
+      "confidence": 0.93,
+      "tags": [
+        "ci-cd",
+        "devops"
+      ]
+    },
+    {
+      "id": "prog-028",
+      "text": "Containers package applications with dependencies using OS-level virtualization; they share the host kernel but isolate filesystems and processes.",
+      "confidence": 0.95,
+      "tags": [
+        "containers",
+        "devops"
+      ]
+    },
+    {
+      "id": "prog-029",
+      "text": "Kubernetes orchestrates container workloads, handling scheduling, scaling, service discovery, and declarative desired state.",
+      "confidence": 0.95,
+      "tags": [
+        "kubernetes",
+        "devops"
+      ]
+    },
+    {
+      "id": "prog-030",
+      "text": "Git stores snapshots of a repository\u2019s files and models history as a directed acyclic graph of commits with parent pointers.",
+      "confidence": 0.96,
+      "tags": [
+        "git",
+        "version-control"
+      ]
+    },
+    {
+      "id": "prog-031",
+      "text": "Git branches are lightweight pointers to commits, enabling parallel development without duplicating the entire working tree.",
+      "confidence": 0.95,
+      "tags": [
+        "git",
+        "branches"
+      ]
+    },
+    {
+      "id": "prog-032",
+      "text": "Unit tests verify small pieces in isolation, while integration tests exercise interactions between modules or external systems.",
+      "confidence": 0.94,
+      "tags": [
+        "testing",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-033",
+      "text": "Test doubles such as mocks and stubs replace dependencies to control behavior and observe interactions during tests.",
+      "confidence": 0.93,
+      "tags": [
+        "testing",
+        "mocks"
+      ]
+    },
+    {
+      "id": "prog-034",
+      "text": "The singleton pattern ensures a class has one instance and provides global access, which can simplify coordination but complicate testing.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-035",
+      "text": "The observer pattern decouples publishers of events from subscribers that react, common in UI frameworks and event buses.",
+      "confidence": 0.93,
+      "tags": [
+        "design-patterns",
+        "architecture"
+      ]
+    },
+    {
+      "id": "prog-036",
+      "text": "Microservices split a system into independently deployable services, trading network latency and operational complexity for team autonomy.",
+      "confidence": 0.93,
+      "tags": [
+        "microservices",
+        "architecture"
+      ]
+    },
+    {
+      "id": "prog-037",
+      "text": "Event-driven architectures react to events asynchronously, enabling loose coupling and scalable pipelines when back-pressure is handled.",
+      "confidence": 0.93,
+      "tags": [
+        "event-driven",
+        "architecture"
+      ]
+    },
+    {
+      "id": "prog-038",
+      "text": "The OWASP Top 10 highlights common web risks such as injection, broken authentication, and sensitive data exposure for prioritization.",
+      "confidence": 0.94,
+      "tags": [
+        "owasp",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-039",
+      "text": "OAuth 2.0 delegates authorization using tokens and scopes, commonly paired with OpenID Connect for identity assertions.",
+      "confidence": 0.93,
+      "tags": [
+        "auth",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-040",
+      "text": "Symmetric encryption uses one shared key for encryption and decryption, while asymmetric cryptography uses public\u2013private key pairs.",
+      "confidence": 0.95,
+      "tags": [
+        "encryption",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-041",
+      "text": "Python\u2019s Global Interpreter Lock allows only one thread to execute Python bytecode at a time in CPython, affecting CPU-bound multithreading.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "gil"
+      ]
+    },
+    {
+      "id": "prog-042",
+      "text": "JavaScript\u2019s `async`/`await` syntax builds on Promises to write asynchronous code with synchronous-looking control flow.",
+      "confidence": 0.95,
+      "tags": [
+        "javascript",
+        "async"
+      ]
+    },
+    {
+      "id": "prog-043",
+      "text": "Rust\u2019s `Result` and `Option` types make error and absence explicit, encouraging callers to handle failure paths.",
+      "confidence": 0.96,
+      "tags": [
+        "rust",
+        "errors"
+      ]
+    },
+    {
+      "id": "prog-044",
+      "text": "Go\u2019s explicit error returns favor clear control flow over exceptions, though `panic` exists for unrecoverable situations.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "errors"
+      ]
+    },
+    {
+      "id": "prog-045",
+      "text": "C++ templates enable generic programming and compile-time computation, but error messages from deep instantiation can be verbose.",
+      "confidence": 0.92,
+      "tags": [
+        "c++",
+        "templates"
+      ]
+    },
+    {
+      "id": "prog-046",
+      "text": "Java\u2019s garbage collector reclaims unreachable objects automatically; tuning GC depends on latency versus throughput goals.",
+      "confidence": 0.94,
+      "tags": [
+        "java",
+        "gc"
+      ]
+    },
+    {
+      "id": "prog-047",
+      "text": "TypeScript\u2019s `strict` compiler options tighten null checks and implicit any usage to catch more errors before runtime.",
+      "confidence": 0.95,
+      "tags": [
+        "typescript",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-048",
+      "text": "Encapsulation hides internal state behind interfaces, reducing coupling between modules and localizing changes.",
+      "confidence": 0.93,
+      "tags": [
+        "oop",
+        "encapsulation"
+      ]
+    },
+    {
+      "id": "prog-049",
+      "text": "Immutability means data cannot change after creation, which simplifies reasoning and enables safe sharing across threads when combined with pure functions.",
+      "confidence": 0.94,
+      "tags": [
+        "functional",
+        "immutability"
+      ]
+    },
+    {
+      "id": "prog-050",
+      "text": "Locks and mutexes protect shared mutable state in concurrent programs but can cause deadlocks if acquisition order is inconsistent.",
+      "confidence": 0.94,
+      "tags": [
+        "concurrent",
+        "locks"
+      ]
+    },
+    {
+      "id": "prog-051",
+      "text": "Dynamic arrays amortize append cost by doubling capacity when full, yielding amortized O(1) append in typical implementations.",
+      "confidence": 0.95,
+      "tags": [
+        "arrays",
+        "amortized"
+      ]
+    },
+    {
+      "id": "prog-052",
+      "text": "Heaps are tree structures supporting efficient priority queues; binary heaps enable O(log n) insert and extract-min operations.",
+      "confidence": 0.95,
+      "tags": [
+        "trees",
+        "heaps"
+      ]
+    },
+    {
+      "id": "prog-053",
+      "text": "Adjacency lists are a space-efficient graph representation for sparse graphs compared to dense adjacency matrices.",
+      "confidence": 0.96,
+      "tags": [
+        "graphs",
+        "representation"
+      ]
+    },
+    {
+      "id": "prog-054",
+      "text": "Dijkstra\u2019s algorithm finds shortest paths in graphs with non-negative edge weights using a priority queue relaxation strategy.",
+      "confidence": 0.95,
+      "tags": [
+        "graphs",
+        "shortest-path"
+      ]
+    },
+    {
+      "id": "prog-055",
+      "text": "Topological sorting orders vertices in a directed acyclic graph so every edge goes from earlier to later in the ordering.",
+      "confidence": 0.96,
+      "tags": [
+        "graphs",
+        "sorting"
+      ]
+    },
+    {
+      "id": "prog-056",
+      "text": "Counting sort runs in O(n + k) when keys are integers in a bounded range k, trading space for linear time.",
+      "confidence": 0.94,
+      "tags": [
+        "sorting",
+        "linear-time"
+      ]
+    },
+    {
+      "id": "prog-057",
+      "text": "Memoization stores results of expensive function calls, a top-down form of dynamic programming.",
+      "confidence": 0.95,
+      "tags": [
+        "dynamic-programming",
+        "memoization"
+      ]
+    },
+    {
+      "id": "prog-058",
+      "text": "HTTP status codes in the 2xx range indicate success, 4xx client errors, and 5xx server errors in typical REST usage.",
+      "confidence": 0.96,
+      "tags": [
+        "http",
+        "status-codes"
+      ]
+    },
+    {
+      "id": "prog-059",
+      "text": "Idempotent HTTP methods like GET and PUT are safer to retry than non-idempotent methods like POST without additional safeguards.",
+      "confidence": 0.92,
+      "tags": [
+        "rest",
+        "http"
+      ]
+    },
+    {
+      "id": "prog-060",
+      "text": "GraphQL resolvers map schema fields to data-fetching functions; N+1 query issues may arise without batching or DataLoader patterns.",
+      "confidence": 0.91,
+      "tags": [
+        "graphql",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-061",
+      "text": "WebSocket frames include opcodes for text, binary, ping, and close, supporting heartbeats and clean shutdown.",
+      "confidence": 0.92,
+      "tags": [
+        "websocket",
+        "protocol"
+      ]
+    },
+    {
+      "id": "prog-062",
+      "text": "SQL JOINs combine rows from tables based on related keys; inner joins require matches while outer joins preserve non-matching rows.",
+      "confidence": 0.95,
+      "tags": [
+        "sql",
+        "joins"
+      ]
+    },
+    {
+      "id": "prog-063",
+      "text": "Normalization reduces redundancy in relational schemas by splitting tables and using foreign keys, often through normal forms.",
+      "confidence": 0.93,
+      "tags": [
+        "sql",
+        "normalization"
+      ]
+    },
+    {
+      "id": "prog-064",
+      "text": "Database isolation levels trade consistency for concurrency; serializable isolation prevents anomalies but can reduce throughput.",
+      "confidence": 0.93,
+      "tags": [
+        "transactions",
+        "isolation"
+      ]
+    },
+    {
+      "id": "prog-065",
+      "text": "Infrastructure as code stores environment definitions in versioned files, enabling reproducible deployments and reviews.",
+      "confidence": 0.94,
+      "tags": [
+        "devops",
+        "iac"
+      ]
+    },
+    {
+      "id": "prog-066",
+      "text": "Blue-green deployments reduce downtime by switching traffic between two identical environments after validation.",
+      "confidence": 0.92,
+      "tags": [
+        "devops",
+        "deployment"
+      ]
+    },
+    {
+      "id": "prog-067",
+      "text": "Docker images are layered filesystem diffs; shared layers reduce storage and speed pulls across related images.",
+      "confidence": 0.94,
+      "tags": [
+        "containers",
+        "docker"
+      ]
+    },
+    {
+      "id": "prog-068",
+      "text": "Kubernetes pods are the smallest deployable units and often host one primary container plus sidecars for cross-cutting concerns.",
+      "confidence": 0.93,
+      "tags": [
+        "kubernetes",
+        "pods"
+      ]
+    },
+    {
+      "id": "prog-069",
+      "text": "Git merge combines histories, while rebase replays commits onto another base to create a linear history when appropriate.",
+      "confidence": 0.92,
+      "tags": [
+        "git",
+        "merge"
+      ]
+    },
+    {
+      "id": "prog-070",
+      "text": "Interactive rebase lets developers squash, reorder, and edit commits before sharing, cleaning history at the cost of rewriting SHAs.",
+      "confidence": 0.91,
+      "tags": [
+        "git",
+        "rebase"
+      ]
+    },
+    {
+      "id": "prog-071",
+      "text": "Property-based testing generates many inputs to assert invariants, complementing example-based unit tests.",
+      "confidence": 0.92,
+      "tags": [
+        "testing",
+        "property-based"
+      ]
+    },
+    {
+      "id": "prog-072",
+      "text": "The factory pattern encapsulates object creation, allowing subclasses or configuration to choose concrete types.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "creational"
+      ]
+    },
+    {
+      "id": "prog-073",
+      "text": "The strategy pattern encapsulates interchangeable algorithms behind a common interface for runtime selection.",
+      "confidence": 0.93,
+      "tags": [
+        "design-patterns",
+        "behavioral"
+      ]
+    },
+    {
+      "id": "prog-074",
+      "text": "Layered architecture separates presentation, domain, and persistence concerns, though strict layers can add indirection.",
+      "confidence": 0.91,
+      "tags": [
+        "architecture",
+        "layers"
+      ]
+    },
+    {
+      "id": "prog-075",
+      "text": "The saga pattern coordinates long-running transactions across services using compensating actions for partial failures.",
+      "confidence": 0.9,
+      "tags": [
+        "microservices",
+        "transactions"
+      ]
+    },
+    {
+      "id": "prog-076",
+      "text": "Salting passwords with random values before hashing slows dictionary attacks and ensures identical passwords yield different digests.",
+      "confidence": 0.95,
+      "tags": [
+        "security",
+        "passwords"
+      ]
+    },
+    {
+      "id": "prog-077",
+      "text": "TLS encrypts data in transit between clients and servers, providing confidentiality and integrity when certificates are validated.",
+      "confidence": 0.96,
+      "tags": [
+        "encryption",
+        "tls"
+      ]
+    },
+    {
+      "id": "prog-078",
+      "text": "Python list comprehensions provide concise syntax for building lists from iterables, often clearer than manual loops for simple transforms.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-079",
+      "text": "JavaScript\u2019s `===` checks value and type without coercion, unlike `==`, which applies implicit conversion rules.",
+      "confidence": 0.95,
+      "tags": [
+        "javascript",
+        "equality"
+      ]
+    },
+    {
+      "id": "prog-080",
+      "text": "Rust\u2019s borrow checker prevents data races by enforcing exclusive mutable access or shared immutable access at compile time.",
+      "confidence": 0.96,
+      "tags": [
+        "rust",
+        "borrow-checker"
+      ]
+    },
+    {
+      "id": "prog-081",
+      "text": "Go\u2019s `defer` schedules function calls to run when the surrounding function returns, commonly for resource cleanup.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "defer"
+      ]
+    },
+    {
+      "id": "prog-082",
+      "text": "C++ move semantics transfer resources without copying, improving performance for large objects like vectors and strings.",
+      "confidence": 0.93,
+      "tags": [
+        "c++",
+        "move-semantics"
+      ]
+    },
+    {
+      "id": "prog-083",
+      "text": "Java generics use type erasure in the JVM, so runtime type information for generic parameters is limited compared to compile time.",
+      "confidence": 0.92,
+      "tags": [
+        "java",
+        "generics"
+      ]
+    },
+    {
+      "id": "prog-084",
+      "text": "TypeScript structural typing means object types relate by shape, not nominal name, unlike some purely nominal systems.",
+      "confidence": 0.91,
+      "tags": [
+        "typescript",
+        "typing"
+      ]
+    },
+    {
+      "id": "prog-085",
+      "text": "Polymorphism lets one interface represent many concrete types, enabling substitutability and reducing conditional branching.",
+      "confidence": 0.93,
+      "tags": [
+        "oop",
+        "polymorphism"
+      ]
+    },
+    {
+      "id": "prog-086",
+      "text": "Higher-order functions take or return functions, enabling patterns like map, filter, and reduce in functional style.",
+      "confidence": 0.94,
+      "tags": [
+        "functional",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "prog-087",
+      "text": "Compare-and-swap and atomic variables provide lock-free primitives for concurrent updates on supported platforms.",
+      "confidence": 0.91,
+      "tags": [
+        "concurrent",
+        "lock-free"
+      ]
+    },
+    {
+      "id": "prog-088",
+      "text": "Ring buffers are fixed-size circular queues useful for streaming data and real-time systems with bounded memory.",
+      "confidence": 0.92,
+      "tags": [
+        "data-structures",
+        "queues"
+      ]
+    },
+    {
+      "id": "prog-089",
+      "text": "Trie structures share prefixes among strings, supporting efficient prefix searches for dictionaries and autocomplete.",
+      "confidence": 0.94,
+      "tags": [
+        "trees",
+        "trie"
+      ]
+    },
+    {
+      "id": "prog-090",
+      "text": "Bloom filters probabilistically test set membership with no false negatives but possible false positives, using little memory.",
+      "confidence": 0.92,
+      "tags": [
+        "hash-tables",
+        "probabilistic"
+      ]
+    },
+    {
+      "id": "prog-091",
+      "text": "Bellman\u2013Ford handles graphs that may include negative edge weights, unlike Dijkstra\u2019s non-negative assumption.",
+      "confidence": 0.91,
+      "tags": [
+        "graphs",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-092",
+      "text": "Floyd\u2013Warshall computes all-pairs shortest paths in O(n\u00b3) using dynamic programming over intermediate vertices.",
+      "confidence": 0.9,
+      "tags": [
+        "dynamic-programming",
+        "graphs"
+      ]
+    },
+    {
+      "id": "prog-093",
+      "text": "Radix sort processes digits or character positions from least to most significant for linear-time sorting under constraints.",
+      "confidence": 0.92,
+      "tags": [
+        "sorting",
+        "radix"
+      ]
+    },
+    {
+      "id": "prog-094",
+      "text": "HTTP/2 multiplexes many streams over one connection with header compression, reducing head-of-line blocking versus HTTP/1.1 pipelining.",
+      "confidence": 0.93,
+      "tags": [
+        "http",
+        "http2"
+      ]
+    },
+    {
+      "id": "prog-095",
+      "text": "HATEOAS extends REST by embedding hypermedia links in responses so clients can discover actions dynamically.",
+      "confidence": 0.88,
+      "tags": [
+        "rest",
+        "hypermedia"
+      ]
+    },
+    {
+      "id": "prog-096",
+      "text": "GraphQL subscriptions use a persistent connection, often WebSockets, to push updates when data changes.",
+      "confidence": 0.9,
+      "tags": [
+        "graphql",
+        "real-time"
+      ]
+    },
+    {
+      "id": "prog-097",
+      "text": "CORS is a browser security mechanism controlling which origins may read responses from cross-origin requests.",
+      "confidence": 0.94,
+      "tags": [
+        "web",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-098",
+      "text": "SQL injection arises when untrusted input concatenates into queries; parameterized statements separate code from data.",
+      "confidence": 0.96,
+      "tags": [
+        "sql",
+        "injection"
+      ]
+    },
+    {
+      "id": "prog-099",
+      "text": "Covering indexes include all columns needed for a query, allowing index-only scans without table lookups.",
+      "confidence": 0.91,
+      "tags": [
+        "indexing",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-100",
+      "text": "Two-phase commit coordinates distributed transactions with prepare and commit phases, blocking if coordinators fail.",
+      "confidence": 0.9,
+      "tags": [
+        "transactions",
+        "distributed"
+      ]
+    },
+    {
+      "id": "prog-101",
+      "text": "Canary releases route a small fraction of traffic to a new version to detect issues before full rollout.",
+      "confidence": 0.92,
+      "tags": [
+        "devops",
+        "release"
+      ]
+    },
+    {
+      "id": "prog-102",
+      "text": "Immutable infrastructure replaces servers rather than mutating them in place, improving reproducibility.",
+      "confidence": 0.91,
+      "tags": [
+        "devops",
+        "immutable"
+      ]
+    },
+    {
+      "id": "prog-103",
+      "text": "Container images should run as non-root users when possible to limit the blast radius of exploits.",
+      "confidence": 0.94,
+      "tags": [
+        "containers",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-104",
+      "text": "Kubernetes Services provide stable DNS names and load balancing to dynamic pod endpoints via selectors.",
+      "confidence": 0.93,
+      "tags": [
+        "kubernetes",
+        "networking"
+      ]
+    },
+    {
+      "id": "prog-105",
+      "text": "Git bisect performs binary search on history to find the commit that introduced a bug using good/bad markers.",
+      "confidence": 0.94,
+      "tags": [
+        "git",
+        "debugging"
+      ]
+    },
+    {
+      "id": "prog-106",
+      "text": "Code coverage measures which lines tests execute; high coverage does not guarantee correctness without meaningful assertions.",
+      "confidence": 0.93,
+      "tags": [
+        "testing",
+        "coverage"
+      ]
+    },
+    {
+      "id": "prog-107",
+      "text": "The adapter pattern wraps incompatible interfaces so clients can collaborate without changing core code.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "structural"
+      ]
+    },
+    {
+      "id": "prog-108",
+      "text": "The decorator pattern adds responsibilities to objects dynamically, used heavily in Python and in I/O streams.",
+      "confidence": 0.91,
+      "tags": [
+        "design-patterns",
+        "decorator"
+      ]
+    },
+    {
+      "id": "prog-109",
+      "text": "CQRS separates read and write models to optimize queries and commands independently, often with eventual consistency.",
+      "confidence": 0.89,
+      "tags": [
+        "architecture",
+        "cqrs"
+      ]
+    },
+    {
+      "id": "prog-110",
+      "text": "Event sourcing stores state changes as an append-only log of events, reconstructing state by replaying them.",
+      "confidence": 0.9,
+      "tags": [
+        "event-driven",
+        "event-sourcing"
+      ]
+    },
+    {
+      "id": "prog-111",
+      "text": "Content Security Policy mitigates cross-site scripting by restricting which scripts and resources may load.",
+      "confidence": 0.92,
+      "tags": [
+        "security",
+        "csp"
+      ]
+    },
+    {
+      "id": "prog-112",
+      "text": "JSON Web Tokens encode claims as signed or encrypted compact strings; verifying signatures is essential before trusting claims.",
+      "confidence": 0.91,
+      "tags": [
+        "auth",
+        "jwt"
+      ]
+    },
+    {
+      "id": "prog-113",
+      "text": "Python virtual environments isolate project dependencies from the system interpreter, reducing version conflicts.",
+      "confidence": 0.95,
+      "tags": [
+        "python",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-114",
+      "text": "JavaScript modules encapsulate scope per file in ES modules, with explicit import and export statements.",
+      "confidence": 0.94,
+      "tags": [
+        "javascript",
+        "modules"
+      ]
+    },
+    {
+      "id": "prog-115",
+      "text": "Rust\u2019s `unsafe` blocks opt out of some checks for performance or FFI, concentrating audit surface into explicit regions.",
+      "confidence": 0.92,
+      "tags": [
+        "rust",
+        "unsafe"
+      ]
+    },
+    {
+      "id": "prog-116",
+      "text": "Go\u2019s interface satisfaction is implicit: types implement interfaces by having the required methods, without declarations.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "interfaces"
+      ]
+    },
+    {
+      "id": "prog-117",
+      "text": "C++ smart pointers such as `unique_ptr` and `shared_ptr` automate memory management and reduce leaks.",
+      "confidence": 0.93,
+      "tags": [
+        "c++",
+        "memory"
+      ]
+    },
+    {
+      "id": "prog-118",
+      "text": "Java\u2019s `volatile` keyword provides visibility guarantees for fields across threads but does not compose larger atomic operations.",
+      "confidence": 0.9,
+      "tags": [
+        "java",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-119",
+      "text": "TypeScript union and intersection types express alternatives and combinations of shapes for flexible APIs.",
+      "confidence": 0.92,
+      "tags": [
+        "typescript",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-120",
+      "text": "Inheritance can reuse behavior but may encourage deep hierarchies; composition is often favored for flexibility.",
+      "confidence": 0.9,
+      "tags": [
+        "oop",
+        "composition"
+      ]
+    },
+    {
+      "id": "prog-121",
+      "text": "Recursion solves problems by self-similar substructure; tail recursion can sometimes be optimized to iteration.",
+      "confidence": 0.93,
+      "tags": [
+        "algorithms",
+        "recursion"
+      ]
+    },
+    {
+      "id": "prog-122",
+      "text": "Software transactional memory attempts optimistic concurrency with automatic rollback on conflict, with varying adoption.",
+      "confidence": 0.87,
+      "tags": [
+        "concurrent",
+        "stm"
+      ]
+    },
+    {
+      "id": "prog-123",
+      "text": "Skip lists provide expected logarithmic search with simpler concurrency than balanced trees in some implementations.",
+      "confidence": 0.88,
+      "tags": [
+        "data-structures",
+        "skiplists"
+      ]
+    },
+    {
+      "id": "prog-124",
+      "text": "Red-black trees maintain approximate balance with color rules, keeping operations logarithmic in the worst case.",
+      "confidence": 0.92,
+      "tags": [
+        "trees",
+        "balanced"
+      ]
+    },
+    {
+      "id": "prog-125",
+      "text": "A* search combines actual cost from the start with a heuristic to the goal, finding shortest paths when heuristics are admissible.",
+      "confidence": 0.9,
+      "tags": [
+        "graphs",
+        "search"
+      ]
+    },
+    {
+      "id": "prog-126",
+      "text": "Kruskal\u2019s and Prim\u2019s algorithms find minimum spanning trees using edge sorting or priority queues respectively.",
+      "confidence": 0.91,
+      "tags": [
+        "graphs",
+        "mst"
+      ]
+    },
+    {
+      "id": "prog-127",
+      "text": "Interpolation search improves on binary search for uniformly distributed sorted arrays by estimating positions.",
+      "confidence": 0.88,
+      "tags": [
+        "searching",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-128",
+      "text": "Longest increasing subsequence problems often use patience sorting or binary search tricks in O(n log n) time.",
+      "confidence": 0.88,
+      "tags": [
+        "dynamic-programming",
+        "sequences"
+      ]
+    },
+    {
+      "id": "prog-129",
+      "text": "HTTP caching uses headers like Cache-Control and ETag to avoid redundant transfers and validate freshness.",
+      "confidence": 0.93,
+      "tags": [
+        "http",
+        "caching"
+      ]
+    },
+    {
+      "id": "prog-130",
+      "text": "REST pagination strategies include offset/limit, cursors, and keyset pagination for large, stable result sets.",
+      "confidence": 0.9,
+      "tags": [
+        "rest",
+        "pagination"
+      ]
+    },
+    {
+      "id": "prog-131",
+      "text": "GraphQL introspection lets tools query the schema at runtime, which should be restricted in production if sensitive.",
+      "confidence": 0.88,
+      "tags": [
+        "graphql",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-132",
+      "text": "WebSocket connections begin with an HTTP upgrade handshake, then switch protocols to framed bidirectional messages.",
+      "confidence": 0.92,
+      "tags": [
+        "websocket",
+        "handshake"
+      ]
+    },
+    {
+      "id": "prog-133",
+      "text": "SQL window functions compute aggregates over partitions while retaining row-level detail in results.",
+      "confidence": 0.91,
+      "tags": [
+        "sql",
+        "analytics"
+      ]
+    },
+    {
+      "id": "prog-134",
+      "text": "Materialized views store precomputed query results and must be refreshed to stay consistent with base tables.",
+      "confidence": 0.9,
+      "tags": [
+        "databases",
+        "views"
+      ]
+    },
+    {
+      "id": "prog-135",
+      "text": "Optimistic locking detects concurrent updates using version columns, retrying transactions when conflicts occur.",
+      "confidence": 0.91,
+      "tags": [
+        "transactions",
+        "locking"
+      ]
+    },
+    {
+      "id": "prog-136",
+      "text": "Feature flags decouple deployment from release, enabling gradual exposure and quick rollback of behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "devops",
+        "feature-flags"
+      ]
+    },
+    {
+      "id": "prog-137",
+      "text": "Service meshes add observability, security, and traffic control as a dedicated infrastructure layer beside services.",
+      "confidence": 0.89,
+      "tags": [
+        "microservices",
+        "mesh"
+      ]
+    },
+    {
+      "id": "prog-138",
+      "text": "Supply chain security includes signing artifacts, scanning dependencies, and pinning versions to reduce tampering risk.",
+      "confidence": 0.91,
+      "tags": [
+        "devops",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-139",
+      "text": "OCI-compatible runtimes execute container images with namespaces and cgroups for isolation on Linux.",
+      "confidence": 0.9,
+      "tags": [
+        "containers",
+        "runtimes"
+      ]
+    },
+    {
+      "id": "prog-140",
+      "text": "Kubernetes Operators encode operational knowledge in controllers that reconcile cluster state to desired specs.",
+      "confidence": 0.89,
+      "tags": [
+        "kubernetes",
+        "operators"
+      ]
+    },
+    {
+      "id": "prog-141",
+      "text": "Git hooks run scripts on events like commit or push to enforce checks locally before code enters shared history.",
+      "confidence": 0.93,
+      "tags": [
+        "git",
+        "hooks"
+      ]
+    },
+    {
+      "id": "prog-142",
+      "text": "Flaky tests pass or fail nondeterministically, often due to timing, shared state, or external dependencies.",
+      "confidence": 0.92,
+      "tags": [
+        "testing",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-143",
+      "text": "The command pattern encapsulates requests as objects, enabling undo queues and macro recording.",
+      "confidence": 0.9,
+      "tags": [
+        "design-patterns",
+        "behavioral"
+      ]
+    },
+    {
+      "id": "prog-144",
+      "text": "The proxy pattern controls access to another object, useful for lazy loading, caching, and security checks.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "proxy"
+      ]
+    },
+    {
+      "id": "prog-145",
+      "text": "Hexagonal architecture isolates domain logic from adapters, keeping core code independent of frameworks.",
+      "confidence": 0.89,
+      "tags": [
+        "architecture",
+        "ports-adapters"
+      ]
+    },
+    {
+      "id": "prog-146",
+      "text": "Choreography coordinates sagas via events alone, while orchestration uses a central coordinator for workflows.",
+      "confidence": 0.88,
+      "tags": [
+        "microservices",
+        "coordination"
+      ]
+    },
+    {
+      "id": "prog-147",
+      "text": "Multi-factor authentication combines categories such as knowledge, possession, and inherence to reduce account takeover risk.",
+      "confidence": 0.94,
+      "tags": [
+        "auth",
+        "mfa"
+      ]
+    },
+    {
+      "id": "prog-148",
+      "text": "AES is a widely used symmetric block cipher; modes like GCM provide authenticated encryption to detect tampering.",
+      "confidence": 0.92,
+      "tags": [
+        "encryption",
+        "aes"
+      ]
+    },
+    {
+      "id": "prog-149",
+      "text": "Python\u2019s duck typing focuses on whether objects support required methods rather than declared inheritance trees.",
+      "confidence": 0.91,
+      "tags": [
+        "python",
+        "typing"
+      ]
+    },
+    {
+      "id": "prog-150",
+      "text": "JavaScript event bubbling propagates events from target elements up the DOM unless stopped, enabling delegation.",
+      "confidence": 0.91,
+      "tags": [
+        "javascript",
+        "dom"
+      ]
+    },
+    {
+      "id": "prog-151",
+      "text": "Rust lifetimes annotate how long references are valid, enabling the compiler to reject dangling pointers.",
+      "confidence": 0.94,
+      "tags": [
+        "rust",
+        "lifetimes"
+      ]
+    },
+    {
+      "id": "prog-152",
+      "text": "Go channels can be buffered or unbuffered; sends block until another goroutine receives when unbuffered.",
+      "confidence": 0.93,
+      "tags": [
+        "go",
+        "channels"
+      ]
+    },
+    {
+      "id": "prog-153",
+      "text": "C++ undefined behavior leaves outcomes unspecified by the standard, enabling optimizations but dangerous mistakes.",
+      "confidence": 0.92,
+      "tags": [
+        "c++",
+        "undefined-behavior"
+      ]
+    },
+    {
+      "id": "prog-154",
+      "text": "Java\u2019s `synchronized` keyword provides mutual exclusion and visibility for blocks and methods on object monitors.",
+      "confidence": 0.91,
+      "tags": [
+        "java",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-155",
+      "text": "TypeScript\u2019s `unknown` is a safer top type than `any` because it requires narrowing before use.",
+      "confidence": 0.92,
+      "tags": [
+        "typescript",
+        "safety"
+      ]
+    },
+    {
+      "id": "prog-156",
+      "text": "SOLID principles guide OO design toward maintainability, emphasizing single responsibility and dependency inversion among others.",
+      "confidence": 0.9,
+      "tags": [
+        "oop",
+        "solid"
+      ]
+    },
+    {
+      "id": "prog-157",
+      "text": "Lazy evaluation delays computation until results are needed, common in functional languages and generator expressions.",
+      "confidence": 0.91,
+      "tags": [
+        "functional",
+        "lazy"
+      ]
+    },
+    {
+      "id": "prog-158",
+      "text": "Work-stealing schedulers balance CPU-bound tasks across threads by letting idle workers take queues from busy ones.",
+      "confidence": 0.89,
+      "tags": [
+        "concurrent",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "prog-159",
+      "text": "Bit sets compactly represent membership in integer universes using bitwise operations for fast set logic.",
+      "confidence": 0.88,
+      "tags": [
+        "data-structures",
+        "bits"
+      ]
+    },
+    {
+      "id": "prog-160",
+      "text": "Segment trees support range queries and updates in logarithmic time for commutative operations when built appropriately.",
+      "confidence": 0.88,
+      "tags": [
+        "trees",
+        "range-queries"
+      ]
+    },
+    {
+      "id": "prog-161",
+      "text": "Union-find with path compression and union by rank nearly achieves inverse-Ackermann amortized time per operation.",
+      "confidence": 0.89,
+      "tags": [
+        "data-structures",
+        "union-find"
+      ]
+    },
+    {
+      "id": "prog-162",
+      "text": "Ford\u2013Fulkerson computes maximum flow by augmenting paths while residual capacities remain.",
+      "confidence": 0.9,
+      "tags": [
+        "graphs",
+        "flow"
+      ]
+    },
+    {
+      "id": "prog-163",
+      "text": "Edmonds\u2013Karp is a Ford\u2013Fulkerson variant using BFS that runs in O(VE\u00b2) for unit-capacity insights in bipartite matching contexts.",
+      "confidence": 0.86,
+      "tags": [
+        "graphs",
+        "flow"
+      ]
+    },
+    {
+      "id": "prog-164",
+      "text": "Shell sort generalizes insertion sort by comparing elements spaced by gaps that shrink over time.",
+      "confidence": 0.88,
+      "tags": [
+        "sorting",
+        "shell"
+      ]
+    },
+    {
+      "id": "prog-165",
+      "text": "Iterative deepening DFS combines depth limits with repeated searches, trading redundancy for memory savings.",
+      "confidence": 0.87,
+      "tags": [
+        "algorithms",
+        "search"
+      ]
+    },
+    {
+      "id": "prog-166",
+      "text": "HTTP Basic authentication encodes username and password in Base64 inside headers and must use HTTPS to avoid cleartext exposure.",
+      "confidence": 0.92,
+      "tags": [
+        "http",
+        "auth"
+      ]
+    },
+    {
+      "id": "prog-167",
+      "text": "HMAC combines a secret key with a hash function to produce message authentication codes verifying integrity.",
+      "confidence": 0.93,
+      "tags": [
+        "security",
+        "hmac"
+      ]
+    },
+    {
+      "id": "prog-168",
+      "text": "GraphQL input validation should occur in resolvers or directives; the schema alone does not sanitize business rules.",
+      "confidence": 0.88,
+      "tags": [
+        "graphql",
+        "validation"
+      ]
+    },
+    {
+      "id": "prog-169",
+      "text": "Server-Sent Events stream updates one-way from server to browser over HTTP with automatic reconnection in browsers.",
+      "confidence": 0.9,
+      "tags": [
+        "web",
+        "sse"
+      ]
+    },
+    {
+      "id": "prog-170",
+      "text": "SQL EXPLAIN plans reveal estimated costs and chosen indexes, guiding performance tuning on specific databases.",
+      "confidence": 0.91,
+      "tags": [
+        "sql",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-171",
+      "text": "Write-ahead logging ensures durability by recording changes to a log before applying them to data pages.",
+      "confidence": 0.92,
+      "tags": [
+        "databases",
+        "wal"
+      ]
+    },
+    {
+      "id": "prog-172",
+      "text": "Snapshot isolation lets transactions read a consistent old view while others commit, avoiding some read anomalies.",
+      "confidence": 0.89,
+      "tags": [
+        "transactions",
+        "isolation"
+      ]
+    },
+    {
+      "id": "prog-173",
+      "text": "Rolling deployments replace instances gradually, balancing risk and resource usage versus big-bang releases.",
+      "confidence": 0.9,
+      "tags": [
+        "devops",
+        "deployment"
+      ]
+    },
+    {
+      "id": "prog-174",
+      "text": "Secrets management tools inject credentials at runtime rather than storing them in images or source control.",
+      "confidence": 0.93,
+      "tags": [
+        "devops",
+        "secrets"
+      ]
+    },
+    {
+      "id": "prog-175",
+      "text": "Rootless containers map user namespaces so container root differs from host root, improving isolation.",
+      "confidence": 0.89,
+      "tags": [
+        "containers",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-176",
+      "text": "Kubernetes NetworkPolicies restrict pod-to-pod traffic using labels, complementing service meshes.",
+      "confidence": 0.88,
+      "tags": [
+        "kubernetes",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-177",
+      "text": "Git submodules pin external repositories at specific commits, useful but easy to misuse without clear workflows.",
+      "confidence": 0.87,
+      "tags": [
+        "git",
+        "submodules"
+      ]
+    },
+    {
+      "id": "prog-178",
+      "text": "Contract tests verify service boundaries using consumer-driven specifications, catching integration drift early.",
+      "confidence": 0.89,
+      "tags": [
+        "testing",
+        "contracts"
+      ]
+    },
+    {
+      "id": "prog-179",
+      "text": "The builder pattern constructs complex objects step by step, improving readability for many optional parameters.",
+      "confidence": 0.91,
+      "tags": [
+        "design-patterns",
+        "creational"
+      ]
+    },
+    {
+      "id": "prog-180",
+      "text": "The mediator pattern centralizes communication between components to reduce direct dependencies.",
+      "confidence": 0.89,
+      "tags": [
+        "design-patterns",
+        "behavioral"
+      ]
+    },
+    {
+      "id": "prog-181",
+      "text": "Domain-driven design models software around a ubiquitous language and bounded contexts to align code with business domains.",
+      "confidence": 0.88,
+      "tags": [
+        "architecture",
+        "ddd"
+      ]
+    },
+    {
+      "id": "prog-182",
+      "text": "Backpressure signals producers to slow when consumers cannot keep up, essential in reactive streams.",
+      "confidence": 0.9,
+      "tags": [
+        "event-driven",
+        "backpressure"
+      ]
+    },
+    {
+      "id": "prog-183",
+      "text": "OAuth PKCE protects public clients such as mobile apps from authorization code interception by adding proof keys.",
+      "confidence": 0.89,
+      "tags": [
+        "auth",
+        "oauth"
+      ]
+    },
+    {
+      "id": "prog-184",
+      "text": "RSA relies on the hardness of factoring large numbers; key sizes have grown over time to resist attacks.",
+      "confidence": 0.9,
+      "tags": [
+        "encryption",
+        "rsa"
+      ]
+    },
+    {
+      "id": "prog-185",
+      "text": "Python\u2019s iterators implement `__iter__` and `__next__`, enabling memory-efficient processing of large sequences.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "iterators"
+      ]
+    },
+    {
+      "id": "prog-186",
+      "text": "JavaScript closures capture lexical environments, enabling function factories and module patterns.",
+      "confidence": 0.94,
+      "tags": [
+        "javascript",
+        "closures"
+      ]
+    },
+    {
+      "id": "prog-187",
+      "text": "Rust\u2019s `enum` variants can carry data, modeling algebraic data types common in functional programming.",
+      "confidence": 0.93,
+      "tags": [
+        "rust",
+        "enums"
+      ]
+    },
+    {
+      "id": "prog-188",
+      "text": "Go\u2019s `select` multiplexes channel operations, enabling timeouts and fair scheduling among ready cases.",
+      "confidence": 0.92,
+      "tags": [
+        "go",
+        "select"
+      ]
+    },
+    {
+      "id": "prog-189",
+      "text": "C++ constexpr evaluates expressions at compile time when possible, moving work out of runtime.",
+      "confidence": 0.9,
+      "tags": [
+        "c++",
+        "constexpr"
+      ]
+    },
+    {
+      "id": "prog-190",
+      "text": "Java records provide immutable data carriers with generated accessors, reducing boilerplate for simple DTOs.",
+      "confidence": 0.88,
+      "tags": [
+        "java",
+        "records"
+      ]
+    },
+    {
+      "id": "prog-191",
+      "text": "TypeScript satisfies operator checks that an expression matches a type without widening the inferred type.",
+      "confidence": 0.87,
+      "tags": [
+        "typescript",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-192",
+      "text": "Cohesion measures how related responsibilities within a module are; high cohesion usually improves maintainability.",
+      "confidence": 0.89,
+      "tags": [
+        "architecture",
+        "cohesion"
+      ]
+    },
+    {
+      "id": "prog-193",
+      "text": "Currying transforms a function of multiple arguments into a sequence of unary functions, aiding partial application.",
+      "confidence": 0.88,
+      "tags": [
+        "functional",
+        "currying"
+      ]
+    },
+    {
+      "id": "prog-194",
+      "text": "Futures and promises represent values that will be available later, composing asynchronous workflows.",
+      "confidence": 0.91,
+      "tags": [
+        "concurrent",
+        "async"
+      ]
+    },
+    {
+      "id": "prog-195",
+      "text": "Persistent data structures reuse unchanged parts of prior versions after updates, common in functional programming.",
+      "confidence": 0.87,
+      "tags": [
+        "functional",
+        "persistence"
+      ]
+    },
+    {
+      "id": "prog-196",
+      "text": "Fibonacci heaps offer excellent theoretical bounds for some graph algorithms, though constants favor simpler heaps in practice.",
+      "confidence": 0.85,
+      "tags": [
+        "data-structures",
+        "heaps"
+      ]
+    },
+    {
+      "id": "prog-197",
+      "text": "B-trees minimize disk seeks by widening nodes, making them common in database indexes on storage hierarchies.",
+      "confidence": 0.94,
+      "tags": [
+        "trees",
+        "b-tree"
+      ]
+    },
+    {
+      "id": "prog-198",
+      "text": "Tarjan\u2019s algorithm finds strongly connected components in linear time using depth-first search indices.",
+      "confidence": 0.88,
+      "tags": [
+        "graphs",
+        "scc"
+      ]
+    },
+    {
+      "id": "prog-199",
+      "text": "Aho\u2013Corasick matches multiple patterns simultaneously in text using a trie with failure links.",
+      "confidence": 0.87,
+      "tags": [
+        "algorithms",
+        "strings"
+      ]
+    },
+    {
+      "id": "prog-200",
+      "text": "Knuth\u2013Morris\u2013Pratt avoids re-scanning text by using a longest-prefix-suffix table for the pattern.",
+      "confidence": 0.9,
+      "tags": [
+        "algorithms",
+        "strings"
+      ]
+    },
+    {
+      "id": "prog-201",
+      "text": "Python's `asyncio` library provides an event loop, coroutines, and transports for writing concurrent code with `async`/`await` without dedicating an OS thread to every logical task.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "asyncio",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-202",
+      "text": "Decorators are callables that wrap functions or classes; `@decorator` applies the decorator to the object after definition, enabling cross-cutting concerns such as logging and access control.",
+      "confidence": 0.95,
+      "tags": [
+        "python",
+        "decorators",
+        "metaprogramming"
+      ]
+    },
+    {
+      "id": "prog-203",
+      "text": "Generator functions use `yield` to suspend and resume execution, producing lazy iterators that reduce memory when streaming large inputs instead of building full lists.",
+      "confidence": 0.96,
+      "tags": [
+        "python",
+        "generators",
+        "iterators"
+      ]
+    },
+    {
+      "id": "prog-204",
+      "text": "Context managers implement `__enter__` and `__exit__`, or use `contextlib.contextmanager`, so resources acquire and release reliably around `with` blocks even when exceptions occur.",
+      "confidence": 0.95,
+      "tags": [
+        "python",
+        "context-managers",
+        "resources"
+      ]
+    },
+    {
+      "id": "prog-205",
+      "text": "PEP 484 type hints annotate parameters and return values; tools like mypy and pyright check them statically without changing CPython's runtime semantics.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "type-hints",
+        "mypy"
+      ]
+    },
+    {
+      "id": "prog-206",
+      "text": "The `@dataclass` decorator synthesizes `__init__`, `__repr__`, and comparisons for simple records, cutting boilerplate compared to hand-written classes. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "dataclasses",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-207",
+      "text": "CPython's Global Interpreter Lock allows only one thread to execute Python bytecode at a time, which limits CPU-bound speedups from threads unless work releases the GIL or uses multiple processes.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "gil",
+        "threads"
+      ]
+    },
+    {
+      "id": "prog-208",
+      "text": "Metaclasses customize class creation by subclassing `type`; frameworks use them to register models, validate schemas, or inject methods when a class statement executes.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "metaclasses",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-209",
+      "text": "Descriptors implement `__get__`, `__set__`, or `__delete__` and underlie `property`, `classmethod`, and `staticmethod` attribute access. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.92,
+      "tags": [
+        "python",
+        "descriptors",
+        "internals"
+      ]
+    },
+    {
+      "id": "prog-210",
+      "text": "List, dict, and set comprehensions build collections from iterables in one expression; they are often clearer and can outperform manual append loops for simple transforms.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "comprehensions",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-211",
+      "text": "The `venv` module creates isolated environments with their own `site-packages`; activation adjusts PATH so `python` and `pip` target the project interpreter.",
+      "confidence": 0.95,
+      "tags": [
+        "python",
+        "virtualenv",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-212",
+      "text": "`pip` installs wheels and source distributions from indexes like PyPI; pinning versions in `requirements.txt` or lockfiles improves reproducibility across machines.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "pip",
+        "packaging"
+      ]
+    },
+    {
+      "id": "prog-213",
+      "text": "Poetry resolves dependencies from `pyproject.toml`, writes a lockfile, and can publish packages, treating dependency resolution as a first-class workflow. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "python",
+        "poetry",
+        "packaging"
+      ]
+    },
+    {
+      "id": "prog-214",
+      "text": "`asyncio.create_task` schedules coroutines on the running loop; `asyncio.gather` awaits many tasks and can return exceptions or raise the first failure depending on options.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "asyncio",
+        "async"
+      ]
+    },
+    {
+      "id": "prog-215",
+      "text": "`functools.lru_cache` memoizes pure callables with a bounded dictionary; `functools.wraps` copies metadata so stack traces still name the original function. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "decorators",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-216",
+      "text": "Generator expressions mirror list comprehensions but return iterators, avoiding materializing intermediate lists when only a single pass is needed. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "generators",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-217",
+      "text": "`typing.Protocol` defines structural subtyping: a class satisfies a protocol if it implements required methods, without explicit inheritance. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.91,
+      "tags": [
+        "python",
+        "type-hints",
+        "typing"
+      ]
+    },
+    {
+      "id": "prog-218",
+      "text": "`contextlib.ExitStack` enters a dynamic list of context managers, which matters when the number of resources depends on configuration or recursion depth.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "context-managers",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-219",
+      "text": "`dataclasses.field(default_factory=list)` avoids the classic pitfall where mutable defaults are shared across instances of the same class definition. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.94,
+      "tags": [
+        "python",
+        "dataclasses",
+        "gotchas"
+      ]
+    },
+    {
+      "id": "prog-220",
+      "text": "The GIL releases during many blocking I/O operations and inside some C extensions, so multithreaded servers can still overlap waits even though bytecode is serialized.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "gil",
+        "io"
+      ]
+    },
+    {
+      "id": "prog-221",
+      "text": "`__slots__` declares fixed instance attributes, shrinking memory and speeding attribute lookup by replacing per-instance `__dict__` when flexibility allows. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.91,
+      "tags": [
+        "python",
+        "performance",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-222",
+      "text": "`importlib` can load modules by name at runtime for plugins; ordinary imports cache module objects in `sys.modules` for the lifetime of the process.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "modules",
+        "plugins"
+      ]
+    },
+    {
+      "id": "prog-223",
+      "text": "`pathlib.Path` models filesystem paths with operators like `/`, reducing string concatenation bugs across Windows and POSIX. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "stdlib",
+        "io"
+      ]
+    },
+    {
+      "id": "prog-224",
+      "text": "`asyncio.Queue` provides awaitable `put` and `get` for coordinating producers and consumers of work items within one event loop. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.92,
+      "tags": [
+        "python",
+        "asyncio",
+        "queues"
+      ]
+    },
+    {
+      "id": "prog-225",
+      "text": "The `property` built-in combines getter, setter, and deleter callables into a single attribute interface backed by descriptors. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "descriptors",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-226",
+      "text": "`collections.abc` exposes abstract base classes for `Mapping`, `Iterable`, and `Set`, documenting expected methods for duck-typed implementations. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.91,
+      "tags": [
+        "python",
+        "typing",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-227",
+      "text": "Lockfiles from Poetry or `pip-tools` record exact transitive versions; blind `pip freeze` can over-constrain if copied between unrelated projects. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.88,
+      "tags": [
+        "python",
+        "pip",
+        "dependencies"
+      ]
+    },
+    {
+      "id": "prog-228",
+      "text": "`yield from` delegates to subgenerators, forwarding send, throw, and close, which simplifies recursive tree walks and parser combinators. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "generators",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-229",
+      "text": "`TypedDict`, `Literal`, and `Annotated` refine JSON-like structures and configuration schemas for static analysis beyond bare `dict` typing. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "type-hints",
+        "typing"
+      ]
+    },
+    {
+      "id": "prog-230",
+      "text": "`asyncio.run` creates a loop, runs the main coroutine to completion, and finalizes async generators, replacing manual loop boilerplate in scripts.",
+      "confidence": 0.92,
+      "tags": [
+        "python",
+        "asyncio",
+        "runtime"
+      ]
+    },
+    {
+      "id": "prog-231",
+      "text": "Class decorators receive the constructed class object and may register it in registries, attach SQL tables, or validate invariants at import time.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "decorators",
+        "metaprogramming"
+      ]
+    },
+    {
+      "id": "prog-232",
+      "text": "`multiprocessing` runs code in separate interpreters to bypass the GIL for CPU-bound parallelism, paying pickling and IPC costs on each boundary.",
+      "confidence": 0.91,
+      "tags": [
+        "python",
+        "gil",
+        "parallelism"
+      ]
+    },
+    {
+      "id": "prog-233",
+      "text": "`contextvars.ContextVar` holds logical-thread-local or task-local values that propagate through async call chains without global variables. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "asyncio",
+        "context"
+      ]
+    },
+    {
+      "id": "prog-234",
+      "text": "`enum.Enum` groups symbolic names to values, preventing typos compared to raw strings while keeping exhaustiveness checks possible in type checkers.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "enums",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-235",
+      "text": "Wheel files are built distributions that install without compiling when a compatible prebuilt binary exists, speeding CI and developer onboarding.",
+      "confidence": 0.92,
+      "tags": [
+        "python",
+        "pip",
+        "packaging"
+      ]
+    },
+    {
+      "id": "prog-236",
+      "text": "`inspect.signature` combined with `typing.get_type_hints` powers dependency injection frameworks that wire parameters from containers. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.89,
+      "tags": [
+        "python",
+        "reflection",
+        "type-hints"
+      ]
+    },
+    {
+      "id": "prog-237",
+      "text": "`async for` consumes async iterators and `async with` manages async context managers, integrating with network streams and database drivers. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "python",
+        "asyncio",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-238",
+      "text": "Python resolves multiple inheritance with the C3 linearization recorded in `__mro__`, ordering base classes for consistent method lookup. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "oop",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "prog-239",
+      "text": "PEP 621 project metadata in `pyproject.toml` standardizes name, version, and dependencies for build backends like setuptools and hatchling. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "packaging",
+        "standards"
+      ]
+    },
+    {
+      "id": "prog-240",
+      "text": "`itertools` offers memory-efficient iterators such as `chain`, `groupby`, and `tee` for composing streams without intermediate lists. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.93,
+      "tags": [
+        "python",
+        "iterators",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-241",
+      "text": "Numerical libraries like NumPy release the GIL inside tight C loops, letting Python threads achieve parallelism while orchestrating array operations.",
+      "confidence": 0.9,
+      "tags": [
+        "python",
+        "gil",
+        "native"
+      ]
+    },
+    {
+      "id": "prog-242",
+      "text": "`@functools.singledispatch` dispatches a function to different implementations based on the type of the first argument, emulating multimethods. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.89,
+      "tags": [
+        "python",
+        "decorators",
+        "typing"
+      ]
+    },
+    {
+      "id": "prog-243",
+      "text": "JavaScript's event loop processes a macrotask queue and microtask queue; promise callbacks run as microtasks before the next render or timer callback.",
+      "confidence": 0.94,
+      "tags": [
+        "javascript",
+        "event-loop",
+        "runtime"
+      ]
+    },
+    {
+      "id": "prog-244",
+      "text": "Closures capture lexical bindings from enclosing scopes, enabling module patterns, partial application, and callbacks that remember surrounding state. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.95,
+      "tags": [
+        "javascript",
+        "closures",
+        "scope"
+      ]
+    },
+    {
+      "id": "prog-245",
+      "text": "Except for classes and `import`/`export`, JavaScript traditionally used prototype chains: objects inherit shared behavior via the `[[Prototype]]` link. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.93,
+      "tags": [
+        "javascript",
+        "prototypes",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-246",
+      "text": "Promises represent eventual completion or failure; chaining `then` schedules continuations and flattens nested async flows compared to callback pyramids. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.94,
+      "tags": [
+        "javascript",
+        "promises",
+        "async"
+      ]
+    },
+    {
+      "id": "prog-247",
+      "text": "`async` functions return Promises; `await` pauses the async function until a Promise settles, desugaring to generator state machines in transpilers.",
+      "confidence": 0.95,
+      "tags": [
+        "javascript",
+        "async-await",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-248",
+      "text": "ES modules are statically analyzed: imports are hoisted and live bindings, enabling tree shaking in bundlers that eliminate unused exports.",
+      "confidence": 0.92,
+      "tags": [
+        "javascript",
+        "modules",
+        "bundling"
+      ]
+    },
+    {
+      "id": "prog-249",
+      "text": "The V8 engine compiles JavaScript to machine code with inline caches and optimizing compilers, deoptimizing when assumptions about object shapes break.",
+      "confidence": 0.91,
+      "tags": [
+        "javascript",
+        "v8",
+        "jit"
+      ]
+    },
+    {
+      "id": "prog-250",
+      "text": "Node.js provides a non-blocking I/O API on top of libuv, using the same language on servers as in browsers while exposing filesystem and sockets.",
+      "confidence": 0.94,
+      "tags": [
+        "nodejs",
+        "runtime",
+        "io"
+      ]
+    },
+    {
+      "id": "prog-251",
+      "text": "Deno uses V8 but ships as a single executable with TypeScript transpilation, URL-based imports, and an explicit permission model for files and network.",
+      "confidence": 0.9,
+      "tags": [
+        "deno",
+        "typescript",
+        "runtime"
+      ]
+    },
+    {
+      "id": "prog-252",
+      "text": "Bun is a JavaScriptCore-based runtime and toolkit advertising fast startup and bundling; it aims for drop-in compatibility with many Node APIs.",
+      "confidence": 0.88,
+      "tags": [
+        "bun",
+        "runtime",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-253",
+      "text": "The Fetch API returns Promises for HTTP in browsers and modern runtimes, abstracting streams and abort controllers for cancellation. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.93,
+      "tags": [
+        "javascript",
+        "web-apis",
+        "http"
+      ]
+    },
+    {
+      "id": "prog-254",
+      "text": "The `IntersectionObserver` and `ResizeObserver` Web APIs let pages react to visibility and layout changes without expensive scroll polling loops. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.9,
+      "tags": [
+        "javascript",
+        "web-apis",
+        "dom"
+      ]
+    },
+    {
+      "id": "prog-255",
+      "text": "IndexedDB offers asynchronous key-value storage in browsers with transactions and object stores, larger than `localStorage` and structured unlike raw files.",
+      "confidence": 0.9,
+      "tags": [
+        "javascript",
+        "web-apis",
+        "storage"
+      ]
+    },
+    {
+      "id": "prog-256",
+      "text": "Service workers intercept network requests and cache assets for offline Progressive Web Apps, running on a separate thread from pages.",
+      "confidence": 0.91,
+      "tags": [
+        "javascript",
+        "pwa",
+        "service-worker"
+      ]
+    },
+    {
+      "id": "prog-257",
+      "text": "WeakMap and WeakSet hold weak references to keys or values, allowing garbage collection when only the collection still references an object.",
+      "confidence": 0.9,
+      "tags": [
+        "javascript",
+        "memory",
+        "collections"
+      ]
+    },
+    {
+      "id": "prog-258",
+      "text": "TypeScript's structural typing means object types relate by compatible fields, so extra properties can fail assignment checks under `strict` settings.",
+      "confidence": 0.92,
+      "tags": [
+        "typescript",
+        "types",
+        "soundness"
+      ]
+    },
+    {
+      "id": "prog-259",
+      "text": "Discriminated unions with a shared literal `kind` field narrow types in `switch` statements, modeling tagged variants safely. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.93,
+      "tags": [
+        "typescript",
+        "types",
+        "pattern-matching"
+      ]
+    },
+    {
+      "id": "prog-260",
+      "text": "Declaration merging lets interfaces and namespaces augment each other across files, which is powerful but can surprise readers without discipline.",
+      "confidence": 0.88,
+      "tags": [
+        "typescript",
+        "language",
+        "modules"
+      ]
+    },
+    {
+      "id": "prog-261",
+      "text": "`satisfies` checks an expression against a type without widening the inferred literal type, preserving precise keys for configuration objects. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.9,
+      "tags": [
+        "typescript",
+        "types",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-262",
+      "text": "Node's `worker_threads` share memory via `SharedArrayBuffer` with explicit synchronization, complementing the main thread's event loop. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.89,
+      "tags": [
+        "nodejs",
+        "concurrency",
+        "threads"
+      ]
+    },
+    {
+      "id": "prog-263",
+      "text": "The `queueMicrotask` API schedules work before the next macrotask, finer than `setTimeout(0)` for ordering async continuations. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.9,
+      "tags": [
+        "javascript",
+        "event-loop",
+        "tasks"
+      ]
+    },
+    {
+      "id": "prog-264",
+      "text": "JavaScript Symbols provide unique property keys that avoid name collisions in mixins and metadata fields on objects. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.9,
+      "tags": [
+        "javascript",
+        "symbols",
+        "objects"
+      ]
+    },
+    {
+      "id": "prog-265",
+      "text": "Top-level `await` in ES modules defers evaluation of the module graph until awaited Promises resolve, simplifying async initialization. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.89,
+      "tags": [
+        "javascript",
+        "modules",
+        "async"
+      ]
+    },
+    {
+      "id": "prog-266",
+      "text": "TypeScript `const` assertions freeze literal types and `readonly` tuples, improving inference for immutable tuples passed to APIs. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.91,
+      "tags": [
+        "typescript",
+        "types",
+        "immutability"
+      ]
+    },
+    {
+      "id": "prog-267",
+      "text": "The Node `stream` module implements backpressure: readable and writable streams coordinate flow so fast producers do not overwhelm slow consumers.",
+      "confidence": 0.92,
+      "tags": [
+        "nodejs",
+        "streams",
+        "backpressure"
+      ]
+    },
+    {
+      "id": "prog-268",
+      "text": "The Web Crypto API exposes cryptographic primitives in browsers with subtle differences from Node's `crypto` module, requiring polyfills for some algorithms.",
+      "confidence": 0.88,
+      "tags": [
+        "javascript",
+        "web-apis",
+        "crypto"
+      ]
+    },
+    {
+      "id": "prog-269",
+      "text": "EventTarget's capture and bubble phases let listeners register on ancestors; `stopPropagation` halts further dispatch along the path. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.91,
+      "tags": [
+        "javascript",
+        "dom",
+        "events"
+      ]
+    },
+    {
+      "id": "prog-270",
+      "text": "TypeScript project references split large codebases into composite projects with incremental builds and explicit dependency edges. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.89,
+      "tags": [
+        "typescript",
+        "tooling",
+        "build"
+      ]
+    },
+    {
+      "id": "prog-271",
+      "text": "Node's `cluster` module forks processes sharing ports on Unix, scaling CPU-bound servers across cores while each worker has its own V8 heap.",
+      "confidence": 0.88,
+      "tags": [
+        "nodejs",
+        "scaling",
+        "processes"
+      ]
+    },
+    {
+      "id": "prog-272",
+      "text": "`Intl` provides locale-aware formatting for numbers, dates, and collation, reducing hand-rolled localization bugs. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.92,
+      "tags": [
+        "javascript",
+        "i18n",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-273",
+      "text": "Rust ownership assigns each value a single owner; when ownership moves, the compiler prevents use-after-move without copying data. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.96,
+      "tags": [
+        "rust",
+        "ownership",
+        "memory"
+      ]
+    },
+    {
+      "id": "prog-274",
+      "text": "Borrowing grants references: many immutable `&T` or one mutable `&mut T` at a time, preventing data races at compile time.",
+      "confidence": 0.95,
+      "tags": [
+        "rust",
+        "borrowing",
+        "safety"
+      ]
+    },
+    {
+      "id": "prog-275",
+      "text": "Lifetime annotations like `'a` describe how long references must remain valid, tying output references to inputs in generic functions. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.93,
+      "tags": [
+        "rust",
+        "lifetimes",
+        "borrow-checker"
+      ]
+    },
+    {
+      "id": "prog-276",
+      "text": "Traits define shared behavior; generic bounds `T: Trait` enable static dispatch via monomorphization, while trait objects use dynamic dispatch with vtables.",
+      "confidence": 0.94,
+      "tags": [
+        "rust",
+        "traits",
+        "generics"
+      ]
+    },
+    {
+      "id": "prog-277",
+      "text": "Rust enums are algebraic data types; variants can carry tuples or structs, modeling states far more precisely than sentinel integers.",
+      "confidence": 0.95,
+      "tags": [
+        "rust",
+        "enums",
+        "adt"
+      ]
+    },
+    {
+      "id": "prog-278",
+      "text": "`match` exhaustively destructures enums and tuples, with the compiler warning when new variants are not handled. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.94,
+      "tags": [
+        "rust",
+        "pattern-matching",
+        "control-flow"
+      ]
+    },
+    {
+      "id": "prog-279",
+      "text": "`Result<T,E>` models recoverable errors; `?` propagates errors through functions returning `Result`, similar to exceptions but explicit in signatures. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.95,
+      "tags": [
+        "rust",
+        "result",
+        "errors"
+      ]
+    },
+    {
+      "id": "prog-280",
+      "text": "`Option<T>` replaces null pointers with `Some` or `None`, forcing callers to handle absence without implicit dereferencing hazards. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.95,
+      "tags": [
+        "rust",
+        "option",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-281",
+      "text": "Async Rust uses `Future` trait objects scheduled by executors like tokio; `.await` yields control until readiness without blocking OS threads.",
+      "confidence": 0.92,
+      "tags": [
+        "rust",
+        "async",
+        "tokio"
+      ]
+    },
+    {
+      "id": "prog-282",
+      "text": "Cargo manages builds, tests, and dependencies with a lockfile; workspaces group multiple crates sharing a target directory. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.94,
+      "tags": [
+        "rust",
+        "cargo",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-283",
+      "text": "`unsafe` blocks assert extra invariants for FFI, raw pointers, or interior mutability; reviewers focus scrutiny on these localized regions. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.92,
+      "tags": [
+        "rust",
+        "unsafe",
+        "ffi"
+      ]
+    },
+    {
+      "id": "prog-284",
+      "text": "Zero-cost abstractions mean iterators and generics compile down to loops and monomorphized code comparable to hand-written C in many cases.",
+      "confidence": 0.9,
+      "tags": [
+        "rust",
+        "performance",
+        "abstractions"
+      ]
+    },
+    {
+      "id": "prog-285",
+      "text": "`Rc` and `Arc` enable shared ownership with reference counting; `Arc` is thread-safe and pairs with `Mutex` for shared mutable state.",
+      "confidence": 0.93,
+      "tags": [
+        "rust",
+        "smart-pointers",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-286",
+      "text": "The borrow checker rejects programs where references could outlive their referents, eliminating dangling pointers without runtime checks in safe code.",
+      "confidence": 0.94,
+      "tags": [
+        "rust",
+        "borrow-checker",
+        "safety"
+      ]
+    },
+    {
+      "id": "prog-287",
+      "text": "Associated types in traits let implementations pick concrete type members, keeping generic APIs cleaner than extra type parameters everywhere. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.9,
+      "tags": [
+        "rust",
+        "traits",
+        "generics"
+      ]
+    },
+    {
+      "id": "prog-288",
+      "text": "Pattern guards in `match` arms add boolean conditions, refining matches beyond structural shape alone. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.91,
+      "tags": [
+        "rust",
+        "pattern-matching",
+        "syntax"
+      ]
+    },
+    {
+      "id": "prog-289",
+      "text": "`Pin` prevents values from moving in memory when self-referential structs are required for async state machines or intrusive lists. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.88,
+      "tags": [
+        "rust",
+        "pin",
+        "async"
+      ]
+    },
+    {
+      "id": "prog-290",
+      "text": "The `Send` and `Sync` marker traits govern thread boundaries: only `Send` data may move across threads, and `Sync` references may be shared.",
+      "confidence": 0.93,
+      "tags": [
+        "rust",
+        "concurrency",
+        "traits"
+      ]
+    },
+    {
+      "id": "prog-291",
+      "text": "Macros by example (`macro_rules!`) generate code at compile time for repetitive patterns; procedural macros power derives and DSLs. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.9,
+      "tags": [
+        "rust",
+        "macros",
+        "metaprogramming"
+      ]
+    },
+    {
+      "id": "prog-292",
+      "text": "`Cow<'a, T>` clones lazily on mutation when ownership of borrowed data is required, optimizing copy-on-write scenarios. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.9,
+      "tags": [
+        "rust",
+        "smart-pointers",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-293",
+      "text": "The `Drop` trait runs destructors deterministically when values leave scope, pairing acquisition and release like RAII in C++. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.93,
+      "tags": [
+        "rust",
+        "drop",
+        "raii"
+      ]
+    },
+    {
+      "id": "prog-294",
+      "text": "Work-stealing schedulers in async runtimes balance tasks across threads, reducing idle cores when some tasks await I/O. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.89,
+      "tags": [
+        "rust",
+        "async",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "prog-295",
+      "text": "`#[derive]` implements common traits automatically for structs and enums, reducing boilerplate for equality, cloning, and serialization. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.92,
+      "tags": [
+        "rust",
+        "derive",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-296",
+      "text": "FFI with C uses `extern \"C\"` and `unsafe` to call foreign functions while Rust still checks ownership across the boundary at compile time where possible.",
+      "confidence": 0.9,
+      "tags": [
+        "rust",
+        "ffi",
+        "interop"
+      ]
+    },
+    {
+      "id": "prog-297",
+      "text": "Goroutines are lightweight threads scheduled by the Go runtime across OS threads; spawning them is cheap compared to kernel threads.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "goroutines",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-298",
+      "text": "Channels pass messages between goroutines; unbuffered channels synchronize sender and receiver, while buffered channels decouple rates up to capacity. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.95,
+      "tags": [
+        "go",
+        "channels",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-299",
+      "text": "Interfaces are satisfied implicitly when a type implements required methods; small interfaces encourage composable abstractions. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "interfaces",
+        "typing"
+      ]
+    },
+    {
+      "id": "prog-300",
+      "text": "Slices are descriptors over arrays carrying pointer, length, and capacity; appending may reallocate when capacity is exceeded. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.95,
+      "tags": [
+        "go",
+        "slices",
+        "memory"
+      ]
+    },
+    {
+      "id": "prog-301",
+      "text": "Go favors explicit `if err != nil` returns over exceptions, keeping control flow visible though repetitive at scale. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.93,
+      "tags": [
+        "go",
+        "errors",
+        "idioms"
+      ]
+    },
+    {
+      "id": "prog-302",
+      "text": "Go modules (`go.mod`) pin dependencies with semantic versioning and a checksum database, replacing older GOPATH-only workflows. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.93,
+      "tags": [
+        "go",
+        "modules",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-303",
+      "text": "The `context` package carries deadlines, cancellation, and request-scoped values across API boundaries, propagating cooperative shutdown. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "context",
+        "servers"
+      ]
+    },
+    {
+      "id": "prog-304",
+      "text": "`select` waits on multiple channel operations, choosing pseudo-randomly among ready cases to avoid starvation. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.92,
+      "tags": [
+        "go",
+        "channels",
+        "select"
+      ]
+    },
+    {
+      "id": "prog-305",
+      "text": "The race detector instruments memory accesses in test builds to flag unsynchronized reads and writes between goroutines. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.91,
+      "tags": [
+        "go",
+        "testing",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-306",
+      "text": "Maps are reference types in Go; concurrent map writes require synchronization such as `sync.Map` or a mutex. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.93,
+      "tags": [
+        "go",
+        "maps",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-307",
+      "text": "Defer statements stack LIFO and run on function return, pairing lock acquisition with release idiomatically. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.92,
+      "tags": [
+        "go",
+        "defer",
+        "control-flow"
+      ]
+    },
+    {
+      "id": "prog-308",
+      "text": "Embedding structs promotes fields and methods, approximating mixin-style composition without classical inheritance. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.9,
+      "tags": [
+        "go",
+        "composition",
+        "oop"
+      ]
+    },
+    {
+      "id": "prog-309",
+      "text": "The `sync.WaitGroup` counts goroutines finishing work before a parent proceeds, coordinating parallel fan-out and fan-in. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "go",
+        "sync",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-310",
+      "text": "Go's garbage collector is concurrent and low-latency oriented, trading some CPU for shorter stop-the-world pauses in recent releases. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.9,
+      "tags": [
+        "go",
+        "gc",
+        "runtime"
+      ]
+    },
+    {
+      "id": "prog-311",
+      "text": "Constants in Go are untyped until used, enabling large integer math and precise compile-time evaluation in some expressions. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.89,
+      "tags": [
+        "go",
+        "constants",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-312",
+      "text": "`go test` caches successful results based on inputs; `-count=1` disables reuse when timing or nondeterminism matters. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.9,
+      "tags": [
+        "go",
+        "testing",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-313",
+      "text": "The `io.Reader` and `io.Writer` interfaces unify streaming I/O across files, networks, and buffers with minimal surface area. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.94,
+      "tags": [
+        "go",
+        "interfaces",
+        "io"
+      ]
+    },
+    {
+      "id": "prog-314",
+      "text": "Work stealing in the Go scheduler moves runnable goroutines between processor queues to keep cores busy under uneven load. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.9,
+      "tags": [
+        "go",
+        "scheduler",
+        "runtime"
+      ]
+    },
+    {
+      "id": "prog-315",
+      "text": "C pointers store addresses; pointer arithmetic advances by the size of the pointed-to type, which is powerful but easy to misuse across array bounds.",
+      "confidence": 0.94,
+      "tags": [
+        "c",
+        "pointers",
+        "memory"
+      ]
+    },
+    {
+      "id": "prog-316",
+      "text": "Manual memory management with `malloc` and `free` requires pairing calls; double free and use-after-free are undefined behavior in C. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.93,
+      "tags": [
+        "c",
+        "memory",
+        "heap"
+      ]
+    },
+    {
+      "id": "prog-317",
+      "text": "C++ templates instantiate separate functions or classes per type argument at compile time, enabling generic algorithms without runtime type tags.",
+      "confidence": 0.92,
+      "tags": [
+        "c++",
+        "templates",
+        "generics"
+      ]
+    },
+    {
+      "id": "prog-318",
+      "text": "RAII ties resource lifetime to object lifetime: destructors run when scopes end, automating lock release and handle cleanup in C++.",
+      "confidence": 0.95,
+      "tags": [
+        "c++",
+        "raii",
+        "resources"
+      ]
+    },
+    {
+      "id": "prog-319",
+      "text": "`std::unique_ptr` exclusively owns heap objects and moves ownership; `std::shared_ptr` uses reference counting for shared ownership. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.94,
+      "tags": [
+        "c++",
+        "smart-pointers",
+        "memory"
+      ]
+    },
+    {
+      "id": "prog-320",
+      "text": "Undefined behavior in C and C++ lets optimizers assume impossible states never occur; seemingly redundant checks may be removed if they imply UB.",
+      "confidence": 0.92,
+      "tags": [
+        "c++",
+        "undefined-behavior",
+        "compiler"
+      ]
+    },
+    {
+      "id": "prog-321",
+      "text": "Separate compilation builds `.cpp` units into object files linked later; ODR requires inline definitions and templates to be consistent across TUs.",
+      "confidence": 0.9,
+      "tags": [
+        "c++",
+        "compilation",
+        "linking"
+      ]
+    },
+    {
+      "id": "prog-322",
+      "text": "`volatile` prevents some optimizations for hardware registers but does not provide atomicity or ordering across threads without atomics. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.9,
+      "tags": [
+        "c",
+        "concurrency",
+        "embedded"
+      ]
+    },
+    {
+      "id": "prog-323",
+      "text": "Move constructors transfer resources from expiring values, leaving moved-from objects in valid but unspecified states per type. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.92,
+      "tags": [
+        "c++",
+        "move-semantics",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-324",
+      "text": "Strict aliasing rules restrict accessing an object through incompatible pointer types; violating them is undefined behavior even if it appears to work.",
+      "confidence": 0.9,
+      "tags": [
+        "c",
+        "undefined-behavior",
+        "optimization"
+      ]
+    },
+    {
+      "id": "prog-325",
+      "text": "Virtual functions in C++ use vtables for dynamic dispatch; pure virtual functions make classes abstract until overridden. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.91,
+      "tags": [
+        "c++",
+        "oop",
+        "vtables"
+      ]
+    },
+    {
+      "id": "prog-326",
+      "text": "C `struct` layout includes padding for alignment; `offsetof` and packed pragmas interact with portability and ABI concerns. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.9,
+      "tags": [
+        "c",
+        "memory",
+        "abi"
+      ]
+    },
+    {
+      "id": "prog-327",
+      "text": "`std::optional` and `std::variant` model nullable values and sum types in modern C++, improving safety over sentinel pointers alone. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.91,
+      "tags": [
+        "c++",
+        "types",
+        "stdlib"
+      ]
+    },
+    {
+      "id": "prog-328",
+      "text": "Const correctness propagates immutability through references and member functions, catching accidental mutation at compile time. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.9,
+      "tags": [
+        "c++",
+        "const",
+        "safety"
+      ]
+    },
+    {
+      "id": "prog-329",
+      "text": "Link-time optimization can inline across translation units when enabled, shrinking binaries and exposing more optimization opportunities. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.89,
+      "tags": [
+        "c++",
+        "lto",
+        "compiler"
+      ]
+    },
+    {
+      "id": "prog-330",
+      "text": "C++ concepts constrain template parameters with semantic requirements, improving error messages compared to deep `static_assert` failures. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.88,
+      "tags": [
+        "c++",
+        "concepts",
+        "templates"
+      ]
+    },
+    {
+      "id": "prog-331",
+      "text": "Stack allocation is automatic in C++ but stack overflow is still possible with unbounded recursion or huge locals. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.9,
+      "tags": [
+        "c++",
+        "stack",
+        "memory"
+      ]
+    },
+    {
+      "id": "prog-332",
+      "text": "Placement new constructs objects in preallocated storage, common in embedded and arena allocators where lifetime is managed manually. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.88,
+      "tags": [
+        "c++",
+        "memory",
+        "embedded"
+      ]
+    },
+    {
+      "id": "prog-333",
+      "text": "Hash tables map keys to slots using a hash function; load factor triggers resizing to keep expected O(1) operations with good hash quality.",
+      "confidence": 0.94,
+      "tags": [
+        "hash-tables",
+        "complexity",
+        "data-structures"
+      ]
+    },
+    {
+      "id": "prog-334",
+      "text": "Open addressing resolves collisions by probing sequences of buckets; Robin Hood hashing reduces variance in probe lengths. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.9,
+      "tags": [
+        "hash-tables",
+        "collision",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-335",
+      "text": "Binary search trees order keys so inorder traversal yields sorted order; unbalanced trees degrade to linear height on sorted inserts.",
+      "confidence": 0.93,
+      "tags": [
+        "trees",
+        "bst",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-336",
+      "text": "AVL trees enforce balance with rotation invariants, guaranteeing O(log n) height for search and update. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.92,
+      "tags": [
+        "trees",
+        "avl",
+        "balanced"
+      ]
+    },
+    {
+      "id": "prog-337",
+      "text": "Red-black trees color nodes to approximate balance with fewer rotations than AVL in some workloads, used widely in standard libraries.",
+      "confidence": 0.92,
+      "tags": [
+        "trees",
+        "red-black",
+        "balanced"
+      ]
+    },
+    {
+      "id": "prog-338",
+      "text": "B-trees widen nodes to thousands of keys, minimizing disk seeks and forming the backbone of many database indexes. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.94,
+      "tags": [
+        "trees",
+        "b-tree",
+        "storage"
+      ]
+    },
+    {
+      "id": "prog-339",
+      "text": "Binary heaps embed a complete tree in an array with parent-child index arithmetic, supporting priority queues in O(log n) time.",
+      "confidence": 0.93,
+      "tags": [
+        "heaps",
+        "arrays",
+        "priority-queue"
+      ]
+    },
+    {
+      "id": "prog-340",
+      "text": "Fibonacci heaps improve theoretical bounds for decrease-key in graph algorithms, though simpler binary heaps dominate practice. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.87,
+      "tags": [
+        "heaps",
+        "theory",
+        "graphs"
+      ]
+    },
+    {
+      "id": "prog-341",
+      "text": "Adjacency matrices use O(V\u00b2) space but test edge existence in O(1); lists excel for sparse graphs with fewer edges. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.93,
+      "tags": [
+        "graphs",
+        "representation",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-342",
+      "text": "Trie nodes share prefixes along paths, enabling autocomplete and IP routing lookups proportional to key length rather than dictionary size.",
+      "confidence": 0.93,
+      "tags": [
+        "trie",
+        "strings",
+        "data-structures"
+      ]
+    },
+    {
+      "id": "prog-343",
+      "text": "Bloom filters use multiple hash functions into a bit array; membership queries have no false negatives but may false positive.",
+      "confidence": 0.92,
+      "tags": [
+        "bloom-filter",
+        "probabilistic",
+        "hashing"
+      ]
+    },
+    {
+      "id": "prog-344",
+      "text": "Skip lists stack linked lists with express lanes, achieving expected O(log n) search with simpler concurrency than some balanced trees.",
+      "confidence": 0.9,
+      "tags": [
+        "skip-lists",
+        "randomized",
+        "search"
+      ]
+    },
+    {
+      "id": "prog-345",
+      "text": "Union-find with path compression and union by rank supports nearly constant amortized time for connectivity queries. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.91,
+      "tags": [
+        "union-find",
+        "graphs",
+        "amortized"
+      ]
+    },
+    {
+      "id": "prog-346",
+      "text": "Segment trees answer range queries over arrays in logarithmic time after O(n) build, common for sum or min on intervals.",
+      "confidence": 0.9,
+      "tags": [
+        "segment-tree",
+        "range-queries",
+        "trees"
+      ]
+    },
+    {
+      "id": "prog-347",
+      "text": "Fenwick trees (Binary Indexed Trees) support prefix sums and point updates in O(log n) with less memory than segment trees for sum-only tasks.",
+      "confidence": 0.89,
+      "tags": [
+        "fenwick",
+        "prefix-sums",
+        "arrays"
+      ]
+    },
+    {
+      "id": "prog-348",
+      "text": "LRU caches combine a hash map for O(1) key lookup with a doubly linked list for recency ordering and eviction.",
+      "confidence": 0.93,
+      "tags": [
+        "caching",
+        "lru",
+        "data-structures"
+      ]
+    },
+    {
+      "id": "prog-349",
+      "text": "Cons lists in functional languages share tails immutably, enabling persistent stacks with structural sharing. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.88,
+      "tags": [
+        "lists",
+        "functional",
+        "persistence"
+      ]
+    },
+    {
+      "id": "prog-350",
+      "text": "Rope data structures concatenate large strings by tree of chunks, improving edit and substring operations compared to monolithic arrays. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.87,
+      "tags": [
+        "strings",
+        "ropes",
+        "editing"
+      ]
+    },
+    {
+      "id": "prog-351",
+      "text": "Count-min sketches estimate frequencies in sublinear space with probabilistic guarantees, useful in streaming analytics. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.88,
+      "tags": [
+        "sketch",
+        "streaming",
+        "probabilistic"
+      ]
+    },
+    {
+      "id": "prog-352",
+      "text": "HyperLogLog approximates distinct counts in tiny memory with small error, widely used for cardinality in logs. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.89,
+      "tags": [
+        "hyperloglog",
+        "cardinality",
+        "streaming"
+      ]
+    },
+    {
+      "id": "prog-353",
+      "text": "Bitsets compactly represent sets of integers with bitwise AND/OR, enabling fast intersections in information retrieval. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.9,
+      "tags": [
+        "bitsets",
+        "sets",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-354",
+      "text": "K-d trees partition k-dimensional space for nearest neighbor search, though they degrade in high dimensions where locality weakens. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.88,
+      "tags": [
+        "kdtree",
+        "geometry",
+        "search"
+      ]
+    },
+    {
+      "id": "prog-355",
+      "text": "Quadtrees recursively subdivide 2D space for collision detection and spatial indexing of point data. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.89,
+      "tags": [
+        "quadtree",
+        "geometry",
+        "games"
+      ]
+    },
+    {
+      "id": "prog-356",
+      "text": "Disjoint interval trees store intervals for stabbing queries, useful in scheduling and computational geometry. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.87,
+      "tags": [
+        "intervals",
+        "geometry",
+        "trees"
+      ]
+    },
+    {
+      "id": "prog-357",
+      "text": "Cuckoo hashing stores each key in one of two buckets per hash, achieving worst-case O(1) lookup if insertion succeeds. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.88,
+      "tags": [
+        "hash-tables",
+        "cuckoo",
+        "worst-case"
+      ]
+    },
+    {
+      "id": "prog-358",
+      "text": "Suffix arrays sort all suffixes of a string in linearithmic construction time, enabling substring search and bioinformatics pipelines. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.87,
+      "tags": [
+        "strings",
+        "suffix-array",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-359",
+      "text": "Van Emde Boas trees support predecessor and successor in O(log log U) for universes of size U, exploiting word-level parallelism.",
+      "confidence": 0.85,
+      "tags": [
+        "trees",
+        "theory",
+        "search"
+      ]
+    },
+    {
+      "id": "prog-360",
+      "text": "Persistent vector structures like those in Clojure provide immutable indexed sequences with near-logarithmic updates via trees. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.86,
+      "tags": [
+        "vectors",
+        "persistent",
+        "functional"
+      ]
+    },
+    {
+      "id": "prog-361",
+      "text": "Circular buffers implement fixed-capacity queues with head and tail indices, common in audio and network drivers. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.92,
+      "tags": [
+        "queues",
+        "ring-buffer",
+        "embedded"
+      ]
+    },
+    {
+      "id": "prog-362",
+      "text": "Treaps combine BST order with heap priority on random priorities, yielding expected balance with simpler implementation than red-black rules. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.88,
+      "tags": [
+        "trees",
+        "treap",
+        "randomized"
+      ]
+    },
+    {
+      "id": "prog-363",
+      "text": "Splay trees move accessed nodes to the root with rotations, amortizing access time for locality-heavy workloads. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.87,
+      "tags": [
+        "trees",
+        "splay",
+        "amortized"
+      ]
+    },
+    {
+      "id": "prog-364",
+      "text": "Sparse tables answer static range minimum queries in O(1) after O(n log n) preprocessing using doubling techniques. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.87,
+      "tags": [
+        "rmq",
+        "arrays",
+        "preprocessing"
+      ]
+    },
+    {
+      "id": "prog-365",
+      "text": "Double-ended queues with chunked storage offer O(1) push and pop at both ends in practice for work-stealing queues. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.89,
+      "tags": [
+        "queues",
+        "deque",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-366",
+      "text": "Counting Bloom filters allow deletions at the cost of higher false positive rates, trading accuracy for mutability. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.86,
+      "tags": [
+        "bloom-filter",
+        "probabilistic",
+        "streaming"
+      ]
+    },
+    {
+      "id": "prog-367",
+      "text": "Quicksort partitions around pivots and recurses; randomized pivots reduce the chance of quadratic time on adversarial orderings. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.93,
+      "tags": [
+        "quicksort",
+        "sorting",
+        "randomized"
+      ]
+    },
+    {
+      "id": "prog-368",
+      "text": "Mergesort is stable and O(n log n) worst-case but requires O(n) auxiliary space for typical array implementations. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.94,
+      "tags": [
+        "mergesort",
+        "sorting",
+        "stability"
+      ]
+    },
+    {
+      "id": "prog-369",
+      "text": "Heapsort sorts in place with O(n log n) worst-case by repeatedly extracting the max from a heap. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "heapsort",
+        "sorting",
+        "in-place"
+      ]
+    },
+    {
+      "id": "prog-370",
+      "text": "Timsort, used in Python and Java, merges runs detected in partially ordered data, approaching linear time on friendly inputs. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.92,
+      "tags": [
+        "timsort",
+        "sorting",
+        "adaptive"
+      ]
+    },
+    {
+      "id": "prog-371",
+      "text": "Binary search halves a sorted range each step; careful mid calculation avoids overflow in integer indices on large arrays. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.95,
+      "tags": [
+        "binary-search",
+        "searching",
+        "numerics"
+      ]
+    },
+    {
+      "id": "prog-372",
+      "text": "Interpolation search estimates positions in uniformly distributed sorted arrays, achieving O(log log n) expected time under strong assumptions. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.88,
+      "tags": [
+        "searching",
+        "interpolation",
+        "average-case"
+      ]
+    },
+    {
+      "id": "prog-373",
+      "text": "Dynamic programming memoizes overlapping subproblems; bottom-up tabulation can avoid recursion depth limits. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.94,
+      "tags": [
+        "dynamic-programming",
+        "memoization",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-374",
+      "text": "Greedy algorithms choose locally optimal steps; correctness requires exchange arguments proving global optimality, as in Huffman coding. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.92,
+      "tags": [
+        "greedy",
+        "proofs",
+        "optimization"
+      ]
+    },
+    {
+      "id": "prog-375",
+      "text": "Divide-and-conquer splits problems into independent subproblems whose solutions combine, as in merge sort and fast Fourier transforms. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.93,
+      "tags": [
+        "divide-and-conquer",
+        "algorithms",
+        "recursion"
+      ]
+    },
+    {
+      "id": "prog-376",
+      "text": "Dijkstra's algorithm relaxes edges with non-negative weights using a priority queue; it fails if negative edges exist without fixes. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.94,
+      "tags": [
+        "dijkstra",
+        "graphs",
+        "shortest-path"
+      ]
+    },
+    {
+      "id": "prog-377",
+      "text": "Breadth-first search explores layers at distance k before k+1, computing shortest paths in unweighted graphs. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.95,
+      "tags": [
+        "bfs",
+        "graphs",
+        "shortest-path"
+      ]
+    },
+    {
+      "id": "prog-378",
+      "text": "Depth-first search dives until dead ends, useful for topological sorting on DAGs and detecting cycles with coloring. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.94,
+      "tags": [
+        "dfs",
+        "graphs",
+        "cycles"
+      ]
+    },
+    {
+      "id": "prog-379",
+      "text": "A* search combines path cost g(n) with heuristic h(n); admissible heuristics guarantee optimal paths when h never overestimates. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.91,
+      "tags": [
+        "astar",
+        "graphs",
+        "heuristics"
+      ]
+    },
+    {
+      "id": "prog-380",
+      "text": "Bellman\u2013Ford relaxes all edges up to V-1 times, handling negative weights and detecting negative cycles. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.92,
+      "tags": [
+        "bellman-ford",
+        "graphs",
+        "shortest-path"
+      ]
+    },
+    {
+      "id": "prog-381",
+      "text": "Floyd\u2013Warshall solves all-pairs shortest paths in O(n\u00b3) using dynamic programming over intermediate vertices. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "floyd-warshall",
+        "graphs",
+        "dynamic-programming"
+      ]
+    },
+    {
+      "id": "prog-382",
+      "text": "Kruskal's MST algorithm sorts edges ascending and unions components with union-find if acyclicity holds. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.92,
+      "tags": [
+        "kruskal",
+        "mst",
+        "graphs"
+      ]
+    },
+    {
+      "id": "prog-383",
+      "text": "Prim's MST grows a tree by repeatedly adding the cheapest edge crossing the cut, using a priority queue. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.92,
+      "tags": [
+        "prim",
+        "mst",
+        "graphs"
+      ]
+    },
+    {
+      "id": "prog-384",
+      "text": "Topological ordering exists only for DAGs; Kahn's algorithm removes zero-indegree nodes iteratively. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.93,
+      "tags": [
+        "topological-sort",
+        "dag",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "prog-385",
+      "text": "Strongly connected components decompose directed graphs into maximal mutually reachable subgraphs; Kosaraju and Tarjan algorithms run in linear time. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.9,
+      "tags": [
+        "scc",
+        "graphs",
+        "analysis"
+      ]
+    },
+    {
+      "id": "prog-386",
+      "text": "Maximum flow min-cut theorems relate max flow value to minimum capacity cuts; Edmonds\u2013Karp uses BFS augmenting paths. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.89,
+      "tags": [
+        "max-flow",
+        "graphs",
+        "theory"
+      ]
+    },
+    {
+      "id": "prog-387",
+      "text": "Bipartite matching reduces to max flow; Hopcroft\u2013Karp improves dense bipartite graphs with layered BFS. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.88,
+      "tags": [
+        "matching",
+        "bipartite",
+        "graphs"
+      ]
+    },
+    {
+      "id": "prog-388",
+      "text": "Knuth\u2013Morris\u2013Pratt preprocesses the pattern to skip shifts, searching text in O(n+m) time. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.93,
+      "tags": [
+        "kmp",
+        "strings",
+        "search"
+      ]
+    },
+    {
+      "id": "prog-389",
+      "text": "Rabin\u2013Karp hashes rolling substrings to find matches probabilistically, fingerprinting with modular arithmetic. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.9,
+      "tags": [
+        "rabin-karp",
+        "strings",
+        "hashing"
+      ]
+    },
+    {
+      "id": "prog-390",
+      "text": "Longest common subsequence classic DP fills a table comparing prefixes of two strings in O(nm) time. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.92,
+      "tags": [
+        "lcs",
+        "dynamic-programming",
+        "strings"
+      ]
+    },
+    {
+      "id": "prog-391",
+      "text": "Edit distance (Levenshtein) measures minimal insert, delete, substitute operations via DP or specialized bit-parallel tricks. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.91,
+      "tags": [
+        "edit-distance",
+        "strings",
+        "nlp"
+      ]
+    },
+    {
+      "id": "prog-392",
+      "text": "Matrix chain multiplication orders multiplications to minimize scalar ops using interval DP over split points. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.89,
+      "tags": [
+        "dynamic-programming",
+        "matrices",
+        "optimization"
+      ]
+    },
+    {
+      "id": "prog-393",
+      "text": "Fast exponentiation squares the base while halving the exponent, computing a^n in O(log n) multiplications. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.94,
+      "tags": [
+        "exponentiation",
+        "math",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "prog-394",
+      "text": "The class P contains decision problems solvable in polynomial time; NP contains problems verifiable in polynomial time given a certificate.",
+      "confidence": 0.92,
+      "tags": [
+        "complexity",
+        "p-np",
+        "theory"
+      ]
+    },
+    {
+      "id": "prog-395",
+      "text": "NP-complete problems are in NP and every NP problem reduces to them; SAT was the first proven NP-complete problem. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.91,
+      "tags": [
+        "np-complete",
+        "complexity",
+        "reductions"
+      ]
+    },
+    {
+      "id": "prog-396",
+      "text": "Approximation algorithms guarantee factor-bounded solutions for hard optimization problems when exact solutions are intractable. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.9,
+      "tags": [
+        "approximation",
+        "optimization",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-397",
+      "text": "Randomized quickselect finds the k-th smallest element in expected linear time by partitioning like quicksort. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.92,
+      "tags": [
+        "selection",
+        "order-statistics",
+        "randomized"
+      ]
+    },
+    {
+      "id": "prog-398",
+      "text": "Two-pointer techniques scan sorted arrays in linear time for pair-sum problems without nested brute force. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.93,
+      "tags": [
+        "two-pointers",
+        "arrays",
+        "techniques"
+      ]
+    },
+    {
+      "id": "prog-399",
+      "text": "Sliding window maintains a subarray invariant while advancing ends, optimizing substring problems in linear time. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.93,
+      "tags": [
+        "sliding-window",
+        "strings",
+        "optimization"
+      ]
+    },
+    {
+      "id": "prog-400",
+      "text": "Meet-in-the-middle splits sets to halve exponential subsets, solving some NP-hard subset problems faster than 2^n brute force. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.88,
+      "tags": [
+        "meet-in-the-middle",
+        "subsets",
+        "complexity"
+      ]
+    },
+    {
+      "id": "prog-401",
+      "text": "The Single Responsibility Principle urges one reason to change per module, shrinking blast radius when requirements evolve. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.9,
+      "tags": [
+        "solid",
+        "design",
+        "maintainability"
+      ]
+    },
+    {
+      "id": "prog-402",
+      "text": "Open/Closed suggests extending behavior via new types rather than editing stable code, when abstractions are well-factored. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.88,
+      "tags": [
+        "solid",
+        "design",
+        "extensibility"
+      ]
+    },
+    {
+      "id": "prog-403",
+      "text": "Liskov Substitution requires subtypes to honor base contracts so polymorphic callers never observe broken expectations. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.89,
+      "tags": [
+        "solid",
+        "oop",
+        "contracts"
+      ]
+    },
+    {
+      "id": "prog-404",
+      "text": "Interface Segregation favors many small interfaces so clients depend only on methods they use, avoiding fat base types. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.88,
+      "tags": [
+        "solid",
+        "interfaces",
+        "design"
+      ]
+    },
+    {
+      "id": "prog-405",
+      "text": "Dependency Inversion depends on abstractions rather than concrete implementations, enabling test doubles and alternate infrastructure. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.9,
+      "tags": [
+        "solid",
+        "architecture",
+        "testing"
+      ]
+    },
+    {
+      "id": "prog-406",
+      "text": "The factory pattern centralizes object construction, hiding concrete classes behind interfaces for easier substitution. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "factory",
+        "creational"
+      ]
+    },
+    {
+      "id": "prog-407",
+      "text": "The observer pattern notifies subscribers when subjects change, decoupling event producers from consumers. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.93,
+      "tags": [
+        "design-patterns",
+        "observer",
+        "events"
+      ]
+    },
+    {
+      "id": "prog-408",
+      "text": "The strategy pattern swaps algorithms behind a shared interface, avoiding large conditional chains on behavior variants. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.93,
+      "tags": [
+        "design-patterns",
+        "strategy",
+        "behavioral"
+      ]
+    },
+    {
+      "id": "prog-409",
+      "text": "The adapter pattern translates one interface into another so legacy components integrate without invasive rewrites. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "adapter",
+        "integration"
+      ]
+    },
+    {
+      "id": "prog-410",
+      "text": "The decorator pattern stacks behaviors around a core object, common in I/O streams and middleware pipelines. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.92,
+      "tags": [
+        "design-patterns",
+        "decorator",
+        "composition"
+      ]
+    },
+    {
+      "id": "prog-411",
+      "text": "The singleton pattern enforces one instance; it simplifies coordination but hides dependencies and complicates parallel tests. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.9,
+      "tags": [
+        "design-patterns",
+        "singleton",
+        "tradeoffs"
+      ]
+    },
+    {
+      "id": "prog-412",
+      "text": "Unit tests validate small units in isolation, mocking dependencies to control inputs and assert outputs deterministically. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.94,
+      "tags": [
+        "testing",
+        "unit-tests",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-413",
+      "text": "Integration tests exercise real module interactions and sometimes databases, catching wiring bugs unit tests miss. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.93,
+      "tags": [
+        "testing",
+        "integration",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-414",
+      "text": "End-to-end tests drive full user flows through browsers or devices; they are slower and flakier but validate critical journeys. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.91,
+      "tags": [
+        "testing",
+        "e2e",
+        "qa"
+      ]
+    },
+    {
+      "id": "prog-415",
+      "text": "CI pipelines run builds and tests on every push, gating merges and producing artifacts for downstream deployment stages. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.94,
+      "tags": [
+        "ci-cd",
+        "automation",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-416",
+      "text": "CD extends CI by automating deployment to staging or production with approvals, smoke tests, and rollbacks. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.92,
+      "tags": [
+        "ci-cd",
+        "deployment",
+        "devops"
+      ]
+    },
+    {
+      "id": "prog-417",
+      "text": "Code review spreads knowledge, catches defects early, and enforces style through human judgment plus linters. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "code-review",
+        "collaboration",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-418",
+      "text": "Refactoring restructures code without changing behavior, relying on tests to guard semantics during incremental edits. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.94,
+      "tags": [
+        "refactoring",
+        "maintainability",
+        "testing"
+      ]
+    },
+    {
+      "id": "prog-419",
+      "text": "Test-driven development writes failing tests first, then minimal code to pass, shaping APIs by desired usage. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.9,
+      "tags": [
+        "tdd",
+        "testing",
+        "workflow"
+      ]
+    },
+    {
+      "id": "prog-420",
+      "text": "Behavior-driven development frames scenarios in business language, aligning tests with acceptance criteria across roles. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.88,
+      "tags": [
+        "bdd",
+        "testing",
+        "requirements"
+      ]
+    },
+    {
+      "id": "prog-421",
+      "text": "Static analysis finds bug patterns and style violations before runtime, complementing human review in CI. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.92,
+      "tags": [
+        "static-analysis",
+        "quality",
+        "tooling"
+      ]
+    },
+    {
+      "id": "prog-422",
+      "text": "Feature toggles separate deployment from user exposure, enabling dark launches and instant rollback of risky behavior. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.91,
+      "tags": [
+        "feature-flags",
+        "release",
+        "risk"
+      ]
+    },
+    {
+      "id": "prog-423",
+      "text": "Semantic versioning communicates compatibility: MAJOR breaks API, MINOR adds features, PATCH fixes bugs. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.93,
+      "tags": [
+        "semver",
+        "versioning",
+        "libraries"
+      ]
+    },
+    {
+      "id": "prog-424",
+      "text": "Backward compatibility preserves old clients when evolving APIs, often via additive fields and deprecation windows. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.91,
+      "tags": [
+        "api-design",
+        "compatibility",
+        "evolution"
+      ]
+    },
+    {
+      "id": "prog-425",
+      "text": "Documentation-driven design writes examples and error cases first, surfacing awkward APIs before implementation hardens. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.89,
+      "tags": [
+        "documentation",
+        "design",
+        "dx"
+      ]
+    },
+    {
+      "id": "prog-426",
+      "text": "Pair programming shares context in real time, catching defects early though it trades individual throughput for resilience. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.88,
+      "tags": [
+        "pair-programming",
+        "collaboration",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-427",
+      "text": "Mob programming rotates a single driver with many navigators, aligning the whole team on tricky changes. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.85,
+      "tags": [
+        "mob-programming",
+        "collaboration",
+        "agile"
+      ]
+    },
+    {
+      "id": "prog-428",
+      "text": "Definition of Done checklists gate releases with tests, monitoring, and docs so increments are truly shippable. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.9,
+      "tags": [
+        "agile",
+        "process",
+        "quality"
+      ]
+    },
+    {
+      "id": "prog-429",
+      "text": "Error budgets in SRE balance reliability work against feature velocity using measured uptime targets. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.89,
+      "tags": [
+        "sre",
+        "reliability",
+        "operations"
+      ]
+    },
+    {
+      "id": "prog-430",
+      "text": "Postmortems blameless analyze incidents to fix systems, documenting timelines and action items without individual punishment. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.91,
+      "tags": [
+        "incidents",
+        "culture",
+        "learning"
+      ]
+    },
+    {
+      "id": "prog-431",
+      "text": "Architecture decision records capture context, decision, and consequences in version control for future readers. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.9,
+      "tags": [
+        "adr",
+        "architecture",
+        "documentation"
+      ]
+    },
+    {
+      "id": "prog-432",
+      "text": "Contract testing with consumer-driven contracts verifies service boundaries without full end-to-end environments. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.9,
+      "tags": [
+        "testing",
+        "contracts",
+        "microservices"
+      ]
+    },
+    {
+      "id": "prog-433",
+      "text": "Load testing measures latency and throughput under expected concurrency, revealing bottlenecks before launch traffic. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.91,
+      "tags": [
+        "performance",
+        "testing",
+        "scalability"
+      ]
+    },
+    {
+      "id": "prog-434",
+      "text": "Chaos engineering injects controlled failures to validate resilience and monitoring before real outages. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.88,
+      "tags": [
+        "chaos-engineering",
+        "reliability",
+        "testing"
+      ]
+    },
+    {
+      "id": "prog-435",
+      "text": "System calls transition from user mode to the kernel to perform privileged operations like file I/O and process control, incurring measurable overhead.",
+      "confidence": 0.93,
+      "tags": [
+        "syscalls",
+        "kernel",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-436",
+      "text": "Berkeley sockets expose TCP and UDP endpoints via file descriptors; `connect`, `send`, and `recv` coordinate networked I/O. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.94,
+      "tags": [
+        "sockets",
+        "networking",
+        "posix"
+      ]
+    },
+    {
+      "id": "prog-437",
+      "text": "`epoll` on Linux and `kqueue` on BSD efficiently wait for readiness on many file descriptors without polling each in a tight loop.",
+      "confidence": 0.93,
+      "tags": [
+        "epoll",
+        "kqueue",
+        "io-multiplexing"
+      ]
+    },
+    {
+      "id": "prog-438",
+      "text": "Memory-mapped files with `mmap` map disk pages into the address space, letting the kernel page data on demand like anonymous memory.",
+      "confidence": 0.92,
+      "tags": [
+        "mmap",
+        "memory",
+        "io"
+      ]
+    },
+    {
+      "id": "prog-439",
+      "text": "Lock-free algorithms use compare-and-swap loops to update shared structures without mutexes, but correctness proofs are subtle. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.9,
+      "tags": [
+        "lock-free",
+        "atomics",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-440",
+      "text": "Atomic operations with acquire-release semantics establish ordering between threads without full mutex overhead when patterns fit. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.91,
+      "tags": [
+        "atomics",
+        "memory-order",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-441",
+      "text": "Page faults fetch pages from disk or zero-fill on demand; excessive faults indicate working set exceeds RAM. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.9,
+      "tags": [
+        "virtual-memory",
+        "paging",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-442",
+      "text": "Copy-on-write forks share physical pages until either process writes, speeding process creation on Unix systems. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.91,
+      "tags": [
+        "fork",
+        "memory",
+        "posix"
+      ]
+    },
+    {
+      "id": "prog-443",
+      "text": "Direct I/O bypasses kernel page cache for databases that manage their own buffering, trading complexity for predictable latency. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.88,
+      "tags": [
+        "io",
+        "databases",
+        "kernel"
+      ]
+    },
+    {
+      "id": "prog-444",
+      "text": "Huge pages reduce TLB pressure for large working sets by mapping bigger regions per entry. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.89,
+      "tags": [
+        "tlb",
+        "memory",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-445",
+      "text": "Signal handlers run asynchronously; only async-signal-safe functions are portable inside minimal handlers. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.9,
+      "tags": [
+        "signals",
+        "posix",
+        "safety"
+      ]
+    },
+    {
+      "id": "prog-446",
+      "text": "`io_uring` on Linux batches syscalls with shared rings, lowering overhead for high-throughput servers. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.88,
+      "tags": [
+        "io-uring",
+        "linux",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-447",
+      "text": "NUMA-aware allocation pins threads near their memory to reduce remote cache misses on large machines. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.87,
+      "tags": [
+        "numa",
+        "memory",
+        "scaling"
+      ]
+    },
+    {
+      "id": "prog-448",
+      "text": "vfork shares address space until exec, historically optimizing spawn latency but constraining child behavior tightly. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.85,
+      "tags": [
+        "vfork",
+        "processes",
+        "posix"
+      ]
+    },
+    {
+      "id": "prog-449",
+      "text": "DMA lets devices read and write memory without CPU copying every byte, critical for high-speed networking cards. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.9,
+      "tags": [
+        "dma",
+        "hardware",
+        "io"
+      ]
+    },
+    {
+      "id": "prog-450",
+      "text": "Timer wheels and hierarchical timers schedule many timeouts efficiently in kernels and networking stacks. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.88,
+      "tags": [
+        "timers",
+        "kernels",
+        "networking"
+      ]
+    },
+    {
+      "id": "prog-451",
+      "text": "Seccomp filters restrict available syscalls per process, shrinking attack surface for containerized workloads. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.9,
+      "tags": [
+        "seccomp",
+        "security",
+        "containers"
+      ]
+    },
+    {
+      "id": "prog-452",
+      "text": "Memory barriers prevent CPU and compiler reordering across synchronization points required by lock-free algorithms. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.9,
+      "tags": [
+        "memory-barriers",
+        "atomics",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-453",
+      "text": "Dockerfiles describe image layers; each instruction creates a cacheable layer that speeds rebuilds when earlier lines stay unchanged. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.94,
+      "tags": [
+        "docker",
+        "containers",
+        "build"
+      ]
+    },
+    {
+      "id": "prog-454",
+      "text": "Kubernetes Deployments roll out ReplicaSets, replacing pods gradually and surfacing rollout status for controllers. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.93,
+      "tags": [
+        "kubernetes",
+        "deployments",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "prog-455",
+      "text": "Helm packages Kubernetes manifests with templated values and release history, standardizing installs of complex charts. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.92,
+      "tags": [
+        "helm",
+        "kubernetes",
+        "packaging"
+      ]
+    },
+    {
+      "id": "prog-456",
+      "text": "Argo CD continuously reconciles cluster state to Git-declared manifests, implementing GitOps with drift detection. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.91,
+      "tags": [
+        "argocd",
+        "gitops",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "prog-457",
+      "text": "GitHub Actions workflows define jobs in YAML, using runners to build, test, and deploy on repository events. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.94,
+      "tags": [
+        "github-actions",
+        "ci-cd",
+        "automation"
+      ]
+    },
+    {
+      "id": "prog-458",
+      "text": "Terraform plans infrastructure changes as graphs of providers, showing diffs before `apply` mutates cloud APIs. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.93,
+      "tags": [
+        "terraform",
+        "iac",
+        "cloud"
+      ]
+    },
+    {
+      "id": "prog-459",
+      "text": "Ansible pushes idempotent tasks over SSH using YAML playbooks, agentless compared to always-on daemons. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.92,
+      "tags": [
+        "ansible",
+        "automation",
+        "config"
+      ]
+    },
+    {
+      "id": "prog-460",
+      "text": "Container image scanning in CI flags known CVEs in base layers, prompting upgrades before production promotion. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.91,
+      "tags": [
+        "security",
+        "containers",
+        "ci"
+      ]
+    },
+    {
+      "id": "prog-461",
+      "text": "Kubernetes namespaces isolate resources and RBAC within a cluster, mapping teams or environments to separate quotas. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.92,
+      "tags": [
+        "kubernetes",
+        "rbac",
+        "multi-tenant"
+      ]
+    },
+    {
+      "id": "prog-462",
+      "text": "Horizontal Pod Autoscaler scales deployments based on CPU or custom metrics, reacting to load spikes with new pods. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.9,
+      "tags": [
+        "kubernetes",
+        "autoscaling",
+        "metrics"
+      ]
+    },
+    {
+      "id": "prog-463",
+      "text": "Ingress controllers route HTTP traffic to services inside clusters, terminating TLS and applying path-based rules. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.91,
+      "tags": [
+        "kubernetes",
+        "ingress",
+        "networking"
+      ]
+    },
+    {
+      "id": "prog-464",
+      "text": "Docker BuildKit improves caching and parallelizes build stages, shortening multi-stage image builds. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.9,
+      "tags": [
+        "docker",
+        "buildkit",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-465",
+      "text": "Terraform state tracks real-world resources; remote backends with locking prevent concurrent corrupting applies. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.91,
+      "tags": [
+        "terraform",
+        "state",
+        "iac"
+      ]
+    },
+    {
+      "id": "prog-466",
+      "text": "GitHub Actions reusable workflows and composite actions factor common steps across repositories with versioned references. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.89,
+      "tags": [
+        "github-actions",
+        "reuse",
+        "dx"
+      ]
+    },
+    {
+      "id": "prog-467",
+      "text": "Helm hooks run jobs pre-install or post-upgrade, coordinating database migrations with chart deployments. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.88,
+      "tags": [
+        "helm",
+        "kubernetes",
+        "migrations"
+      ]
+    },
+    {
+      "id": "prog-468",
+      "text": "Kubernetes NetworkPolicies restrict east-west traffic between pods using labels, complementing perimeter firewalls. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.9,
+      "tags": [
+        "kubernetes",
+        "network-policy",
+        "security"
+      ]
+    },
+    {
+      "id": "prog-469",
+      "text": "Ansible roles bundle tasks, variables, and handlers for reuse across playbooks, mirroring modules in code. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.89,
+      "tags": [
+        "ansible",
+        "roles",
+        "reuse"
+      ]
+    },
+    {
+      "id": "prog-470",
+      "text": "Argo Rollouts enables canary and blue-green strategies with metric-based promotion beyond basic Deployment behavior. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.88,
+      "tags": [
+        "argocd",
+        "rollouts",
+        "deployment"
+      ]
+    },
+    {
+      "id": "prog-471",
+      "text": "Pure functions return outputs determined only by inputs without side effects, enabling substitution reasoning and parallel evaluation. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.94,
+      "tags": [
+        "functional",
+        "pure-functions",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "prog-472",
+      "text": "Immutability forbids in-place mutation, so updates copy structure sharing unchanged parts, easing concurrency reasoning. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.93,
+      "tags": [
+        "functional",
+        "immutability",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "prog-473",
+      "text": "Monads sequence computations with additional context such as failure or state; laws govern associativity and identity. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.9,
+      "tags": [
+        "functional",
+        "monads",
+        "category-theory"
+      ]
+    },
+    {
+      "id": "prog-474",
+      "text": "Functors map functions inside a context with `map` or `fmap`, lifting ordinary functions without leaving the structure. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.9,
+      "tags": [
+        "functional",
+        "functors",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-475",
+      "text": "Pattern matching deconstructs algebraic data types, binding names to inner values and enabling exhaustiveness checks. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.93,
+      "tags": [
+        "functional",
+        "pattern-matching",
+        "adt"
+      ]
+    },
+    {
+      "id": "prog-476",
+      "text": "Algebraic data types combine products and sums: records pair fields while variants choose cases, modeling domains precisely. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.92,
+      "tags": [
+        "functional",
+        "adt",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-477",
+      "text": "Currying transforms multi-argument functions into nested unary functions, enabling partial application with fixed prefixes. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "functional",
+        "currying",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "prog-478",
+      "text": "Partial application fixes some arguments of a function, producing a smaller arity function specialized to a context. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.92,
+      "tags": [
+        "functional",
+        "partial-application",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "prog-479",
+      "text": "Tail recursion with accumulator parameters compiles to loops in some languages, avoiding stack growth for linear recursions. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.91,
+      "tags": [
+        "functional",
+        "recursion",
+        "optimization"
+      ]
+    },
+    {
+      "id": "prog-480",
+      "text": "Referential transparency means expressions can be replaced by their values without changing program meaning, resting on purity. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.92,
+      "tags": [
+        "functional",
+        "semantics",
+        "purity"
+      ]
+    },
+    {
+      "id": "prog-481",
+      "text": "Lazy evaluation delays computation until forced, enabling infinite structures and short-circuiting in languages like Haskell. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.91,
+      "tags": [
+        "functional",
+        "lazy-evaluation",
+        "haskell"
+      ]
+    },
+    {
+      "id": "prog-482",
+      "text": "Folds (`reduce`) aggregate lists with an associative operation and initial value, generalizing summation and traversal. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.93,
+      "tags": [
+        "functional",
+        "fold",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "prog-483",
+      "text": "Lenses focus updates on nested immutable data, composing getters and setters without manual copying boilerplate. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.88,
+      "tags": [
+        "functional",
+        "lenses",
+        "immutability"
+      ]
+    },
+    {
+      "id": "prog-484",
+      "text": "Type classes in Haskell ad hoc overload functions by type, resembling Rust traits or Swift protocols conceptually. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.89,
+      "tags": [
+        "functional",
+        "type-classes",
+        "haskell"
+      ]
+    },
+    {
+      "id": "prog-485",
+      "text": "Effect systems track side effects in types, distinguishing pure computations from those touching IO or state. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.87,
+      "tags": [
+        "functional",
+        "effects",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-486",
+      "text": "Church encodings represent data using only functions, illustrating lambda calculus as a universal programming core. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.85,
+      "tags": [
+        "functional",
+        "lambda-calculus",
+        "theory"
+      ]
+    },
+    {
+      "id": "prog-487",
+      "text": "Persistent data structures reuse unchanged nodes after updates, sharing structure across versions efficiently. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.9,
+      "tags": [
+        "functional",
+        "persistence",
+        "data-structures"
+      ]
+    },
+    {
+      "id": "prog-488",
+      "text": "Monoids provide associative binary ops with identity, modeling reductions parallelizable via divide-and-conquer. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.9,
+      "tags": [
+        "functional",
+        "monoid",
+        "algebra"
+      ]
+    },
+    {
+      "id": "prog-489",
+      "text": "Applicative functors apply functions in a context to values in a context, sitting between functor and monad power. Compiler and runtime engineers use these properties when optimizing code, defining ABIs, and explaining undefined behavior.",
+      "confidence": 0.87,
+      "tags": [
+        "functional",
+        "applicative",
+        "types"
+      ]
+    },
+    {
+      "id": "prog-490",
+      "text": "Transducers compose sequence transformations without creating intermediate collections, improving pipeline performance. SRE teams map this understanding to SLOs, alerting, and graceful degradation when dependencies misbehave.",
+      "confidence": 0.88,
+      "tags": [
+        "functional",
+        "transducers",
+        "performance"
+      ]
+    },
+    {
+      "id": "prog-491",
+      "text": "Algebraic effects separate effect definitions from handlers, allowing resumable continuations and test doubles. Open-source contributors align implementations with these semantics to keep behavior predictable across platforms.",
+      "confidence": 0.86,
+      "tags": [
+        "functional",
+        "algebraic-effects",
+        "continuations"
+      ]
+    },
+    {
+      "id": "prog-492",
+      "text": "Pattern synonyms in Haskell provide abstract constructors for patterns, hiding representation details safely. Practitioners apply this when profiling systems, tuning configurations, and evaluating whether a library fits a workload.",
+      "confidence": 0.85,
+      "tags": [
+        "functional",
+        "haskell",
+        "patterns"
+      ]
+    },
+    {
+      "id": "prog-493",
+      "text": "Total functional programming restricts partiality so every function terminates, trading expressiveness for stronger proofs. Teams use this background to interpret benchmarks, write targeted tests, and justify architectural choices in review.",
+      "confidence": 0.85,
+      "tags": [
+        "functional",
+        "totality",
+        "proofs"
+      ]
+    },
+    {
+      "id": "prog-494",
+      "text": "Point-free style composes functions without naming intermediate values, which is terse but can harm readability. Operators consider these details when debugging incidents, capacity planning, and documenting runbooks for on-call engineers.",
+      "confidence": 0.88,
+      "tags": [
+        "functional",
+        "style",
+        "composition"
+      ]
+    },
+    {
+      "id": "prog-495",
+      "text": "Immutable persistent vectors with tree tails balance lookup and update in logarithmic time in Clojure-style structures. Educators emphasize these points so newcomers learn platform limits, avoid folklore, and read official specifications carefully.",
+      "confidence": 0.87,
+      "tags": [
+        "functional",
+        "vectors",
+        "persistence"
+      ]
+    },
+    {
+      "id": "prog-496",
+      "text": "Functor laws require preserving identity and composition, ensuring `map` behaves like structural lifting. Maintainers weigh these trade-offs when evolving APIs, preserving compatibility, and communicating breaking changes clearly.",
+      "confidence": 0.89,
+      "tags": [
+        "functional",
+        "functors",
+        "laws"
+      ]
+    },
+    {
+      "id": "prog-497",
+      "text": "Monad transformers stack effects like state with error, modularizing interpreters for layered semantics. Security reviewers connect this knowledge to threat modeling, least privilege, and hardening guidance across environments.",
+      "confidence": 0.86,
+      "tags": [
+        "functional",
+        "monads",
+        "transformers"
+      ]
+    },
+    {
+      "id": "prog-498",
+      "text": "Catamorphisms fold recursive structures to values; anamorphisms unfold seeds into structures, dual concepts in FP. Performance engineers relate this to measurement methodology, avoiding microbenchmark traps, and validating improvements end-to-end.",
+      "confidence": 0.85,
+      "tags": [
+        "functional",
+        "recursion-schemes",
+        "theory"
+      ]
+    },
+    {
+      "id": "prog-499",
+      "text": "Linear types track single-use values, letting functional languages reason about resources like file handles safely. Library authors document these behaviors so integrators can reason about correctness, performance, and failure modes together.",
+      "confidence": 0.86,
+      "tags": [
+        "functional",
+        "linear-types",
+        "resources"
+      ]
+    },
+    {
+      "id": "prog-500",
+      "text": "Bidirectional type inference combines propagating expected types inward with synthesizing types outward, reducing annotations in ML-family languages. Architects reference these facts when choosing boundaries between services, languages, and deployment models.",
+      "confidence": 0.87,
+      "tags": [
+        "functional",
+        "type-inference",
+        "types"
+      ]
+    }
+  ]
+}

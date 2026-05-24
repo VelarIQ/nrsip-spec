@@ -1,0 +1,4202 @@
+{
+  "domain": "anatomy",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "ana-001",
+      "text": "The human body has 11 organ systems: integumentary, skeletal, muscular, nervous, endocrine, cardiovascular, lymphatic/immune, respiratory, digestive, urinary, and reproductive.",
+      "confidence": 0.99,
+      "tags": [
+        "systems",
+        "overview"
+      ]
+    },
+    {
+      "id": "ana-002",
+      "text": "Anatomical position is standing erect, facing forward, arms at sides with palms facing forward, and feet parallel.",
+      "confidence": 0.99,
+      "tags": [
+        "position",
+        "reference"
+      ]
+    },
+    {
+      "id": "ana-003",
+      "text": "The sagittal plane divides the body into left and right portions.",
+      "confidence": 0.99,
+      "tags": [
+        "plane",
+        "sagittal"
+      ]
+    },
+    {
+      "id": "ana-004",
+      "text": "The frontal (coronal) plane divides the body into anterior and posterior portions.",
+      "confidence": 0.99,
+      "tags": [
+        "plane",
+        "frontal"
+      ]
+    },
+    {
+      "id": "ana-005",
+      "text": "The transverse (horizontal) plane divides the body into superior and inferior portions.",
+      "confidence": 0.99,
+      "tags": [
+        "plane",
+        "transverse"
+      ]
+    },
+    {
+      "id": "ana-006",
+      "text": "Superior means toward the head; inferior means toward the feet.",
+      "confidence": 0.99,
+      "tags": [
+        "direction",
+        "superior"
+      ]
+    },
+    {
+      "id": "ana-007",
+      "text": "Anterior (ventral) is toward the front; posterior (dorsal) is toward the back.",
+      "confidence": 0.99,
+      "tags": [
+        "direction",
+        "anterior"
+      ]
+    },
+    {
+      "id": "ana-008",
+      "text": "Medial is toward the midline; lateral is away from the midline.",
+      "confidence": 0.99,
+      "tags": [
+        "direction",
+        "medial"
+      ]
+    },
+    {
+      "id": "ana-009",
+      "text": "Proximal is closer to the trunk or origin; distal is farther from it.",
+      "confidence": 0.99,
+      "tags": [
+        "direction",
+        "proximal"
+      ]
+    },
+    {
+      "id": "ana-010",
+      "text": "Superficial means closer to the body surface; deep means farther from the surface.",
+      "confidence": 0.99,
+      "tags": [
+        "direction",
+        "superficial"
+      ]
+    },
+    {
+      "id": "ana-011",
+      "text": "The body has two main cavities: dorsal (cranial and vertebral) and ventral (thoracic and abdominopelvic).",
+      "confidence": 0.98,
+      "tags": [
+        "cavity",
+        "body"
+      ]
+    },
+    {
+      "id": "ana-012",
+      "text": "The thoracic cavity contains the pleural cavities (lungs), pericardial cavity (heart), and mediastinum.",
+      "confidence": 0.98,
+      "tags": [
+        "cavity",
+        "thoracic"
+      ]
+    },
+    {
+      "id": "ana-013",
+      "text": "The abdominopelvic cavity is divided into the abdominal cavity (above the pelvic brim) and the pelvic cavity.",
+      "confidence": 0.98,
+      "tags": [
+        "cavity",
+        "abdomen"
+      ]
+    },
+    {
+      "id": "ana-014",
+      "text": "The diaphragm separates the thoracic cavity from the abdominal cavity.",
+      "confidence": 0.99,
+      "tags": [
+        "diaphragm",
+        "cavity"
+      ]
+    },
+    {
+      "id": "ana-015",
+      "text": "Serous membranes (pleura, pericardium, peritoneum) line body cavities and cover organs.",
+      "confidence": 0.98,
+      "tags": [
+        "membrane",
+        "serous"
+      ]
+    },
+    {
+      "id": "ana-016",
+      "text": "The integumentary system includes the skin, hair, nails, and associated glands.",
+      "confidence": 0.99,
+      "tags": [
+        "integumentary"
+      ]
+    },
+    {
+      "id": "ana-017",
+      "text": "The skin is the largest organ of the body, covering ~1.5-2 m² in adults.",
+      "confidence": 0.97,
+      "tags": [
+        "integumentary",
+        "skin"
+      ]
+    },
+    {
+      "id": "ana-018",
+      "text": "The skin has three main layers: epidermis (outer), dermis (middle), and hypodermis/subcutaneous (deepest).",
+      "confidence": 0.99,
+      "tags": [
+        "skin",
+        "layers"
+      ]
+    },
+    {
+      "id": "ana-019",
+      "text": "The epidermis consists of stratified squamous epithelium and is avascular.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "epidermis"
+      ]
+    },
+    {
+      "id": "ana-020",
+      "text": "Epidermal layers from deep to superficial are stratum basale, spinosum, granulosum, lucidum (in thick skin), and corneum.",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "layers"
+      ]
+    },
+    {
+      "id": "ana-021",
+      "text": "Keratinocytes produce keratin, the main structural protein of the epidermis.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "keratinocyte"
+      ]
+    },
+    {
+      "id": "ana-022",
+      "text": "Melanocytes in the stratum basale produce melanin, which protects against UV radiation.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "melanocyte"
+      ]
+    },
+    {
+      "id": "ana-023",
+      "text": "Langerhans cells in the epidermis are dendritic immune cells that present antigens.",
+      "confidence": 0.96,
+      "tags": [
+        "skin",
+        "langerhans"
+      ]
+    },
+    {
+      "id": "ana-024",
+      "text": "Merkel cells in the basal epidermis function as touch receptors.",
+      "confidence": 0.96,
+      "tags": [
+        "skin",
+        "merkel"
+      ]
+    },
+    {
+      "id": "ana-025",
+      "text": "The dermis contains collagen and elastin fibers, blood vessels, nerves, hair follicles, and glands.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "dermis"
+      ]
+    },
+    {
+      "id": "ana-026",
+      "text": "The dermis has two layers: papillary (superficial, areolar tissue) and reticular (deep, dense irregular tissue).",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "dermis"
+      ]
+    },
+    {
+      "id": "ana-027",
+      "text": "The hypodermis (subcutaneous tissue) is composed of adipose and loose connective tissue and anchors skin to underlying structures.",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "hypodermis"
+      ]
+    },
+    {
+      "id": "ana-028",
+      "text": "Sebaceous glands secrete sebum, an oily substance that lubricates skin and hair.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "sebaceous"
+      ]
+    },
+    {
+      "id": "ana-029",
+      "text": "Eccrine sweat glands are distributed over most of the body and produce watery sweat for thermoregulation.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "eccrine"
+      ]
+    },
+    {
+      "id": "ana-030",
+      "text": "Apocrine sweat glands are located mainly in axillary and genital regions and become active at puberty.",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "apocrine"
+      ]
+    },
+    {
+      "id": "ana-031",
+      "text": "Hair follicles produce hair shafts; the arrector pili muscle causes hair to stand erect.",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "hair"
+      ]
+    },
+    {
+      "id": "ana-032",
+      "text": "Nails are composed of hard keratin and grow from the nail matrix.",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "nail"
+      ]
+    },
+    {
+      "id": "ana-033",
+      "text": "Skin functions include protection, thermoregulation, sensation, vitamin D synthesis, and excretion.",
+      "confidence": 0.98,
+      "tags": [
+        "skin",
+        "function"
+      ]
+    },
+    {
+      "id": "ana-034",
+      "text": "Vitamin D synthesis begins in the skin when UVB light converts 7-dehydrocholesterol to cholecalciferol (vitamin D3).",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "vitamin-d"
+      ]
+    },
+    {
+      "id": "ana-035",
+      "text": "First-degree burns affect only the epidermis; second-degree burns extend into the dermis; third-degree burns destroy the full thickness of skin.",
+      "confidence": 0.97,
+      "tags": [
+        "skin",
+        "burn"
+      ]
+    },
+    {
+      "id": "ana-036",
+      "text": "The adult human skeleton has 206 bones.",
+      "confidence": 0.99,
+      "tags": [
+        "skeleton",
+        "count"
+      ]
+    },
+    {
+      "id": "ana-037",
+      "text": "The skeleton is divided into the axial (80 bones) and appendicular (126 bones) skeletons.",
+      "confidence": 0.98,
+      "tags": [
+        "skeleton",
+        "divisions"
+      ]
+    },
+    {
+      "id": "ana-038",
+      "text": "The axial skeleton includes the skull, vertebral column, ribs, and sternum.",
+      "confidence": 0.99,
+      "tags": [
+        "skeleton",
+        "axial"
+      ]
+    },
+    {
+      "id": "ana-039",
+      "text": "The appendicular skeleton includes the limbs and girdles (pectoral and pelvic).",
+      "confidence": 0.99,
+      "tags": [
+        "skeleton",
+        "appendicular"
+      ]
+    },
+    {
+      "id": "ana-040",
+      "text": "Bones are classified as long, short, flat, irregular, or sesamoid.",
+      "confidence": 0.98,
+      "tags": [
+        "bone",
+        "classification"
+      ]
+    },
+    {
+      "id": "ana-041",
+      "text": "The femur is the longest, strongest bone in the body.",
+      "confidence": 0.99,
+      "tags": [
+        "bone",
+        "femur"
+      ]
+    },
+    {
+      "id": "ana-042",
+      "text": "The stapes in the middle ear is the smallest bone in the body.",
+      "confidence": 0.98,
+      "tags": [
+        "bone",
+        "stapes"
+      ]
+    },
+    {
+      "id": "ana-043",
+      "text": "The skull contains 22 bones: 8 cranial and 14 facial.",
+      "confidence": 0.98,
+      "tags": [
+        "skull",
+        "bones"
+      ]
+    },
+    {
+      "id": "ana-044",
+      "text": "The 8 cranial bones are the frontal, two parietals, occipital, two temporals, sphenoid, and ethmoid.",
+      "confidence": 0.98,
+      "tags": [
+        "skull",
+        "cranial"
+      ]
+    },
+    {
+      "id": "ana-045",
+      "text": "Facial bones include the maxillae (2), zygomatics (2), nasals (2), lacrimals (2), palatines (2), inferior nasal conchae (2), vomer (1), and mandible (1).",
+      "confidence": 0.97,
+      "tags": [
+        "skull",
+        "facial"
+      ]
+    },
+    {
+      "id": "ana-046",
+      "text": "The mandible is the only freely movable bone of the skull.",
+      "confidence": 0.98,
+      "tags": [
+        "skull",
+        "mandible"
+      ]
+    },
+    {
+      "id": "ana-047",
+      "text": "Sutures are immovable fibrous joints that unite skull bones.",
+      "confidence": 0.98,
+      "tags": [
+        "skull",
+        "suture"
+      ]
+    },
+    {
+      "id": "ana-048",
+      "text": "Cranial fontanelles are membranous areas in infant skulls that allow growth and birth passage.",
+      "confidence": 0.97,
+      "tags": [
+        "skull",
+        "fontanelle"
+      ]
+    },
+    {
+      "id": "ana-049",
+      "text": "The vertebral column has 33 vertebrae: 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, and 4 fused coccygeal.",
+      "confidence": 0.99,
+      "tags": [
+        "spine",
+        "vertebrae"
+      ]
+    },
+    {
+      "id": "ana-050",
+      "text": "Cervical vertebrae C1 (atlas) and C2 (axis) allow head nodding and rotation respectively.",
+      "confidence": 0.98,
+      "tags": [
+        "spine",
+        "cervical"
+      ]
+    },
+    {
+      "id": "ana-051",
+      "text": "Intervertebral discs cushion vertebrae and allow flexibility; they have an outer annulus fibrosus and inner nucleus pulposus.",
+      "confidence": 0.98,
+      "tags": [
+        "spine",
+        "disc"
+      ]
+    },
+    {
+      "id": "ana-052",
+      "text": "Adults have 12 pairs of ribs: 7 true ribs (attached directly to sternum), 3 false ribs (attached via cartilage), and 2 floating ribs (no anterior attachment).",
+      "confidence": 0.98,
+      "tags": [
+        "rib",
+        "thorax"
+      ]
+    },
+    {
+      "id": "ana-053",
+      "text": "The sternum has three parts: manubrium, body, and xiphoid process.",
+      "confidence": 0.98,
+      "tags": [
+        "sternum"
+      ]
+    },
+    {
+      "id": "ana-054",
+      "text": "The pectoral girdle consists of the clavicle and scapula.",
+      "confidence": 0.98,
+      "tags": [
+        "shoulder",
+        "girdle"
+      ]
+    },
+    {
+      "id": "ana-055",
+      "text": "The clavicle is the most commonly fractured bone in the body.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "clavicle"
+      ]
+    },
+    {
+      "id": "ana-056",
+      "text": "The pelvic girdle consists of two hip bones (each made of ilium, ischium, and pubis) joined to the sacrum.",
+      "confidence": 0.98,
+      "tags": [
+        "pelvis",
+        "girdle"
+      ]
+    },
+    {
+      "id": "ana-057",
+      "text": "The upper limb includes the humerus (arm), radius and ulna (forearm), 8 carpals (wrist), 5 metacarpals (palm), and 14 phalanges (fingers).",
+      "confidence": 0.98,
+      "tags": [
+        "upper-limb",
+        "bones"
+      ]
+    },
+    {
+      "id": "ana-058",
+      "text": "The lower limb includes the femur (thigh), tibia and fibula (leg), 7 tarsals (ankle), 5 metatarsals (foot), and 14 phalanges (toes).",
+      "confidence": 0.98,
+      "tags": [
+        "lower-limb",
+        "bones"
+      ]
+    },
+    {
+      "id": "ana-059",
+      "text": "The patella is the largest sesamoid bone in the body.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "patella"
+      ]
+    },
+    {
+      "id": "ana-060",
+      "text": "The talus is the ankle bone that articulates with the tibia and fibula.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "talus"
+      ]
+    },
+    {
+      "id": "ana-061",
+      "text": "The calcaneus is the heel bone, the largest of the tarsals.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "calcaneus"
+      ]
+    },
+    {
+      "id": "ana-062",
+      "text": "Bones consist of compact (cortical) bone on the outside and spongy (cancellous) bone inside.",
+      "confidence": 0.98,
+      "tags": [
+        "bone",
+        "tissue"
+      ]
+    },
+    {
+      "id": "ana-063",
+      "text": "Compact bone is organized into osteons (Haversian systems), each centered on a Haversian canal carrying blood vessels.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "osteon"
+      ]
+    },
+    {
+      "id": "ana-064",
+      "text": "Spongy bone consists of trabeculae and houses red bone marrow in many bones.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "spongy"
+      ]
+    },
+    {
+      "id": "ana-065",
+      "text": "Bone cells include osteoblasts (build), osteocytes (mature, maintain), osteoclasts (resorb), and osteoprogenitor cells.",
+      "confidence": 0.98,
+      "tags": [
+        "bone",
+        "cells"
+      ]
+    },
+    {
+      "id": "ana-066",
+      "text": "Bone matrix is approximately 65% inorganic hydroxyapatite (calcium phosphate) and 35% organic (mostly collagen).",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "matrix"
+      ]
+    },
+    {
+      "id": "ana-067",
+      "text": "Long bones develop by endochondral ossification from a cartilage model; flat bones develop by intramembranous ossification.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "ossification"
+      ]
+    },
+    {
+      "id": "ana-068",
+      "text": "Epiphyseal (growth) plates close at the end of puberty, ending longitudinal growth.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "growth-plate"
+      ]
+    },
+    {
+      "id": "ana-069",
+      "text": "Bone remodeling continuously replaces about 10% of the skeleton each year.",
+      "confidence": 0.95,
+      "tags": [
+        "bone",
+        "remodeling"
+      ]
+    },
+    {
+      "id": "ana-070",
+      "text": "Joints are classified by structure (fibrous, cartilaginous, synovial) or function (synarthrosis, amphiarthrosis, diarthrosis).",
+      "confidence": 0.97,
+      "tags": [
+        "joint",
+        "classification"
+      ]
+    },
+    {
+      "id": "ana-071",
+      "text": "Synovial joints have a fluid-filled cavity and include hinge, ball-and-socket, pivot, condyloid, saddle, and gliding types.",
+      "confidence": 0.98,
+      "tags": [
+        "joint",
+        "synovial"
+      ]
+    },
+    {
+      "id": "ana-072",
+      "text": "The shoulder and hip are ball-and-socket joints; the elbow and knee are hinge joints; the atlantoaxial joint is a pivot joint.",
+      "confidence": 0.98,
+      "tags": [
+        "joint",
+        "examples"
+      ]
+    },
+    {
+      "id": "ana-073",
+      "text": "Ligaments connect bone to bone; tendons connect muscle to bone.",
+      "confidence": 0.98,
+      "tags": [
+        "connective",
+        "ligament",
+        "tendon"
+      ]
+    },
+    {
+      "id": "ana-074",
+      "text": "Cartilage types are hyaline (most common), fibrocartilage (intervertebral discs, menisci), and elastic (ear, epiglottis).",
+      "confidence": 0.97,
+      "tags": [
+        "cartilage",
+        "types"
+      ]
+    },
+    {
+      "id": "ana-075",
+      "text": "Red bone marrow produces blood cells (hematopoiesis) and is found in spongy bone of flat and irregular bones.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "marrow"
+      ]
+    },
+    {
+      "id": "ana-076",
+      "text": "Yellow bone marrow stores fat and predominates in the medullary cavities of adult long bones.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "marrow"
+      ]
+    },
+    {
+      "id": "ana-077",
+      "text": "The body has approximately 600-650 skeletal muscles, depending on counting method.",
+      "confidence": 0.94,
+      "tags": [
+        "muscle",
+        "count"
+      ]
+    },
+    {
+      "id": "ana-078",
+      "text": "Three types of muscle tissue are skeletal (voluntary, striated), cardiac (involuntary, striated), and smooth (involuntary, non-striated).",
+      "confidence": 0.99,
+      "tags": [
+        "muscle",
+        "types"
+      ]
+    },
+    {
+      "id": "ana-079",
+      "text": "Skeletal muscle cells (fibers) are multinucleate, cylindrical, and striated.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "skeletal"
+      ]
+    },
+    {
+      "id": "ana-080",
+      "text": "Cardiac muscle cells are uninucleate, branched, and connected by intercalated discs.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "ana-081",
+      "text": "Smooth muscle cells are spindle-shaped and uninucleate, found in walls of hollow organs and vessels.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "smooth"
+      ]
+    },
+    {
+      "id": "ana-082",
+      "text": "Skeletal muscles attach to bones via tendons and are organized in fascicles surrounded by perimysium.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "organization"
+      ]
+    },
+    {
+      "id": "ana-083",
+      "text": "The functional contractile unit of skeletal muscle is the sarcomere, bounded by two Z-discs.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "sarcomere"
+      ]
+    },
+    {
+      "id": "ana-084",
+      "text": "Thick filaments are made of myosin; thin filaments are made of actin, tropomyosin, and troponin.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "filaments"
+      ]
+    },
+    {
+      "id": "ana-085",
+      "text": "Muscle contraction follows the sliding filament theory in which thin filaments slide along thick filaments.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "sliding-filament"
+      ]
+    },
+    {
+      "id": "ana-086",
+      "text": "Calcium binding to troponin exposes myosin binding sites on actin, allowing cross-bridge formation.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "calcium"
+      ]
+    },
+    {
+      "id": "ana-087",
+      "text": "The neuromuscular junction is a chemical synapse using acetylcholine to trigger muscle contraction.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "nmj"
+      ]
+    },
+    {
+      "id": "ana-088",
+      "text": "Slow-twitch (Type I) fibers are fatigue-resistant and use oxidative metabolism; fast-twitch (Type II) fibers contract quickly using glycolytic metabolism.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "fiber-type"
+      ]
+    },
+    {
+      "id": "ana-089",
+      "text": "The largest muscle in the body is the gluteus maximus.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "gluteus"
+      ]
+    },
+    {
+      "id": "ana-090",
+      "text": "The smallest skeletal muscle is the stapedius in the middle ear.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "stapedius"
+      ]
+    },
+    {
+      "id": "ana-091",
+      "text": "The strongest muscle by force is generally considered the masseter, used in chewing.",
+      "confidence": 0.94,
+      "tags": [
+        "muscle",
+        "masseter"
+      ]
+    },
+    {
+      "id": "ana-092",
+      "text": "Major muscles of facial expression include the orbicularis oculi (eye), orbicularis oris (mouth), zygomaticus (smile), and frontalis (forehead).",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "facial"
+      ]
+    },
+    {
+      "id": "ana-093",
+      "text": "Muscles of mastication include the masseter, temporalis, medial pterygoid, and lateral pterygoid.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "mastication"
+      ]
+    },
+    {
+      "id": "ana-094",
+      "text": "The sternocleidomastoid rotates and flexes the neck; the trapezius elevates the shoulders.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "neck"
+      ]
+    },
+    {
+      "id": "ana-095",
+      "text": "The diaphragm is the primary muscle of respiration.",
+      "confidence": 0.99,
+      "tags": [
+        "muscle",
+        "diaphragm"
+      ]
+    },
+    {
+      "id": "ana-096",
+      "text": "Intercostal muscles between ribs assist breathing: external intercostals elevate ribs (inspiration), internal intercostals depress them.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "intercostal"
+      ]
+    },
+    {
+      "id": "ana-097",
+      "text": "Major chest muscles include the pectoralis major and minor.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "chest"
+      ]
+    },
+    {
+      "id": "ana-098",
+      "text": "Major back muscles include the latissimus dorsi, trapezius, rhomboids, and erector spinae group.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "back"
+      ]
+    },
+    {
+      "id": "ana-099",
+      "text": "The rotator cuff consists of supraspinatus, infraspinatus, teres minor, and subscapularis muscles (SITS).",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "rotator-cuff"
+      ]
+    },
+    {
+      "id": "ana-100",
+      "text": "The deltoid abducts the arm; it has anterior, lateral, and posterior fibers.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "deltoid"
+      ]
+    },
+    {
+      "id": "ana-101",
+      "text": "The biceps brachii flexes the elbow and supinates the forearm.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "biceps"
+      ]
+    },
+    {
+      "id": "ana-102",
+      "text": "The triceps brachii extends the elbow.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "triceps"
+      ]
+    },
+    {
+      "id": "ana-103",
+      "text": "Forearm muscles include flexors (anterior compartment) and extensors (posterior compartment).",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "forearm"
+      ]
+    },
+    {
+      "id": "ana-104",
+      "text": "Major abdominal muscles include the rectus abdominis, external obliques, internal obliques, and transversus abdominis.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "abdomen"
+      ]
+    },
+    {
+      "id": "ana-105",
+      "text": "The quadriceps femoris (rectus femoris, vastus lateralis, medialis, intermedius) extends the knee.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "ana-106",
+      "text": "Hamstring muscles (biceps femoris, semitendinosus, semimembranosus) flex the knee and extend the hip.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "hamstring"
+      ]
+    },
+    {
+      "id": "ana-107",
+      "text": "The gastrocnemius and soleus (calf) plantarflex the foot.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "calf"
+      ]
+    },
+    {
+      "id": "ana-108",
+      "text": "The Achilles tendon connects the gastrocnemius and soleus to the calcaneus.",
+      "confidence": 0.98,
+      "tags": [
+        "tendon",
+        "achilles"
+      ]
+    },
+    {
+      "id": "ana-109",
+      "text": "The tibialis anterior dorsiflexes the foot.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "tibialis"
+      ]
+    },
+    {
+      "id": "ana-110",
+      "text": "Origin is the immovable attachment of a muscle; insertion is the movable attachment.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "attachment"
+      ]
+    },
+    {
+      "id": "ana-111",
+      "text": "Agonist (prime mover) muscles produce a movement; antagonists oppose it; synergists assist.",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "function"
+      ]
+    },
+    {
+      "id": "ana-112",
+      "text": "The heart is a four-chambered muscular pump located in the mediastinum, behind the sternum.",
+      "confidence": 0.99,
+      "tags": [
+        "heart",
+        "location"
+      ]
+    },
+    {
+      "id": "ana-113",
+      "text": "The heart has two atria (upper) and two ventricles (lower).",
+      "confidence": 0.99,
+      "tags": [
+        "heart",
+        "chambers"
+      ]
+    },
+    {
+      "id": "ana-114",
+      "text": "The right side of the heart pumps deoxygenated blood to the lungs (pulmonary circuit); the left side pumps oxygenated blood to the body (systemic circuit).",
+      "confidence": 0.99,
+      "tags": [
+        "heart",
+        "circuits"
+      ]
+    },
+    {
+      "id": "ana-115",
+      "text": "The atrioventricular (AV) valves are the tricuspid (right) and mitral/bicuspid (left).",
+      "confidence": 0.99,
+      "tags": [
+        "heart",
+        "valves"
+      ]
+    },
+    {
+      "id": "ana-116",
+      "text": "The semilunar valves are the pulmonary (right ventricle to pulmonary artery) and aortic (left ventricle to aorta).",
+      "confidence": 0.99,
+      "tags": [
+        "heart",
+        "valves"
+      ]
+    },
+    {
+      "id": "ana-117",
+      "text": "The heart wall has three layers: epicardium (outer), myocardium (middle muscular), and endocardium (inner).",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "wall"
+      ]
+    },
+    {
+      "id": "ana-118",
+      "text": "The pericardium is a double-layered sac around the heart with a fluid-filled cavity to reduce friction.",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "pericardium"
+      ]
+    },
+    {
+      "id": "ana-119",
+      "text": "Cardiac output equals heart rate times stroke volume; resting cardiac output is about 5 L/min in adults.",
+      "confidence": 0.97,
+      "tags": [
+        "heart",
+        "cardiac-output"
+      ]
+    },
+    {
+      "id": "ana-120",
+      "text": "Stroke volume is the volume of blood ejected per beat, normally about 70 mL at rest.",
+      "confidence": 0.96,
+      "tags": [
+        "heart",
+        "stroke-volume"
+      ]
+    },
+    {
+      "id": "ana-121",
+      "text": "The sinoatrial (SA) node in the right atrium is the heart's natural pacemaker, firing ~60-100 times per minute at rest.",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "sa-node"
+      ]
+    },
+    {
+      "id": "ana-122",
+      "text": "Electrical impulses travel from the SA node to the AV node, then through the bundle of His, bundle branches, and Purkinje fibers.",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "conduction"
+      ]
+    },
+    {
+      "id": "ana-123",
+      "text": "ECG waves: P (atrial depolarization), QRS (ventricular depolarization), T (ventricular repolarization).",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "ecg"
+      ]
+    },
+    {
+      "id": "ana-124",
+      "text": "Coronary arteries supply the heart muscle and originate from the base of the aorta.",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "coronary"
+      ]
+    },
+    {
+      "id": "ana-125",
+      "text": "The two main coronary arteries are the left main (branching into LAD and circumflex) and the right coronary artery.",
+      "confidence": 0.97,
+      "tags": [
+        "heart",
+        "coronary"
+      ]
+    },
+    {
+      "id": "ana-126",
+      "text": "The aorta is the largest artery in the body, originating from the left ventricle.",
+      "confidence": 0.99,
+      "tags": [
+        "aorta",
+        "artery"
+      ]
+    },
+    {
+      "id": "ana-127",
+      "text": "Aortic regions are the ascending aorta, aortic arch, thoracic (descending) aorta, and abdominal aorta.",
+      "confidence": 0.98,
+      "tags": [
+        "aorta",
+        "regions"
+      ]
+    },
+    {
+      "id": "ana-128",
+      "text": "The brachiocephalic, left common carotid, and left subclavian arteries branch from the aortic arch.",
+      "confidence": 0.97,
+      "tags": [
+        "aorta",
+        "branches"
+      ]
+    },
+    {
+      "id": "ana-129",
+      "text": "The carotid arteries supply the head and neck; the vertebral arteries supply the brain via the basilar artery.",
+      "confidence": 0.97,
+      "tags": [
+        "artery",
+        "head"
+      ]
+    },
+    {
+      "id": "ana-130",
+      "text": "The circle of Willis at the base of the brain provides collateral circulation.",
+      "confidence": 0.97,
+      "tags": [
+        "artery",
+        "circle-of-willis"
+      ]
+    },
+    {
+      "id": "ana-131",
+      "text": "The pulmonary trunk carries deoxygenated blood from the right ventricle to the lungs.",
+      "confidence": 0.98,
+      "tags": [
+        "artery",
+        "pulmonary"
+      ]
+    },
+    {
+      "id": "ana-132",
+      "text": "Pulmonary veins return oxygenated blood from the lungs to the left atrium.",
+      "confidence": 0.98,
+      "tags": [
+        "vein",
+        "pulmonary"
+      ]
+    },
+    {
+      "id": "ana-133",
+      "text": "The superior vena cava drains the upper body; the inferior vena cava drains the lower body, both into the right atrium.",
+      "confidence": 0.98,
+      "tags": [
+        "vein",
+        "vena-cava"
+      ]
+    },
+    {
+      "id": "ana-134",
+      "text": "The hepatic portal vein carries nutrient-rich blood from the digestive organs to the liver.",
+      "confidence": 0.97,
+      "tags": [
+        "vein",
+        "portal"
+      ]
+    },
+    {
+      "id": "ana-135",
+      "text": "Arteries carry blood away from the heart; veins return blood to the heart.",
+      "confidence": 0.99,
+      "tags": [
+        "vessels",
+        "general"
+      ]
+    },
+    {
+      "id": "ana-136",
+      "text": "Arteries have thicker muscular walls than veins; veins have valves to prevent backflow.",
+      "confidence": 0.98,
+      "tags": [
+        "vessels",
+        "comparison"
+      ]
+    },
+    {
+      "id": "ana-137",
+      "text": "Capillaries are the smallest vessels and the site of gas, nutrient, and waste exchange.",
+      "confidence": 0.99,
+      "tags": [
+        "vessels",
+        "capillary"
+      ]
+    },
+    {
+      "id": "ana-138",
+      "text": "Blood pressure is typically expressed as systolic/diastolic, with normal adult values around 120/80 mmHg.",
+      "confidence": 0.98,
+      "tags": [
+        "bp",
+        "normal"
+      ]
+    },
+    {
+      "id": "ana-139",
+      "text": "Blood volume in an average adult is about 5 liters.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "volume"
+      ]
+    },
+    {
+      "id": "ana-140",
+      "text": "Blood is approximately 55% plasma and 45% formed elements (RBCs, WBCs, platelets).",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "composition"
+      ]
+    },
+    {
+      "id": "ana-141",
+      "text": "Plasma is ~92% water, with the remainder including proteins (albumin, globulins, fibrinogen), electrolytes, hormones, and waste products.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "plasma"
+      ]
+    },
+    {
+      "id": "ana-142",
+      "text": "Erythrocytes (red blood cells) carry oxygen via hemoglobin; normal counts are ~4.5-5.9 million/μL in men, 4.1-5.1 million/μL in women.",
+      "confidence": 0.96,
+      "tags": [
+        "blood",
+        "rbc"
+      ]
+    },
+    {
+      "id": "ana-143",
+      "text": "Mature erythrocytes are biconcave, anucleate disks lasting ~120 days.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "rbc"
+      ]
+    },
+    {
+      "id": "ana-144",
+      "text": "Hemoglobin contains four globin chains (2 alpha, 2 beta in adult HbA) and four heme groups, each binding one O2 molecule.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "hemoglobin"
+      ]
+    },
+    {
+      "id": "ana-145",
+      "text": "Normal adult hemoglobin levels are ~13.5-17.5 g/dL in men and 12-15.5 g/dL in women.",
+      "confidence": 0.96,
+      "tags": [
+        "blood",
+        "hemoglobin"
+      ]
+    },
+    {
+      "id": "ana-146",
+      "text": "Leukocytes are categorized as granulocytes (neutrophils, eosinophils, basophils) and agranulocytes (lymphocytes, monocytes).",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "wbc"
+      ]
+    },
+    {
+      "id": "ana-147",
+      "text": "Neutrophils are the most numerous leukocytes (~50-70%) and are first responders to bacterial infection.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "neutrophil"
+      ]
+    },
+    {
+      "id": "ana-148",
+      "text": "ABO blood groups (A, B, AB, O) are based on antigens on red blood cells.",
+      "confidence": 0.98,
+      "tags": [
+        "blood",
+        "abo"
+      ]
+    },
+    {
+      "id": "ana-149",
+      "text": "Type O is the universal donor for red cells; type AB is the universal recipient.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "donor"
+      ]
+    },
+    {
+      "id": "ana-150",
+      "text": "The Rh blood group is named after the rhesus monkey; Rh-negative individuals lack the D antigen.",
+      "confidence": 0.97,
+      "tags": [
+        "blood",
+        "rh"
+      ]
+    },
+    {
+      "id": "ana-151",
+      "text": "The lymphatic system includes lymph, lymphatic vessels, lymph nodes, tonsils, spleen, thymus, and bone marrow.",
+      "confidence": 0.98,
+      "tags": [
+        "lymphatic"
+      ]
+    },
+    {
+      "id": "ana-152",
+      "text": "Lymph is a clear fluid derived from interstitial fluid, returned to the bloodstream.",
+      "confidence": 0.98,
+      "tags": [
+        "lymph"
+      ]
+    },
+    {
+      "id": "ana-153",
+      "text": "The thoracic duct drains lymph from the lower body and left upper body into the left subclavian vein.",
+      "confidence": 0.97,
+      "tags": [
+        "lymph",
+        "duct"
+      ]
+    },
+    {
+      "id": "ana-154",
+      "text": "The right lymphatic duct drains the right upper body into the right subclavian vein.",
+      "confidence": 0.97,
+      "tags": [
+        "lymph",
+        "duct"
+      ]
+    },
+    {
+      "id": "ana-155",
+      "text": "Lymph nodes filter lymph and house lymphocytes that mount immune responses.",
+      "confidence": 0.98,
+      "tags": [
+        "lymph",
+        "node"
+      ]
+    },
+    {
+      "id": "ana-156",
+      "text": "Major lymph node groups include cervical, axillary, mediastinal, mesenteric, and inguinal.",
+      "confidence": 0.97,
+      "tags": [
+        "lymph",
+        "node"
+      ]
+    },
+    {
+      "id": "ana-157",
+      "text": "The spleen filters blood, recycles old erythrocytes, and houses immune cells; it is located in the left upper quadrant.",
+      "confidence": 0.98,
+      "tags": [
+        "spleen"
+      ]
+    },
+    {
+      "id": "ana-158",
+      "text": "The thymus is located in the superior mediastinum and is the site of T-cell maturation.",
+      "confidence": 0.97,
+      "tags": [
+        "thymus"
+      ]
+    },
+    {
+      "id": "ana-159",
+      "text": "The thymus involutes after puberty, becoming largely fatty in adults.",
+      "confidence": 0.96,
+      "tags": [
+        "thymus"
+      ]
+    },
+    {
+      "id": "ana-160",
+      "text": "Tonsils form a ring at the entrance of the pharynx (Waldeyer's ring) including pharyngeal (adenoid), palatine, and lingual tonsils.",
+      "confidence": 0.96,
+      "tags": [
+        "tonsil"
+      ]
+    },
+    {
+      "id": "ana-161",
+      "text": "Innate immunity includes physical barriers, phagocytes (neutrophils, macrophages), NK cells, complement, and inflammation.",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "innate"
+      ]
+    },
+    {
+      "id": "ana-162",
+      "text": "Adaptive immunity is mediated by B and T lymphocytes and produces immunological memory.",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "adaptive"
+      ]
+    },
+    {
+      "id": "ana-163",
+      "text": "B cells mature in the bone marrow and produce antibodies; T cells mature in the thymus.",
+      "confidence": 0.98,
+      "tags": [
+        "immune",
+        "lymphocyte"
+      ]
+    },
+    {
+      "id": "ana-164",
+      "text": "Helper T cells (CD4+) coordinate immune responses; cytotoxic T cells (CD8+) kill infected or abnormal cells.",
+      "confidence": 0.98,
+      "tags": [
+        "immune",
+        "t-cell"
+      ]
+    },
+    {
+      "id": "ana-165",
+      "text": "Antibody classes are IgG (most abundant in serum), IgM (first produced), IgA (mucosal), IgE (allergy/parasites), and IgD (B-cell receptor).",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "antibody"
+      ]
+    },
+    {
+      "id": "ana-166",
+      "text": "Complement is a system of plasma proteins that opsonize pathogens, form membrane attack complexes, and promote inflammation.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "complement"
+      ]
+    },
+    {
+      "id": "ana-167",
+      "text": "The nervous system is divided into the central nervous system (CNS: brain and spinal cord) and peripheral nervous system (PNS).",
+      "confidence": 0.99,
+      "tags": [
+        "nervous",
+        "divisions"
+      ]
+    },
+    {
+      "id": "ana-168",
+      "text": "The PNS is divided into the somatic (voluntary) and autonomic (involuntary) nervous systems.",
+      "confidence": 0.98,
+      "tags": [
+        "nervous",
+        "pns"
+      ]
+    },
+    {
+      "id": "ana-169",
+      "text": "The autonomic nervous system has sympathetic ('fight or flight') and parasympathetic ('rest and digest') divisions.",
+      "confidence": 0.98,
+      "tags": [
+        "autonomic"
+      ]
+    },
+    {
+      "id": "ana-170",
+      "text": "Neurons consist of dendrites (receive signals), a cell body (soma), and an axon (transmits signals).",
+      "confidence": 0.99,
+      "tags": [
+        "neuron",
+        "structure"
+      ]
+    },
+    {
+      "id": "ana-171",
+      "text": "Glial cells (neuroglia) support neurons and include astrocytes, oligodendrocytes, microglia, ependymal cells (CNS), and Schwann cells, satellite cells (PNS).",
+      "confidence": 0.97,
+      "tags": [
+        "neuron",
+        "glia"
+      ]
+    },
+    {
+      "id": "ana-172",
+      "text": "Myelin is produced by oligodendrocytes in the CNS and Schwann cells in the PNS.",
+      "confidence": 0.97,
+      "tags": [
+        "neuron",
+        "myelin"
+      ]
+    },
+    {
+      "id": "ana-173",
+      "text": "Nodes of Ranvier between myelin segments allow saltatory conduction.",
+      "confidence": 0.97,
+      "tags": [
+        "neuron",
+        "ranvier"
+      ]
+    },
+    {
+      "id": "ana-174",
+      "text": "Action potentials are 'all-or-none' electrical signals that travel along axons.",
+      "confidence": 0.98,
+      "tags": [
+        "neuron",
+        "action-potential"
+      ]
+    },
+    {
+      "id": "ana-175",
+      "text": "Common neurotransmitters include acetylcholine, dopamine, serotonin, norepinephrine, GABA, glycine, and glutamate.",
+      "confidence": 0.97,
+      "tags": [
+        "neurotransmitter"
+      ]
+    },
+    {
+      "id": "ana-176",
+      "text": "Glutamate is the main excitatory neurotransmitter in the CNS; GABA is the main inhibitory neurotransmitter.",
+      "confidence": 0.97,
+      "tags": [
+        "neurotransmitter"
+      ]
+    },
+    {
+      "id": "ana-177",
+      "text": "The brain has four major regions: cerebrum, diencephalon, brainstem, and cerebellum.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "regions"
+      ]
+    },
+    {
+      "id": "ana-178",
+      "text": "The cerebrum is divided into two hemispheres connected by the corpus callosum.",
+      "confidence": 0.99,
+      "tags": [
+        "brain",
+        "cerebrum"
+      ]
+    },
+    {
+      "id": "ana-179",
+      "text": "The cerebral cortex has four lobes: frontal, parietal, temporal, and occipital.",
+      "confidence": 0.99,
+      "tags": [
+        "brain",
+        "lobes"
+      ]
+    },
+    {
+      "id": "ana-180",
+      "text": "The frontal lobe controls motor function, executive function, and personality.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "frontal"
+      ]
+    },
+    {
+      "id": "ana-181",
+      "text": "Broca's area in the inferior frontal lobe (usually left hemisphere) controls speech production.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "broca"
+      ]
+    },
+    {
+      "id": "ana-182",
+      "text": "The parietal lobe processes sensory information including touch, temperature, and proprioception.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "parietal"
+      ]
+    },
+    {
+      "id": "ana-183",
+      "text": "The temporal lobe processes auditory information and contains Wernicke's area for language comprehension.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "temporal"
+      ]
+    },
+    {
+      "id": "ana-184",
+      "text": "The occipital lobe is responsible for visual processing.",
+      "confidence": 0.99,
+      "tags": [
+        "brain",
+        "occipital"
+      ]
+    },
+    {
+      "id": "ana-185",
+      "text": "The primary motor cortex is located in the precentral gyrus of the frontal lobe.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "motor-cortex"
+      ]
+    },
+    {
+      "id": "ana-186",
+      "text": "The primary somatosensory cortex is located in the postcentral gyrus of the parietal lobe.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "sensory-cortex"
+      ]
+    },
+    {
+      "id": "ana-187",
+      "text": "The diencephalon includes the thalamus, hypothalamus, epithalamus, and subthalamus.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "diencephalon"
+      ]
+    },
+    {
+      "id": "ana-188",
+      "text": "The thalamus relays sensory and motor signals to the cerebral cortex (except smell).",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "thalamus"
+      ]
+    },
+    {
+      "id": "ana-189",
+      "text": "The hypothalamus regulates body temperature, hunger, thirst, sleep, and the autonomic and endocrine systems.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "hypothalamus"
+      ]
+    },
+    {
+      "id": "ana-190",
+      "text": "The brainstem consists of the midbrain, pons, and medulla oblongata.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "brainstem"
+      ]
+    },
+    {
+      "id": "ana-191",
+      "text": "The medulla controls vital functions including heart rate, breathing, and blood pressure.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "medulla"
+      ]
+    },
+    {
+      "id": "ana-192",
+      "text": "The pons connects the cerebrum to the cerebellum and assists with breathing.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "pons"
+      ]
+    },
+    {
+      "id": "ana-193",
+      "text": "The midbrain contains the substantia nigra (dopamine production) and structures for visual and auditory reflexes.",
+      "confidence": 0.96,
+      "tags": [
+        "brain",
+        "midbrain"
+      ]
+    },
+    {
+      "id": "ana-194",
+      "text": "The cerebellum coordinates movement, balance, and motor learning.",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "cerebellum"
+      ]
+    },
+    {
+      "id": "ana-195",
+      "text": "The limbic system, including the amygdala and hippocampus, is involved in emotion and memory.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "limbic"
+      ]
+    },
+    {
+      "id": "ana-196",
+      "text": "The hippocampus is critical for forming new long-term memories.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "hippocampus"
+      ]
+    },
+    {
+      "id": "ana-197",
+      "text": "The amygdala processes fear, aggression, and emotional memory.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "amygdala"
+      ]
+    },
+    {
+      "id": "ana-198",
+      "text": "The basal ganglia (caudate, putamen, globus pallidus, substantia nigra, subthalamic nucleus) regulate movement and reward.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "basal-ganglia"
+      ]
+    },
+    {
+      "id": "ana-199",
+      "text": "The brain is protected by three meninges: dura mater (outer), arachnoid mater, and pia mater (inner).",
+      "confidence": 0.98,
+      "tags": [
+        "brain",
+        "meninges"
+      ]
+    },
+    {
+      "id": "ana-200",
+      "text": "Cerebrospinal fluid (CSF) cushions the brain and spinal cord; ~150 mL circulates at any given time.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "csf"
+      ]
+    },
+    {
+      "id": "ana-201",
+      "text": "CSF is produced by the choroid plexuses in the brain's ventricles.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "csf"
+      ]
+    },
+    {
+      "id": "ana-202",
+      "text": "The brain has four ventricles: two lateral ventricles, the third, and the fourth.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "ventricle"
+      ]
+    },
+    {
+      "id": "ana-203",
+      "text": "The blood-brain barrier limits entry of substances from blood into brain tissue.",
+      "confidence": 0.97,
+      "tags": [
+        "brain",
+        "bbb"
+      ]
+    },
+    {
+      "id": "ana-204",
+      "text": "There are 12 pairs of cranial nerves, numbered I-XII.",
+      "confidence": 0.99,
+      "tags": [
+        "nerve",
+        "cranial"
+      ]
+    },
+    {
+      "id": "ana-205",
+      "text": "Cranial nerve I (olfactory) carries smell.",
+      "confidence": 0.98,
+      "tags": [
+        "cranial-nerve",
+        "i"
+      ]
+    },
+    {
+      "id": "ana-206",
+      "text": "Cranial nerve II (optic) carries vision.",
+      "confidence": 0.98,
+      "tags": [
+        "cranial-nerve",
+        "ii"
+      ]
+    },
+    {
+      "id": "ana-207",
+      "text": "Cranial nerve III (oculomotor) controls most eye movements, eyelid elevation, and pupil constriction.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "iii"
+      ]
+    },
+    {
+      "id": "ana-208",
+      "text": "Cranial nerve IV (trochlear) innervates the superior oblique muscle of the eye.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "iv"
+      ]
+    },
+    {
+      "id": "ana-209",
+      "text": "Cranial nerve V (trigeminal) provides facial sensation and motor control of mastication.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "v"
+      ]
+    },
+    {
+      "id": "ana-210",
+      "text": "Cranial nerve VI (abducens) innervates the lateral rectus muscle of the eye.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "vi"
+      ]
+    },
+    {
+      "id": "ana-211",
+      "text": "Cranial nerve VII (facial) controls facial expression, taste from anterior tongue, and lacrimal/salivary secretion.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "vii"
+      ]
+    },
+    {
+      "id": "ana-212",
+      "text": "Cranial nerve VIII (vestibulocochlear) carries hearing and balance.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "viii"
+      ]
+    },
+    {
+      "id": "ana-213",
+      "text": "Cranial nerve IX (glossopharyngeal) provides taste from posterior tongue and innervates the pharynx and parotid gland.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "ix"
+      ]
+    },
+    {
+      "id": "ana-214",
+      "text": "Cranial nerve X (vagus) provides parasympathetic innervation to the heart, lungs, and digestive tract.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "x"
+      ]
+    },
+    {
+      "id": "ana-215",
+      "text": "Cranial nerve XI (accessory) innervates the sternocleidomastoid and trapezius muscles.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "xi"
+      ]
+    },
+    {
+      "id": "ana-216",
+      "text": "Cranial nerve XII (hypoglossal) controls tongue movements.",
+      "confidence": 0.97,
+      "tags": [
+        "cranial-nerve",
+        "xii"
+      ]
+    },
+    {
+      "id": "ana-217",
+      "text": "There are 31 pairs of spinal nerves: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal.",
+      "confidence": 0.98,
+      "tags": [
+        "nerve",
+        "spinal"
+      ]
+    },
+    {
+      "id": "ana-218",
+      "text": "The spinal cord ends as the conus medullaris around L1-L2 in adults; the cauda equina extends below.",
+      "confidence": 0.97,
+      "tags": [
+        "spinal-cord",
+        "conus"
+      ]
+    },
+    {
+      "id": "ana-219",
+      "text": "Major nerve plexuses are the cervical, brachial, lumbar, and sacral.",
+      "confidence": 0.97,
+      "tags": [
+        "nerve",
+        "plexus"
+      ]
+    },
+    {
+      "id": "ana-220",
+      "text": "The brachial plexus innervates the upper limb; major nerves include musculocutaneous, axillary, radial, median, and ulnar.",
+      "confidence": 0.97,
+      "tags": [
+        "nerve",
+        "brachial"
+      ]
+    },
+    {
+      "id": "ana-221",
+      "text": "The sciatic nerve, the largest in the body, arises from the sacral plexus.",
+      "confidence": 0.97,
+      "tags": [
+        "nerve",
+        "sciatic"
+      ]
+    },
+    {
+      "id": "ana-222",
+      "text": "Reflex arcs include sensory neuron, integration center, and motor neuron, often without conscious involvement.",
+      "confidence": 0.97,
+      "tags": [
+        "nervous",
+        "reflex"
+      ]
+    },
+    {
+      "id": "ana-223",
+      "text": "The patellar (knee-jerk) reflex tests the L2-L4 spinal segments.",
+      "confidence": 0.96,
+      "tags": [
+        "reflex",
+        "patellar"
+      ]
+    },
+    {
+      "id": "ana-224",
+      "text": "The eye has three layers: fibrous (sclera, cornea), vascular (choroid, ciliary body, iris), and neural (retina).",
+      "confidence": 0.97,
+      "tags": [
+        "eye",
+        "layers"
+      ]
+    },
+    {
+      "id": "ana-225",
+      "text": "Light passes through the cornea, aqueous humor, lens, vitreous humor, then strikes the retina.",
+      "confidence": 0.97,
+      "tags": [
+        "eye",
+        "light-path"
+      ]
+    },
+    {
+      "id": "ana-226",
+      "text": "Rod cells detect dim light; cone cells (red, green, blue) detect color.",
+      "confidence": 0.98,
+      "tags": [
+        "eye",
+        "photoreceptor"
+      ]
+    },
+    {
+      "id": "ana-227",
+      "text": "The macula lutea contains the fovea centralis, the area of sharpest vision.",
+      "confidence": 0.97,
+      "tags": [
+        "eye",
+        "macula"
+      ]
+    },
+    {
+      "id": "ana-228",
+      "text": "The optic disc is the blind spot where the optic nerve exits the eye.",
+      "confidence": 0.97,
+      "tags": [
+        "eye",
+        "optic-disc"
+      ]
+    },
+    {
+      "id": "ana-229",
+      "text": "The lens accommodates to focus on near objects by becoming more rounded via ciliary muscle contraction.",
+      "confidence": 0.96,
+      "tags": [
+        "eye",
+        "lens"
+      ]
+    },
+    {
+      "id": "ana-230",
+      "text": "Six extraocular muscles move each eye: four rectus and two oblique.",
+      "confidence": 0.96,
+      "tags": [
+        "eye",
+        "muscle"
+      ]
+    },
+    {
+      "id": "ana-231",
+      "text": "The ear has three regions: outer (auricle, external auditory canal), middle (tympanic membrane and ossicles), and inner (cochlea, vestibule, semicircular canals).",
+      "confidence": 0.97,
+      "tags": [
+        "ear",
+        "regions"
+      ]
+    },
+    {
+      "id": "ana-232",
+      "text": "The three middle ear ossicles are the malleus, incus, and stapes.",
+      "confidence": 0.98,
+      "tags": [
+        "ear",
+        "ossicle"
+      ]
+    },
+    {
+      "id": "ana-233",
+      "text": "The cochlea contains the organ of Corti with hair cells that transduce sound vibrations.",
+      "confidence": 0.97,
+      "tags": [
+        "ear",
+        "cochlea"
+      ]
+    },
+    {
+      "id": "ana-234",
+      "text": "The semicircular canals detect rotational acceleration; the utricle and saccule detect linear acceleration and head position.",
+      "confidence": 0.97,
+      "tags": [
+        "ear",
+        "balance"
+      ]
+    },
+    {
+      "id": "ana-235",
+      "text": "Taste buds on the tongue contain gustatory cells responding to five basic tastes: sweet, salty, sour, bitter, and umami.",
+      "confidence": 0.98,
+      "tags": [
+        "taste"
+      ]
+    },
+    {
+      "id": "ana-236",
+      "text": "Olfactory receptor neurons in the upper nasal cavity detect odor molecules and project to the olfactory bulbs.",
+      "confidence": 0.97,
+      "tags": [
+        "smell"
+      ]
+    },
+    {
+      "id": "ana-237",
+      "text": "The endocrine system uses hormones to regulate growth, metabolism, reproduction, and homeostasis.",
+      "confidence": 0.99,
+      "tags": [
+        "endocrine"
+      ]
+    },
+    {
+      "id": "ana-238",
+      "text": "Major endocrine glands include the hypothalamus, pituitary, pineal, thyroid, parathyroids, thymus, adrenals, pancreas, ovaries, and testes.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "glands"
+      ]
+    },
+    {
+      "id": "ana-239",
+      "text": "The hypothalamus controls the anterior pituitary via releasing and inhibiting hormones, and the posterior pituitary via direct neural projections.",
+      "confidence": 0.97,
+      "tags": [
+        "endocrine",
+        "hypothalamus"
+      ]
+    },
+    {
+      "id": "ana-240",
+      "text": "The anterior pituitary secretes GH (growth hormone), TSH, ACTH, FSH, LH, and prolactin.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "anterior-pituitary"
+      ]
+    },
+    {
+      "id": "ana-241",
+      "text": "The posterior pituitary releases ADH (antidiuretic hormone/vasopressin) and oxytocin, both produced in the hypothalamus.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "posterior-pituitary"
+      ]
+    },
+    {
+      "id": "ana-242",
+      "text": "Growth hormone (GH) stimulates growth and metabolism, partly via insulin-like growth factor 1 (IGF-1) from the liver.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "gh"
+      ]
+    },
+    {
+      "id": "ana-243",
+      "text": "ADH increases water reabsorption in the kidneys, concentrating urine.",
+      "confidence": 0.98,
+      "tags": [
+        "hormone",
+        "adh"
+      ]
+    },
+    {
+      "id": "ana-244",
+      "text": "Oxytocin stimulates uterine contractions during labor and milk ejection during breastfeeding.",
+      "confidence": 0.98,
+      "tags": [
+        "hormone",
+        "oxytocin"
+      ]
+    },
+    {
+      "id": "ana-245",
+      "text": "The thyroid gland, located in the anterior neck, produces T3 (triiodothyronine) and T4 (thyroxine) regulating metabolism, and calcitonin lowering blood calcium.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "thyroid"
+      ]
+    },
+    {
+      "id": "ana-246",
+      "text": "The parathyroid glands (4) produce parathyroid hormone (PTH), which raises blood calcium.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "parathyroid"
+      ]
+    },
+    {
+      "id": "ana-247",
+      "text": "The adrenal glands sit atop the kidneys and have a cortex (steroid hormones) and medulla (catecholamines).",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "adrenal"
+      ]
+    },
+    {
+      "id": "ana-248",
+      "text": "The adrenal cortex produces glucocorticoids (cortisol), mineralocorticoids (aldosterone), and small amounts of androgens.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "adrenal-cortex"
+      ]
+    },
+    {
+      "id": "ana-249",
+      "text": "Cortisol regulates metabolism, immune response, and the stress response.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "cortisol"
+      ]
+    },
+    {
+      "id": "ana-250",
+      "text": "Aldosterone promotes sodium retention and potassium excretion in the kidneys.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "aldosterone"
+      ]
+    },
+    {
+      "id": "ana-251",
+      "text": "The adrenal medulla produces epinephrine (adrenaline) and norepinephrine in response to sympathetic stimulation.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "adrenal-medulla"
+      ]
+    },
+    {
+      "id": "ana-252",
+      "text": "The pancreas has both endocrine (islets of Langerhans) and exocrine functions.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "pancreas"
+      ]
+    },
+    {
+      "id": "ana-253",
+      "text": "Pancreatic islets contain alpha cells (glucagon), beta cells (insulin), delta cells (somatostatin), and PP cells (pancreatic polypeptide).",
+      "confidence": 0.97,
+      "tags": [
+        "endocrine",
+        "islet"
+      ]
+    },
+    {
+      "id": "ana-254",
+      "text": "Insulin lowers blood glucose by promoting cellular uptake and glycogen storage.",
+      "confidence": 0.99,
+      "tags": [
+        "hormone",
+        "insulin"
+      ]
+    },
+    {
+      "id": "ana-255",
+      "text": "Glucagon raises blood glucose by promoting glycogen breakdown in the liver.",
+      "confidence": 0.98,
+      "tags": [
+        "hormone",
+        "glucagon"
+      ]
+    },
+    {
+      "id": "ana-256",
+      "text": "The pineal gland secretes melatonin, regulating sleep-wake cycles.",
+      "confidence": 0.97,
+      "tags": [
+        "endocrine",
+        "pineal"
+      ]
+    },
+    {
+      "id": "ana-257",
+      "text": "Ovaries produce estrogen and progesterone; testes produce testosterone.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "gonad"
+      ]
+    },
+    {
+      "id": "ana-258",
+      "text": "The kidneys produce erythropoietin (EPO) stimulating red blood cell production and renin regulating blood pressure.",
+      "confidence": 0.97,
+      "tags": [
+        "endocrine",
+        "kidney"
+      ]
+    },
+    {
+      "id": "ana-259",
+      "text": "Atrial natriuretic peptide (ANP) from the heart promotes sodium and water excretion.",
+      "confidence": 0.96,
+      "tags": [
+        "endocrine",
+        "anp"
+      ]
+    },
+    {
+      "id": "ana-260",
+      "text": "The digestive (alimentary) system includes the GI tract and accessory organs (salivary glands, liver, gallbladder, pancreas).",
+      "confidence": 0.98,
+      "tags": [
+        "digestive"
+      ]
+    },
+    {
+      "id": "ana-261",
+      "text": "The GI tract runs from mouth to anus: oral cavity, pharynx, esophagus, stomach, small intestine, large intestine, rectum, anal canal.",
+      "confidence": 0.99,
+      "tags": [
+        "digestive",
+        "tract"
+      ]
+    },
+    {
+      "id": "ana-262",
+      "text": "The wall of the GI tract has four layers: mucosa, submucosa, muscularis externa, and serosa (or adventitia).",
+      "confidence": 0.97,
+      "tags": [
+        "digestive",
+        "wall"
+      ]
+    },
+    {
+      "id": "ana-263",
+      "text": "Mechanical digestion includes chewing (mastication) and churning by the stomach.",
+      "confidence": 0.98,
+      "tags": [
+        "digestive",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "ana-264",
+      "text": "Chemical digestion uses enzymes to break down macromolecules into absorbable units.",
+      "confidence": 0.98,
+      "tags": [
+        "digestive",
+        "chemical"
+      ]
+    },
+    {
+      "id": "ana-265",
+      "text": "Salivary glands (parotid, submandibular, sublingual) produce saliva containing amylase and mucus.",
+      "confidence": 0.98,
+      "tags": [
+        "digestive",
+        "saliva"
+      ]
+    },
+    {
+      "id": "ana-266",
+      "text": "Salivary amylase begins starch digestion in the mouth.",
+      "confidence": 0.97,
+      "tags": [
+        "digestive",
+        "amylase"
+      ]
+    },
+    {
+      "id": "ana-267",
+      "text": "Adults have 32 permanent teeth: 8 incisors, 4 canines, 8 premolars, 12 molars (including wisdom teeth).",
+      "confidence": 0.97,
+      "tags": [
+        "dental",
+        "teeth"
+      ]
+    },
+    {
+      "id": "ana-268",
+      "text": "The esophagus is a muscular tube ~25 cm long that propels food via peristalsis.",
+      "confidence": 0.97,
+      "tags": [
+        "digestive",
+        "esophagus"
+      ]
+    },
+    {
+      "id": "ana-269",
+      "text": "The lower esophageal sphincter prevents reflux of stomach contents.",
+      "confidence": 0.97,
+      "tags": [
+        "digestive",
+        "les"
+      ]
+    },
+    {
+      "id": "ana-270",
+      "text": "The stomach has four regions: cardia, fundus, body, and pylorus.",
+      "confidence": 0.97,
+      "tags": [
+        "stomach",
+        "regions"
+      ]
+    },
+    {
+      "id": "ana-271",
+      "text": "Gastric glands produce hydrochloric acid (parietal cells), pepsinogen (chief cells), mucus (mucous neck cells), and intrinsic factor.",
+      "confidence": 0.97,
+      "tags": [
+        "stomach",
+        "glands"
+      ]
+    },
+    {
+      "id": "ana-272",
+      "text": "Intrinsic factor, produced by parietal cells, is required for vitamin B12 absorption in the ileum.",
+      "confidence": 0.97,
+      "tags": [
+        "stomach",
+        "intrinsic-factor"
+      ]
+    },
+    {
+      "id": "ana-273",
+      "text": "Pepsinogen is activated to pepsin by HCl in the stomach, beginning protein digestion.",
+      "confidence": 0.97,
+      "tags": [
+        "stomach",
+        "pepsin"
+      ]
+    },
+    {
+      "id": "ana-274",
+      "text": "The small intestine has three parts: duodenum, jejunum, and ileum, totaling ~6 m in length.",
+      "confidence": 0.97,
+      "tags": [
+        "small-intestine"
+      ]
+    },
+    {
+      "id": "ana-275",
+      "text": "Most digestion and absorption occur in the small intestine, with surface area amplified by villi and microvilli (brush border).",
+      "confidence": 0.98,
+      "tags": [
+        "small-intestine",
+        "absorption"
+      ]
+    },
+    {
+      "id": "ana-276",
+      "text": "Brush border enzymes include disaccharidases (lactase, sucrase, maltase) and peptidases.",
+      "confidence": 0.96,
+      "tags": [
+        "small-intestine",
+        "enzyme"
+      ]
+    },
+    {
+      "id": "ana-277",
+      "text": "The pancreas secretes pancreatic juice (with bicarbonate and enzymes) into the duodenum via the pancreatic duct.",
+      "confidence": 0.97,
+      "tags": [
+        "pancreas",
+        "exocrine"
+      ]
+    },
+    {
+      "id": "ana-278",
+      "text": "Major pancreatic enzymes include amylase (starch), lipase (fat), trypsin and chymotrypsin (protein), and nucleases.",
+      "confidence": 0.97,
+      "tags": [
+        "pancreas",
+        "enzyme"
+      ]
+    },
+    {
+      "id": "ana-279",
+      "text": "The liver is the largest internal organ (~1.5 kg) and has four lobes: right, left, caudate, and quadrate.",
+      "confidence": 0.98,
+      "tags": [
+        "liver"
+      ]
+    },
+    {
+      "id": "ana-280",
+      "text": "The liver produces bile, processes nutrients, detoxifies blood, synthesizes plasma proteins, and stores glycogen.",
+      "confidence": 0.98,
+      "tags": [
+        "liver",
+        "function"
+      ]
+    },
+    {
+      "id": "ana-281",
+      "text": "Bile is produced by hepatocytes and stored in the gallbladder; it emulsifies fats in the small intestine.",
+      "confidence": 0.98,
+      "tags": [
+        "bile",
+        "gallbladder"
+      ]
+    },
+    {
+      "id": "ana-282",
+      "text": "The gallbladder is a pear-shaped sac on the inferior surface of the liver.",
+      "confidence": 0.97,
+      "tags": [
+        "gallbladder"
+      ]
+    },
+    {
+      "id": "ana-283",
+      "text": "The large intestine includes cecum, ascending, transverse, descending, sigmoid colon, rectum, and anal canal, totaling ~1.5 m.",
+      "confidence": 0.97,
+      "tags": [
+        "large-intestine"
+      ]
+    },
+    {
+      "id": "ana-284",
+      "text": "Major functions of the large intestine include water absorption, vitamin K production by gut bacteria, and feces formation.",
+      "confidence": 0.97,
+      "tags": [
+        "large-intestine",
+        "function"
+      ]
+    },
+    {
+      "id": "ana-285",
+      "text": "The appendix is a worm-shaped projection from the cecum with possible immune and microbiome reservoir functions.",
+      "confidence": 0.96,
+      "tags": [
+        "appendix"
+      ]
+    },
+    {
+      "id": "ana-286",
+      "text": "Defecation is controlled by internal (smooth muscle, involuntary) and external (skeletal muscle, voluntary) anal sphincters.",
+      "confidence": 0.97,
+      "tags": [
+        "defecation"
+      ]
+    },
+    {
+      "id": "ana-287",
+      "text": "The respiratory system has upper (nose, pharynx, larynx) and lower (trachea, bronchi, lungs) parts.",
+      "confidence": 0.98,
+      "tags": [
+        "respiratory",
+        "divisions"
+      ]
+    },
+    {
+      "id": "ana-288",
+      "text": "Air enters through the nose or mouth and passes the pharynx, larynx, trachea, bronchi, bronchioles, and alveoli.",
+      "confidence": 0.99,
+      "tags": [
+        "respiratory",
+        "path"
+      ]
+    },
+    {
+      "id": "ana-289",
+      "text": "The nasal cavity warms, humidifies, and filters incoming air.",
+      "confidence": 0.98,
+      "tags": [
+        "respiratory",
+        "nose"
+      ]
+    },
+    {
+      "id": "ana-290",
+      "text": "The pharynx has three parts: nasopharynx, oropharynx, and laryngopharynx.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "pharynx"
+      ]
+    },
+    {
+      "id": "ana-291",
+      "text": "The larynx (voice box) contains the vocal cords and is supported by nine cartilages including the thyroid, cricoid, and epiglottis.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "larynx"
+      ]
+    },
+    {
+      "id": "ana-292",
+      "text": "The epiglottis closes during swallowing to prevent food from entering the trachea.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "epiglottis"
+      ]
+    },
+    {
+      "id": "ana-293",
+      "text": "The trachea is reinforced by 16-20 C-shaped cartilage rings.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "trachea"
+      ]
+    },
+    {
+      "id": "ana-294",
+      "text": "The trachea bifurcates at the carina into right and left primary bronchi.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "carina"
+      ]
+    },
+    {
+      "id": "ana-295",
+      "text": "The right main bronchus is wider and more vertical, so foreign objects are more likely to lodge there.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "bronchus"
+      ]
+    },
+    {
+      "id": "ana-296",
+      "text": "The right lung has three lobes; the left lung has two (with a cardiac notch for the heart).",
+      "confidence": 0.98,
+      "tags": [
+        "respiratory",
+        "lung"
+      ]
+    },
+    {
+      "id": "ana-297",
+      "text": "Alveoli are tiny air sacs (~300 million in adult lungs) where gas exchange occurs.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "alveoli"
+      ]
+    },
+    {
+      "id": "ana-298",
+      "text": "Type I pneumocytes form the alveolar wall; Type II pneumocytes secrete surfactant to reduce surface tension.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "pneumocyte"
+      ]
+    },
+    {
+      "id": "ana-299",
+      "text": "Surfactant prevents alveolar collapse during exhalation.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "surfactant"
+      ]
+    },
+    {
+      "id": "ana-300",
+      "text": "The respiratory membrane is ~0.5 μm thick, allowing efficient gas diffusion.",
+      "confidence": 0.95,
+      "tags": [
+        "respiratory",
+        "membrane"
+      ]
+    },
+    {
+      "id": "ana-301",
+      "text": "The diaphragm and external intercostals contract during inspiration, expanding the thoracic cavity.",
+      "confidence": 0.98,
+      "tags": [
+        "respiratory",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "ana-302",
+      "text": "Quiet expiration is passive; forced expiration uses the abdominal and internal intercostal muscles.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "ana-303",
+      "text": "Tidal volume is the air moved in or out during normal breathing, ~500 mL in adults.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "tidal-volume"
+      ]
+    },
+    {
+      "id": "ana-304",
+      "text": "Vital capacity is the maximum volume that can be exhaled after maximum inhalation, ~4.5-5 L in adults.",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "vc"
+      ]
+    },
+    {
+      "id": "ana-305",
+      "text": "Total lung capacity averages ~5-6 L.",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "tlc"
+      ]
+    },
+    {
+      "id": "ana-306",
+      "text": "Residual volume (~1.2 L) remains in the lungs after maximal exhalation.",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "rv"
+      ]
+    },
+    {
+      "id": "ana-307",
+      "text": "Normal respiratory rate at rest is 12-20 breaths per minute in adults.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "rate"
+      ]
+    },
+    {
+      "id": "ana-308",
+      "text": "Oxygen is mostly carried in blood bound to hemoglobin (~98%), with a small amount dissolved in plasma.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "ana-309",
+      "text": "Carbon dioxide is transported as bicarbonate (~70%), bound to hemoglobin (~23%), and dissolved in plasma (~7%).",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "co2"
+      ]
+    },
+    {
+      "id": "ana-310",
+      "text": "The Bohr effect: increased CO2 and lower pH decrease hemoglobin's affinity for oxygen, promoting O2 release in tissues.",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "bohr"
+      ]
+    },
+    {
+      "id": "ana-311",
+      "text": "The medullary respiratory center sets basic respiratory rhythm; the pons fine-tunes it.",
+      "confidence": 0.97,
+      "tags": [
+        "respiratory",
+        "control"
+      ]
+    },
+    {
+      "id": "ana-312",
+      "text": "Peripheral chemoreceptors in the carotid and aortic bodies sense arterial PO2, PCO2, and pH.",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "chemoreceptor"
+      ]
+    },
+    {
+      "id": "ana-313",
+      "text": "Central chemoreceptors in the medulla respond to changes in CSF pH primarily reflecting CO2.",
+      "confidence": 0.96,
+      "tags": [
+        "respiratory",
+        "chemoreceptor"
+      ]
+    },
+    {
+      "id": "ana-314",
+      "text": "The urinary system includes two kidneys, two ureters, the urinary bladder, and the urethra.",
+      "confidence": 0.99,
+      "tags": [
+        "urinary"
+      ]
+    },
+    {
+      "id": "ana-315",
+      "text": "The kidneys are bean-shaped, retroperitoneal organs at the level of T12-L3, with the right kidney slightly lower due to the liver.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "location"
+      ]
+    },
+    {
+      "id": "ana-316",
+      "text": "Each kidney contains ~1 million nephrons, the functional units.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "nephron"
+      ]
+    },
+    {
+      "id": "ana-317",
+      "text": "A nephron consists of a renal corpuscle (glomerulus and Bowman's capsule) and a renal tubule (proximal convoluted, loop of Henle, distal convoluted, collecting duct).",
+      "confidence": 0.97,
+      "tags": [
+        "nephron",
+        "structure"
+      ]
+    },
+    {
+      "id": "ana-318",
+      "text": "Glomerular filtration occurs in Bowman's capsule, producing ~180 L of filtrate per day; ~99% is reabsorbed.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "filtration"
+      ]
+    },
+    {
+      "id": "ana-319",
+      "text": "The proximal convoluted tubule reabsorbs ~65% of filtered Na+, water, glucose, and amino acids.",
+      "confidence": 0.96,
+      "tags": [
+        "nephron",
+        "pct"
+      ]
+    },
+    {
+      "id": "ana-320",
+      "text": "The descending limb of the loop of Henle is permeable to water but not solutes; the ascending limb is the opposite.",
+      "confidence": 0.96,
+      "tags": [
+        "nephron",
+        "loop"
+      ]
+    },
+    {
+      "id": "ana-321",
+      "text": "The countercurrent multiplier mechanism in the loop of Henle establishes a medullary concentration gradient.",
+      "confidence": 0.95,
+      "tags": [
+        "nephron",
+        "countercurrent"
+      ]
+    },
+    {
+      "id": "ana-322",
+      "text": "ADH increases water reabsorption in the collecting duct by inserting aquaporins.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "adh"
+      ]
+    },
+    {
+      "id": "ana-323",
+      "text": "Aldosterone increases Na+ reabsorption (and K+ secretion) in the distal nephron.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "aldosterone"
+      ]
+    },
+    {
+      "id": "ana-324",
+      "text": "The renin-angiotensin-aldosterone system (RAAS) regulates blood pressure and volume.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "raas"
+      ]
+    },
+    {
+      "id": "ana-325",
+      "text": "Renin is released by juxtaglomerular cells in response to low blood pressure or low Na+ delivery.",
+      "confidence": 0.96,
+      "tags": [
+        "kidney",
+        "renin"
+      ]
+    },
+    {
+      "id": "ana-326",
+      "text": "Renin converts angiotensinogen to angiotensin I; ACE in the lungs converts it to angiotensin II.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "raas"
+      ]
+    },
+    {
+      "id": "ana-327",
+      "text": "Angiotensin II is a potent vasoconstrictor and stimulates aldosterone secretion.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "angiotensin"
+      ]
+    },
+    {
+      "id": "ana-328",
+      "text": "Erythropoietin (EPO) production by the kidneys stimulates erythropoiesis in bone marrow.",
+      "confidence": 0.97,
+      "tags": [
+        "kidney",
+        "epo"
+      ]
+    },
+    {
+      "id": "ana-329",
+      "text": "Normal glomerular filtration rate (GFR) in adults is ~120 mL/min.",
+      "confidence": 0.96,
+      "tags": [
+        "kidney",
+        "gfr"
+      ]
+    },
+    {
+      "id": "ana-330",
+      "text": "Ureters carry urine from kidneys to the bladder by peristalsis.",
+      "confidence": 0.97,
+      "tags": [
+        "ureter"
+      ]
+    },
+    {
+      "id": "ana-331",
+      "text": "The urinary bladder typically holds ~400-600 mL with the urge to void around 200-400 mL.",
+      "confidence": 0.94,
+      "tags": [
+        "bladder"
+      ]
+    },
+    {
+      "id": "ana-332",
+      "text": "The female urethra is ~4 cm long; the male urethra is ~20 cm and also conveys semen.",
+      "confidence": 0.96,
+      "tags": [
+        "urethra"
+      ]
+    },
+    {
+      "id": "ana-333",
+      "text": "Internal urethral sphincter (smooth muscle) is involuntary; external sphincter (skeletal muscle) is voluntary.",
+      "confidence": 0.96,
+      "tags": [
+        "urethra",
+        "sphincter"
+      ]
+    },
+    {
+      "id": "ana-334",
+      "text": "The male reproductive system includes the testes, epididymis, vas (ductus) deferens, seminal vesicles, prostate, bulbourethral glands, urethra, and penis.",
+      "confidence": 0.98,
+      "tags": [
+        "reproductive",
+        "male"
+      ]
+    },
+    {
+      "id": "ana-335",
+      "text": "Testes produce sperm and testosterone; spermatogenesis occurs in seminiferous tubules.",
+      "confidence": 0.98,
+      "tags": [
+        "reproductive",
+        "testis"
+      ]
+    },
+    {
+      "id": "ana-336",
+      "text": "Sertoli cells in the seminiferous tubules support sperm development; Leydig cells in the interstitium produce testosterone.",
+      "confidence": 0.96,
+      "tags": [
+        "reproductive",
+        "sertoli"
+      ]
+    },
+    {
+      "id": "ana-337",
+      "text": "Sperm mature and are stored in the epididymis; they travel via the vas deferens to the urethra.",
+      "confidence": 0.97,
+      "tags": [
+        "reproductive",
+        "sperm"
+      ]
+    },
+    {
+      "id": "ana-338",
+      "text": "Seminal vesicles contribute ~60% of semen volume, including fructose for sperm energy.",
+      "confidence": 0.97,
+      "tags": [
+        "reproductive",
+        "seminal-vesicle"
+      ]
+    },
+    {
+      "id": "ana-339",
+      "text": "The prostate gland surrounds the proximal urethra and contributes ~30% of semen, including PSA and citrate.",
+      "confidence": 0.97,
+      "tags": [
+        "reproductive",
+        "prostate"
+      ]
+    },
+    {
+      "id": "ana-340",
+      "text": "Bulbourethral (Cowper's) glands secrete pre-ejaculate that lubricates and neutralizes the urethra.",
+      "confidence": 0.96,
+      "tags": [
+        "reproductive",
+        "bulbourethral"
+      ]
+    },
+    {
+      "id": "ana-341",
+      "text": "Testosterone drives male secondary sex characteristics, libido, and spermatogenesis.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "testosterone"
+      ]
+    },
+    {
+      "id": "ana-342",
+      "text": "The female reproductive system includes the ovaries, uterine tubes, uterus, vagina, and external genitalia.",
+      "confidence": 0.98,
+      "tags": [
+        "reproductive",
+        "female"
+      ]
+    },
+    {
+      "id": "ana-343",
+      "text": "Ovaries produce ova and the hormones estrogen and progesterone.",
+      "confidence": 0.98,
+      "tags": [
+        "reproductive",
+        "ovary"
+      ]
+    },
+    {
+      "id": "ana-344",
+      "text": "Females are born with all their primary oocytes, with ~1-2 million present at birth and ~400,000 at puberty.",
+      "confidence": 0.96,
+      "tags": [
+        "reproductive",
+        "oocyte"
+      ]
+    },
+    {
+      "id": "ana-345",
+      "text": "The uterine (fallopian) tubes carry ova from the ovaries to the uterus and are the usual site of fertilization.",
+      "confidence": 0.97,
+      "tags": [
+        "reproductive",
+        "fallopian"
+      ]
+    },
+    {
+      "id": "ana-346",
+      "text": "The uterus has three layers: endometrium (inner), myometrium (muscular), and perimetrium (outer).",
+      "confidence": 0.98,
+      "tags": [
+        "reproductive",
+        "uterus"
+      ]
+    },
+    {
+      "id": "ana-347",
+      "text": "The endometrium thickens during the menstrual cycle and is shed if pregnancy does not occur.",
+      "confidence": 0.97,
+      "tags": [
+        "reproductive",
+        "endometrium"
+      ]
+    },
+    {
+      "id": "ana-348",
+      "text": "The cervix is the lower part of the uterus that opens into the vagina.",
+      "confidence": 0.98,
+      "tags": [
+        "reproductive",
+        "cervix"
+      ]
+    },
+    {
+      "id": "ana-349",
+      "text": "The menstrual cycle averages 28 days and includes follicular, ovulatory, and luteal phases.",
+      "confidence": 0.97,
+      "tags": [
+        "menstrual"
+      ]
+    },
+    {
+      "id": "ana-350",
+      "text": "Ovulation occurs around day 14 of a 28-day cycle, triggered by an LH surge.",
+      "confidence": 0.97,
+      "tags": [
+        "menstrual",
+        "ovulation"
+      ]
+    },
+    {
+      "id": "ana-351",
+      "text": "After ovulation, the ruptured follicle becomes the corpus luteum, secreting progesterone.",
+      "confidence": 0.97,
+      "tags": [
+        "menstrual",
+        "corpus-luteum"
+      ]
+    },
+    {
+      "id": "ana-352",
+      "text": "Estrogen drives female secondary sex characteristics and stimulates endometrial proliferation.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "estrogen"
+      ]
+    },
+    {
+      "id": "ana-353",
+      "text": "Progesterone maintains the endometrium for potential pregnancy.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "progesterone"
+      ]
+    },
+    {
+      "id": "ana-354",
+      "text": "Pregnancy lasts approximately 40 weeks (280 days) from the last menstrual period.",
+      "confidence": 0.97,
+      "tags": [
+        "pregnancy",
+        "duration"
+      ]
+    },
+    {
+      "id": "ana-355",
+      "text": "The placenta develops from chorionic villi and is the site of maternal-fetal exchange.",
+      "confidence": 0.97,
+      "tags": [
+        "pregnancy",
+        "placenta"
+      ]
+    },
+    {
+      "id": "ana-356",
+      "text": "Human chorionic gonadotropin (hCG) is produced by the placenta and is the basis of pregnancy tests.",
+      "confidence": 0.97,
+      "tags": [
+        "pregnancy",
+        "hcg"
+      ]
+    },
+    {
+      "id": "ana-357",
+      "text": "The mammary glands are modified sweat glands that produce milk under the influence of prolactin and oxytocin.",
+      "confidence": 0.97,
+      "tags": [
+        "reproductive",
+        "breast"
+      ]
+    },
+    {
+      "id": "ana-358",
+      "text": "The mucosa-associated lymphoid tissue (MALT) includes Peyer's patches in the small intestine, tonsils, and bronchus-associated lymphoid tissue.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "malt"
+      ]
+    },
+    {
+      "id": "ana-359",
+      "text": "Macrophages develop from monocytes and reside in tissues such as Kupffer cells (liver), microglia (brain), and alveolar macrophages (lungs).",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "macrophage"
+      ]
+    },
+    {
+      "id": "ana-360",
+      "text": "Dendritic cells capture antigens and migrate to lymph nodes to activate naive T cells.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "dendritic"
+      ]
+    },
+    {
+      "id": "ana-361",
+      "text": "Mast cells release histamine and other mediators in allergic reactions.",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "mast-cell"
+      ]
+    },
+    {
+      "id": "ana-362",
+      "text": "Cytokines are signaling proteins that mediate immune responses; examples include interleukins, interferons, and TNF.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "cytokine"
+      ]
+    },
+    {
+      "id": "ana-363",
+      "text": "Inflammation is characterized by redness, heat, swelling, pain, and loss of function.",
+      "confidence": 0.98,
+      "tags": [
+        "immune",
+        "inflammation"
+      ]
+    },
+    {
+      "id": "ana-364",
+      "text": "Fever, mediated by IL-1 and other pyrogens acting on the hypothalamus, enhances immune responses.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "fever"
+      ]
+    },
+    {
+      "id": "ana-365",
+      "text": "The umbilicus marks the level of the L3-L4 vertebrae approximately.",
+      "confidence": 0.93,
+      "tags": [
+        "landmark",
+        "umbilicus"
+      ]
+    },
+    {
+      "id": "ana-366",
+      "text": "The xiphoid process is at the inferior end of the sternum, around the T9 level.",
+      "confidence": 0.93,
+      "tags": [
+        "landmark",
+        "xiphoid"
+      ]
+    },
+    {
+      "id": "ana-367",
+      "text": "The angle of Louis (sternal angle) marks the second rib and the T4-T5 level.",
+      "confidence": 0.93,
+      "tags": [
+        "landmark",
+        "sternal-angle"
+      ]
+    },
+    {
+      "id": "ana-368",
+      "text": "The inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle.",
+      "confidence": 0.95,
+      "tags": [
+        "landmark",
+        "inguinal-ligament"
+      ]
+    },
+    {
+      "id": "ana-369",
+      "text": "McBurney's point, one-third the distance from the anterior superior iliac spine to the umbilicus, marks the appendix.",
+      "confidence": 0.95,
+      "tags": [
+        "landmark",
+        "mcburney"
+      ]
+    },
+    {
+      "id": "ana-370",
+      "text": "The four abdominal quadrants are right upper, left upper, right lower, and left lower.",
+      "confidence": 0.97,
+      "tags": [
+        "abdomen",
+        "quadrant"
+      ]
+    },
+    {
+      "id": "ana-371",
+      "text": "The nine abdominal regions include the epigastric, umbilical, hypogastric, right and left hypochondriac, lumbar, and iliac regions.",
+      "confidence": 0.95,
+      "tags": [
+        "abdomen",
+        "region"
+      ]
+    },
+    {
+      "id": "ana-372",
+      "text": "The right upper quadrant contains the liver, gallbladder, right kidney, and parts of the colon.",
+      "confidence": 0.96,
+      "tags": [
+        "abdomen",
+        "ruq"
+      ]
+    },
+    {
+      "id": "ana-373",
+      "text": "The left upper quadrant contains the stomach, spleen, left kidney, and pancreas.",
+      "confidence": 0.96,
+      "tags": [
+        "abdomen",
+        "luq"
+      ]
+    },
+    {
+      "id": "ana-374",
+      "text": "The right lower quadrant contains the appendix, cecum, right ovary, and right ureter.",
+      "confidence": 0.96,
+      "tags": [
+        "abdomen",
+        "rlq"
+      ]
+    },
+    {
+      "id": "ana-375",
+      "text": "The left lower quadrant contains the sigmoid colon, left ovary, and left ureter.",
+      "confidence": 0.96,
+      "tags": [
+        "abdomen",
+        "llq"
+      ]
+    },
+    {
+      "id": "ana-376",
+      "text": "The four basic tissue types are epithelial, connective, muscle, and nervous.",
+      "confidence": 0.99,
+      "tags": [
+        "tissue",
+        "types"
+      ]
+    },
+    {
+      "id": "ana-377",
+      "text": "Epithelial tissue covers surfaces, lines cavities, and forms glands; it is avascular and rests on a basement membrane.",
+      "confidence": 0.98,
+      "tags": [
+        "tissue",
+        "epithelial"
+      ]
+    },
+    {
+      "id": "ana-378",
+      "text": "Simple epithelium has one cell layer; stratified epithelium has multiple layers.",
+      "confidence": 0.98,
+      "tags": [
+        "tissue",
+        "epithelial"
+      ]
+    },
+    {
+      "id": "ana-379",
+      "text": "Squamous epithelium has flat cells; cuboidal has cube-shaped cells; columnar has tall cells.",
+      "confidence": 0.98,
+      "tags": [
+        "tissue",
+        "epithelial"
+      ]
+    },
+    {
+      "id": "ana-380",
+      "text": "Pseudostratified ciliated columnar epithelium lines the trachea.",
+      "confidence": 0.97,
+      "tags": [
+        "tissue",
+        "trachea"
+      ]
+    },
+    {
+      "id": "ana-381",
+      "text": "Transitional epithelium lines the urinary bladder and accommodates stretching.",
+      "confidence": 0.97,
+      "tags": [
+        "tissue",
+        "transitional"
+      ]
+    },
+    {
+      "id": "ana-382",
+      "text": "Connective tissue includes loose, dense, adipose, cartilage, bone, and blood.",
+      "confidence": 0.97,
+      "tags": [
+        "tissue",
+        "connective"
+      ]
+    },
+    {
+      "id": "ana-383",
+      "text": "Loose connective tissue (areolar, adipose, reticular) supports and binds.",
+      "confidence": 0.96,
+      "tags": [
+        "tissue",
+        "loose"
+      ]
+    },
+    {
+      "id": "ana-384",
+      "text": "Dense regular connective tissue forms tendons and ligaments; dense irregular forms the dermis.",
+      "confidence": 0.96,
+      "tags": [
+        "tissue",
+        "dense"
+      ]
+    },
+    {
+      "id": "ana-385",
+      "text": "Bone is connective tissue with a calcified matrix; cartilage has a flexible matrix.",
+      "confidence": 0.96,
+      "tags": [
+        "tissue",
+        "bone"
+      ]
+    },
+    {
+      "id": "ana-386",
+      "text": "Blood is a fluid connective tissue.",
+      "confidence": 0.97,
+      "tags": [
+        "tissue",
+        "blood"
+      ]
+    },
+    {
+      "id": "ana-387",
+      "text": "Total body water is ~60% of body mass in adult males, ~55% in adult females.",
+      "confidence": 0.96,
+      "tags": [
+        "physiology",
+        "body-water"
+      ]
+    },
+    {
+      "id": "ana-388",
+      "text": "Intracellular fluid accounts for ~2/3 of body water; extracellular fluid (plasma plus interstitial) for ~1/3.",
+      "confidence": 0.96,
+      "tags": [
+        "physiology",
+        "fluid-compartment"
+      ]
+    },
+    {
+      "id": "ana-389",
+      "text": "Sodium is the main extracellular cation; potassium is the main intracellular cation.",
+      "confidence": 0.97,
+      "tags": [
+        "electrolyte"
+      ]
+    },
+    {
+      "id": "ana-390",
+      "text": "Normal serum sodium is 135-145 mEq/L; potassium is 3.5-5.0 mEq/L.",
+      "confidence": 0.96,
+      "tags": [
+        "lab",
+        "electrolyte"
+      ]
+    },
+    {
+      "id": "ana-391",
+      "text": "Normal arterial blood pH is 7.35-7.45.",
+      "confidence": 0.98,
+      "tags": [
+        "physiology",
+        "ph"
+      ]
+    },
+    {
+      "id": "ana-392",
+      "text": "Normal arterial PaO2 is ~80-100 mmHg; PaCO2 is 35-45 mmHg.",
+      "confidence": 0.96,
+      "tags": [
+        "physiology",
+        "blood-gas"
+      ]
+    },
+    {
+      "id": "ana-393",
+      "text": "Hemoglobin oxygen saturation (SaO2) is normally 95-100%.",
+      "confidence": 0.97,
+      "tags": [
+        "physiology",
+        "sat"
+      ]
+    },
+    {
+      "id": "ana-394",
+      "text": "The hyoid bone in the neck is the only bone not articulated with another.",
+      "confidence": 0.97,
+      "tags": [
+        "bone",
+        "hyoid"
+      ]
+    },
+    {
+      "id": "ana-395",
+      "text": "The orbit (eye socket) is formed by seven bones: frontal, sphenoid, zygomatic, maxilla, ethmoid, lacrimal, and palatine.",
+      "confidence": 0.95,
+      "tags": [
+        "skull",
+        "orbit"
+      ]
+    },
+    {
+      "id": "ana-396",
+      "text": "Paranasal sinuses include frontal, ethmoid, sphenoid, and maxillary sinuses.",
+      "confidence": 0.97,
+      "tags": [
+        "skull",
+        "sinus"
+      ]
+    },
+    {
+      "id": "ana-397",
+      "text": "The mastoid process of the temporal bone is the attachment site for the sternocleidomastoid muscle.",
+      "confidence": 0.95,
+      "tags": [
+        "skull",
+        "mastoid"
+      ]
+    },
+    {
+      "id": "ana-398",
+      "text": "The foramen magnum at the base of the occipital bone transmits the spinal cord.",
+      "confidence": 0.97,
+      "tags": [
+        "skull",
+        "foramen-magnum"
+      ]
+    },
+    {
+      "id": "ana-399",
+      "text": "The sella turcica of the sphenoid bone houses the pituitary gland.",
+      "confidence": 0.96,
+      "tags": [
+        "skull",
+        "sella-turcica"
+      ]
+    },
+    {
+      "id": "ana-400",
+      "text": "Cervical vertebrae have transverse foramina that transmit the vertebral arteries.",
+      "confidence": 0.96,
+      "tags": [
+        "spine",
+        "cervical"
+      ]
+    },
+    {
+      "id": "ana-401",
+      "text": "Thoracic vertebrae have facets for rib articulation.",
+      "confidence": 0.96,
+      "tags": [
+        "spine",
+        "thoracic"
+      ]
+    },
+    {
+      "id": "ana-402",
+      "text": "Lumbar vertebrae are the largest and bear the most weight.",
+      "confidence": 0.96,
+      "tags": [
+        "spine",
+        "lumbar"
+      ]
+    },
+    {
+      "id": "ana-403",
+      "text": "The carpal bones (proximal row): scaphoid, lunate, triquetrum, pisiform; (distal row): trapezium, trapezoid, capitate, hamate.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "carpal"
+      ]
+    },
+    {
+      "id": "ana-404",
+      "text": "The tarsal bones include the calcaneus, talus, navicular, cuboid, and three cuneiforms.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "tarsal"
+      ]
+    },
+    {
+      "id": "ana-405",
+      "text": "The acetabulum of the hip bone receives the head of the femur.",
+      "confidence": 0.97,
+      "tags": [
+        "pelvis",
+        "acetabulum"
+      ]
+    },
+    {
+      "id": "ana-406",
+      "text": "The greater and lesser trochanters of the femur are attachment sites for hip muscles.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "femur"
+      ]
+    },
+    {
+      "id": "ana-407",
+      "text": "The medial and lateral malleoli are formed by the tibia and fibula respectively at the ankle.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "ankle"
+      ]
+    },
+    {
+      "id": "ana-408",
+      "text": "The olecranon process of the ulna forms the point of the elbow.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "ulna"
+      ]
+    },
+    {
+      "id": "ana-409",
+      "text": "The orbicularis oculi closes the eyelid; the levator palpebrae superioris opens it.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "eyelid"
+      ]
+    },
+    {
+      "id": "ana-410",
+      "text": "The buccinator muscle compresses the cheek and aids in chewing.",
+      "confidence": 0.95,
+      "tags": [
+        "muscle",
+        "buccinator"
+      ]
+    },
+    {
+      "id": "ana-411",
+      "text": "The platysma is a broad superficial neck muscle that depresses the lower jaw.",
+      "confidence": 0.94,
+      "tags": [
+        "muscle",
+        "platysma"
+      ]
+    },
+    {
+      "id": "ana-412",
+      "text": "The serratus anterior protracts the scapula and is innervated by the long thoracic nerve.",
+      "confidence": 0.95,
+      "tags": [
+        "muscle",
+        "serratus"
+      ]
+    },
+    {
+      "id": "ana-413",
+      "text": "The pronator teres and pronator quadratus pronate the forearm; the supinator and biceps brachii supinate it.",
+      "confidence": 0.95,
+      "tags": [
+        "muscle",
+        "forearm"
+      ]
+    },
+    {
+      "id": "ana-414",
+      "text": "Hand intrinsic muscles include the thenar (thumb), hypothenar (little finger), interossei, and lumbricals.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "hand"
+      ]
+    },
+    {
+      "id": "ana-415",
+      "text": "The iliopsoas, comprised of psoas major and iliacus, is the primary hip flexor.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "iliopsoas"
+      ]
+    },
+    {
+      "id": "ana-416",
+      "text": "The gluteus medius and minimus abduct the hip and stabilize the pelvis during walking.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "gluteus"
+      ]
+    },
+    {
+      "id": "ana-417",
+      "text": "Adductor muscles (longus, brevis, magnus, gracilis) on the medial thigh adduct the hip.",
+      "confidence": 0.95,
+      "tags": [
+        "muscle",
+        "adductor"
+      ]
+    },
+    {
+      "id": "ana-418",
+      "text": "The peroneus (fibularis) muscles evert the foot.",
+      "confidence": 0.94,
+      "tags": [
+        "muscle",
+        "peroneus"
+      ]
+    },
+    {
+      "id": "ana-419",
+      "text": "The pelvic floor muscles (levator ani and coccygeus) support pelvic organs.",
+      "confidence": 0.96,
+      "tags": [
+        "muscle",
+        "pelvic-floor"
+      ]
+    },
+    {
+      "id": "ana-420",
+      "text": "The erector spinae group includes iliocostalis, longissimus, and spinalis muscles.",
+      "confidence": 0.95,
+      "tags": [
+        "muscle",
+        "erector-spinae"
+      ]
+    },
+    {
+      "id": "ana-421",
+      "text": "The diaphragm is innervated by the phrenic nerve from C3-C5 ('C3, 4, 5 keep the diaphragm alive').",
+      "confidence": 0.97,
+      "tags": [
+        "muscle",
+        "diaphragm",
+        "phrenic"
+      ]
+    },
+    {
+      "id": "ana-422",
+      "text": "The common carotid artery bifurcates into internal and external carotid arteries at the level of C4.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "carotid"
+      ]
+    },
+    {
+      "id": "ana-423",
+      "text": "The internal carotid artery supplies the brain; the external carotid supplies the face and scalp.",
+      "confidence": 0.97,
+      "tags": [
+        "artery",
+        "carotid"
+      ]
+    },
+    {
+      "id": "ana-424",
+      "text": "The subclavian artery becomes the axillary artery at the lateral border of the first rib, then the brachial in the arm.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "upper-limb"
+      ]
+    },
+    {
+      "id": "ana-425",
+      "text": "The brachial artery bifurcates into the radial and ulnar arteries below the elbow.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "brachial"
+      ]
+    },
+    {
+      "id": "ana-426",
+      "text": "Pulse points include the carotid (neck), brachial (arm), radial (wrist), femoral (groin), popliteal (knee), posterior tibial, and dorsalis pedis (foot).",
+      "confidence": 0.96,
+      "tags": [
+        "pulse"
+      ]
+    },
+    {
+      "id": "ana-427",
+      "text": "The femoral artery becomes the popliteal artery posterior to the knee, then divides into anterior and posterior tibial arteries.",
+      "confidence": 0.95,
+      "tags": [
+        "artery",
+        "lower-limb"
+      ]
+    },
+    {
+      "id": "ana-428",
+      "text": "The celiac trunk supplies the foregut: stomach, liver, spleen.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "celiac"
+      ]
+    },
+    {
+      "id": "ana-429",
+      "text": "The superior mesenteric artery supplies the midgut: distal duodenum to proximal transverse colon.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "sma"
+      ]
+    },
+    {
+      "id": "ana-430",
+      "text": "The inferior mesenteric artery supplies the hindgut: distal transverse colon to upper rectum.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "ima"
+      ]
+    },
+    {
+      "id": "ana-431",
+      "text": "Renal arteries branch from the abdominal aorta at L1-L2 to supply the kidneys.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "renal"
+      ]
+    },
+    {
+      "id": "ana-432",
+      "text": "The aorta bifurcates into right and left common iliac arteries at L4.",
+      "confidence": 0.96,
+      "tags": [
+        "artery",
+        "bifurcation"
+      ]
+    },
+    {
+      "id": "ana-433",
+      "text": "The great saphenous vein is the longest vein in the body, running from foot to femoral vein.",
+      "confidence": 0.96,
+      "tags": [
+        "vein",
+        "saphenous"
+      ]
+    },
+    {
+      "id": "ana-434",
+      "text": "The hepatic veins drain the liver into the inferior vena cava.",
+      "confidence": 0.96,
+      "tags": [
+        "vein",
+        "hepatic"
+      ]
+    },
+    {
+      "id": "ana-435",
+      "text": "Newborn skulls have anterior and posterior fontanelles, with the anterior closing by 18-24 months and posterior by 2-3 months.",
+      "confidence": 0.96,
+      "tags": [
+        "pediatric",
+        "fontanelle"
+      ]
+    },
+    {
+      "id": "ana-436",
+      "text": "Primary (deciduous) teeth eruption begins around 6 months with lower central incisors.",
+      "confidence": 0.95,
+      "tags": [
+        "pediatric",
+        "teeth"
+      ]
+    },
+    {
+      "id": "ana-437",
+      "text": "Children typically have 20 primary teeth.",
+      "confidence": 0.97,
+      "tags": [
+        "pediatric",
+        "teeth"
+      ]
+    },
+    {
+      "id": "ana-438",
+      "text": "Permanent teeth eruption begins around age 6-7 with the first molars.",
+      "confidence": 0.95,
+      "tags": [
+        "pediatric",
+        "teeth"
+      ]
+    },
+    {
+      "id": "ana-439",
+      "text": "Wisdom teeth (third molars) typically erupt between ages 17-25 if at all.",
+      "confidence": 0.95,
+      "tags": [
+        "pediatric",
+        "teeth"
+      ]
+    },
+    {
+      "id": "ana-440",
+      "text": "Average newborn length is ~50 cm, doubling by ~4 years.",
+      "confidence": 0.93,
+      "tags": [
+        "pediatric",
+        "growth"
+      ]
+    },
+    {
+      "id": "ana-441",
+      "text": "Average newborn weight is ~3.2-3.5 kg, doubling by ~5 months and tripling by ~12 months.",
+      "confidence": 0.93,
+      "tags": [
+        "pediatric",
+        "growth"
+      ]
+    },
+    {
+      "id": "ana-442",
+      "text": "Infant heart rate at rest is ~100-160 bpm, decreasing to adult range by adolescence.",
+      "confidence": 0.95,
+      "tags": [
+        "pediatric",
+        "vitals"
+      ]
+    },
+    {
+      "id": "ana-443",
+      "text": "Eosinophils combat parasitic infections and are involved in allergic reactions; normally ~1-4% of WBCs.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "eosinophil"
+      ]
+    },
+    {
+      "id": "ana-444",
+      "text": "Basophils release histamine and heparin; they are the rarest WBC (<1%).",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "basophil"
+      ]
+    },
+    {
+      "id": "ana-445",
+      "text": "Monocytes (~2-8% of WBCs) circulate in blood and differentiate into macrophages in tissues.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "monocyte"
+      ]
+    },
+    {
+      "id": "ana-446",
+      "text": "Lymphocytes (~20-40% of WBCs) include B cells, T cells, and NK cells.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "lymphocyte"
+      ]
+    },
+    {
+      "id": "ana-447",
+      "text": "Plasma cells are differentiated B cells that secrete large amounts of antibody.",
+      "confidence": 0.96,
+      "tags": [
+        "immune",
+        "plasma-cell"
+      ]
+    },
+    {
+      "id": "ana-448",
+      "text": "Regulatory T cells (Tregs) suppress excessive immune responses and maintain self-tolerance.",
+      "confidence": 0.95,
+      "tags": [
+        "immune",
+        "treg"
+      ]
+    },
+    {
+      "id": "ana-449",
+      "text": "IgG is the only antibody class that crosses the placenta, providing passive immunity to the newborn.",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "igg",
+        "placenta"
+      ]
+    },
+    {
+      "id": "ana-450",
+      "text": "Secretory IgA in mucosal secretions and breast milk protects mucosal surfaces.",
+      "confidence": 0.97,
+      "tags": [
+        "immune",
+        "iga"
+      ]
+    },
+    {
+      "id": "ana-451",
+      "text": "Calcitonin from thyroid C-cells lowers blood calcium by inhibiting osteoclasts.",
+      "confidence": 0.96,
+      "tags": [
+        "hormone",
+        "calcitonin"
+      ]
+    },
+    {
+      "id": "ana-452",
+      "text": "PTH raises blood calcium by stimulating osteoclasts, increasing renal Ca2+ reabsorption, and activating vitamin D.",
+      "confidence": 0.97,
+      "tags": [
+        "hormone",
+        "pth"
+      ]
+    },
+    {
+      "id": "ana-453",
+      "text": "The active form of vitamin D, calcitriol, increases intestinal calcium absorption.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin-d",
+        "calcitriol"
+      ]
+    },
+    {
+      "id": "ana-454",
+      "text": "Thyroid hormones increase basal metabolic rate, heat production, and protein synthesis.",
+      "confidence": 0.96,
+      "tags": [
+        "hormone",
+        "thyroid"
+      ]
+    },
+    {
+      "id": "ana-455",
+      "text": "Iodine is required for thyroid hormone synthesis; deficiency causes goiter.",
+      "confidence": 0.97,
+      "tags": [
+        "thyroid",
+        "iodine"
+      ]
+    },
+    {
+      "id": "ana-456",
+      "text": "Glucocorticoids have anti-inflammatory and immunosuppressive effects in pharmacologic doses.",
+      "confidence": 0.96,
+      "tags": [
+        "hormone",
+        "cortisol"
+      ]
+    },
+    {
+      "id": "ana-457",
+      "text": "Catecholamines (epinephrine, norepinephrine) increase heart rate, blood pressure, and blood glucose.",
+      "confidence": 0.96,
+      "tags": [
+        "hormone",
+        "catecholamine"
+      ]
+    },
+    {
+      "id": "ana-458",
+      "text": "The angle of His is the acute angle at the gastroesophageal junction that helps prevent reflux.",
+      "confidence": 0.93,
+      "tags": [
+        "anatomy",
+        "gej"
+      ]
+    },
+    {
+      "id": "ana-459",
+      "text": "The hepatoduodenal ligament contains the portal triad: hepatic artery, portal vein, and common bile duct.",
+      "confidence": 0.95,
+      "tags": [
+        "anatomy",
+        "portal-triad"
+      ]
+    },
+    {
+      "id": "ana-460",
+      "text": "The pouch of Douglas (rectouterine pouch) is the most dependent point in the female peritoneal cavity.",
+      "confidence": 0.94,
+      "tags": [
+        "anatomy",
+        "pouch-of-douglas"
+      ]
+    },
+    {
+      "id": "ana-461",
+      "text": "The inguinal canal transmits the spermatic cord in males and the round ligament in females.",
+      "confidence": 0.95,
+      "tags": [
+        "anatomy",
+        "inguinal"
+      ]
+    },
+    {
+      "id": "ana-462",
+      "text": "Direct inguinal hernias pass medial to the inferior epigastric vessels; indirect hernias pass lateral.",
+      "confidence": 0.94,
+      "tags": [
+        "anatomy",
+        "hernia"
+      ]
+    },
+    {
+      "id": "ana-463",
+      "text": "Hematopoiesis in adults occurs primarily in red bone marrow of the pelvis, sternum, ribs, vertebrae, and skull.",
+      "confidence": 0.96,
+      "tags": [
+        "bone",
+        "hematopoiesis"
+      ]
+    },
+    {
+      "id": "ana-464",
+      "text": "The cardiac cycle includes systole (contraction) and diastole (relaxation).",
+      "confidence": 0.97,
+      "tags": [
+        "heart",
+        "cycle"
+      ]
+    },
+    {
+      "id": "ana-465",
+      "text": "Heart sounds S1 ('lub') is the closure of AV valves; S2 ('dub') is the closure of semilunar valves.",
+      "confidence": 0.97,
+      "tags": [
+        "heart",
+        "sound"
+      ]
+    },
+    {
+      "id": "ana-466",
+      "text": "Sympathetic preganglionic neurons originate from the thoracolumbar (T1-L2) spinal cord.",
+      "confidence": 0.95,
+      "tags": [
+        "autonomic",
+        "sympathetic"
+      ]
+    },
+    {
+      "id": "ana-467",
+      "text": "Parasympathetic preganglionic neurons originate from cranial nerves III, VII, IX, X and sacral spinal cord (S2-S4).",
+      "confidence": 0.95,
+      "tags": [
+        "autonomic",
+        "parasympathetic"
+      ]
+    },
+    {
+      "id": "ana-468",
+      "text": "The vagus nerve provides ~75% of all parasympathetic outflow.",
+      "confidence": 0.95,
+      "tags": [
+        "autonomic",
+        "vagus"
+      ]
+    },
+    {
+      "id": "ana-469",
+      "text": "The sympathetic chain (paravertebral ganglia) runs along both sides of the vertebral column.",
+      "confidence": 0.95,
+      "tags": [
+        "autonomic",
+        "chain"
+      ]
+    }
+  ]
+}

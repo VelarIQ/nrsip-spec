@@ -1,0 +1,3764 @@
+{
+  "domain": "food_beverage_deep",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "fbd-001",
+      "text": "French classical cuisine codified by Auguste Escoffier in Le Guide Culinaire (1903) defined the brigade de cuisine and the five mother sauces.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-002",
+      "text": "The five mother sauces of French cuisine are béchamel (milk + roux), velouté (white stock + roux), espagnole (brown stock + roux), tomate (tomato), and hollandaise (butter + egg yolks + lemon).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-003",
+      "text": "Hollandaise is an emulsion sauce; mayonnaise and béarnaise are members of the same family, with béarnaise flavored by tarragon and shallots.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-004",
+      "text": "The classical brigade de cuisine has roles such as chef de cuisine (executive chef), sous chef, chef de partie (line cook in a station), commis (junior cook), saucier, poissonnier, rôtisseur, garde manger, pâtissier, and entremetier.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-005",
+      "text": "The mise en place principle (literally 'putting in place') organizes a kitchen station with prepared ingredients and tools before service begins.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-006",
+      "text": "Italian cuisine is highly regional; Northern dishes feature butter, rice, and polenta while Southern emphasize olive oil, durum wheat pasta, and tomato.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-007",
+      "text": "Emilia-Romagna is celebrated for Parmigiano-Reggiano, Prosciutto di Parma, balsamic vinegar of Modena, and pasta such as tagliatelle al ragù bolognese.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-008",
+      "text": "Naples is the birthplace of pizza, with Pizza Napoletana (Margherita and Marinara) protected as STG by the EU since 2010.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-009",
+      "text": "Risotto, characteristic of Lombardy and Piedmont, is made by toasting rice (Arborio, Carnaroli, or Vialone Nano), deglazing with wine, and gradually adding hot stock.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-010",
+      "text": "Sicilian cuisine reflects Arab, Norman, and Spanish influences with dishes such as caponata, arancini, pasta alla Norma, and cannoli.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-011",
+      "text": "Chinese cuisine is traditionally divided into eight 'great traditions': Cantonese, Sichuan, Shandong, Jiangsu, Zhejiang, Anhui, Hunan, and Fujian.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-012",
+      "text": "Sichuan cuisine is known for bold use of chili and Sichuan peppercorn (málà) in dishes such as mapo tofu, kung pao chicken, and dan dan noodles.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-013",
+      "text": "Cantonese cuisine emphasizes freshness and lighter seasoning, with dim sum, char siu, roast duck, and seafood prominent.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-014",
+      "text": "Japanese kaiseki is a multi-course haute cuisine emphasizing seasonal ingredients, balance, and presentation, originating from tea ceremony cuisine.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-015",
+      "text": "Sushi types include nigiri (fish over hand-pressed rice), maki (rolled in nori), temaki (hand roll), uramaki (inside-out roll), and chirashi (scattered).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-016",
+      "text": "Ramen is a Japanese noodle soup with broth styles including shoyu (soy), shio (salt), miso, and tonkotsu (pork bone), each with regional variants.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-017",
+      "text": "Indian cuisine varies dramatically by region: North Indian features wheat breads (naan, roti), tandoor cooking, and dairy; South Indian features rice, lentils, coconut, and dosa.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-018",
+      "text": "Tandoor is a clay oven heated to ~480 °C, used to bake naan and roast meats marinated in yogurt and spices in northern Indian cuisine.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-019",
+      "text": "Garam masala is a blend of ground spices common in Indian cooking, typically including cardamom, cinnamon, cloves, cumin, coriander, and black pepper.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-020",
+      "text": "Mexican cuisine, recognized by UNESCO as Intangible Cultural Heritage in 2010, features corn (nixtamalized), beans, chilies, tomatoes, and a vast array of regional moles.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-021",
+      "text": "Mole poblano is a complex Oaxacan/Pueblan sauce that may contain over 20 ingredients including chiles, chocolate, nuts, seeds, and spices.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-022",
+      "text": "Thai cuisine balances five flavors (sweet, sour, salty, bitter, spicy) and is divided into central, northern (Lanna), northeastern (Isaan), and southern regions.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-023",
+      "text": "Tom yum is a Thai hot-and-sour soup typically with shrimp, lemongrass, galangal, kaffir lime leaves, and bird's-eye chilies.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-024",
+      "text": "Korean cuisine emphasizes fermented foods (kimchi, doenjang, gochujang) and side dishes (banchan), with grilling at the table central to KBBQ.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-025",
+      "text": "Korean barbecue features beef cuts such as bulgogi (marinated, thin slices) and galbi (short ribs), pork belly (samgyeopsal), and jeotgal seafood sides.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-026",
+      "text": "Spanish tapas are small plates served in bars, with regional specialties such as patatas bravas, jamón ibérico, gambas al ajillo, and tortilla española.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-027",
+      "text": "Paella, originating in Valencia, is a rice dish cooked in a wide shallow pan; classic Valenciana includes rabbit, chicken, snails, and beans.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-028",
+      "text": "Middle Eastern cuisine spans Levant, Persian, and Arabian traditions with shared elements such as flatbreads, hummus, kebabs, and use of sumac, za'atar, and pomegranate molasses.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-029",
+      "text": "Mezze is the small-plate tradition across the Middle East, including hummus, baba ghanoush, tabbouleh, fattoush, kibbeh, and stuffed grape leaves (warak enab).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-030",
+      "text": "Ethiopian cuisine centers on injera, a sourdough flatbread of teff flour, served with wats (stews) eaten communally without utensils.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-031",
+      "text": "Moroccan tagines are slow-cooked stews named for the conical clay pot, often featuring lamb, chicken, preserved lemons, olives, and spice blends such as ras el hanout.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-032",
+      "text": "Lebanese cuisine features mezze such as tabbouleh (parsley-bulgur salad), kibbeh, and grilled meats (shish taouk, kafta), often paired with arak.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-033",
+      "text": "Vietnamese cuisine balances sweet, salty, sour, bitter, and umami; pho (noodle soup) and bánh mì (sandwich) are global ambassadors of the cuisine.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-034",
+      "text": "Greek cuisine is foundational to the Mediterranean diet with olive oil, vegetables, legumes, fish, lamb, yogurt, and feta cheese.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-035",
+      "text": "Brazilian feijoada is a black bean and pork stew, often considered the country's national dish, served with rice, collards, farofa, and orange slices.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-036",
+      "text": "Peruvian ceviche, declared cultural heritage in Peru, marinates raw fish in citrus juices (often lime) with chili, onion, salt, and cilantro.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cuisines"
+      ]
+    },
+    {
+      "id": "fbd-037",
+      "text": "Bordeaux wines are typically blends; Left Bank wines (Médoc, Pauillac, Margaux, St-Estèphe, St-Julien) are Cabernet Sauvignon-dominated, Right Bank (Saint-Émilion, Pomerol) are Merlot-dominated.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-038",
+      "text": "The Bordeaux 1855 Classification ranks 61 Médoc châteaux into Premier through Cinquième Crus, with First Growths being Lafite, Latour, Margaux, Mouton (added 1973), and Haut-Brion (Graves).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-039",
+      "text": "Burgundy wines are predominantly single-varietal: Pinot Noir for reds and Chardonnay for whites, with vineyards classified as Régionale, Village, Premier Cru, and Grand Cru.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-040",
+      "text": "Côte d'Or in Burgundy is divided into Côte de Nuits (mostly red) and Côte de Beaune (red and white); Romanée-Conti is the most famous Grand Cru.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-041",
+      "text": "Champagne is a sparkling wine produced exclusively in the Champagne region of France using méthode champenoise (traditional method) with secondary fermentation in bottle.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-042",
+      "text": "Champagne grapes are primarily Chardonnay, Pinot Noir, and Pinot Meunier; rosé Champagne is typically blended with still red wine before second fermentation.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-043",
+      "text": "Champagne styles by sweetness include Brut Nature (no dosage), Extra Brut, Brut, Extra Dry, Dry/Sec, Demi-Sec, and Doux.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-044",
+      "text": "The Rhône Valley is split between Northern (Syrah for reds; Viognier, Marsanne, Roussanne for whites) and Southern (Grenache-led blends, GSM with Syrah and Mourvèdre).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-045",
+      "text": "Châteauneuf-du-Pape allows up to 13 grape varieties; Grenache typically dominates the blend.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-046",
+      "text": "The Loire Valley produces Sauvignon Blanc (Sancerre, Pouilly-Fumé), Chenin Blanc (Vouvray, Savennières), Cabernet Franc (Chinon, Bourgueil), and Muscadet (Melon de Bourgogne).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-047",
+      "text": "Tuscany is famed for Sangiovese-based wines including Chianti, Brunello di Montalcino (100% Sangiovese / Brunello clone), and Vino Nobile di Montepulciano.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-048",
+      "text": "Super Tuscans (e.g., Sassicaia, Tignanello, Ornellaia) emerged in the 1970s blending Bordeaux varieties with Sangiovese, originally outside DOC rules.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-049",
+      "text": "Piedmont in northwestern Italy produces Barolo and Barbaresco from Nebbiolo, plus Barbera and Dolcetto reds and Moscato d'Asti sparkling wines.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-050",
+      "text": "Rioja in Spain is Tempranillo-dominated, with aging classifications: Joven, Crianza, Reserva, and Gran Reserva based on minimum oak and bottle aging.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-051",
+      "text": "Ribera del Duero, Spain, also features Tempranillo (locally called Tinto Fino or Tinta del País), with renowned producers including Vega Sicilia.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-052",
+      "text": "Napa Valley, California, is renowned for Cabernet Sauvignon, with sub-AVAs including Oakville, Rutherford, Stags Leap District, and Howell Mountain.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-053",
+      "text": "Sonoma County is more diverse than Napa, with notable Pinot Noir and Chardonnay from cooler areas such as Russian River Valley.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-054",
+      "text": "Mendoza, Argentina, is the heart of Argentine wine, with Malbec from high-elevation vineyards in Uco Valley earning international acclaim.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-055",
+      "text": "Barossa Valley in South Australia produces full-bodied Shiraz from old vines, some over 150 years old, with Penfolds Grange among its iconic wines.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-056",
+      "text": "Marlborough on New Zealand's South Island made Sauvignon Blanc its signature, characterized by intense gooseberry, passionfruit, and herbaceous notes.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-057",
+      "text": "Mosel in Germany is the world's premier Riesling region, with steep slate vineyards along the Mosel River producing wines ranging from dry to richly sweet.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-058",
+      "text": "Port wine from Portugal's Douro Valley is fortified with grape spirit (aguardente); styles include Ruby, Tawny, LBV, Vintage, and White.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-059",
+      "text": "Sherry from Jerez, Spain, includes Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado, Cream, and Pedro Ximénez (sweet) styles, aged via solera.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-060",
+      "text": "Old World wines (Europe) typically prioritize terroir labeling by region; New World wines emphasize varietal labeling.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-061",
+      "text": "Common red wine varietals include Cabernet Sauvignon, Merlot, Pinot Noir, Syrah/Shiraz, Tempranillo, Sangiovese, Nebbiolo, Malbec, Grenache, and Zinfandel.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-062",
+      "text": "Common white wine varietals include Chardonnay, Sauvignon Blanc, Riesling, Pinot Grigio/Gris, Albariño, Chenin Blanc, Viognier, and Sémillon.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "fbd-063",
+      "text": "Beer is fermented from malted grain (most often barley), water, hops, and yeast; the Reinheitsgebot (Bavarian beer purity law of 1516) originally limited German beer to those four ingredients.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-064",
+      "text": "Lagers are bottom-fermented at cool temperatures (~7-13 °C) with Saccharomyces pastorianus, producing crisp, clean profiles.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-065",
+      "text": "Ales are top-fermented at warmer temperatures (~15-24 °C) with Saccharomyces cerevisiae, producing fruitier, more complex esters.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-066",
+      "text": "Pilsner is a pale lager originating in Plzeň, Czech Republic in 1842; Czech-style features Saaz hops while German pils are slightly drier and more bitter.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-067",
+      "text": "IPA (India Pale Ale) is a hop-forward ale style with origins in 18th-century English exports to India; modern American IPAs feature bold New World hop varieties.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-068",
+      "text": "Double IPA (Imperial IPA) and NEIPA (New England IPA) are subcategories with higher alcohol or hazy, juice-forward profiles respectively.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-069",
+      "text": "Stouts are dark, top-fermented ales using roasted barley; substyles include dry Irish stout (e.g., Guinness), milk stout (lactose), oatmeal stout, and imperial stout.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-070",
+      "text": "Porter is a dark ale style historically associated with London market porters; the line between porter and stout has blurred over time.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-071",
+      "text": "Wheat beers include German Hefeweizen (cloudy, banana/clove esters), Belgian Witbier (with coriander and orange peel), and American Wheat (cleaner profile).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-072",
+      "text": "Sour beers achieve acidity through wild yeast (Brettanomyces) or bacteria (Lactobacillus, Pediococcus); Berliner Weisse and Gose are tart German styles.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-073",
+      "text": "Lambic is a Belgian sour beer style spontaneously fermented in Pajottenland (near Brussels) by ambient microflora; gueuze blends young and old lambic.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-074",
+      "text": "Belgian Trappist beers are brewed in or under the supervision of Trappist monks; recognized brands include Westvleteren, Westmalle, Chimay, Rochefort, Orval, and Achel (formerly).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-075",
+      "text": "Hops contribute bitterness (alpha acids), aroma (essential oils), and antimicrobial properties; common varieties include Cascade, Centennial, Citra, Mosaic, Saaz, Hallertau, and Galaxy.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-076",
+      "text": "IBU (International Bitterness Units) measure hop bitterness; ABV (alcohol by volume) measures alcohol content.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-077",
+      "text": "SRM (Standard Reference Method) measures beer color from pale straw (~2 SRM) to opaque black (40+).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-078",
+      "text": "Beer brewing processes include mashing, lautering, boiling (with hops), cooling, fermentation, conditioning, and packaging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "fbd-079",
+      "text": "Whisky (or whiskey) is distilled from fermented grain mash and aged in wooden casks; styles include Scotch, Irish, American (bourbon and rye), Canadian, and Japanese.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-080",
+      "text": "Scotch whisky must be made in Scotland and aged at least 3 years in oak; categories include Single Malt, Single Grain, Blended Malt, Blended Grain, and Blended Scotch.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-081",
+      "text": "Single malt Scotch is made from 100% malted barley at a single distillery; regions include Speyside, Highland, Lowland, Islay, Campbeltown, and the Islands.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-082",
+      "text": "Islay single malts (e.g., Lagavulin, Laphroaig, Ardbeg) are characterized by peat smoke from drying barley over peat fires.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-083",
+      "text": "Bourbon whiskey, by U.S. law, must be made in the U.S. from a mash bill at least 51% corn, distilled to no more than 160 proof, entered into new charred oak at no more than 125 proof, and bottled at minimum 80 proof.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-084",
+      "text": "Tennessee whiskey (e.g., Jack Daniel's) follows bourbon rules plus the Lincoln County Process: filtering through sugar maple charcoal before aging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-085",
+      "text": "Rye whiskey in the U.S. requires at least 51% rye in the mash bill, with similar aging rules to bourbon.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-086",
+      "text": "Irish whiskey is typically triple-distilled and aged at least 3 years in wooden casks; pot still Irish whiskey uses a mix of malted and unmalted barley.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-087",
+      "text": "Japanese whisky was developed by Masataka Taketsuru and Shinjiro Torii in the early 20th century, with Yamazaki (1923) being the first distillery.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-088",
+      "text": "Gin is a neutral spirit flavored with juniper berries and other botanicals; styles include London Dry (most common), Plymouth, Old Tom, and Genever (the Dutch ancestor).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-089",
+      "text": "Vodka is a neutral spirit usually distilled from grain (wheat, rye, corn) or potatoes, traditionally produced in Russia and Poland and now globally.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-090",
+      "text": "Rum is distilled from sugarcane molasses or cane juice; styles include light, dark, gold, spiced, agricole (cane-juice based), and overproof.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-091",
+      "text": "Tequila must be produced in designated regions of Mexico (primarily Jalisco) from at least 51% blue Weber agave; 100% agave is a higher-quality category.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-092",
+      "text": "Tequila ages include Blanco/Plata (un-aged), Reposado (2-12 months oak), Añejo (1-3 years), Extra Añejo (3+ years).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-093",
+      "text": "Mezcal includes tequila but more broadly refers to agave spirits from multiple Mexican states, traditionally roasted in earth pits, giving smoky character.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-094",
+      "text": "Brandy is distilled from wine or fermented fruit; Cognac is brandy from a delimited region around Cognac in France, double-distilled and aged in Limousin oak.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-095",
+      "text": "Cognac classifications include VS (≥2 years), VSOP (≥4 years), Napoléon (≥6), XO (≥10 years), and XXO (≥14 years).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-096",
+      "text": "Armagnac is brandy from Gascony, generally column-distilled (column or alembic) and often vintage-dated, with deeper, more rustic character than Cognac.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-097",
+      "text": "Calvados is apple (and sometimes pear) brandy from Normandy, France, double-distilled (in some appellations) and aged in oak.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-098",
+      "text": "Pisco is a grape brandy of Peru and Chile, produced from specific varieties (Quebranta, Italia, Moscatel, Torontel) and central to the Pisco Sour cocktail.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-099",
+      "text": "Absinthe is a high-proof anise-flavored spirit historically distilled with grand wormwood (Artemisia absinthium); long banned, it has been re-legalized in many countries since the 1990s.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits"
+      ]
+    },
+    {
+      "id": "fbd-100",
+      "text": "The IBA (International Bartenders Association) maintains a list of official cocktails categorized as 'The Unforgettables,' 'Contemporary Classics,' and 'New Era Drinks.'",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-101",
+      "text": "Old Fashioned is built in a rocks glass with sugar, bitters, water/ice, and bourbon or rye, garnished with orange peel.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-102",
+      "text": "Manhattan combines rye whiskey, sweet vermouth, and Angostura bitters, stirred and garnished with a maraschino cherry.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-103",
+      "text": "Martini classically mixes gin and dry vermouth, stirred with ice and garnished with an olive or lemon twist; Vesper uses gin, vodka, and Lillet Blanc.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-104",
+      "text": "Negroni combines equal parts gin, Campari, and sweet vermouth, garnished with an orange peel.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-105",
+      "text": "Margarita combines tequila, triple sec (or Cointreau), and lime juice, served with a salted rim.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-106",
+      "text": "Daiquiri (classic) combines white rum, lime juice, and sugar; the frozen daiquiri blends with ice into a slushy.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-107",
+      "text": "Mojito combines white rum, lime juice, sugar, mint, and soda water, muddled and served over ice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-108",
+      "text": "Caipirinha is Brazil's national cocktail, combining cachaça, lime, and sugar, muddled in the glass with ice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-109",
+      "text": "Cosmopolitan combines vodka (often citrus), triple sec, cranberry juice, and lime juice, shaken and served in a coupe.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-110",
+      "text": "Sazerac combines rye whiskey (or cognac), sugar, Peychaud's bitters, and an absinthe rinse, served in a chilled rocks glass.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-111",
+      "text": "Whiskey Sour combines bourbon, lemon juice, and sugar (often with egg white for froth), shaken and strained.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-112",
+      "text": "Pisco Sour combines pisco, lime juice, sugar, egg white, and Angostura bitters dropped on the foam.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-113",
+      "text": "Aperol Spritz combines Aperol, prosecco, and soda water in a 3-2-1 ratio, served over ice with an orange slice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-114",
+      "text": "Bellini combines prosecco and white peach purée, originating at Harry's Bar in Venice in the 1940s.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-115",
+      "text": "Mimosa combines equal parts Champagne and chilled orange juice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-116",
+      "text": "Bloody Mary combines vodka, tomato juice, lemon juice, Worcestershire sauce, hot sauce, salt, and pepper, often garnished elaborately.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-117",
+      "text": "Long Island Iced Tea combines equal parts vodka, tequila, light rum, triple sec, and gin with a splash of cola and lemon juice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-118",
+      "text": "French 75 combines gin (or cognac), lemon juice, sugar, and Champagne, served in a flute.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-119",
+      "text": "Espresso Martini combines vodka, espresso, coffee liqueur (e.g., Kahlúa), and simple syrup, shaken hard for foam.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-120",
+      "text": "Tom Collins combines gin, lemon juice, sugar, and soda water, served over ice in a tall (Collins) glass.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-121",
+      "text": "Mai Tai (Trader Vic's 1944 recipe) combines aged rum, orange curaçao, orgeat syrup, and lime juice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-122",
+      "text": "Piña Colada combines white rum, coconut cream, and pineapple juice, blended with ice and garnished with pineapple.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-123",
+      "text": "Moscow Mule combines vodka, ginger beer, and lime juice, traditionally served in a copper mug.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-124",
+      "text": "Gin & Tonic combines gin, tonic water, ice, and a citrus garnish; popularized by British colonial consumption of quinine in the 19th century.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-125",
+      "text": "Singapore Sling, originating at Raffles Hotel ~1915, combines gin, cherry brandy, Bénédictine, Cointreau, pineapple juice, lime juice, grenadine, and Angostura bitters.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-126",
+      "text": "Sidecar combines cognac, orange liqueur, and lemon juice, often served with a sugared rim.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-127",
+      "text": "Mint Julep combines bourbon, sugar, and fresh mint, served over crushed ice in a silver cup; iconic at the Kentucky Derby.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-128",
+      "text": "B-52 is a layered shot of Kahlúa, Baileys Irish Cream, and Grand Marnier (or triple sec).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-129",
+      "text": "Aviation combines gin, lemon juice, maraschino liqueur, and crème de violette, classically a pale violet cocktail.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails"
+      ]
+    },
+    {
+      "id": "fbd-130",
+      "text": "Coffee originated in Ethiopia where Coffea arabica grows wild; legend credits a goat-herder named Kaldi with discovering its stimulating effects.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-131",
+      "text": "Coffea arabica accounts for roughly 60% of global production, prized for nuanced flavors and lower caffeine; Coffea canephora (robusta) makes up most of the remainder, with higher caffeine and bitter notes.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-132",
+      "text": "Coffee processing methods include washed (wet), natural (dry), and honey (semi-washed/pulped natural), each affecting cup profile.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-133",
+      "text": "Specialty coffee is graded above 80 points on the SCA 100-point scale, evaluating attributes such as fragrance, flavor, acidity, body, balance, and aftertaste.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-134",
+      "text": "Roast levels range from light (cinnamon, light city) through medium (full city) to dark (Vienna, French, Italian); darker roasts taste smokier and have less perceived acidity.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-135",
+      "text": "Espresso is brewed by forcing hot water (~93 °C) at ~9 bar pressure through finely ground coffee, yielding ~25-35 mL with a layer of crema.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-136",
+      "text": "Pour-over brewing (V60, Kalita Wave, Chemex) uses controlled gravity drainage to extract clean, bright coffees over 3-4 minutes.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-137",
+      "text": "French press (cafetière) steeps coarsely ground coffee in hot water for 4 minutes before plunging a metal mesh filter; produces full body with sediment.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-138",
+      "text": "AeroPress, invented by Alan Adler in 2005, is a manual press combining immersion and pressure brewing; the World AeroPress Championship has run since 2008.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-139",
+      "text": "Cold brew steeps coffee grounds in cold or room-temperature water for 12-24 hours, yielding low-acidity, smooth concentrate diluted before serving.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-140",
+      "text": "Caffeine content per cup varies; an 8-oz drip coffee averages ~95 mg, an espresso shot ~63 mg, and a brewed black tea ~47 mg.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-141",
+      "text": "Common espresso drinks include cappuccino (espresso + steamed milk + foam in equal parts), latte (espresso + more steamed milk), macchiato (espresso 'marked' with foam), and flat white (double espresso + microfoam).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-142",
+      "text": "Single-origin coffee comes from a single producing region or farm, while blends combine multiple origins for consistency.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-143",
+      "text": "Coffee belt regions span tropical and subtropical zones; major producers include Brazil, Vietnam, Colombia, Indonesia, Ethiopia, Honduras, Uganda, and India.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "fbd-144",
+      "text": "All true tea (white, green, oolong, black, pu-erh) comes from Camellia sinensis; varieties sinensis (China) and assamica (India) are the main types.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-145",
+      "text": "White tea is the least processed, made from young leaves and buds dried with minimal oxidation; examples include Silver Needle and White Peony.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-146",
+      "text": "Green tea is unoxidized, with heat applied early to deactivate enzymes; Chinese styles are typically pan-fired, Japanese steamed.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-147",
+      "text": "Famous Chinese green teas include Longjing (Dragon Well), Bi Luo Chun, and Gunpowder.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-148",
+      "text": "Famous Japanese green teas include Sencha, Gyokuro (shaded), and Matcha (stone-ground tencha powder used in tea ceremony).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-149",
+      "text": "Oolong (wulong) tea is partially oxidized between green and black, with notable styles from Fujian (Tieguanyin, Da Hong Pao) and Taiwan (Dongding, Alishan).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-150",
+      "text": "Black tea (called 'red tea' in China) is fully oxidized; major producing regions include Assam, Darjeeling, and Nilgiri (India), Sri Lanka (Ceylon), and Kenya.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-151",
+      "text": "Darjeeling tea, grown in West Bengal, India, is sometimes called the 'Champagne of teas' and is harvested in flushes (first, second, monsoon, autumnal).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-152",
+      "text": "Pu-erh tea from Yunnan, China, is fermented and aged; sheng (raw) ages slowly over years, while shou (ripe) is wet-piled for accelerated fermentation.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-153",
+      "text": "Matcha is whisked vigorously with hot water (~80 °C) using a chasen (bamboo whisk) in a chawan (tea bowl), central to the Japanese tea ceremony chanoyu.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-154",
+      "text": "British afternoon tea, popularized by Anna, Duchess of Bedford in the 1840s, typically includes black tea served with sandwiches, scones with clotted cream and jam, and pastries.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-155",
+      "text": "Bubble tea (boba) originated in Taiwan in the 1980s, combining tea with milk and chewy tapioca pearls.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-156",
+      "text": "Chai (Hindi for 'tea') in South Asia commonly refers to masala chai: black tea boiled with milk, sweetener, and spices such as cardamom, ginger, cinnamon, and cloves.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "tea"
+      ]
+    },
+    {
+      "id": "fbd-157",
+      "text": "Cheese is generally made by acidifying milk (via cultures) and coagulating with rennet, then cutting, draining, pressing, salting, and aging the curd.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-158",
+      "text": "Animal rennet contains chymosin from calf stomach; vegetable or microbial rennet (e.g., from Mucor miehei) and fermentation-produced chymosin (FPC) provide vegetarian options.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-159",
+      "text": "Fresh cheeses are not aged and have high moisture; examples include ricotta, mozzarella, mascarpone, cream cheese, paneer, queso fresco, and feta (brined).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-160",
+      "text": "Soft-ripened (bloomy rind) cheeses are inoculated with Penicillium camemberti or candidum molds; classic examples are Brie de Meaux, Camembert de Normandie, and Brillat-Savarin.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-161",
+      "text": "Washed-rind cheeses are washed during aging with brine, beer, or spirits, encouraging Brevibacterium linens; examples include Époisses, Munster, Taleggio, and Limburger.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-162",
+      "text": "Semi-soft cheeses include Havarti (Denmark), Fontina (Italy), Saint-Paulin (France), and Edam (Netherlands).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-163",
+      "text": "Hard cheeses age longer with lower moisture; examples include Parmigiano-Reggiano, Grana Padano, Pecorino Romano, Manchego, Cheddar, Gruyère, Comté, and Beaufort.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-164",
+      "text": "Parmigiano-Reggiano (PDO) is made in five Italian provinces from raw cow's milk, aged at least 12 months and often 24-36 months or more.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-165",
+      "text": "Cheddar originated in Somerset, England; cheddaring refers to the process of stacking and turning curd to drain whey and develop texture.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-166",
+      "text": "Blue cheeses are inoculated with Penicillium roqueforti or P. glaucum and pierced to allow oxygen for mold growth; classics include Roquefort (sheep, France), Stilton (cow, England), Gorgonzola (cow, Italy), and Cabrales (Spain).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-167",
+      "text": "Roquefort is aged in the natural caves of Mont Combalou and was the first cheese to be granted French AOC protection (1925).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-168",
+      "text": "Stilton (PDO) must be made in Derbyshire, Leicestershire, or Nottinghamshire from local pasteurized cow's milk; the term covers blue and white varieties.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-169",
+      "text": "Mozzarella di Bufala Campana (PDO) is made from water buffalo milk in Campania, Italy, with characteristic milky, fresh flavor and stretched-curd (pasta filata) texture.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-170",
+      "text": "Comté (PDO), from the Jura mountains of France, is a raw cow's milk cheese aged at least 4 months and up to 36 months or more.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-171",
+      "text": "Manchego (PDO) is a Spanish sheep's milk cheese from La Mancha, made from Manchega sheep and aged from 60 days (Semicurado) to over 12 months (Añejo).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-172",
+      "text": "Halloumi is a brined Cypriot cheese from sheep, goat, or cow milk, with a high melting point that allows it to be grilled or fried.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-173",
+      "text": "Feta (PDO) is a Greek brined cheese made from sheep's milk (or up to 30% goat milk) and aged in brine for at least 2 months.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "fbd-174",
+      "text": "Bread is leavened either biologically (yeast or sourdough), chemically (baking powder, baking soda), or mechanically (steam, beating).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-175",
+      "text": "French baguette tradition dates to the early 20th century; baguette de tradition française requires only flour, water, salt, and yeast or levain with no additives.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-176",
+      "text": "Sourdough breads are leavened by wild yeast and lactic-acid bacteria captured in a starter (levain), giving tangy flavor and longer shelf life.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-177",
+      "text": "Italian focaccia is a flat olive-oil-rich bread, often topped with herbs, salt, vegetables, or olives; Genoa is its traditional home.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-178",
+      "text": "Italian ciabatta is a slipper-shaped white bread developed in 1982 to compete with imported French baguettes.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-179",
+      "text": "Naan is a leavened Indian flatbread baked in a tandoor oven, often brushed with ghee or topped with garlic, herbs, or stuffed with paneer or meat.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-180",
+      "text": "Roti and chapati are unleavened Indian flatbreads of whole-wheat (atta) flour cooked on a tava griddle.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-181",
+      "text": "Tortillas are Mexican flatbreads of corn (nixtamalized maize) or wheat, used in tacos, burritos, quesadillas, and many other dishes.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-182",
+      "text": "Pita is a leavened Middle Eastern flatbread that puffs into a pocket during baking due to steam.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-183",
+      "text": "Bagels originated in Jewish communities of Poland, are first boiled then baked, yielding a chewy crust and dense crumb.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-184",
+      "text": "Pretzels (German Brezel) are typically dipped in alkaline solution before baking, giving distinctive brown crust and flavor.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-185",
+      "text": "Brioche is a rich French bread enriched with butter and eggs, used both as breakfast and as a base for desserts.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-186",
+      "text": "Challah is a braided Jewish bread enriched with eggs, traditionally eaten on Shabbat and major holidays.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-187",
+      "text": "Sliced bread was first sold by Chillicothe Baking Company in 1928 using Otto Frederick Rohwedder's bread-slicing machine.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-188",
+      "text": "Rye bread is staple across Northern and Eastern Europe; pumpernickel is a long-baked dark German rye traditionally cooked for up to 24 hours.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-189",
+      "text": "Tartine bakery (Chad Robertson) helped popularize naturally leavened country breads with high hydration in the U.S. craft bread movement.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "fbd-190",
+      "text": "Olive oil is extracted from the fruit of the olive tree (Olea europaea), one of the world's oldest cultivated tree crops.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-191",
+      "text": "Extra virgin olive oil (EVOO) is mechanically extracted (cold pressed) with free acidity ≤0.8% and no defects in sensory analysis.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-192",
+      "text": "Virgin olive oil has free acidity ≤2.0% and may have minor sensory defects; refined olive oil has higher acidity and is processed to remove defects.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-193",
+      "text": "Pure or 'olive oil' on the label typically refers to a blend of refined and virgin oils.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-194",
+      "text": "Major olive oil producing countries include Spain (largest by volume), Italy, Greece, Turkey, Tunisia, Morocco, and Portugal.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-195",
+      "text": "Andalusia in Spain produces over half of Spain's olive oil; Jaén province alone produces a large share of Spain's output.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-196",
+      "text": "Italian regions known for olive oil include Tuscany, Umbria, Liguria, Apulia, Sicily, and Calabria, each with distinct cultivars.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-197",
+      "text": "Greek olive oil includes the prized Kalamata PDO and the Koroneiki cultivar dominant for oil production.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-198",
+      "text": "Olive oil's flavor compounds include polyphenols (oleocanthal, oleuropein) responsible for bitterness and pungency, both correlated with quality.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-199",
+      "text": "Olive oil should be stored in dark glass or stainless steel containers, away from heat and light, and used within 18-24 months for best quality.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-200",
+      "text": "Smoke point of EVOO is around 190-210 °C, suitable for most cooking despite a common myth that it cannot be heated.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "fbd-201",
+      "text": "Black pepper (Piper nigrum), the world's most traded spice, is harvested as unripe green berries and dried; white pepper is the same fruit with the outer pericarp removed.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-202",
+      "text": "Saffron, the most expensive spice by weight, consists of dried stigmas of Crocus sativus; major producers include Iran, Spain, India (Kashmir), and Greece.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-203",
+      "text": "It takes approximately 150-170 saffron flowers to produce 1 gram of dried saffron threads, requiring labor-intensive hand-picking.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-204",
+      "text": "Vanilla, derived from the cured pods of orchids in the genus Vanilla, primarily V. planifolia, is the world's second most expensive spice after saffron.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-205",
+      "text": "Most natural vanilla today is produced in Madagascar, with Tahiti, Mexico, and Indonesia as additional sources; vanillin can also be synthesized from lignin or guaiacol.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-206",
+      "text": "Cinnamon (Cinnamomum verum, 'true' or Ceylon cinnamon) and cassia (Cinnamomum cassia) are distinct spices; cassia dominates U.S. supermarkets while Ceylon is preferred in Mexican and European cooking.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-207",
+      "text": "Cardamom (green: Elettaria cardamomum; black: Amomum subulatum) is widely used in Indian, Middle Eastern, and Scandinavian cuisines; Guatemala is a leading green cardamom producer.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-208",
+      "text": "Cloves are dried flower buds of Syzygium aromaticum, originally from the Maluku Islands of Indonesia, and are essential to many spice blends.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-209",
+      "text": "Nutmeg and mace come from the same fruit (Myristica fragrans): nutmeg is the seed kernel and mace is the lacy red aril surrounding it.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-210",
+      "text": "Star anise (Illicium verum) provides the dominant flavor of Chinese five-spice and is the source of shikimic acid used in oseltamivir (Tamiflu) production.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-211",
+      "text": "Turmeric (Curcuma longa) provides the yellow color in many South Asian dishes and curry powders; its main bioactive curcumin is widely studied for medicinal effects.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-212",
+      "text": "Cumin (Cuminum cyminum) is one of the most widely used spices globally, central to Indian, Middle Eastern, Mexican, and North African cuisines.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-213",
+      "text": "Smoked paprika (pimentón de la Vera) is a Spanish PDO spice made from peppers smoked over oak wood and ground, in dulce, agridulce, and picante grades.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-214",
+      "text": "Sumac, a tart purple-red spice from dried berries of Rhus coriaria, is a hallmark of Levantine cuisine and a key ingredient in za'atar.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-215",
+      "text": "Sichuan peppercorn (Zanthoxylum spp.) provides the tingling málà numbness characteristic of Sichuan cuisine, distinct from chili heat (capsaicin).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-216",
+      "text": "Ginger (Zingiber officinale) is used fresh, dried, or candied across global cuisines and traditional medicines.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-217",
+      "text": "Fenugreek (Trigonella foenum-graecum) seeds and leaves are key to Indian curries; they impart a maple-syrup aroma due to sotolone.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-218",
+      "text": "Mustard seeds (yellow, brown, black) are used whole or ground; they activate pungency through enzymatic hydrolysis when crushed in cool water.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices"
+      ]
+    },
+    {
+      "id": "fbd-219",
+      "text": "Kosher food law (kashrut) is derived primarily from Leviticus and Deuteronomy, regulating which animals may be eaten, slaughter (shechita), and the strict separation of meat (fleishig) and dairy (milchig).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-220",
+      "text": "Permitted (kosher) animals must chew the cud and have split hooves (e.g., cattle, sheep, goats, deer); pork and shellfish are non-kosher.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-221",
+      "text": "Kosher fish must have fins and removable scales, excluding shellfish, shark, eel, sturgeon, and catfish.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-222",
+      "text": "Pareve (parve) foods contain neither meat nor dairy and may be eaten with either; eggs, fish, fruits, vegetables, grains, and legumes are typically pareve.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-223",
+      "text": "Glatt kosher refers to meat from animals with smooth (glatt) lungs free of adhesions, a stricter standard observed especially in Hasidic communities.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-224",
+      "text": "Halal food law in Islam comes primarily from the Quran and Hadith, prohibiting pork, blood, carrion, alcohol, and meat from animals not slaughtered in the name of Allah (zabihah).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-225",
+      "text": "Halal slaughter (zabihah) requires a swift cut of the throat with a sharp knife by a Muslim, with the name of Allah invoked, allowing blood to drain.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-226",
+      "text": "Both kosher and halal slaughter prohibit stunning in their strictest interpretations, though some authorities accept reversible stunning in halal practice.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-227",
+      "text": "Hindu dietary practice varies; many Hindus avoid beef due to the cow's sacred status, and a significant proportion practice lacto-vegetarianism.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-228",
+      "text": "Strict Hindu vegetarians (sattvic diet) often avoid onions and garlic, considered tamasic or rajasic in Ayurvedic tradition.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-229",
+      "text": "Buddhist precepts include avoiding harm to living beings; many Buddhist monastics and laypeople practice vegetarianism, though practices vary among traditions.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-230",
+      "text": "Mahayana Buddhist tradition more strongly emphasizes vegetarianism than Theravada, with East Asian Buddhist monasticism typically requiring it.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-231",
+      "text": "Jain dietary rules prohibit meat, fish, eggs, and root vegetables (such as onions, garlic, potatoes, carrots) because uprooting kills the entire plant.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-232",
+      "text": "Strict Jains also avoid honey, alcohol, and food eaten after sunset to minimize harm to insects attracted to lamps and to support digestive health.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-233",
+      "text": "Sikh practice often includes a langar (communal kitchen) in gurdwaras serving free vegetarian meals to all visitors regardless of background.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-234",
+      "text": "Lent in many Christian traditions includes fasting practices; Eastern Orthodox Christians follow extensive vegan-style fasts on Wednesdays, Fridays, and during Lent and other periods.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-235",
+      "text": "Mormon (LDS) Word of Wisdom advises against alcohol, tobacco, coffee, tea, and recreational drugs, and emphasizes moderation in meat consumption.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-236",
+      "text": "Seventh-day Adventists often follow a lacto-ovo vegetarian diet on health and theological grounds and have been studied for longevity.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-237",
+      "text": "Veganism excludes all animal-derived foods including meat, dairy, eggs, and honey; ethical veganism extends to non-food products such as leather and wool.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-238",
+      "text": "Pescatarian diets exclude land animals but include fish and seafood; flexitarian diets are predominantly plant-based with occasional meat or fish.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-239",
+      "text": "Mediterranean diet, characterized by olive oil, vegetables, legumes, fish, whole grains, and moderate wine, is associated with lower cardiovascular disease risk.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-240",
+      "text": "Ketogenic diet limits carbohydrates (typically <50 g/day) to induce ketosis, originally developed in the 1920s as a treatment for refractory epilepsy.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-241",
+      "text": "Gluten-free diets are medically required for celiac disease and non-celiac gluten sensitivity, avoiding wheat, barley, and rye.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-242",
+      "text": "Lactose intolerance results from low lactase enzyme activity; affected individuals can often consume hard cheeses and fermented dairy with less difficulty than fluid milk.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "dietary-religious"
+      ]
+    },
+    {
+      "id": "fbd-243",
+      "text": "Portuguese cuisine features bacalhau (salt cod) prepared in hundreds of traditional ways across the country.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "portuguese"
+      ]
+    },
+    {
+      "id": "fbd-244",
+      "text": "Tagine cuisine of Morocco draws on Berber, Arab, Andalusian, and Mediterranean influences.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "moroccan"
+      ]
+    },
+    {
+      "id": "fbd-245",
+      "text": "Levantine mezze culture spans Lebanon, Syria, Palestine, Jordan, and northern Israel with many shared dishes.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "levantine"
+      ]
+    },
+    {
+      "id": "fbd-246",
+      "text": "Persian cuisine emphasizes rice (chelow, polo), stews (khoresht), kebabs, and herbs in dishes such as ghormeh sabzi and fesenjan.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "persian"
+      ]
+    },
+    {
+      "id": "fbd-247",
+      "text": "Turkish cuisine bridges Mediterranean, Middle Eastern, and Central Asian traditions with kebabs, mezes, and pastries.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "turkish"
+      ]
+    },
+    {
+      "id": "fbd-248",
+      "text": "Hungarian cuisine is famous for goulash, paprikás, and the use of paprika introduced via the Ottomans in the 16th century.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "hungarian"
+      ]
+    },
+    {
+      "id": "fbd-249",
+      "text": "Polish cuisine includes pierogi (filled dumplings), bigos (hunter's stew), kielbasa, and żurek (sour rye soup).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "polish"
+      ]
+    },
+    {
+      "id": "fbd-250",
+      "text": "Russian cuisine features borscht, pelmeni, blini, beef stroganoff, and traditional zakuski small-plate spreads.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "russian"
+      ]
+    },
+    {
+      "id": "fbd-251",
+      "text": "Scandinavian cuisine emphasizes preservation through smoking, salting, and pickling, with dishes such as gravlax, smörgåsbord, and lutefisk.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "scandinavian"
+      ]
+    },
+    {
+      "id": "fbd-252",
+      "text": "New Nordic cuisine, codified in 2004 by chefs including René Redzepi (Noma), emphasizes seasonal local ingredients and foraging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "new-nordic"
+      ]
+    },
+    {
+      "id": "fbd-253",
+      "text": "Filipino cuisine blends indigenous, Malay, Chinese, Spanish, and American influences in dishes such as adobo, sinigang, and lechón.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "filipino"
+      ]
+    },
+    {
+      "id": "fbd-254",
+      "text": "Indonesian cuisine encompasses thousands of regional dishes; nasi goreng, satay, rendang, and gado-gado are nationally beloved.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "indonesian"
+      ]
+    },
+    {
+      "id": "fbd-255",
+      "text": "Malaysian cuisine reflects Malay, Chinese, and Indian heritage with nasi lemak as the unofficial national dish.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "malaysian"
+      ]
+    },
+    {
+      "id": "fbd-256",
+      "text": "Vietnamese pho originated in northern Vietnam in the early 20th century and spread south, with regional broth and garnish variations.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "fbd-257",
+      "text": "Cuban cuisine combines Spanish, African, and Caribbean influences in dishes such as ropa vieja, congrí, and the Cubano sandwich.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "cuban"
+      ]
+    },
+    {
+      "id": "fbd-258",
+      "text": "Argentine cuisine is famed for asado (barbecue), empanadas, and chimichurri sauce.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "argentine"
+      ]
+    },
+    {
+      "id": "fbd-259",
+      "text": "Peruvian cuisine has earned global recognition through chefs such as Gastón Acurio, with dishes such as ceviche, lomo saltado, and ají de gallina.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "peruvian"
+      ]
+    },
+    {
+      "id": "fbd-260",
+      "text": "West African cuisine features jollof rice, fufu with soups, suya, and groundnut stew across many countries.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "west-african"
+      ]
+    },
+    {
+      "id": "fbd-261",
+      "text": "Caribbean cuisine spans many islands with dishes such as jerk chicken (Jamaica), pelau (Trinidad), and conch fritters (Bahamas).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "caribbean"
+      ]
+    },
+    {
+      "id": "fbd-262",
+      "text": "Australian cuisine features bush foods (kangaroo, native herbs), pavlova, meat pies, and a vibrant café and barista coffee culture.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cuisines",
+        "australian"
+      ]
+    },
+    {
+      "id": "fbd-263",
+      "text": "Edomae sushi originated in Edo (Tokyo) in the early 19th century as a fast street food using fresh seafood from Tokyo Bay.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "japanese",
+        "sushi"
+      ]
+    },
+    {
+      "id": "fbd-264",
+      "text": "Wagyu cattle breeds include Japanese Black, Brown, Shorthorn, and Polled, with marbling graded on the BMS scale.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "japanese",
+        "wagyu"
+      ]
+    },
+    {
+      "id": "fbd-265",
+      "text": "Soy sauce (shoyu) varieties include koikuchi (dark, all-purpose), usukuchi (lighter, saltier), tamari (wheat-free), shiro (white), and saishikomi (twice-brewed).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "japanese",
+        "shoyu"
+      ]
+    },
+    {
+      "id": "fbd-266",
+      "text": "Miso paste varieties include shiro (white, sweet), aka (red, robust), awase (mixed), and hatcho (dark, aged), differing in soy/koji ratio and aging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "japanese",
+        "miso"
+      ]
+    },
+    {
+      "id": "fbd-267",
+      "text": "Dashi is the foundational Japanese stock made from kombu (kelp) and katsuobushi (smoked, dried bonito flakes).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "japanese",
+        "dashi"
+      ]
+    },
+    {
+      "id": "fbd-268",
+      "text": "Umami, identified by Kikunae Ikeda in 1908, is the savory fifth basic taste from glutamates and ribonucleotides.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "japanese",
+        "umami"
+      ]
+    },
+    {
+      "id": "fbd-269",
+      "text": "Champagne dosage adds liqueur d'expédition before final corking to set sweetness; Brut is up to 12 g/L residual sugar.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "champagne"
+      ]
+    },
+    {
+      "id": "fbd-270",
+      "text": "Méthode ancestrale (pet-nat) finishes fermentation in bottle with no disgorgement, producing a hazy, lightly sparkling wine.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "pet-nat"
+      ]
+    },
+    {
+      "id": "fbd-271",
+      "text": "Wine fault TCA (2,4,6-trichloroanisole) causes 'cork taint' with musty, cardboard aromas at parts-per-trillion levels.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "fault"
+      ]
+    },
+    {
+      "id": "fbd-272",
+      "text": "Brettanomyces ('brett') yeast can produce 'barnyard' and 'horse-blanket' aromas in wines, valued in moderation but considered a fault at high levels.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "fault"
+      ]
+    },
+    {
+      "id": "fbd-273",
+      "text": "Sulfites (SO₂) are added to most wines as preservative and antioxidant; legal limits vary, with EU caps at 150 mg/L red and 200 mg/L white.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "sulfites"
+      ]
+    },
+    {
+      "id": "fbd-274",
+      "text": "Tokaji Aszú from Hungary uses botrytized grapes; sweetness levels are graded in puttonyos (3-6) historically and now standardized in residual sugar.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "tokaji"
+      ]
+    },
+    {
+      "id": "fbd-275",
+      "text": "Sauternes from Bordeaux is a sweet wine from botrytis-affected Sémillon, Sauvignon Blanc, and Muscadelle.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "sauternes"
+      ]
+    },
+    {
+      "id": "fbd-276",
+      "text": "Madeira is a fortified wine heated in estufas (canteiros), creating distinctive caramel and dried-fruit flavors.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "madeira"
+      ]
+    },
+    {
+      "id": "fbd-277",
+      "text": "Ice wine (Eiswein) is made from grapes frozen on the vine and pressed while frozen, concentrating sugars; major producers include Canada and Germany.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "ice-wine"
+      ]
+    },
+    {
+      "id": "fbd-278",
+      "text": "Trappist beer protocols require brewing within walls of a Trappist abbey by or under the direction of monks, with profits going to charitable causes.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "trappist"
+      ]
+    },
+    {
+      "id": "fbd-279",
+      "text": "Pale ales originated in 18th-century England using pale-malted barley enabled by coke-fired drying.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "pale-ale"
+      ]
+    },
+    {
+      "id": "fbd-280",
+      "text": "West Coast IPA features clear, bitter, hop-forward profile, while New England (Hazy) IPA emphasizes haze, juicy character, and reduced bitterness.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "ipa"
+      ]
+    },
+    {
+      "id": "fbd-281",
+      "text": "Saison ('season' in French) is a Belgian/farmhouse ale historically brewed in winter for summer farm workers.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "saison"
+      ]
+    },
+    {
+      "id": "fbd-282",
+      "text": "Bock is a strong German lager originally from Einbeck; doppelbock and eisbock are stronger variants.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "bock"
+      ]
+    },
+    {
+      "id": "fbd-283",
+      "text": "Bourbon's signature char-level numbering on barrels (#3 or #4 char being most common) affects flavor extraction during aging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits",
+        "bourbon"
+      ]
+    },
+    {
+      "id": "fbd-284",
+      "text": "Solera aging stacks barrels in tiers, withdrawing from the oldest while replenishing from younger; used for sherry, balsamic vinegar, and some rums.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits",
+        "solera"
+      ]
+    },
+    {
+      "id": "fbd-285",
+      "text": "Rye whiskey saw a renaissance starting in the 2000s after near extinction during Prohibition.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits",
+        "rye"
+      ]
+    },
+    {
+      "id": "fbd-286",
+      "text": "Eaux-de-vie (waters of life) are clear fruit brandies; Calvados, kirsch, slivovitz, and grappa are notable examples.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spirits",
+        "eau-de-vie"
+      ]
+    },
+    {
+      "id": "fbd-287",
+      "text": "Gibson is a martini variant garnished with a pickled cocktail onion instead of an olive or lemon twist.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "gibson"
+      ]
+    },
+    {
+      "id": "fbd-288",
+      "text": "Vesper Martini, popularized by James Bond in Casino Royale (1953), combines gin, vodka, and Lillet Blanc.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "vesper"
+      ]
+    },
+    {
+      "id": "fbd-289",
+      "text": "Penicillin combines blended Scotch, lemon, honey-ginger syrup, and an Islay Scotch float; created by Sam Ross at Milk & Honey, NYC, in 2005.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "modern-classic"
+      ]
+    },
+    {
+      "id": "fbd-290",
+      "text": "Paper Plane combines bourbon, Aperol, Amaro Nonino, and lemon juice in equal parts; created by Sam Ross in 2008.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "modern-classic"
+      ]
+    },
+    {
+      "id": "fbd-291",
+      "text": "Last Word is a Prohibition-era cocktail of equal parts gin, green Chartreuse, maraschino, and lime juice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "classic"
+      ]
+    },
+    {
+      "id": "fbd-292",
+      "text": "Boulevardier swaps gin in a Negroni for bourbon, becoming a whiskey-based variant.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "negroni"
+      ]
+    },
+    {
+      "id": "fbd-293",
+      "text": "Q-graders are SCA-certified professionals who score and grade specialty coffee using standardized cupping protocols.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "coffee",
+        "q-grader"
+      ]
+    },
+    {
+      "id": "fbd-294",
+      "text": "Geisha (Gesha) coffee, originally from Ethiopia and famously cultivated in Panama at Hacienda La Esmeralda, commands very high prices for its floral profiles.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "coffee",
+        "geisha"
+      ]
+    },
+    {
+      "id": "fbd-295",
+      "text": "Kopi luwak coffee uses beans excreted by Asian palm civets after eating the cherries; it commands high prices but raises animal welfare concerns.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "coffee",
+        "kopi-luwak"
+      ]
+    },
+    {
+      "id": "fbd-296",
+      "text": "Italian espresso bars often have separate prices for standing at the bar versus seated table service.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "coffee",
+        "italian"
+      ]
+    },
+    {
+      "id": "fbd-297",
+      "text": "Ceylon tea is grown across elevation tiers (Low, Mid, Up Country) in Sri Lanka, each producing distinct flavor profiles.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "tea",
+        "ceylon"
+      ]
+    },
+    {
+      "id": "fbd-298",
+      "text": "Yerba mate, prepared from Ilex paraguariensis leaves, is a caffeinated infusion central to social life in Argentina, Paraguay, Uruguay, and southern Brazil.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "tea",
+        "yerba-mate"
+      ]
+    },
+    {
+      "id": "fbd-299",
+      "text": "Rooibos, a South African herbal tea from Aspalathus linearis, contains no caffeine and is naturally sweet.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "tea",
+        "rooibos"
+      ]
+    },
+    {
+      "id": "fbd-300",
+      "text": "Mozzarella di Bufala has a denomination of protected origin (DOP) covering Campania and parts of Lazio, Apulia, and Molise.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cheese",
+        "dop"
+      ]
+    },
+    {
+      "id": "fbd-301",
+      "text": "Gruyère AOP must be made in specified Swiss cantons from raw cow's milk and aged a minimum of 5 months.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cheese",
+        "gruyere"
+      ]
+    },
+    {
+      "id": "fbd-302",
+      "text": "Cheddar produced in Somerset to traditional methods may be labeled West Country Farmhouse Cheddar (PDO).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cheese",
+        "cheddar"
+      ]
+    },
+    {
+      "id": "fbd-303",
+      "text": "Mimolette is a French cow's milk cheese with a distinctive bright orange color and a pitted rind from cheese mites used during aging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cheese",
+        "mimolette"
+      ]
+    },
+    {
+      "id": "fbd-304",
+      "text": "Croissants emerged in 19th-century Paris adapted from the Austrian kipferl, becoming a French viennoiserie staple.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread",
+        "croissant"
+      ]
+    },
+    {
+      "id": "fbd-305",
+      "text": "Bagels often feature toppings such as sesame, poppy, garlic, onion, salt, or 'everything' seasoning.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread",
+        "bagel"
+      ]
+    },
+    {
+      "id": "fbd-306",
+      "text": "Sourdough discard is leftover starter from feeding cycles; it is often used in pancakes, crackers, and quick breads.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread",
+        "sourdough"
+      ]
+    },
+    {
+      "id": "fbd-307",
+      "text": "Asafoetida (hing) is a pungent gum resin used in Indian cooking; tempered in oil it imparts a leek/garlic-like savory note.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "asafoetida"
+      ]
+    },
+    {
+      "id": "fbd-308",
+      "text": "Long pepper (Piper longum) was the principal pepper of ancient Rome until eclipsed by black pepper in medieval times.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "long-pepper"
+      ]
+    },
+    {
+      "id": "fbd-309",
+      "text": "Aleppo pepper (Halaby) is a moderately spicy Syrian/Turkish chile flake with raisin-like sweetness.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "aleppo"
+      ]
+    },
+    {
+      "id": "fbd-310",
+      "text": "Berbere is an Ethiopian spice blend featuring chiles, garlic, ginger, fenugreek, and warm spices, central to wat stews.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "berbere"
+      ]
+    },
+    {
+      "id": "fbd-311",
+      "text": "Ras el hanout is a North African spice blend that may include 20-50 ingredients and is used in tagines, couscous, and grilled meats.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "ras-el-hanout"
+      ]
+    },
+    {
+      "id": "fbd-312",
+      "text": "Garam masala typically does not include turmeric, distinguishing it from generic 'curry powder' blends popular in Western cooking.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "garam-masala"
+      ]
+    },
+    {
+      "id": "fbd-313",
+      "text": "Five-spice powder, a Chinese blend, classically combines star anise, cloves, Chinese cinnamon, Sichuan pepper, and fennel seed.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "spices",
+        "five-spice"
+      ]
+    },
+    {
+      "id": "fbd-314",
+      "text": "FODMAPs (fermentable oligosaccharides, disaccharides, monosaccharides, and polyols) can trigger IBS symptoms; low-FODMAP diets are used clinically.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "diet",
+        "fodmap"
+      ]
+    },
+    {
+      "id": "fbd-315",
+      "text": "DASH diet (Dietary Approaches to Stop Hypertension) emphasizes fruits, vegetables, whole grains, lean proteins, and limits sodium and saturated fat.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "diet",
+        "dash"
+      ]
+    },
+    {
+      "id": "fbd-316",
+      "text": "MIND diet combines elements of Mediterranean and DASH and is associated with reduced risk of cognitive decline in observational studies.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "diet",
+        "mind"
+      ]
+    },
+    {
+      "id": "fbd-317",
+      "text": "Plant-based 'meats' such as Beyond Meat and Impossible Burger use isolated plant proteins, fats, and binders to mimic animal meat texture and flavor.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "plant-based"
+      ]
+    },
+    {
+      "id": "fbd-318",
+      "text": "Molecular gastronomy, popularized by chefs Ferran Adrià (elBulli) and Heston Blumenthal (The Fat Duck), applies scientific principles to cooking.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "molecular"
+      ]
+    },
+    {
+      "id": "fbd-319",
+      "text": "Sous vide cooks food vacuum-sealed in temperature-controlled water baths for precise doneness and texture control.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "sous-vide"
+      ]
+    },
+    {
+      "id": "fbd-320",
+      "text": "Maillard reaction is a non-enzymatic browning between amino acids and reducing sugars at temperatures above ~140 °C, responsible for browning flavors.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "maillard"
+      ]
+    },
+    {
+      "id": "fbd-321",
+      "text": "Caramelization is browning of sugars when heated above ~160 °C, distinct from Maillard browning.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "caramelization"
+      ]
+    },
+    {
+      "id": "fbd-322",
+      "text": "Fermentation processes used in food include lactic acid (yogurt, sauerkraut, kimchi), alcoholic (beer, wine), and acetic (vinegar).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "fbd-323",
+      "text": "Sauerkraut and kimchi are vegetables fermented by lactic-acid bacteria, producing tangy, probiotic-rich foods.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "fbd-324",
+      "text": "Tempeh, originating in Indonesia, is fermented soybeans bound by Rhizopus mycelium into firm cakes with nutty flavor.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "fbd-325",
+      "text": "Kombucha is a fermented tea beverage made by adding a SCOBY (symbiotic culture of bacteria and yeast) to sweetened tea.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "kombucha"
+      ]
+    },
+    {
+      "id": "fbd-326",
+      "text": "Caviar comes from sturgeon roe; Beluga, Osetra, and Sevruga are classic varieties from the Caspian Sea now mostly farm-raised.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "caviar"
+      ]
+    },
+    {
+      "id": "fbd-327",
+      "text": "Truffles are subterranean fungi prized for aroma; black Périgord (Tuber melanosporum) and white Alba (T. magnatum) command top prices.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "truffle"
+      ]
+    },
+    {
+      "id": "fbd-328",
+      "text": "Foie gras is fattened liver of duck or goose, with traditional production methods (gavage) banned in some jurisdictions on welfare grounds.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "foie-gras"
+      ]
+    },
+    {
+      "id": "fbd-329",
+      "text": "Maple syrup grades in North America were unified in 2015 to Golden, Amber, Dark, and Very Dark, with descriptive flavor terms.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "maple"
+      ]
+    },
+    {
+      "id": "fbd-330",
+      "text": "Honey crystallizes naturally over time as glucose precipitates; raw honey can crystallize within weeks while processed honey resists for longer.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "honey"
+      ]
+    },
+    {
+      "id": "fbd-331",
+      "text": "Manuka honey from New Zealand is graded by UMF (Unique Manuka Factor) reflecting methylglyoxal content responsible for antibacterial activity.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "manuka"
+      ]
+    },
+    {
+      "id": "fbd-332",
+      "text": "Cacao processing includes fermentation of beans in pods, drying, roasting, and grinding to cocoa nibs that yield cocoa mass, butter, and powder.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "cacao"
+      ]
+    },
+    {
+      "id": "fbd-333",
+      "text": "Single-origin chocolate emphasizes terroir of cacao beans from a specific region or estate, paralleling specialty coffee and wine.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "chocolate"
+      ]
+    },
+    {
+      "id": "fbd-334",
+      "text": "Vanilla beans are cured through repeated sweating and drying cycles to develop vanillin and complex flavor compounds.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "vanilla"
+      ]
+    },
+    {
+      "id": "fbd-335",
+      "text": "Saffron requires harvesting the three crimson stigmas from each Crocus sativus flower by hand on the morning of bloom.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "saffron"
+      ]
+    },
+    {
+      "id": "fbd-336",
+      "text": "Belgian Quadrupel ('Quad') beers are strong dark ales of 9-12% ABV originating in Trappist breweries.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "belgian"
+      ]
+    },
+    {
+      "id": "fbd-337",
+      "text": "Pilsner Urquell, brewed in Plzeň since 1842, is the original pale lager that named the Pilsner style.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "pilsner"
+      ]
+    },
+    {
+      "id": "fbd-338",
+      "text": "Czech tank beer is unfiltered, unpasteurized lager served from refrigerated tanks for maximum freshness.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beer",
+        "czech"
+      ]
+    },
+    {
+      "id": "fbd-339",
+      "text": "The Old Fashioned dates to at least 1880 and is regarded as the original cocktail (sugar, water, bitters, spirit).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "history"
+      ]
+    },
+    {
+      "id": "fbd-340",
+      "text": "Tiki cocktails were popularized by Don the Beachcomber and Trader Vic in 1930s-40s California with rum-forward exotic blends.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "tiki"
+      ]
+    },
+    {
+      "id": "fbd-341",
+      "text": "Speakeasy bars during U.S. Prohibition (1920-1933) drove cocktail innovation that survived into the modern craft revival of the 2000s.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cocktails",
+        "prohibition"
+      ]
+    },
+    {
+      "id": "fbd-342",
+      "text": "Cured table olives are processed in brine, lye, salt, or natural fermentation to remove bitter oleuropein.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "olives"
+      ]
+    },
+    {
+      "id": "fbd-343",
+      "text": "Olive cultivars include Picual, Hojiblanca, Arbequina, Koroneiki, Frantoio, Leccino, and Mission, each with distinct oil profiles.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "olives"
+      ]
+    },
+    {
+      "id": "fbd-344",
+      "text": "Burrata, originating in Apulia, Italy, is a fresh cheese with an outer mozzarella shell containing stracciatella and cream.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cheese",
+        "burrata"
+      ]
+    },
+    {
+      "id": "fbd-345",
+      "text": "Halloumi mozzarella sticks and pasta filata cheeses include mozzarella, scamorza, provolone, and caciocavallo.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cheese",
+        "pasta-filata"
+      ]
+    },
+    {
+      "id": "fbd-346",
+      "text": "Michelin star ratings began as a tire-company travel guide in 1900 and now award one, two, or three stars to restaurants worldwide.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "michelin",
+        "ratings"
+      ]
+    },
+    {
+      "id": "fbd-347",
+      "text": "Three Michelin stars indicate 'exceptional cuisine, worth a special journey'; only a few hundred restaurants worldwide hold the rating.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "michelin",
+        "three-star"
+      ]
+    },
+    {
+      "id": "fbd-348",
+      "text": "World's 50 Best Restaurants list, published since 2002, is a major influencer of fine dining alongside the Michelin Guide.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "worlds-50-best"
+      ]
+    },
+    {
+      "id": "fbd-349",
+      "text": "French Laundry (Thomas Keller, Yountville CA) and Per Se (Thomas Keller, NYC) are among the longest-tenured three-Michelin-star restaurants in the U.S.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "keller"
+      ]
+    },
+    {
+      "id": "fbd-350",
+      "text": "El Bulli (Ferran Adrià) closed as a restaurant in 2011 after redefining avant-garde cuisine; it became a creative center (elBulli Foundation).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "el-bulli"
+      ]
+    },
+    {
+      "id": "fbd-351",
+      "text": "Noma (René Redzepi, Copenhagen) was named the world's best restaurant five times before announcing closure as a regular restaurant in 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "noma"
+      ]
+    },
+    {
+      "id": "fbd-352",
+      "text": "Eleven Madison Park (Daniel Humm, NYC) shifted to a fully plant-based menu in 2021 while retaining three Michelin stars.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "emp"
+      ]
+    },
+    {
+      "id": "fbd-353",
+      "text": "Sukiyabashi Jiro (Jiro Ono, Tokyo) became globally famous via the documentary Jiro Dreams of Sushi (2011); it later left the Michelin Guide.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "jiro"
+      ]
+    },
+    {
+      "id": "fbd-354",
+      "text": "Salt has been a major trade commodity throughout history; Roman soldiers were sometimes paid in salt, the origin of 'salary.'",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "salt"
+      ]
+    },
+    {
+      "id": "fbd-355",
+      "text": "Sea salt, kosher salt, table salt, fleur de sel, Maldon, and Himalayan pink salt differ in crystal size, mineral content, and culinary use.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "salt"
+      ]
+    },
+    {
+      "id": "fbd-356",
+      "text": "MSG (monosodium glutamate) is a flavor enhancer that contributes umami; the once-controversial 'Chinese restaurant syndrome' has been debunked by multiple studies.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "msg"
+      ]
+    },
+    {
+      "id": "fbd-357",
+      "text": "Chocolate cocoa percentage indicates total cocoa-derived solids; dark chocolate typically ranges from 50% to 90%+, milk chocolate 10-50%.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "chocolate"
+      ]
+    },
+    {
+      "id": "fbd-358",
+      "text": "Pastry classifications include shortcrust, puff pastry, choux, phyllo, hot water crust, and rough puff, each with specific lamination and fat-handling techniques.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "pastry"
+      ]
+    },
+    {
+      "id": "fbd-359",
+      "text": "Croissant production uses laminated dough with butter folded into many alternating layers; tourage produces flaky structure when baked.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "laminated"
+      ]
+    },
+    {
+      "id": "fbd-360",
+      "text": "Macarons (French) are sandwich cookies of two almond meringue shells with filling; not to be confused with macaroons (coconut).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "macaron"
+      ]
+    },
+    {
+      "id": "fbd-361",
+      "text": "Tiramisu, an Italian dessert with mascarpone, espresso-soaked ladyfingers, eggs, and cocoa, is widely attributed to mid-20th-century Treviso.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "tiramisu"
+      ]
+    },
+    {
+      "id": "fbd-362",
+      "text": "Crème brûlée is a chilled custard topped with hard caramelized sugar crust formed by torching or broiling.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "creme-brulee"
+      ]
+    },
+    {
+      "id": "fbd-363",
+      "text": "Pavlova, named for ballerina Anna Pavlova, is a meringue-based dessert with crisp shell and soft interior, claimed by both Australia and New Zealand.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "pavlova"
+      ]
+    },
+    {
+      "id": "fbd-364",
+      "text": "Baklava is a Middle Eastern/Mediterranean pastry of phyllo, chopped nuts, and syrup or honey, with regional variations in nuts and spice.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "baklava"
+      ]
+    },
+    {
+      "id": "fbd-365",
+      "text": "Mochi is a Japanese rice cake made of pounded glutinous rice, used in many sweet and savory preparations including daifuku and ozoni.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "mochi"
+      ]
+    },
+    {
+      "id": "fbd-366",
+      "text": "Gelato has lower fat (typically 4-9%) and is churned with less air (lower overrun) than American ice cream, producing denser texture.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "gelato"
+      ]
+    },
+    {
+      "id": "fbd-367",
+      "text": "Sorbet is dairy-free frozen dessert based on water, sugar, and fruit purée, often used as palate cleanser between courses.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "sorbet"
+      ]
+    },
+    {
+      "id": "fbd-368",
+      "text": "Sashimi specifically refers to slices of raw fish or other proteins served without rice, distinguishing it from sushi.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "sashimi"
+      ]
+    },
+    {
+      "id": "fbd-369",
+      "text": "Wasabi (Wasabia japonica) is the rhizome served with sushi; most served outside Japan is colored horseradish due to wasabi's high cost and difficult cultivation.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "wasabi"
+      ]
+    },
+    {
+      "id": "fbd-370",
+      "text": "Soy lecithin and various gums (xanthan, guar, locust bean) are common stabilizers and emulsifiers in commercial food products.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "additives"
+      ]
+    },
+    {
+      "id": "fbd-371",
+      "text": "Vacuum sealing slows oxidation and microbial growth; common applications include sous vide, marinades, and storage.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "preservation"
+      ]
+    },
+    {
+      "id": "fbd-372",
+      "text": "Refrigeration extended global food supply chains in the 19th-20th centuries, with refrigerated rail cars and ships enabling cross-continent meat and produce trade.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "refrigeration"
+      ]
+    },
+    {
+      "id": "fbd-373",
+      "text": "Pasteurization, developed by Louis Pasteur in the 1860s, heats milk and other beverages to kill pathogens without significantly altering taste.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "pasteurization"
+      ]
+    },
+    {
+      "id": "fbd-374",
+      "text": "Ultra-high temperature (UHT) processing heats milk to ≥135 °C briefly, allowing room-temperature shelf life of months in aseptic packaging.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "uht"
+      ]
+    },
+    {
+      "id": "fbd-375",
+      "text": "Probiotics are live microorganisms (e.g., Lactobacillus, Bifidobacterium) marketed for digestive and immune support; clinical evidence varies by strain and condition.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "probiotic"
+      ]
+    },
+    {
+      "id": "fbd-376",
+      "text": "Prebiotics (e.g., inulin, FOS) are non-digestible fibers that selectively support beneficial gut bacteria.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "prebiotic"
+      ]
+    },
+    {
+      "id": "fbd-377",
+      "text": "Glycemic index (GI) ranks carbohydrate foods by post-meal blood-glucose response on a scale where pure glucose = 100.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "gi"
+      ]
+    },
+    {
+      "id": "fbd-378",
+      "text": "Cooking oils have varying smoke points: refined avocado (~270 °C), canola (~204 °C), olive oil refined (~220 °C), butter (~150 °C), unrefined extra virgin olive oil (~190-210 °C).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "oils"
+      ]
+    },
+    {
+      "id": "fbd-379",
+      "text": "Trans fats from partially hydrogenated oils are linked to cardiovascular disease; the U.S. FDA banned added trans fats from foods in 2018 (with phase-out provisions).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "trans-fats"
+      ]
+    },
+    {
+      "id": "fbd-380",
+      "text": "Saturated fats are solid at room temperature; sources include animal fats and tropical oils such as coconut and palm.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "fats"
+      ]
+    },
+    {
+      "id": "fbd-381",
+      "text": "Omega-3 fatty acids include EPA and DHA (marine sources) and ALA (plant sources such as flax and walnut), studied for cardiovascular benefits.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "omega-3"
+      ]
+    },
+    {
+      "id": "fbd-382",
+      "text": "Cooking methods include dry-heat (roast, bake, grill, sauté, stir-fry), moist-heat (boil, steam, poach, braise), and combination (braise, stew).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "techniques"
+      ]
+    },
+    {
+      "id": "fbd-383",
+      "text": "Knife skills include the rocking chop with chef's knife, julienne, brunoise, chiffonade, and mincing, each with specific applications.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "techniques"
+      ]
+    },
+    {
+      "id": "fbd-384",
+      "text": "Brining and marinating use salt and acid (or enzymatic action) to alter texture and improve flavor of meats and vegetables before cooking.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "techniques"
+      ]
+    },
+    {
+      "id": "fbd-385",
+      "text": "Smoking imparts flavor via wood smoke; common woods include hickory, mesquite, oak, applewood, cherry, pecan, and alder, each with distinct flavor profiles.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "smoking"
+      ]
+    },
+    {
+      "id": "fbd-386",
+      "text": "BBQ regional U.S. styles include Texas (brisket-led), Memphis (dry-rub ribs), Carolina (whole hog with vinegar/mustard sauces), and Kansas City (saucy, broad-protein).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "bbq"
+      ]
+    },
+    {
+      "id": "fbd-387",
+      "text": "Charcuterie covers cured meats: prosciutto, jamón, salami, mortadella, coppa, lardo, bresaola, with traditions across Italy, Spain, and France.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "charcuterie"
+      ]
+    },
+    {
+      "id": "fbd-388",
+      "text": "Jamón ibérico de bellota comes from black Iberian pigs fed on acorns (bellotas) during the montanera; aging is 36 months or more.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "jamon"
+      ]
+    },
+    {
+      "id": "fbd-389",
+      "text": "Prosciutto di Parma DOP is dry-cured for at least 12-36 months and uses only pork legs and sea salt without nitrates.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "prosciutto"
+      ]
+    },
+    {
+      "id": "fbd-390",
+      "text": "Sashimi-grade fish is not a regulated term in many jurisdictions but typically implies handling standards intended for raw consumption, including parasite-prevention freezing per FDA guidance.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "raw-fish"
+      ]
+    },
+    {
+      "id": "fbd-391",
+      "text": "Beef cuts vary by country; U.S. primal cuts include chuck, rib, loin, round, brisket, plate, flank, and short plate, with hundreds of subprimal and retail cuts.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "beef"
+      ]
+    },
+    {
+      "id": "fbd-392",
+      "text": "Dry aging beef in controlled humidity and temperature for 14-60 days deepens flavor and tenderness via enzymatic action.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "beef"
+      ]
+    },
+    {
+      "id": "fbd-393",
+      "text": "Wagyu marbling grades A1 through A5 in the Japanese Meat Grading Association system reflect yield, color, firmness, and intramuscular fat (BMS 1-12).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "wagyu"
+      ]
+    },
+    {
+      "id": "fbd-394",
+      "text": "Halal and kosher slaughter prohibit electrical or captive-bolt stunning in their strictest interpretations, though acceptance varies by certifying body.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "slaughter"
+      ]
+    },
+    {
+      "id": "fbd-395",
+      "text": "Insects are consumed in many cultures (entomophagy); the EU has approved several insect species for human consumption since 2021.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "entomophagy"
+      ]
+    },
+    {
+      "id": "fbd-396",
+      "text": "Lab-grown ('cultivated') meat received first U.S. regulatory approval for chicken in 2023 (Upside Foods, Good Meat), with limited restaurant-only sales.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "cultivated-meat"
+      ]
+    },
+    {
+      "id": "fbd-397",
+      "text": "Vertical farming uses stacked indoor systems with hydroponic or aeroponic growing under LED lighting to produce greens with low water and land use.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "ag-tech"
+      ]
+    },
+    {
+      "id": "fbd-398",
+      "text": "Aquaculture supplies more than half of global seafood for human consumption; salmon, shrimp, and tilapia are major farmed species.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "aquaculture"
+      ]
+    },
+    {
+      "id": "fbd-399",
+      "text": "Sustainable seafood programs such as MSC (Marine Stewardship Council) and ASC (Aquaculture Stewardship Council) certify fisheries and farms against ecological criteria.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "sustainable-seafood"
+      ]
+    },
+    {
+      "id": "fbd-400",
+      "text": "Fair Trade certification ensures minimum prices and community premiums for producers of coffee, cocoa, sugar, tea, and other commodities.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "food",
+        "fair-trade"
+      ]
+    }
+  ]
+}

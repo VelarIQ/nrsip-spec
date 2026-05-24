@@ -1,0 +1,5171 @@
+{
+  "domain": "technology",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "tech-001",
+      "text": "TCP/IP is the layered protocol suite underpinning the Internet: IP provides best-effort packet delivery and addressing, while TCP adds reliable, ordered byte streams with congestion control.",
+      "confidence": 0.96,
+      "tags": [
+        "networking",
+        "tcp",
+        "ip"
+      ]
+    },
+    {
+      "id": "tech-002",
+      "text": "IPv4 uses 32-bit addresses (about 4.3 billion routable endpoints), while IPv6 uses 128-bit addresses and a simplified header structure to scale routing and simplify autoconfiguration.",
+      "confidence": 0.95,
+      "tags": [
+        "networking",
+        "ipv4",
+        "ipv6"
+      ]
+    },
+    {
+      "id": "tech-003",
+      "text": "TLS 1.3 negotiates cryptographic parameters in fewer round trips than TLS 1.2, removes obsolete ciphers, and uses forward secrecy by default for most handshake modes.",
+      "confidence": 0.94,
+      "tags": [
+        "security",
+        "tls",
+        "encryption"
+      ]
+    },
+    {
+      "id": "tech-004",
+      "text": "Post-quantum cryptography refers to public-key and symmetric designs believed to resist both classical cryptanalysis and known polynomial-time quantum attacks such as Shor’s algorithm.",
+      "confidence": 0.93,
+      "tags": [
+        "cryptography",
+        "quantum",
+        "pqc"
+      ]
+    },
+    {
+      "id": "tech-005",
+      "text": "ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism), derived from CRYSTALS-Kyber, is a NIST-standardized lattice KEM intended to replace vulnerable key exchange in a post-quantum transition.",
+      "confidence": 0.92,
+      "tags": [
+        "pqc",
+        "nist",
+        "ml-kem"
+      ]
+    },
+    {
+      "id": "tech-006",
+      "text": "ML-DSA (Module-Lattice-Based Digital Signature Algorithm), derived from CRYSTALS-Dilithium, provides EUF-CMA security assumptions based on structured lattice problems for long-term signatures.",
+      "confidence": 0.91,
+      "tags": [
+        "pqc",
+        "signatures",
+        "lattice"
+      ]
+    },
+    {
+      "id": "tech-007",
+      "text": "X25519 performs elliptic-curve Diffie–Hellman on Curve25519 with fixed-base and variable-base optimizations; it is widely used for ephemeral key agreement in modern protocols.",
+      "confidence": 0.95,
+      "tags": [
+        "ecc",
+        "key-exchange",
+        "curve25519"
+      ]
+    },
+    {
+      "id": "tech-008",
+      "text": "The OSI model partitions networking into seven conceptual layers, but real Internet stacks map more cleanly to TCP/IP’s link, internet, transport, and application layers.",
+      "confidence": 0.94,
+      "tags": [
+        "networking",
+        "osi",
+        "tcpip"
+      ]
+    },
+    {
+      "id": "tech-009",
+      "text": "DNS resolves names hierarchically via delegations from the root zone; DNSSEC adds cryptographic authenticity to records, though deployment and key rollover require operational care.",
+      "confidence": 0.93,
+      "tags": [
+        "dns",
+        "dnssec",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-010",
+      "text": "SHA-256 is a Merkle–Damgård hash in the SHA-2 family producing 256-bit digests; it anchors Bitcoin block chaining and verifies integrity in X.509 and software distribution.",
+      "confidence": 0.96,
+      "tags": [
+        "hash",
+        "sha256",
+        "integrity"
+      ]
+    },
+    {
+      "id": "tech-011",
+      "text": "Kubernetes schedules pods onto nodes, maintains desired state declaratively, and layers controllers for deployments, services, ingress, and autoscaling across clusters.",
+      "confidence": 0.94,
+      "tags": [
+        "kubernetes",
+        "containers",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "tech-012",
+      "text": "REST constrains web APIs to stateless client-server interaction, uniform interfaces, and resource-oriented URIs; HTTP verbs express safe vs unsafe operations with cache semantics.",
+      "confidence": 0.93,
+      "tags": [
+        "rest",
+        "http",
+        "api"
+      ]
+    },
+    {
+      "id": "tech-013",
+      "text": "WebSocket upgrades an HTTP connection to a full-duplex channel framed at the application layer, enabling low-latency bidirectional messaging behind corporate proxies with care.",
+      "confidence": 0.92,
+      "tags": [
+        "websocket",
+        "real-time",
+        "http"
+      ]
+    },
+    {
+      "id": "tech-014",
+      "text": "Git models history as a directed acyclic graph of commits with content-addressed objects; branching and merging are local-first operations with cryptographic integrity via SHA-1 object IDs.",
+      "confidence": 0.95,
+      "tags": [
+        "git",
+        "vcs",
+        "dvcs"
+      ]
+    },
+    {
+      "id": "tech-015",
+      "text": "Moore’s observation about transistor density scaling has slowed at advanced nodes; continued gains now rely on chiplets, specialized accelerators, and domain-specific architectures.",
+      "confidence": 0.9,
+      "tags": [
+        "hardware",
+        "scaling",
+        "moore"
+      ]
+    },
+    {
+      "id": "tech-016",
+      "text": "A blockchain extends a hash-linked chain of blocks across a peer network; consensus rules and incentives determine which fork is canonical under partitions or attacks.",
+      "confidence": 0.91,
+      "tags": [
+        "blockchain",
+        "consensus",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-017",
+      "text": "Feedforward neural networks stack affine transforms and nonlinear activations; universal approximation theorems show wide networks can represent continuous functions on compact domains.",
+      "confidence": 0.89,
+      "tags": [
+        "neural-networks",
+        "ml",
+        "theory"
+      ]
+    },
+    {
+      "id": "tech-018",
+      "text": "The transformer replaces recurrence with self-attention, enabling parallel training across tokens and scaling to large language models when paired with position encodings and normalization.",
+      "confidence": 0.94,
+      "tags": [
+        "transformer",
+        "attention",
+        "nlp"
+      ]
+    },
+    {
+      "id": "tech-019",
+      "text": "RISC-V defines a modular ISA with frozen base integer instructions and standard extensions; open licensing encourages silicon diversity from embedded cores to server chips.",
+      "confidence": 0.93,
+      "tags": [
+        "riscv",
+        "isa",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-020",
+      "text": "OAuth 2.0 separates resource owners, clients, and authorization servers; access tokens are typically bearer tokens, so transport security and audience binding are essential.",
+      "confidence": 0.92,
+      "tags": [
+        "oauth",
+        "authorization",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-021",
+      "text": "HTTPS wraps HTTP in TLS, providing confidentiality, integrity, and authenticated server identity via X.509 certificates chained to trusted anchors.",
+      "confidence": 0.96,
+      "tags": [
+        "https",
+        "tls",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-022",
+      "text": "gRPC uses HTTP/2 multiplexing, Protocol Buffers for efficient schemas, and pluggable auth and load balancing, making it well suited to microservice RPC.",
+      "confidence": 0.93,
+      "tags": [
+        "grpc",
+        "rpc",
+        "protobuf"
+      ]
+    },
+    {
+      "id": "tech-023",
+      "text": "WebAssembly provides a portable, sandboxed bytecode with structured control flow, enabling near-native numeric performance in browsers and emerging server runtimes.",
+      "confidence": 0.92,
+      "tags": [
+        "wasm",
+        "sandbox",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-024",
+      "text": "Zero-knowledge proofs let a prover convince a verifier of a statement without revealing witnesses; zk-SNARKs and STARKs trade setup assumptions for succinctness and verification cost.",
+      "confidence": 0.9,
+      "tags": [
+        "zkp",
+        "cryptography",
+        "privacy"
+      ]
+    },
+    {
+      "id": "tech-025",
+      "text": "The CAP theorem highlights that during network partitions, distributed stores must choose between strong consistency and high availability; many systems offer tunable consistency models.",
+      "confidence": 0.91,
+      "tags": [
+        "cap",
+        "distributed-systems",
+        "consistency"
+      ]
+    },
+    {
+      "id": "tech-026",
+      "text": "Redis persists optional snapshots or append-only logs while serving sub-millisecond reads from memory; it supports rich data types beyond simple key-value strings.",
+      "confidence": 0.94,
+      "tags": [
+        "redis",
+        "cache",
+        "in-memory"
+      ]
+    },
+    {
+      "id": "tech-027",
+      "text": "SQL databases expose declarative queries optimized by planners using statistics, indexes, and join algorithms; transactions provide ACID isolation when engines implement serializable schedules.",
+      "confidence": 0.93,
+      "tags": [
+        "sql",
+        "relational",
+        "acid"
+      ]
+    },
+    {
+      "id": "tech-028",
+      "text": "Quantum computers manipulate qubits with superposition and entanglement; error correction overhead dominates near-term machines, while algorithms like Grover reduce unordered search complexity.",
+      "confidence": 0.88,
+      "tags": [
+        "quantum",
+        "qubits",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "tech-029",
+      "text": "BGP propagates reachability between autonomous systems on the Internet; policy and prefix filtering shape routing security, while RPKI helps mitigate route hijacks.",
+      "confidence": 0.92,
+      "tags": [
+        "bgp",
+        "routing",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-030",
+      "text": "Shor’s algorithm factors integers and computes discrete logarithms in polynomial time on a large fault-tolerant quantum computer, threatening RSA and finite-field DH.",
+      "confidence": 0.91,
+      "tags": [
+        "shor",
+        "quantum",
+        "rsa"
+      ]
+    },
+    {
+      "id": "tech-031",
+      "text": "Docker uses Linux namespaces and cgroups (or OS equivalents) to isolate processes; images layer read-only filesystem diffs for efficient distribution.",
+      "confidence": 0.94,
+      "tags": [
+        "docker",
+        "containers",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-032",
+      "text": "ARM’s power-efficient RISC cores power mobile devices; Apple Silicon and AWS Graviton exemplify high-performance implementations of AArch64 in laptops and cloud.",
+      "confidence": 0.92,
+      "tags": [
+        "arm",
+        "cpu",
+        "aarch64"
+      ]
+    },
+    {
+      "id": "tech-033",
+      "text": "HTTP/2 multiplexes streams over one TCP connection with header compression (HPACK), reducing head-of-line blocking at the HTTP layer though TCP still serializes bytes.",
+      "confidence": 0.93,
+      "tags": [
+        "http2",
+        "multiplexing",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-034",
+      "text": "AES in GCM mode provides authenticated encryption, combining CTR mode confidentiality with GMAC integrity; correct nonce handling is critical to avoid catastrophic failures.",
+      "confidence": 0.94,
+      "tags": [
+        "aes",
+        "aead",
+        "encryption"
+      ]
+    },
+    {
+      "id": "tech-035",
+      "text": "Microservices decompose domains into independently deployable services with explicit APIs; they trade operational complexity for team autonomy and isolated failure domains.",
+      "confidence": 0.92,
+      "tags": [
+        "microservices",
+        "architecture",
+        "soa"
+      ]
+    },
+    {
+      "id": "tech-036",
+      "text": "QUIC runs over UDP with encrypted headers in QUIC v1, integrates TLS 1.3, and supports stream multiplexing without TCP-level head-of-line blocking.",
+      "confidence": 0.93,
+      "tags": [
+        "quic",
+        "udp",
+        "transport"
+      ]
+    },
+    {
+      "id": "tech-037",
+      "text": "GraphQL lets clients specify nested field selections, shifting some versioning burden to schema evolution; query cost limits mitigate denial-of-service risks.",
+      "confidence": 0.9,
+      "tags": [
+        "graphql",
+        "api",
+        "schema"
+      ]
+    },
+    {
+      "id": "tech-038",
+      "text": "CI/CD pipelines automate build, test, security scans, and progressive deployment; feature flags decouple release from rollout to limit blast radius.",
+      "confidence": 0.93,
+      "tags": [
+        "cicd",
+        "devops",
+        "deployment"
+      ]
+    },
+    {
+      "id": "tech-039",
+      "text": "NIST’s post-quantum standards include ML-KEM, ML-DSA, SLH-DSA, and FN-DSA family signatures; hybrid deployments combine classical and PQC during transition periods.",
+      "confidence": 0.89,
+      "tags": [
+        "nist",
+        "pqc",
+        "standards"
+      ]
+    },
+    {
+      "id": "tech-040",
+      "text": "Federated learning trains models across devices or silos by exchanging model updates rather than raw records, often paired with differential privacy or secure aggregation.",
+      "confidence": 0.9,
+      "tags": [
+        "federated-learning",
+        "privacy",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-041",
+      "text": "IoT deployments combine constrained radios, MQTT or CoAP messaging, and device identity challenges; firmware signing and network segmentation reduce botnet risk.",
+      "confidence": 0.91,
+      "tags": [
+        "iot",
+        "mqtt",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-042",
+      "text": "5G separates control and user planes, uses massive MIMO and flexible numerology, and targets enhanced mobile broadband, ultra-reliable low latency, and massive machine communications.",
+      "confidence": 0.88,
+      "tags": [
+        "5g",
+        "wireless",
+        "nr"
+      ]
+    },
+    {
+      "id": "tech-043",
+      "text": "Fully homomorphic encryption remains costly but enables arbitrary circuits on ciphertexts; partially homomorphic schemes trade expressiveness for practical performance.",
+      "confidence": 0.87,
+      "tags": [
+        "homomorphic",
+        "encryption",
+        "privacy"
+      ]
+    },
+    {
+      "id": "tech-044",
+      "text": "eBPF programs attach to kernel hooks with verifier-enforced safety, powering high-performance observability, networking policy, and security monitoring without kernel modules.",
+      "confidence": 0.92,
+      "tags": [
+        "ebpf",
+        "kernel",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-045",
+      "text": "Serverless functions scale per request and abstract servers, but cold starts, statelessness, and vendor IAM models require careful architecture for latency-sensitive workloads.",
+      "confidence": 0.91,
+      "tags": [
+        "serverless",
+        "faas",
+        "cloud"
+      ]
+    },
+    {
+      "id": "tech-046",
+      "text": "Finite-field Diffie–Hellman and elliptic-curve DH enable shared secrets over public channels; ephemeral keys provide forward secrecy when combined with proper key derivation.",
+      "confidence": 0.94,
+      "tags": [
+        "diffie-hellman",
+        "key-exchange",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-047",
+      "text": "Edge computing places compute near users or sensors to cut round-trip latency and egress costs; coordination with centralized clouds forms hybrid topologies.",
+      "confidence": 0.92,
+      "tags": [
+        "edge",
+        "latency",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-048",
+      "text": "Linux dominates cloud servers with stable ABIs for containers; cgroups v2 and namespaces underpin modern isolation stacks including Kubernetes.",
+      "confidence": 0.93,
+      "tags": [
+        "linux",
+        "cloud",
+        "kernel"
+      ]
+    },
+    {
+      "id": "tech-049",
+      "text": "Rust enforces memory safety through ownership, borrowing, and lifetimes without a runtime GC, making it attractive for systems programming and security-sensitive services.",
+      "confidence": 0.94,
+      "tags": [
+        "rust",
+        "memory-safety",
+        "systems"
+      ]
+    },
+    {
+      "id": "tech-050",
+      "text": "WebRTC negotiates codecs and NAT traversal using ICE, STUN, and TURN, enabling peer media paths while signaling rides over application-specific channels.",
+      "confidence": 0.91,
+      "tags": [
+        "webrtc",
+        "p2p",
+        "real-time"
+      ]
+    },
+    {
+      "id": "tech-051",
+      "text": "UDP provides datagram delivery without ordering or reliability; applications must handle loss, duplication, and reordering when building atop it.",
+      "confidence": 0.96,
+      "tags": [
+        "udp",
+        "transport",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-052",
+      "text": "ICMP supports diagnostics like echo requests and path MTU discovery; firewalls must balance visibility with abuse of amplification-prone message types.",
+      "confidence": 0.92,
+      "tags": [
+        "icmp",
+        "networking",
+        "diagnostics"
+      ]
+    },
+    {
+      "id": "tech-053",
+      "text": "NAT maps many private addresses to fewer public ones, complicating end-to-end connectivity and protocol design; IPv6 reduces but does not eliminate NAT in practice.",
+      "confidence": 0.91,
+      "tags": [
+        "nat",
+        "ipv4",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-054",
+      "text": "Ethernet frames carry MAC addresses on L2; switches learn MAC locations to avoid flooding, while VLANs segment broadcast domains.",
+      "confidence": 0.93,
+      "tags": [
+        "ethernet",
+        "switching",
+        "l2"
+      ]
+    },
+    {
+      "id": "tech-055",
+      "text": "IP fragmentation splits large packets across networks; IPv6 largely expects path MTU discovery and minimizes mid-path fragmentation.",
+      "confidence": 0.9,
+      "tags": [
+        "ip",
+        "fragmentation",
+        "mtu"
+      ]
+    },
+    {
+      "id": "tech-056",
+      "text": "TCP slow start and congestion avoidance adjust send rates in response to loss signals; modern variants like BBR optimize for bandwidth and delay differently.",
+      "confidence": 0.89,
+      "tags": [
+        "tcp",
+        "congestion",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-057",
+      "text": "SYN cookies mitigate SYN flood attacks by encoding connection state in sequence numbers, allowing servers to avoid storing half-open state.",
+      "confidence": 0.91,
+      "tags": [
+        "tcp",
+        "ddos",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-058",
+      "text": "DNS over HTTPS and DNS over TLS encrypt stub-to-resolver traffic, improving privacy against passive observation on local networks.",
+      "confidence": 0.92,
+      "tags": [
+        "dns",
+        "doh",
+        "privacy"
+      ]
+    },
+    {
+      "id": "tech-059",
+      "text": "Anycast routes the same IP prefix from many locations, enabling low-latency DNS and DDoS absorption when paired with BGP announcements.",
+      "confidence": 0.9,
+      "tags": [
+        "anycast",
+        "bgp",
+        "cdn"
+      ]
+    },
+    {
+      "id": "tech-060",
+      "text": "CDNs cache static and dynamic content at PoPs worldwide, using DNS steering, TLS termination, and origin shielding to improve performance.",
+      "confidence": 0.93,
+      "tags": [
+        "cdn",
+        "edge",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-061",
+      "text": "HTTP caching uses Cache-Control, ETag, and validators to reduce bandwidth; caches must respect unsafe methods and Vary headers correctly.",
+      "confidence": 0.91,
+      "tags": [
+        "http",
+        "caching",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-062",
+      "text": "HSTS forces HTTPS for configured hostnames, while certificate transparency logs help detect misissued certificates through public auditing.",
+      "confidence": 0.92,
+      "tags": [
+        "tls",
+        "hsts",
+        "pki"
+      ]
+    },
+    {
+      "id": "tech-063",
+      "text": "OCSP stapling attaches revocation status to TLS handshakes, reducing client latency and privacy leaks compared to live OCSP queries.",
+      "confidence": 0.9,
+      "tags": [
+        "ocsp",
+        "tls",
+        "pki"
+      ]
+    },
+    {
+      "id": "tech-064",
+      "text": "RSA security relies on the hardness of factoring large semiprimes; practical deployments use OAEP padding for encryption and PSS for signatures.",
+      "confidence": 0.93,
+      "tags": [
+        "rsa",
+        "padding",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-065",
+      "text": "Elliptic curve cryptography uses smaller keys than RSA for comparable security levels; curves are chosen to avoid invalid curve and twist attacks.",
+      "confidence": 0.92,
+      "tags": [
+        "ecc",
+        "crypto",
+        "curves"
+      ]
+    },
+    {
+      "id": "tech-066",
+      "text": "Ed25519 provides deterministic Schnorr-style signatures on Curve25519 with fast verification, widely used for software signing and SSH.",
+      "confidence": 0.94,
+      "tags": [
+        "ed25519",
+        "signatures",
+        "ecc"
+      ]
+    },
+    {
+      "id": "tech-067",
+      "text": "ChaCha20-Poly1305 offers AEAD on CPUs lacking AES-NI acceleration; it pairs a stream cipher with a one-time MAC keyed from the same key material.",
+      "confidence": 0.92,
+      "tags": [
+        "chacha20",
+        "aead",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-068",
+      "text": "HKDF derives multiple keys from shared secrets using extract-and-expand steps, improving robustness compared to naive hashing.",
+      "confidence": 0.93,
+      "tags": [
+        "hkdf",
+        "kdf",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-069",
+      "text": "PBKDF2, scrypt, and Argon2 slow password hashing against brute force; Argon2 won the Password Hashing Competition and resists GPU cracking via memory hardness.",
+      "confidence": 0.94,
+      "tags": [
+        "passwords",
+        "argon2",
+        "hashing"
+      ]
+    },
+    {
+      "id": "tech-070",
+      "text": "Digital signatures provide non-repudiation when keys are bound to identity; timestamping and archival address long-term verification as algorithms age.",
+      "confidence": 0.9,
+      "tags": [
+        "signatures",
+        "pki",
+        "compliance"
+      ]
+    },
+    {
+      "id": "tech-071",
+      "text": "Side-channel attacks exploit timing, power, or cache behavior; constant-time algorithms and speculative execution mitigations are part of defense in depth.",
+      "confidence": 0.89,
+      "tags": [
+        "side-channel",
+        "security",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-072",
+      "text": "Secure enclaves and TPMs anchor device identity and sealed storage; remote attestation proves software versions before releasing secrets.",
+      "confidence": 0.9,
+      "tags": [
+        "tpm",
+        "tee",
+        "hardware-security"
+      ]
+    },
+    {
+      "id": "tech-073",
+      "text": "Multi-factor authentication combines possession, knowledge, and inherence factors; phishing-resistant FIDO2 keys reduce replay on malicious sites.",
+      "confidence": 0.92,
+      "tags": [
+        "mfa",
+        "fido2",
+        "authentication"
+      ]
+    },
+    {
+      "id": "tech-074",
+      "text": "OAuth 2.1 consolidates best practices like PKCE for public clients, discouraging implicit flows and insecure redirect patterns.",
+      "confidence": 0.88,
+      "tags": [
+        "oauth",
+        "pkce",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-075",
+      "text": "OpenID Connect layers identity on OAuth 2.0 with ID tokens (typically JWTs), standardizing userinfo claims and discovery documents.",
+      "confidence": 0.91,
+      "tags": [
+        "oidc",
+        "jwt",
+        "identity"
+      ]
+    },
+    {
+      "id": "tech-076",
+      "text": "SAML remains common in enterprise SSO; XML signatures and careful clock skew handling are critical to prevent assertion replay.",
+      "confidence": 0.89,
+      "tags": [
+        "saml",
+        "sso",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "tech-077",
+      "text": "Kerberos uses tickets and symmetric cryptography for mutual authentication in realms; it underpins Windows domain authentication patterns.",
+      "confidence": 0.9,
+      "tags": [
+        "kerberos",
+        "authentication",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "tech-078",
+      "text": "Zero trust assumes breach and verifies every request using identity, device posture, and least privilege, replacing implicit intranet trust.",
+      "confidence": 0.91,
+      "tags": [
+        "zero-trust",
+        "security",
+        "architecture"
+      ]
+    },
+    {
+      "id": "tech-079",
+      "text": "Firewalls filter by IP, port, and protocol; next-generation firewalls add application awareness, TLS inspection, and IDS/IPS features.",
+      "confidence": 0.92,
+      "tags": [
+        "firewall",
+        "network-security",
+        "ngfw"
+      ]
+    },
+    {
+      "id": "tech-080",
+      "text": "IDS detects suspicious patterns while IPS can block traffic inline; both require tuning to balance false positives against coverage.",
+      "confidence": 0.9,
+      "tags": [
+        "ids",
+        "ips",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "tech-081",
+      "text": "SIEM aggregates logs and correlates alerts; effective use depends on normalized schemas, retention policies, and playbooks.",
+      "confidence": 0.89,
+      "tags": [
+        "siem",
+        "soc",
+        "logging"
+      ]
+    },
+    {
+      "id": "tech-082",
+      "text": "VPCs isolate cloud tenants with subnets, route tables, and security groups; peering and transit gateways stitch multi-region networks.",
+      "confidence": 0.92,
+      "tags": [
+        "aws",
+        "vpc",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-083",
+      "text": "IAM policies in AWS combine identity-based and resource-based rules; least privilege and condition keys reduce blast radius of compromised credentials.",
+      "confidence": 0.91,
+      "tags": [
+        "aws",
+        "iam",
+        "access-control"
+      ]
+    },
+    {
+      "id": "tech-084",
+      "text": "S3 buckets require explicit public access blocks and policy reviews; misconfiguration remains a frequent data exposure vector.",
+      "confidence": 0.93,
+      "tags": [
+        "aws",
+        "s3",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-085",
+      "text": "EC2 provides resizable compute with instance families optimized for compute, memory, burstable, or accelerated workloads.",
+      "confidence": 0.92,
+      "tags": [
+        "aws",
+        "ec2",
+        "compute"
+      ]
+    },
+    {
+      "id": "tech-086",
+      "text": "Lambda executes code on managed runtimes with per-invocation billing; concurrency limits and provisioned concurrency address cold starts.",
+      "confidence": 0.91,
+      "tags": [
+        "lambda",
+        "serverless",
+        "aws"
+      ]
+    },
+    {
+      "id": "tech-087",
+      "text": "Kubernetes Services expose pods via ClusterIP, NodePort, or LoadBalancer; Ingress controllers terminate HTTP and route by host and path.",
+      "confidence": 0.93,
+      "tags": [
+        "kubernetes",
+        "ingress",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-088",
+      "text": "Service meshes like Istio or Linkerd add mutual TLS, traffic policies, and observability via sidecar proxies.",
+      "confidence": 0.9,
+      "tags": [
+        "service-mesh",
+        "mtls",
+        "istio"
+      ]
+    },
+    {
+      "id": "tech-089",
+      "text": "Containers share the host kernel, so kernel exploits can jeopardize isolation; gVisor and Kata Containers add defense layers.",
+      "confidence": 0.88,
+      "tags": [
+        "containers",
+        "isolation",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-090",
+      "text": "VMs provide stronger isolation via hypervisors but heavier overhead; nested virtualization complicates performance and security boundaries.",
+      "confidence": 0.9,
+      "tags": [
+        "virtualization",
+        "hypervisor",
+        "kvm"
+      ]
+    },
+    {
+      "id": "tech-091",
+      "text": "CPUs decode instructions into micro-ops; out-of-order execution, branch prediction, and SIMD units accelerate numeric kernels.",
+      "confidence": 0.92,
+      "tags": [
+        "cpu",
+        "microarchitecture",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-092",
+      "text": "GPUs excel at parallel SIMD workloads; CUDA and ROCm expose programming models for ML training and HPC simulations.",
+      "confidence": 0.93,
+      "tags": [
+        "gpu",
+        "cuda",
+        "parallel"
+      ]
+    },
+    {
+      "id": "tech-093",
+      "text": "TPUs and other AI accelerators optimize matrix multiply accumulation chains for low-precision training and inference at scale.",
+      "confidence": 0.9,
+      "tags": [
+        "tpu",
+        "accelerators",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-094",
+      "text": "DRAM stores bits in capacitors requiring periodic refresh; rowhammer demonstrated bit flips via rapid access patterns, influencing hardware mitigations.",
+      "confidence": 0.87,
+      "tags": [
+        "dram",
+        "memory",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-095",
+      "text": "SSD NAND flash wears with program-erase cycles; FTLs perform wear leveling and map logical blocks to physical pages.",
+      "confidence": 0.91,
+      "tags": [
+        "ssd",
+        "storage",
+        "nand"
+      ]
+    },
+    {
+      "id": "tech-096",
+      "text": "NVMe reduces latency over AHCI by speaking PCIe natively with deep queue depths, benefiting databases and filesystems.",
+      "confidence": 0.93,
+      "tags": [
+        "nvme",
+        "storage",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-097",
+      "text": "RAID stripes, mirrors, or combines disks for performance and redundancy; erasure coding scales redundancy efficiently in object stores.",
+      "confidence": 0.92,
+      "tags": [
+        "raid",
+        "erasure-coding",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-098",
+      "text": "File systems like ext4, XFS, btrfs, and ZFS differ in journaling, snapshots, and checksums; copy-on-write aids crash consistency.",
+      "confidence": 0.9,
+      "tags": [
+        "filesystems",
+        "journaling",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-099",
+      "text": "Virtual memory maps pages to frames with hardware TLBs; demand paging and copy-on-write underpin process isolation and fork semantics.",
+      "confidence": 0.91,
+      "tags": [
+        "virtual-memory",
+        "os",
+        "mmu"
+      ]
+    },
+    {
+      "id": "tech-100",
+      "text": "Cache hierarchies (L1/L2/L3) hide DRAM latency; false sharing and eviction policies affect parallel program performance.",
+      "confidence": 0.92,
+      "tags": [
+        "cache",
+        "cpu",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-101",
+      "text": "Backpropagation computes gradients via the chain rule, enabling training of deep networks when paired with optimizers and regularization.",
+      "confidence": 0.94,
+      "tags": [
+        "backprop",
+        "training",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-102",
+      "text": "Stochastic gradient descent approximates full-batch gradients with minibatches; learning rate schedules and adaptive methods like Adam affect convergence.",
+      "confidence": 0.93,
+      "tags": [
+        "sgd",
+        "optimization",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "tech-103",
+      "text": "Convolutional neural networks exploit spatial locality with shared filters; pooling and stride reduce dimensionality for vision tasks.",
+      "confidence": 0.92,
+      "tags": [
+        "cnn",
+        "vision",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "tech-104",
+      "text": "Recurrent networks model sequences but suffer vanishing gradients; LSTM and GRU gating mitigate this for longer dependencies.",
+      "confidence": 0.91,
+      "tags": [
+        "rnn",
+        "lstm",
+        "sequences"
+      ]
+    },
+    {
+      "id": "tech-105",
+      "text": "Attention scores pairwise token relationships; multi-head attention runs parallel projections to capture diverse relational patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "attention",
+        "transformer",
+        "nlp"
+      ]
+    },
+    {
+      "id": "tech-106",
+      "text": "Transfer learning fine-tunes pretrained models on smaller datasets, reducing data requirements and training cost for domain tasks.",
+      "confidence": 0.93,
+      "tags": [
+        "transfer-learning",
+        "fine-tuning",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-107",
+      "text": "Regularization via weight decay, dropout, and data augmentation combats overfitting, especially when parameter counts exceed dataset size.",
+      "confidence": 0.92,
+      "tags": [
+        "regularization",
+        "overfitting",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-108",
+      "text": "Batch normalization stabilizes training by normalizing layer inputs; layer norm is common in transformers where sequence lengths vary.",
+      "confidence": 0.91,
+      "tags": [
+        "batchnorm",
+        "training",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "tech-109",
+      "text": "Quantization reduces weight and activation precision (e.g., int8) for faster inference, sometimes with calibration-aware training.",
+      "confidence": 0.9,
+      "tags": [
+        "quantization",
+        "inference",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "tech-110",
+      "text": "Knowledge distillation trains smaller student models to mimic larger teachers, compressing latency-sensitive deployments.",
+      "confidence": 0.89,
+      "tags": [
+        "distillation",
+        "compression",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-111",
+      "text": "Reinforcement learning optimizes policies via rewards; exploration-exploitation tradeoffs and sample efficiency remain open challenges.",
+      "confidence": 0.88,
+      "tags": [
+        "reinforcement-learning",
+        "policy",
+        "agents"
+      ]
+    },
+    {
+      "id": "tech-112",
+      "text": "AutoML searches architectures and hyperparameters; neural architecture search is powerful but computationally expensive.",
+      "confidence": 0.87,
+      "tags": [
+        "automl",
+        "nas",
+        "hpo"
+      ]
+    },
+    {
+      "id": "tech-113",
+      "text": "MLE tracks model lineage, datasets, and metrics; reproducibility demands versioned features, seeds, and environment captures.",
+      "confidence": 0.9,
+      "tags": [
+        "mlops",
+        "reproducibility",
+        "lineage"
+      ]
+    },
+    {
+      "id": "tech-114",
+      "text": "Feature stores centralize training-serving consistency for ML features, reducing skew between offline and online pipelines.",
+      "confidence": 0.89,
+      "tags": [
+        "feature-store",
+        "mlops",
+        "data"
+      ]
+    },
+    {
+      "id": "tech-115",
+      "text": "Vector databases index embeddings for similarity search using HNSW or IVF methods; ANN trade recall for speed at scale.",
+      "confidence": 0.9,
+      "tags": [
+        "vector-db",
+        "embeddings",
+        "search"
+      ]
+    },
+    {
+      "id": "tech-116",
+      "text": "RAG augments LLMs with retrieved documents, grounding answers when models might hallucinate; chunking and reranking affect quality.",
+      "confidence": 0.88,
+      "tags": [
+        "rag",
+        "llm",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "tech-117",
+      "text": "Prompt engineering structures instructions, examples, and constraints to steer LLM outputs; safety layers filter policy violations.",
+      "confidence": 0.87,
+      "tags": [
+        "prompting",
+        "llm",
+        "safety"
+      ]
+    },
+    {
+      "id": "tech-118",
+      "text": "Fine-tuning updates weights on domain data; parameter-efficient methods like LoRA adapt low-rank adapters with fewer trainable parameters.",
+      "confidence": 0.89,
+      "tags": [
+        "fine-tuning",
+        "lora",
+        "llm"
+      ]
+    },
+    {
+      "id": "tech-119",
+      "text": "Evaluation harnesses test models on benchmarks, but contamination and overfitting to public sets can inflate scores.",
+      "confidence": 0.86,
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "llm"
+      ]
+    },
+    {
+      "id": "tech-120",
+      "text": "Differential privacy adds calibrated noise to queries or gradients, providing formal bounds on information leakage about individuals.",
+      "confidence": 0.9,
+      "tags": [
+        "differential-privacy",
+        "privacy",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-121",
+      "text": "B-trees and LSM-trees dominate database storage layouts; LSM optimizes writes with compaction while B-trees optimize read latency.",
+      "confidence": 0.92,
+      "tags": [
+        "indexing",
+        "lsm",
+        "storage-engine"
+      ]
+    },
+    {
+      "id": "tech-122",
+      "text": "ACID transactions provide atomicity, consistency, isolation, and durability; isolation levels from read committed to serializable prevent anomalies differently.",
+      "confidence": 0.93,
+      "tags": [
+        "transactions",
+        "isolation",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-123",
+      "text": "MVCC allows readers to avoid blocking writers by keeping version chains; vacuuming reclaims obsolete versions in systems like PostgreSQL.",
+      "confidence": 0.91,
+      "tags": [
+        "mvcc",
+        "postgres",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "tech-124",
+      "text": "Two-phase commit coordinates distributed transactions but blocks on coordinator failure; Paxos and Raft address consensus for replicated logs.",
+      "confidence": 0.9,
+      "tags": [
+        "2pc",
+        "distributed",
+        "consensus"
+      ]
+    },
+    {
+      "id": "tech-125",
+      "text": "Raft elects leaders for replicated state machines with understandable safety proofs; etcd uses Raft for Kubernetes cluster data.",
+      "confidence": 0.92,
+      "tags": [
+        "raft",
+        "consensus",
+        "etcd"
+      ]
+    },
+    {
+      "id": "tech-126",
+      "text": "Cassandra and Dynamo-style stores offer tunable consistency with quorum reads and hinted handoff; they excel at wide-column write-heavy workloads.",
+      "confidence": 0.89,
+      "tags": [
+        "cassandra",
+        "nosql",
+        "quorum"
+      ]
+    },
+    {
+      "id": "tech-127",
+      "text": "MongoDB stores BSON documents with optional schemas; replica sets provide failover while sharding partitions data by shard keys.",
+      "confidence": 0.9,
+      "tags": [
+        "mongodb",
+        "nosql",
+        "sharding"
+      ]
+    },
+    {
+      "id": "tech-128",
+      "text": "Elasticsearch indexes JSON documents with inverted indices for full-text search; scoring blends TF-IDF and BM25 variants.",
+      "confidence": 0.91,
+      "tags": [
+        "elasticsearch",
+        "search",
+        "indexing"
+      ]
+    },
+    {
+      "id": "tech-129",
+      "text": "Graph databases optimize traversals and pattern matching; property graphs differ from RDF triple stores in schema flexibility.",
+      "confidence": 0.88,
+      "tags": [
+        "graph-db",
+        "cypher",
+        "queries"
+      ]
+    },
+    {
+      "id": "tech-130",
+      "text": "OLTP systems handle transactional rows; OLAP warehouses columnarize data for aggregations, often separating compute from storage.",
+      "confidence": 0.92,
+      "tags": [
+        "olap",
+        "oltp",
+        "warehouse"
+      ]
+    },
+    {
+      "id": "tech-131",
+      "text": "ETL pipelines extract, transform, and load data; ELT shifts transformation into warehouses with SQL on raw loads.",
+      "confidence": 0.91,
+      "tags": [
+        "etl",
+        "data-pipeline",
+        "warehouse"
+      ]
+    },
+    {
+      "id": "tech-132",
+      "text": "Change data capture streams database logs to downstream systems, enabling near-real-time analytics and cache invalidation.",
+      "confidence": 0.9,
+      "tags": [
+        "cdc",
+        "streaming",
+        "integration"
+      ]
+    },
+    {
+      "id": "tech-133",
+      "text": "Apache Kafka partitions topics for parallelism and ordering per key; consumer groups balance load with at-least-once or exactly-once semantics via transactions.",
+      "confidence": 0.89,
+      "tags": [
+        "kafka",
+        "streaming",
+        "events"
+      ]
+    },
+    {
+      "id": "tech-134",
+      "text": "Schema registries enforce compatibility for evolving Avro, Protobuf, or JSON schemas in streaming pipelines.",
+      "confidence": 0.88,
+      "tags": [
+        "schema-registry",
+        "serialization",
+        "streaming"
+      ]
+    },
+    {
+      "id": "tech-135",
+      "text": "Spark distributes resilient datasets across clusters, caching in memory for iterative ML while spilling to disk under pressure.",
+      "confidence": 0.9,
+      "tags": [
+        "spark",
+        "big-data",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-136",
+      "text": "Columnar formats like Parquet and ORC compress analytic data well; predicate pushdown skips irrelevant row groups.",
+      "confidence": 0.91,
+      "tags": [
+        "parquet",
+        "columnar",
+        "analytics"
+      ]
+    },
+    {
+      "id": "tech-137",
+      "text": "Snowflake separates storage and elastic compute with immutable micro-partitions; time travel and zero-copy clones aid analytics workflows.",
+      "confidence": 0.88,
+      "tags": [
+        "snowflake",
+        "warehouse",
+        "cloud"
+      ]
+    },
+    {
+      "id": "tech-138",
+      "text": "BigQuery is a serverless warehouse with columnar storage and Dremel-style execution; slot billing reflects shared compute capacity.",
+      "confidence": 0.87,
+      "tags": [
+        "bigquery",
+        "gcp",
+        "analytics"
+      ]
+    },
+    {
+      "id": "tech-139",
+      "text": "Spanner provides globally distributed SQL with external consistency using TrueTime clocks; it targets mission-critical transactional workloads.",
+      "confidence": 0.86,
+      "tags": [
+        "spanner",
+        "distributed-sql",
+        "gcp"
+      ]
+    },
+    {
+      "id": "tech-140",
+      "text": "CockroachDB offers distributed SQL with survivability goals; its consensus layer serializes transactions across ranges.",
+      "confidence": 0.87,
+      "tags": [
+        "cockroachdb",
+        "distributed-sql",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-141",
+      "text": "SQLite embeds a full SQL engine in-process with WAL mode for concurrency; it powers mobile apps and edge devices.",
+      "confidence": 0.94,
+      "tags": [
+        "sqlite",
+        "embedded",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-142",
+      "text": "PostgreSQL extends SQL with rich types, JSONB, and extensions like PostGIS; its planner uses cost-based optimization with statistics.",
+      "confidence": 0.93,
+      "tags": [
+        "postgres",
+        "sql",
+        "extensions"
+      ]
+    },
+    {
+      "id": "tech-143",
+      "text": "MySQL and MariaDB dominate LAMP stacks; storage engines like InnoDB provide MVCC and foreign keys.",
+      "confidence": 0.92,
+      "tags": [
+        "mysql",
+        "mariadb",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-144",
+      "text": "ORMs map objects to tables but can emit inefficient queries; understanding indexes and N+1 pitfalls remains essential.",
+      "confidence": 0.9,
+      "tags": [
+        "orm",
+        "sql",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-145",
+      "text": "Database indexing accelerates lookups but adds write amplification; composite indexes require careful column ordering for predicates.",
+      "confidence": 0.91,
+      "tags": [
+        "indexing",
+        "sql",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-146",
+      "text": "Full-text search engines tokenize and stem text; inverted indexes map terms to posting lists with positions for phrase queries.",
+      "confidence": 0.9,
+      "tags": [
+        "full-text",
+        "search",
+        "indexing"
+      ]
+    },
+    {
+      "id": "tech-147",
+      "text": "Bloom filters probabilistically test set membership with no false negatives; they reduce disk lookups in storage engines.",
+      "confidence": 0.92,
+      "tags": [
+        "bloom-filter",
+        "probabilistic",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-148",
+      "text": "Consistent hashing distributes keys across dynamic clusters with minimal remapping when nodes join or leave.",
+      "confidence": 0.91,
+      "tags": [
+        "hashing",
+        "distributed",
+        "caching"
+      ]
+    },
+    {
+      "id": "tech-149",
+      "text": "CRDTs enable conflict-free replicated data types for offline-first apps, though semantics must match product requirements.",
+      "confidence": 0.87,
+      "tags": [
+        "crdt",
+        "replication",
+        "offline"
+      ]
+    },
+    {
+      "id": "tech-150",
+      "text": "Operational transformation and CRDTs both tackle collaborative editing; OT historically powered Google Docs-style products.",
+      "confidence": 0.86,
+      "tags": [
+        "collaboration",
+        "ot",
+        "real-time"
+      ]
+    },
+    {
+      "id": "tech-151",
+      "text": "HTTP/3 maps HTTP semantics over QUIC, improving handshake latency and connection migration across IP address changes.",
+      "confidence": 0.92,
+      "tags": [
+        "http3",
+        "quic",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-152",
+      "text": "mTLS authenticates both clients and servers with certificates, common in service meshes and internal APIs.",
+      "confidence": 0.93,
+      "tags": [
+        "mtls",
+        "authentication",
+        "tls"
+      ]
+    },
+    {
+      "id": "tech-153",
+      "text": "JWTs encode claims as signed JSON; avoiding sensitive data and validating issuers and audiences prevents token misuse.",
+      "confidence": 0.91,
+      "tags": [
+        "jwt",
+        "tokens",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-154",
+      "text": "API gateways centralize authentication, rate limiting, and request routing; they differ from service meshes in north-south vs east-west focus.",
+      "confidence": 0.9,
+      "tags": [
+        "api-gateway",
+        "edge",
+        "architecture"
+      ]
+    },
+    {
+      "id": "tech-155",
+      "text": "Rate limiting protects backends using token buckets or leaky buckets; distributed limits require shared counters or approximate algorithms.",
+      "confidence": 0.91,
+      "tags": [
+        "rate-limiting",
+        "reliability",
+        "apis"
+      ]
+    },
+    {
+      "id": "tech-156",
+      "text": "Circuit breakers stop calling failing dependencies after thresholds, allowing recovery time; bulkheads isolate thread pools.",
+      "confidence": 0.92,
+      "tags": [
+        "resilience",
+        "circuit-breaker",
+        "patterns"
+      ]
+    },
+    {
+      "id": "tech-157",
+      "text": "Idempotency keys let clients safely retry POST operations; stores deduplicate using keys with TTL windows.",
+      "confidence": 0.9,
+      "tags": [
+        "idempotency",
+        "apis",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-158",
+      "text": "Saga patterns coordinate long-running transactions via compensating actions when distributed commits are impractical.",
+      "confidence": 0.88,
+      "tags": [
+        "saga",
+        "distributed",
+        "transactions"
+      ]
+    },
+    {
+      "id": "tech-159",
+      "text": "Event sourcing stores state changes as immutable events; projections rebuild read models and enable audit trails.",
+      "confidence": 0.89,
+      "tags": [
+        "event-sourcing",
+        "cqrs",
+        "architecture"
+      ]
+    },
+    {
+      "id": "tech-160",
+      "text": "Protobuf schemas are language-neutral and compact; unknown fields forward-compatible evolution when field numbers are stable.",
+      "confidence": 0.93,
+      "tags": [
+        "protobuf",
+        "serialization",
+        "grpc"
+      ]
+    },
+    {
+      "id": "tech-161",
+      "text": "Avro embeds schemas with compact binary encodings; it fits Kafka ecosystems where schema evolution is frequent.",
+      "confidence": 0.9,
+      "tags": [
+        "avro",
+        "serialization",
+        "kafka"
+      ]
+    },
+    {
+      "id": "tech-162",
+      "text": "JSON Schema validates JSON documents for APIs; OpenAPI describes REST endpoints with machine-readable contracts.",
+      "confidence": 0.91,
+      "tags": [
+        "openapi",
+        "json-schema",
+        "api"
+      ]
+    },
+    {
+      "id": "tech-163",
+      "text": "SOAP uses XML envelopes and WSDL contracts; it persists in regulated industries needing formal interoperability standards.",
+      "confidence": 0.88,
+      "tags": [
+        "soap",
+        "xml",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "tech-164",
+      "text": "MQTT is a lightweight pub/sub protocol for IoT with QoS levels; brokers like Mosquitto or cloud services manage sessions.",
+      "confidence": 0.92,
+      "tags": [
+        "mqtt",
+        "iot",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-165",
+      "text": "AMQP defines broker-centric messaging with exchanges and queues; RabbitMQ implements AMQP with flexible routing topologies.",
+      "confidence": 0.9,
+      "tags": [
+        "amqp",
+        "rabbitmq",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-166",
+      "text": "NATS provides simple pub/sub and request-reply with optional JetStream persistence for cloud-native messaging.",
+      "confidence": 0.89,
+      "tags": [
+        "nats",
+        "messaging",
+        "cloud-native"
+      ]
+    },
+    {
+      "id": "tech-167",
+      "text": "SNMP manages network devices via MIB objects; version 3 adds authentication and privacy for insecure transports.",
+      "confidence": 0.88,
+      "tags": [
+        "snmp",
+        "network-management",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "tech-168",
+      "text": "SSH secures remote shells and file transfers with host key verification; agent forwarding must be used cautiously.",
+      "confidence": 0.94,
+      "tags": [
+        "ssh",
+        "remote",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-169",
+      "text": "IPsec provides network-layer VPNs with AH and ESP modes; IKE negotiates security associations for site-to-site tunnels.",
+      "confidence": 0.9,
+      "tags": [
+        "ipsec",
+        "vpn",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-170",
+      "text": "WireGuard simplifies VPN cryptography with modern primitives and static configuration, integrating tightly with Linux networking.",
+      "confidence": 0.91,
+      "tags": [
+        "wireguard",
+        "vpn",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-171",
+      "text": "Tor routes traffic through onion layers for anonymity; it trades latency for resistance to traffic analysis.",
+      "confidence": 0.87,
+      "tags": [
+        "tor",
+        "privacy",
+        "onion-routing"
+      ]
+    },
+    {
+      "id": "tech-172",
+      "text": "DNS rebinding and SSRF attacks coerce servers to access internal hosts; defenses validate URLs and block private IP ranges.",
+      "confidence": 0.88,
+      "tags": [
+        "ssrf",
+        "web-security",
+        "dns"
+      ]
+    },
+    {
+      "id": "tech-173",
+      "text": "CSRF protections use synchronizer tokens or SameSite cookies to ensure state-changing requests originate from trusted origins.",
+      "confidence": 0.92,
+      "tags": [
+        "csrf",
+        "web-security",
+        "cookies"
+      ]
+    },
+    {
+      "id": "tech-174",
+      "text": "CSP headers restrict script sources, mitigating XSS when adopted strictly; inline scripts require nonces or hashes.",
+      "confidence": 0.91,
+      "tags": [
+        "csp",
+        "xss",
+        "headers"
+      ]
+    },
+    {
+      "id": "tech-175",
+      "text": "Parameterized queries prevent SQL injection by separating code from data; ORMs still risk injection via raw SQL.",
+      "confidence": 0.94,
+      "tags": [
+        "sql-injection",
+        "security",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-176",
+      "text": "Memory-safe languages reduce buffer overflows; fuzzing and sanitizers catch undefined behavior in unsafe code paths.",
+      "confidence": 0.9,
+      "tags": [
+        "memory-safety",
+        "fuzzing",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-177",
+      "text": "Supply chain security verifies package integrity with signed commits, SBOMs, and reproducible builds.",
+      "confidence": 0.89,
+      "tags": [
+        "supply-chain",
+        "sbom",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-178",
+      "text": "SLSA frameworks define levels for artifact provenance, guiding defenses against tampered build pipelines.",
+      "confidence": 0.87,
+      "tags": [
+        "slsa",
+        "provenance",
+        "devsecops"
+      ]
+    },
+    {
+      "id": "tech-179",
+      "text": "Observability combines metrics, logs, and traces; OpenTelemetry standardizes instrumentation across services.",
+      "confidence": 0.92,
+      "tags": [
+        "observability",
+        "opentelemetry",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "tech-180",
+      "text": "Prometheus scrapes metrics with pull models and PromQL; Grafana visualizes time series across stacks.",
+      "confidence": 0.93,
+      "tags": [
+        "prometheus",
+        "metrics",
+        "grafana"
+      ]
+    },
+    {
+      "id": "tech-181",
+      "text": "Distributed tracing propagates context IDs across RPCs, revealing latency tails and dependency bottlenecks.",
+      "confidence": 0.91,
+      "tags": [
+        "tracing",
+        "jaeger",
+        "latency"
+      ]
+    },
+    {
+      "id": "tech-182",
+      "text": "Structured logging with JSON fields aids querying; correlation IDs stitch user journeys across microservices.",
+      "confidence": 0.92,
+      "tags": [
+        "logging",
+        "structured",
+        "operations"
+      ]
+    },
+    {
+      "id": "tech-183",
+      "text": "Blue-green and canary deployments shift traffic gradually; feature flags enable targeted rollouts and instant rollback.",
+      "confidence": 0.91,
+      "tags": [
+        "deployment",
+        "canary",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-184",
+      "text": "Chaos engineering injects faults to validate resilience assumptions; experiments require blast radius controls.",
+      "confidence": 0.88,
+      "tags": [
+        "chaos-engineering",
+        "resilience",
+        "testing"
+      ]
+    },
+    {
+      "id": "tech-185",
+      "text": "SRE practices error budgets from SLIs/SLOs to balance reliability with feature velocity; toil is automated away systematically.",
+      "confidence": 0.89,
+      "tags": [
+        "sre",
+        "slo",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-186",
+      "text": "Infrastructure as code tools like Terraform and Pulumi manage cloud resources declaratively with plan/apply workflows.",
+      "confidence": 0.93,
+      "tags": [
+        "iac",
+        "terraform",
+        "cloud"
+      ]
+    },
+    {
+      "id": "tech-187",
+      "text": "GitOps reconciles cluster state from Git repositories; operators continuously apply desired manifests.",
+      "confidence": 0.9,
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "cicd"
+      ]
+    },
+    {
+      "id": "tech-188",
+      "text": "NRSIP-style protocols emphasize signed envelopes, hop chains, and policy-aware routing; integrity checks should occur before application handlers execute business logic.",
+      "confidence": 0.85,
+      "tags": [
+        "nrsip",
+        "integrity",
+        "protocols"
+      ]
+    },
+    {
+      "id": "tech-189",
+      "text": "End-to-end protocol designs pair authentication with replay protection and TTL fields to bound acceptance windows across untrusted relays.",
+      "confidence": 0.86,
+      "tags": [
+        "protocol-design",
+        "replay",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-190",
+      "text": "Tiered gateways can enforce rate limits and capability scopes per client class, aligning economics with resource protection.",
+      "confidence": 0.85,
+      "tags": [
+        "gateway",
+        "policy",
+        "rate-limits"
+      ]
+    },
+    {
+      "id": "tech-191",
+      "text": "Mutual authentication in distributed systems often combines short-lived tokens with rotating keys stored in hardware or KMS-backed secrets managers.",
+      "confidence": 0.88,
+      "tags": [
+        "authentication",
+        "kms",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-192",
+      "text": "Hop-by-hop integrity requires each intermediary to verify and re-sign or forward attestations, preserving an auditable chain of custody.",
+      "confidence": 0.85,
+      "tags": [
+        "integrity",
+        "audit",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-193",
+      "text": "Payment or metering integrations should use idempotent settlement IDs and nonces to prevent duplicate charges across retries.",
+      "confidence": 0.9,
+      "tags": [
+        "payments",
+        "idempotency",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-194",
+      "text": "Edge gateways terminating TLS must validate client certificates or tokens before forwarding plaintext to less trusted zones.",
+      "confidence": 0.89,
+      "tags": [
+        "edge",
+        "tls",
+        "zero-trust"
+      ]
+    },
+    {
+      "id": "tech-195",
+      "text": "Protocol buffers with gRPC streaming support unary, server, client, and bidirectional flows for large or live datasets.",
+      "confidence": 0.92,
+      "tags": [
+        "grpc",
+        "streaming",
+        "rpc"
+      ]
+    },
+    {
+      "id": "tech-196",
+      "text": "WebSocket heartbeats and ping/pong frames detect dead peers; load balancers must honor long-lived connections or sticky sessions.",
+      "confidence": 0.9,
+      "tags": [
+        "websocket",
+        "load-balancing",
+        "availability"
+      ]
+    },
+    {
+      "id": "tech-197",
+      "text": "QUIC connection migration helps mobile clients survive Wi-Fi to cellular handovers without rebuilding TCP state from scratch.",
+      "confidence": 0.88,
+      "tags": [
+        "quic",
+        "mobility",
+        "transport"
+      ]
+    },
+    {
+      "id": "tech-198",
+      "text": "BGP communities and local preference attributes let operators implement traffic engineering policies across provider links.",
+      "confidence": 0.87,
+      "tags": [
+        "bgp",
+        "traffic-engineering",
+        "isp"
+      ]
+    },
+    {
+      "id": "tech-199",
+      "text": "Software-defined networking separates control and data planes, enabling programmable forwarding with OpenFlow or vendor APIs.",
+      "confidence": 0.89,
+      "tags": [
+        "sdn",
+        "openflow",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-200",
+      "text": "Formal methods and typed protocols reduce interoperability bugs; property-based tests complement proofs for edge cases in protocol stacks.",
+      "confidence": 0.86,
+      "tags": [
+        "testing",
+        "protocols",
+        "correctness"
+      ]
+    },
+    {
+      "id": "tech-201",
+      "text": "NRSIP (Neuromorphic Reasoning System Internet Protocol) is a transport protocol designed for secure, verifiable communication between NRS nodes. Every message is wrapped in a PacketEnvelope with a SHA-256 integrity tag computed over the version, sequence, nonce, and ciphertext fields, ensuring no tampering in transit.",
+      "confidence": 0.98,
+      "tags": [
+        "nrsip",
+        "protocol",
+        "nrs",
+        "transport"
+      ]
+    },
+    {
+      "id": "tech-202",
+      "text": "NRS nodes communicate by sending signed NRSIP packets through a gateway chain: edge gateway receives the packet, relay gateway extends the hop chain, policy gateway enforces access control, and the NRS worker pool processes the query through six specialized reasoning lobes.",
+      "confidence": 0.97,
+      "tags": [
+        "nrs",
+        "communication",
+        "gateway",
+        "nrsip"
+      ]
+    },
+    {
+      "id": "tech-203",
+      "text": "The NRSIP hop chain provides an auditable trail of every node that touched a message. Each hop appends a HopRecord containing the node ID, a SHA-256 hash linking to the previous hop, a decision field, and a cryptographic signature. This creates a verifiable chain of custody.",
+      "confidence": 0.97,
+      "tags": [
+        "nrsip",
+        "hop-chain",
+        "audit",
+        "integrity"
+      ]
+    },
+    {
+      "id": "tech-204",
+      "text": "NRSIP integrity gates are a chain of validators applied to every packet before processing: ReplayGate prevents duplicate packets, SequenceGate enforces ordering, FreshnessGate rejects stale messages, TTLGate limits hop count, HopChainGate verifies hash linkage, TierGate enforces access levels, and SecurityProfileGate validates cryptographic requirements.",
+      "confidence": 0.98,
+      "tags": [
+        "nrsip",
+        "integrity",
+        "gates",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-205",
+      "text": "The NRS (Neuromorphic Reasoning System) processes queries through six specialized reasoning lobes: linguistic (language understanding), logical (syllogistic reasoning), mathematical (symbolic computation), spatial (geographic analysis), temporal (chronological reasoning), and creative (novel synthesis). Each lobe contributes a confidence-weighted result.",
+      "confidence": 0.97,
+      "tags": [
+        "nrs",
+        "lobes",
+        "reasoning",
+        "neural"
+      ]
+    },
+    {
+      "id": "tech-206",
+      "text": "NRSIP packets include a validation_tier field (T0 through T4) that determines the depth of processing and the required trust level. T0 handles trivial queries like greetings, T1-T2 handle standard queries, and T3-T4 require multi-lobe integration and higher confidence thresholds.",
+      "confidence": 0.96,
+      "tags": [
+        "nrsip",
+        "validation",
+        "tier",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-207",
+      "text": "The NRS edge gateway is the entry point for all NRSIP traffic. It verifies the envelope tag (SHA-256 over version:sequence:nonce:ciphertext), checks rate limits, and forwards valid packets to the relay gateway. In production, edge gateways run behind a load balancer for high availability.",
+      "confidence": 0.96,
+      "tags": [
+        "nrs",
+        "edge-gateway",
+        "nrsip",
+        "verification"
+      ]
+    },
+    {
+      "id": "tech-208",
+      "text": "NRS uses a Pattern Verification System (PVS-4) as a four-layer cache that stores validated query-response pairs. When a matching pattern is found, the system returns the cached response with high confidence, bypassing the full lobe processing pipeline for faster responses.",
+      "confidence": 0.95,
+      "tags": [
+        "nrs",
+        "pvs",
+        "cache",
+        "pattern"
+      ]
+    },
+    {
+      "id": "tech-209",
+      "text": "The NRS VLT (Volumetric Layered Trust) memory hierarchy provides multi-level storage with increasing permanence: L1 working memory for the current session, L2 short-term for recent patterns, L3 long-term for validated knowledge, and L4 archival for ground truth facts.",
+      "confidence": 0.95,
+      "tags": [
+        "nrs",
+        "vlt",
+        "memory",
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "tech-210",
+      "text": "NRSIP supports post-quantum cryptography using ML-KEM-1024 for key encapsulation and Dilithium3 for digital signatures. This ensures that NRSIP communications remain secure even against future quantum computing attacks on classical RSA and ECDSA.",
+      "confidence": 0.96,
+      "tags": [
+        "nrsip",
+        "post-quantum",
+        "cryptography",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-211",
+      "text": "The NRS H-score (Hallucination score) is a real-time metric that evaluates whether a generated response is consistent with ground truth data from the VLT memory hierarchy and knowledge packs. Responses with high H-scores are flagged or blocked to prevent hallucinated content from reaching users.",
+      "confidence": 0.96,
+      "tags": [
+        "nrs",
+        "h-score",
+        "hallucination",
+        "validation"
+      ]
+    },
+    {
+      "id": "tech-212",
+      "text": "NRS knowledge packs are domain-specific JSON collections of verified facts that serve as ground truth for the reasoning pipeline. The knowledge loader indexes these facts using TF-IDF for fast retrieval, and matches are used by the linguistic lobe to compose factual responses.",
+      "confidence": 0.95,
+      "tags": [
+        "nrs",
+        "knowledge",
+        "tfidf",
+        "facts"
+      ]
+    },
+    {
+      "id": "tech-213",
+      "text": "The NRSIP relay gateway extends the hop chain by appending a signed HopRecord with a hash linked to the previous hop, decrements the TTL counter, and forwards the packet to the policy gateway. If TTL reaches zero, the packet is rejected to prevent infinite forwarding loops.",
+      "confidence": 0.96,
+      "tags": [
+        "nrsip",
+        "relay",
+        "ttl",
+        "hop-chain"
+      ]
+    },
+    {
+      "id": "tech-214",
+      "text": "NRS session management stores multi-turn conversation history in Redis, enabling conversational context across requests. Each session has a configurable TTL and stores up to 50 turns of user-assistant exchanges, allowing the system to reference prior context in responses.",
+      "confidence": 0.94,
+      "tags": [
+        "nrs",
+        "session",
+        "conversation",
+        "redis"
+      ]
+    },
+    {
+      "id": "tech-215",
+      "text": "The NRS GenerativeEngine composes responses without using external language models. It combines validated facts from knowledge packs, lobe processor outputs, and web retrieval results through a CompositionSynthesizer that produces multi-sentence, domain-adaptive responses.",
+      "confidence": 0.95,
+      "tags": [
+        "nrs",
+        "generative",
+        "composition",
+        "engine"
+      ]
+    },
+    {
+      "id": "tech-216",
+      "text": "BGP speakers exchange UPDATE messages containing NLRI and path attributes; the AS_PATH attribute records the sequence of autonomous systems and is central to loop prevention and policy.",
+      "confidence": 0.94,
+      "tags": [
+        "bgp",
+        "routing",
+        "as-path"
+      ]
+    },
+    {
+      "id": "tech-217",
+      "text": "BGP uses TCP port 179 for reliable session establishment between peers; sessions may be iBGP inside an AS or eBGP between ASes, with different next-hop and reflection rules.",
+      "confidence": 0.93,
+      "tags": [
+        "bgp",
+        "tcp",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-218",
+      "text": "Route reflectors reduce full-mesh iBGP requirements by re-advertising routes to clients while preserving basic loop avoidance using cluster IDs and originator IDs.",
+      "confidence": 0.92,
+      "tags": [
+        "bgp",
+        "ibgp",
+        "route-reflector"
+      ]
+    },
+    {
+      "id": "tech-219",
+      "text": "BGP confederations split a large AS into smaller member AS numbers externally while preserving a single routing policy internally, easing iBGP scaling.",
+      "confidence": 0.9,
+      "tags": [
+        "bgp",
+        "confederation",
+        "scaling"
+      ]
+    },
+    {
+      "id": "tech-220",
+      "text": "Multiprotocol BGP (MP-BGP) carries address families beyond IPv4 unicast, such as VPNv4 routes for MPLS L3VPN, using additional AFI/SAFI fields in NLRI.",
+      "confidence": 0.91,
+      "tags": [
+        "bgp",
+        "mpls",
+        "vpn"
+      ]
+    },
+    {
+      "id": "tech-221",
+      "text": "RPKI uses X.509 resource certificates and ROAs to bind prefixes to originating ASNs; routers validate BGP announcements against ROAs when Route Origin Validation is enabled.",
+      "confidence": 0.92,
+      "tags": [
+        "bgp",
+        "rpki",
+        "routing-security"
+      ]
+    },
+    {
+      "id": "tech-222",
+      "text": "OSPF is a link-state IGP that floods LSAs within an area; routers compute shortest paths with Dijkstra’s algorithm on the resulting directed graph.",
+      "confidence": 0.94,
+      "tags": [
+        "ospf",
+        "igp",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-223",
+      "text": "OSPF areas reduce LSA flooding scope; Area 0 is the backbone, and inter-area routes are summarized at ABRs, trading detail for stability and CPU savings.",
+      "confidence": 0.92,
+      "tags": [
+        "ospf",
+        "areas",
+        "abr"
+      ]
+    },
+    {
+      "id": "tech-224",
+      "text": "OSPF neighbor adjacencies on broadcast segments often use DR/BDR election to limit full adjacency meshing while still synchronizing link state reliably.",
+      "confidence": 0.91,
+      "tags": [
+        "ospf",
+        "dr",
+        "broadcast"
+      ]
+    },
+    {
+      "id": "tech-225",
+      "text": "IS-IS, like OSPF, is link-state and supports multi-area designs; it rides directly over Layer 2 and is common in large ISP and data-center fabrics.",
+      "confidence": 0.91,
+      "tags": [
+        "is-is",
+        "igp",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-226",
+      "text": "MPLS labels switch packets across an LSP without per-hop IP lookups in the core; an MPLS header sits between Layer 2 and Layer 3 for label imposition and swapping.",
+      "confidence": 0.93,
+      "tags": [
+        "mpls",
+        "lsp",
+        "switching"
+      ]
+    },
+    {
+      "id": "tech-227",
+      "text": "MPLS Traffic Engineering uses RSVP-TE or segment routing to steer labeled paths around congestion, often with CSPF computing constrained shortest paths.",
+      "confidence": 0.89,
+      "tags": [
+        "mpls",
+        "te",
+        "rsvp-te"
+      ]
+    },
+    {
+      "id": "tech-228",
+      "text": "L3VPN over MPLS uses provider edge routers to map customer VRFs to MP-BGP VPNv4 routes and push labels across the provider core for overlapping private address space.",
+      "confidence": 0.91,
+      "tags": [
+        "mpls",
+        "l3vpn",
+        "vrf"
+      ]
+    },
+    {
+      "id": "tech-229",
+      "text": "VLAN 802.1Q tagging inserts a four-byte Ethertype and TCI field with PCP and DEI for class of service; native VLAN mismatches are a common misconfiguration source.",
+      "confidence": 0.92,
+      "tags": [
+        "vlan",
+        "ethernet",
+        "switching"
+      ]
+    },
+    {
+      "id": "tech-230",
+      "text": "Private VLANs subdivide a VLAN into isolated and community ports at Layer 2, reducing broadcast domains without exploding VLAN counts in multitenant environments.",
+      "confidence": 0.88,
+      "tags": [
+        "vlan",
+        "pvlan",
+        "switching"
+      ]
+    },
+    {
+      "id": "tech-231",
+      "text": "IGMP and MLD manage IPv4 and IPv6 multicast group membership on LANs; routers use PIM to build multicast distribution trees across domains.",
+      "confidence": 0.9,
+      "tags": [
+        "multicast",
+        "igmp",
+        "pim"
+      ]
+    },
+    {
+      "id": "tech-232",
+      "text": "PIM-SM builds shared trees rooted at a rendezvous point and can switch to shortest-path trees for efficiency once receivers and sources are known.",
+      "confidence": 0.89,
+      "tags": [
+        "pim",
+        "multicast",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-233",
+      "text": "SDN centralizes control-plane decisions in controllers while data-plane devices apply forwarding rules; OpenFlow was an early southbound abstraction for flow programming.",
+      "confidence": 0.9,
+      "tags": [
+        "sdn",
+        "openflow",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-234",
+      "text": "Network virtualization overlays (VXLAN, GENEVE) encapsulate Ethernet frames in UDP with a VNI, enabling large Layer 2 domains across Layer 3 underlays with control-plane learning via EVPN.",
+      "confidence": 0.91,
+      "tags": [
+        "vxlan",
+        "evpn",
+        "overlay"
+      ]
+    },
+    {
+      "id": "tech-235",
+      "text": "EVPN uses BGP to advertise MAC/IP reachability and supports multihoming with Ethernet Segment Routes, improving L2/L3 VPN scalability in data centers.",
+      "confidence": 0.9,
+      "tags": [
+        "evpn",
+        "bgp",
+        "datacenter"
+      ]
+    },
+    {
+      "id": "tech-236",
+      "text": "HTTP/3 standardizes HTTP semantics over QUIC, so connections survive NAT rebinding better than TCP and encrypt more of the transport header by default.",
+      "confidence": 0.92,
+      "tags": [
+        "http3",
+        "quic",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-237",
+      "text": "QUIC encrypts most header fields and multiplexes independent streams, reducing head-of-line blocking between streams compared to TCP byte streams carrying HTTP/2 frames.",
+      "confidence": 0.93,
+      "tags": [
+        "quic",
+        "multiplexing",
+        "transport"
+      ]
+    },
+    {
+      "id": "tech-238",
+      "text": "0-RTT resumption in QUIC can reduce latency but may enable replay of early data; servers must apply anti-replay policies for idempotent operations.",
+      "confidence": 0.89,
+      "tags": [
+        "quic",
+        "security",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-239",
+      "text": "WebRTC uses SRTP for encrypted media after DTLS-SRTP keying; signaling is application-defined, while ICE gathers candidate paths including relayed TURN transports.",
+      "confidence": 0.91,
+      "tags": [
+        "webrtc",
+        "srtp",
+        "nat"
+      ]
+    },
+    {
+      "id": "tech-240",
+      "text": "Symmetric NAT complicates hole punching because external port mappings depend on destination; TURN relays traffic when direct peer connectivity fails.",
+      "confidence": 0.9,
+      "tags": [
+        "nat",
+        "stun",
+        "turn"
+      ]
+    },
+    {
+      "id": "tech-241",
+      "text": "Layer-4 load balancing hashes five-tuple fields to pick backends; consistent hashing minimizes churn when pool membership changes for stateful sessions.",
+      "confidence": 0.91,
+      "tags": [
+        "load-balancing",
+        "hashing",
+        "l4"
+      ]
+    },
+    {
+      "id": "tech-242",
+      "text": "Layer-7 load balancers terminate TLS and route by HTTP host and path, enabling canary releases and A/B splits based on headers or cookies.",
+      "confidence": 0.92,
+      "tags": [
+        "load-balancing",
+        "tls",
+        "l7"
+      ]
+    },
+    {
+      "id": "tech-243",
+      "text": "Anycast leverages BGP to announce the same prefix from multiple sites; users reach the nearest site by BGP best-path selection, improving latency and resilience.",
+      "confidence": 0.92,
+      "tags": [
+        "anycast",
+        "bgp",
+        "cdn"
+      ]
+    },
+    {
+      "id": "tech-244",
+      "text": "CDN edge nodes cache objects close to users; origin shield tiers reduce origin load, while stale-while-revalidate policies smooth traffic spikes.",
+      "confidence": 0.91,
+      "tags": [
+        "cdn",
+        "caching",
+        "edge"
+      ]
+    },
+    {
+      "id": "tech-245",
+      "text": "GRE and IP-in-IP encapsulation tunnel IP packets across an underlay; GRE adds a lightweight header but does not encrypt by itself.",
+      "confidence": 0.9,
+      "tags": [
+        "gre",
+        "tunneling",
+        "vpn"
+      ]
+    },
+    {
+      "id": "tech-246",
+      "text": "DMVPN combines multipoint GRE, NHRP, and IPsec to build dynamic hub-and-spoke VPNs where spokes can communicate directly after resolution. Rollouts require key management, MTU awareness, and split-tunnel policy aligned with zero-trust access models.",
+      "confidence": 0.87,
+      "tags": [
+        "vpn",
+        "gre",
+        "ipsec"
+      ]
+    },
+    {
+      "id": "tech-247",
+      "text": "IPsec in tunnel mode encapsulates entire IP packets with ESP for confidentiality and integrity; IKE negotiates CHILD_SA keys and lifetimes.",
+      "confidence": 0.92,
+      "tags": [
+        "ipsec",
+        "esp",
+        "vpn"
+      ]
+    },
+    {
+      "id": "tech-248",
+      "text": "WireGuard uses Curve25519, ChaCha20-Poly1305, BLAKE2s, and HKDF with a minimal configuration surface; it integrates with Linux `wg` and `wg-quick` for routing setup.",
+      "confidence": 0.93,
+      "tags": [
+        "wireguard",
+        "vpn",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-249",
+      "text": "ECMP spreads flows across multiple equal-cost next hops using hashing; polarization can occur if hashing inputs are poorly chosen across layers.",
+      "confidence": 0.89,
+      "tags": [
+        "ecmp",
+        "routing",
+        "datacenter"
+      ]
+    },
+    {
+      "id": "tech-250",
+      "text": "BFD provides sub-second failure detection for routing protocols and link bundles, faster than periodic hello timers alone. Designers weigh convergence time, policy intent, and failure domains when tuning protocols for production traffic.",
+      "confidence": 0.9,
+      "tags": [
+        "bfd",
+        "routing",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-251",
+      "text": "SRv6 encodes a segment list in IPv6 routing headers for source routing; it can replace MPLS labels in some designs with IPv6-native programmability.",
+      "confidence": 0.88,
+      "tags": [
+        "srv6",
+        "ipv6",
+        "segment-routing"
+      ]
+    },
+    {
+      "id": "tech-252",
+      "text": "NetFlow and IPFIX export flow records for traffic analysis; sampled flow reduces overhead while still revealing top talkers and anomalies.",
+      "confidence": 0.91,
+      "tags": [
+        "netflow",
+        "monitoring",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-253",
+      "text": "TCP Fast Open can send data in the first SYN for repeat connections using cookies, reducing latency while requiring careful security considerations.",
+      "confidence": 0.88,
+      "tags": [
+        "tcp",
+        "latency",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-254",
+      "text": "AWS IAM policy documents are JSON with explicit Allow/Deny; Deny overrides Allow, and SCPs constrain what member accounts can ever grant.",
+      "confidence": 0.92,
+      "tags": [
+        "aws",
+        "iam",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-255",
+      "text": "AWS VPC flow logs capture accepted/rejected traffic metadata for subnets or ENIs, feeding security analytics without mirroring full payloads. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.91,
+      "tags": [
+        "aws",
+        "vpc",
+        "logging"
+      ]
+    },
+    {
+      "id": "tech-256",
+      "text": "Amazon S3 versioning retains multiple object versions on overwrite/delete, enabling recovery from accidental changes when combined with lifecycle rules. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.92,
+      "tags": [
+        "aws",
+        "s3",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-257",
+      "text": "AWS KMS provides envelope encryption with data keys wrapped by CMKs; grants and key policies control which principals can decrypt.",
+      "confidence": 0.91,
+      "tags": [
+        "aws",
+        "kms",
+        "encryption"
+      ]
+    },
+    {
+      "id": "tech-258",
+      "text": "Amazon RDS automates backups, patching, and failover for managed relational engines; Multi-AZ uses synchronous replication for durability. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.92,
+      "tags": [
+        "aws",
+        "rds",
+        "database"
+      ]
+    },
+    {
+      "id": "tech-259",
+      "text": "AWS Lambda execution environments reuse warm sandboxes; concurrency limits protect downstream systems, while dead-letter queues capture failed async invokes. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.91,
+      "tags": [
+        "aws",
+        "lambda",
+        "serverless"
+      ]
+    },
+    {
+      "id": "tech-260",
+      "text": "Amazon EKS runs upstream Kubernetes with AWS integrations for IAM, load balancing, and VPC CNI pod networking. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.92,
+      "tags": [
+        "aws",
+        "eks",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-261",
+      "text": "AWS CloudFront is a global CDN that caches at edge PoPs with signed URLs, field-level encryption, and integration with AWS Shield for DDoS mitigation.",
+      "confidence": 0.9,
+      "tags": [
+        "aws",
+        "cloudfront",
+        "cdn"
+      ]
+    },
+    {
+      "id": "tech-262",
+      "text": "GCP IAM binds roles to principals on resources hierarchically; organization policies can restrict resource locations and service account key creation.",
+      "confidence": 0.9,
+      "tags": [
+        "gcp",
+        "iam",
+        "cloud"
+      ]
+    },
+    {
+      "id": "tech-263",
+      "text": "Google Cloud VPC networks are global; subnets are regional, and firewall rules are stateful and defined separately from subnets for flexibility.",
+      "confidence": 0.91,
+      "tags": [
+        "gcp",
+        "vpc",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-264",
+      "text": "Cloud Storage nearline and coldline classes trade access latency and cost; object lifecycle policies transition data automatically. Architects align VPC networking, organization policies, and IAM bindings with data residency and cost guardrails.",
+      "confidence": 0.9,
+      "tags": [
+        "gcp",
+        "storage",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "tech-265",
+      "text": "BigQuery separates storage in Colossus from compute slots; queries scale out but slot contention can slow workloads without reservations or autoscaling.",
+      "confidence": 0.89,
+      "tags": [
+        "gcp",
+        "bigquery",
+        "analytics"
+      ]
+    },
+    {
+      "id": "tech-266",
+      "text": "Cloud Run runs containers request-serviced on Knative-style autoscaling with scale-to-zero, abstracting cluster management for many microservices. Architects align VPC networking, organization policies, and IAM bindings with data residency and cost guardrails.",
+      "confidence": 0.91,
+      "tags": [
+        "gcp",
+        "cloud-run",
+        "serverless"
+      ]
+    },
+    {
+      "id": "tech-267",
+      "text": "Anthos-style hybrid patterns connect on-prem and cloud Kubernetes with consistent policy, though operational complexity remains nontrivial. Architects align VPC networking, organization policies, and IAM bindings with data residency and cost guardrails.",
+      "confidence": 0.87,
+      "tags": [
+        "gcp",
+        "kubernetes",
+        "hybrid-cloud"
+      ]
+    },
+    {
+      "id": "tech-268",
+      "text": "Azure Active Directory (Entra ID) underpins enterprise SSO; conditional access policies enforce device compliance and location-based rules. Engineers connect Entra ID, network security groups, and private endpoints to reduce public exposure of management planes.",
+      "confidence": 0.9,
+      "tags": [
+        "azure",
+        "identity",
+        "sso"
+      ]
+    },
+    {
+      "id": "tech-269",
+      "text": "Azure Virtual Network uses subnets, NSGs, and ASGs to segment traffic; Azure Firewall provides centralized policy enforcement. Engineers connect Entra ID, network security groups, and private endpoints to reduce public exposure of management planes.",
+      "confidence": 0.9,
+      "tags": [
+        "azure",
+        "networking",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-270",
+      "text": "Azure Blob storage tiers hot, cool, and archive for cost optimization; rehydration latency applies when reading archived blobs. Engineers connect Entra ID, network security groups, and private endpoints to reduce public exposure of management planes.",
+      "confidence": 0.91,
+      "tags": [
+        "azure",
+        "storage",
+        "archive"
+      ]
+    },
+    {
+      "id": "tech-271",
+      "text": "AKS provides managed Kubernetes on Azure with integrations for Azure AD workload identity and CSI drivers for secrets and disks.",
+      "confidence": 0.91,
+      "tags": [
+        "azure",
+        "aks",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-272",
+      "text": "Azure Functions consumption plan bills per execution and scales dynamically; durable functions orchestrate long-running workflows with checkpoints. Engineers connect Entra ID, network security groups, and private endpoints to reduce public exposure of management planes.",
+      "confidence": 0.9,
+      "tags": [
+        "azure",
+        "functions",
+        "serverless"
+      ]
+    },
+    {
+      "id": "tech-273",
+      "text": "Cloud-native applications favor declarative APIs, health-checked processes, and graceful shutdown signals; they assume unreliable nodes and networks. Resilience patterns combine timeouts, retries with idempotency, bulkheads, and graceful degradation under overload.",
+      "confidence": 0.91,
+      "tags": [
+        "cloud-native",
+        "architecture",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-274",
+      "text": "Serverless databases like DynamoDB on-demand scale throughput elastically, but hot partitions require careful partition key design to avoid throttling. Cold starts, concurrency limits, and IAM-to-resource wiring are common pitfalls when moving stateful logic to functions.",
+      "confidence": 0.9,
+      "tags": [
+        "serverless",
+        "dynamodb",
+        "nosql"
+      ]
+    },
+    {
+      "id": "tech-275",
+      "text": "AWS Step Functions coordinates distributed components with state machines, retries, and human approval tasks without bespoke orchestration code. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.9,
+      "tags": [
+        "aws",
+        "step-functions",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "tech-276",
+      "text": "GCP Pub/Sub offers at-least-once delivery with ordering keys for related messages; subscribers acknowledge messages to remove them from the backlog.",
+      "confidence": 0.91,
+      "tags": [
+        "gcp",
+        "pubsub",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-277",
+      "text": "Azure Service Bus provides queues and topics with dead-lettering and sessions for ordered processing in enterprise integration scenarios. Engineers connect Entra ID, network security groups, and private endpoints to reduce public exposure of management planes.",
+      "confidence": 0.9,
+      "tags": [
+        "azure",
+        "service-bus",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-278",
+      "text": "Multi-cloud networking often uses private interconnects or VPNs; data egress fees and inconsistent IAM models complicate portability. Teams validate designs with lab tests, capacity models, and staged rollouts to limit outage blast radius.",
+      "confidence": 0.88,
+      "tags": [
+        "multi-cloud",
+        "networking",
+        "cost"
+      ]
+    },
+    {
+      "id": "tech-279",
+      "text": "Cloud FinOps practices allocate shared costs, right-size instances, and use savings plans or committed use discounts to reduce waste. Budget owners review anomalies with tagging discipline so shared responsibility maps spend to products and teams.",
+      "confidence": 0.89,
+      "tags": [
+        "cloud",
+        "finops",
+        "cost"
+      ]
+    },
+    {
+      "id": "tech-280",
+      "text": "Infrastructure as code with Terraform uses dependency graphs and state files; remote backends and state locking prevent concurrent corruption. State backends, locking, and module versioning prevent destructive races and silent configuration skew.",
+      "confidence": 0.93,
+      "tags": [
+        "terraform",
+        "iac",
+        "devops"
+      ]
+    },
+    {
+      "id": "tech-281",
+      "text": "Pulumi allows IaC in general-purpose languages, enabling richer abstractions and tests, at the cost of more complex dependency management. Reviews treat infrastructure changes like application code with tests, policy checks, and peer review before apply.",
+      "confidence": 0.89,
+      "tags": [
+        "pulumi",
+        "iac",
+        "cloud"
+      ]
+    },
+    {
+      "id": "tech-282",
+      "text": "Crossplane extends Kubernetes to provision cloud resources using CRDs, aligning app and infra reconciliation loops in one control plane. Platform teams standardize RBAC, admission policies, and cluster upgrades while protecting etcd availability, isolating workloads with namespaces, quotas, and network policies where appropriate.",
+      "confidence": 0.88,
+      "tags": [
+        "crossplane",
+        "kubernetes",
+        "iac"
+      ]
+    },
+    {
+      "id": "tech-283",
+      "text": "Service mesh data planes like Envoy perform retries, timeouts, and circuit breaking with fine-grained per-route statistics. Filters extend behavior for auth, rate limits, and observability while keeping data plane configuration auditable.",
+      "confidence": 0.91,
+      "tags": [
+        "envoy",
+        "service-mesh",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-284",
+      "text": "Istio configures Envoy sidecars with VirtualServices and DestinationRules, enabling traffic shifting and subset load balancing by labels. Operators manage CRDs, sidecar resources, and mTLS rollout carefully to avoid breaking east-west traffic during upgrades.",
+      "confidence": 0.9,
+      "tags": [
+        "istio",
+        "service-mesh",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-285",
+      "text": "Linkerd’s minimalist control plane focuses on reliability and performance with a lightweight proxy, trading some features for operational simplicity. Platform teams standardize RBAC, admission policies, and cluster upgrades while protecting etcd availability, isolating workloads with namespaces, quotas, and network policies where appropriate.",
+      "confidence": 0.88,
+      "tags": [
+        "linkerd",
+        "service-mesh",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-286",
+      "text": "Cloud KMS HSM-backed keys anchor trust for database TDE and disk encryption; key rotation policies limit long-lived ciphertext exposure. Key rotation, envelope encryption, and access auditing remain essential even when algorithms are strong.",
+      "confidence": 0.9,
+      "tags": [
+        "kms",
+        "hsm",
+        "encryption"
+      ]
+    },
+    {
+      "id": "tech-287",
+      "text": "Relational algebra underpins SQL semantics: selections, projections, joins, and aggregations map to operator trees executed by the database engine. DBAs pair schema design with index strategy, statistics maintenance, and isolation tuning for predictable query latency.",
+      "confidence": 0.92,
+      "tags": [
+        "sql",
+        "relational",
+        "query-optimization"
+      ]
+    },
+    {
+      "id": "tech-288",
+      "text": "B-tree indexes support range scans and point lookups with logarithmic depth; clustered indexes determine physical row order in many engines.",
+      "confidence": 0.93,
+      "tags": [
+        "indexing",
+        "btree",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-289",
+      "text": "Covering indexes include all columns needed by a query, enabling index-only scans that avoid heap lookups entirely. Profiling identifies whether CPU, memory, IO, or coordination dominates before micro-optimizing hot paths.",
+      "confidence": 0.91,
+      "tags": [
+        "indexing",
+        "performance",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-290",
+      "text": "Partial indexes store rows matching a predicate, saving space and speeding selective queries when predicates align. Operators monitor bloat, autovacuum progress, and replication lag while planning major version upgrades carefully.",
+      "confidence": 0.9,
+      "tags": [
+        "indexing",
+        "postgres",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-291",
+      "text": "Materialized views precompute query results and require refresh strategies: incremental maintenance or periodic rebuilds depending on engine capabilities. DBAs pair schema design with index strategy, statistics maintenance, and isolation tuning for predictable query latency.",
+      "confidence": 0.9,
+      "tags": [
+        "sql",
+        "materialized-view",
+        "warehouse"
+      ]
+    },
+    {
+      "id": "tech-292",
+      "text": "Serializable isolation prevents anomalies like write skew using techniques such as SSI in PostgreSQL, which tracks rw-dependencies to detect dangerous structures.",
+      "confidence": 0.89,
+      "tags": [
+        "isolation",
+        "serializable",
+        "postgres"
+      ]
+    },
+    {
+      "id": "tech-293",
+      "text": "Snapshot isolation lets transactions read a consistent snapshot while writes create new versions; anomalies like write skew remain possible without extra checks.",
+      "confidence": 0.9,
+      "tags": [
+        "isolation",
+        "snapshot",
+        "mvcc"
+      ]
+    },
+    {
+      "id": "tech-294",
+      "text": "Eventual consistency means replicas converge without guaranteeing immediate reads-after-writes; conflict resolution rules define observed semantics. Data models must match access patterns; secondary indexes and consistency options carry operational tradeoffs.",
+      "confidence": 0.92,
+      "tags": [
+        "eventual-consistency",
+        "nosql",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-295",
+      "text": "Linearizability is stronger than sequential consistency and matches a single atomic register with real-time ordering; it is costly in wide-area systems.",
+      "confidence": 0.88,
+      "tags": [
+        "consistency",
+        "distributed-systems",
+        "cap"
+      ]
+    },
+    {
+      "id": "tech-296",
+      "text": "Database sharding splits rows by shard key ranges or hashing; cross-shard transactions require two-phase commit or application-level sagas. DBAs pair schema design with index strategy, statistics maintenance, and isolation tuning for predictable query latency.",
+      "confidence": 0.91,
+      "tags": [
+        "sharding",
+        "sql",
+        "scaling"
+      ]
+    },
+    {
+      "id": "tech-297",
+      "text": "Read replicas offload analytics traffic; replication lag causes stale reads unless applications use quorum reads or causal tracking. Operators measure replication lag, conflict rates, and failover drills because assumptions fail during incidents.",
+      "confidence": 0.91,
+      "tags": [
+        "replication",
+        "lag",
+        "database"
+      ]
+    },
+    {
+      "id": "tech-298",
+      "text": "Synchronous replication waits for remote acknowledgment before commit, trading latency for durability; async replication favors throughput with risk of loss.",
+      "confidence": 0.92,
+      "tags": [
+        "replication",
+        "durability",
+        "ha"
+      ]
+    },
+    {
+      "id": "tech-299",
+      "text": "PostgreSQL logical decoding streams row changes for CDC consumers, enabling incremental warehouses and cache updates without polling. Operators monitor bloat, autovacuum progress, and replication lag while planning major version upgrades carefully.",
+      "confidence": 0.9,
+      "tags": [
+        "postgres",
+        "cdc",
+        "streaming"
+      ]
+    },
+    {
+      "id": "tech-300",
+      "text": "MongoDB WiredTiger uses B-trees with cache-aware eviction; retryable writes and causal consistency sessions improve application semantics. Teams design shard keys to avoid hotspots, and they test failover behavior under realistic client retry semantics.",
+      "confidence": 0.89,
+      "tags": [
+        "mongodb",
+        "storage-engine",
+        "nosql"
+      ]
+    },
+    {
+      "id": "tech-301",
+      "text": "Cassandra’s tunable consistency lets clients pick per-operation CL; LWT provides lightweight transactions with a price in latency. Data models must match access patterns; secondary indexes and consistency options carry operational tradeoffs.",
+      "confidence": 0.88,
+      "tags": [
+        "cassandra",
+        "consistency",
+        "nosql"
+      ]
+    },
+    {
+      "id": "tech-302",
+      "text": "Redis Streams models append-only logs with consumer groups for workload partitioning and at-least-once delivery with acknowledgments. Ordering, delivery semantics, and poison-queue handling must match business invariants for each event type.",
+      "confidence": 0.9,
+      "tags": [
+        "redis",
+        "streams",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-303",
+      "text": "Redis cluster shards keys across masters with hash slots; replicas failover via gossip-based failure detection. Clients must handle MOVED/ASK redirections and refresh slot maps when the cluster topology changes during resharding.",
+      "confidence": 0.89,
+      "tags": [
+        "redis",
+        "clustering",
+        "sharding"
+      ]
+    },
+    {
+      "id": "tech-304",
+      "text": "Time-series databases optimize for high ingest and time-range queries via compression, downsampling, and specialized indexes like Beringer-style structures. Retention, downsampling, and cardinality controls prevent telemetry systems from becoming cost and query bottlenecks.",
+      "confidence": 0.89,
+      "tags": [
+        "timeseries",
+        "database",
+        "metrics"
+      ]
+    },
+    {
+      "id": "tech-305",
+      "text": "InfluxDB and Prometheus differ: Prometheus scrapes metrics with a pull model and TSDB local to each server, while many TSDBs accept pushes.",
+      "confidence": 0.88,
+      "tags": [
+        "prometheus",
+        "timeseries",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-306",
+      "text": "Graph databases expose traversals and pattern matching; index-free adjacency speeds local hops but global queries still need planning. Query planners optimize traversals differently from relational joins; indexing strategies follow access patterns.",
+      "confidence": 0.89,
+      "tags": [
+        "graph-database",
+        "cypher",
+        "queries"
+      ]
+    },
+    {
+      "id": "tech-307",
+      "text": "RDF triple stores support SPARQL and semantic reasoning; Blazegraph and Jena differ in storage layouts and inference capabilities. Ontology design choices affect query complexity, materialized views, and how much inference runs at query time versus load time.",
+      "confidence": 0.86,
+      "tags": [
+        "rdf",
+        "sparql",
+        "graph"
+      ]
+    },
+    {
+      "id": "tech-308",
+      "text": "OLAP column stores batch reads and vectorize execution; sort keys and zone maps prune blocks before decompression. Warehouse design separates ingestion freshness from query SLAs, often using layered models and incremental loads.",
+      "confidence": 0.91,
+      "tags": [
+        "olap",
+        "columnar",
+        "analytics"
+      ]
+    },
+    {
+      "id": "tech-309",
+      "text": "Star schemas centralize facts in a fact table with dimension tables; snowflake schemas normalize dimensions to reduce redundancy. Modeling choices affect join performance and late-arriving facts; surrogate keys and slowly changing dimensions matter.",
+      "confidence": 0.9,
+      "tags": [
+        "warehouse",
+        "star-schema",
+        "sql"
+      ]
+    },
+    {
+      "id": "tech-310",
+      "text": "Slowly changing dimensions track historical attribute changes with Type 1 overwrite, Type 2 new rows, or Type 3 limited history columns.",
+      "confidence": 0.88,
+      "tags": [
+        "warehouse",
+        "scd",
+        "modeling"
+      ]
+    },
+    {
+      "id": "tech-311",
+      "text": "Foreign data wrappers in PostgreSQL query remote SQL and NoSQL sources, pushing predicates when possible to reduce data movement. Operators monitor bloat, autovacuum progress, and replication lag while planning major version upgrades carefully.",
+      "confidence": 0.88,
+      "tags": [
+        "postgres",
+        "fdw",
+        "integration"
+      ]
+    },
+    {
+      "id": "tech-312",
+      "text": "CockroachDB ranges split automatically; Raft leaders per range replicate writes, and the distributed SQL layer serializes transactions with concurrency control.",
+      "confidence": 0.88,
+      "tags": [
+        "cockroachdb",
+        "distributed-sql",
+        "raft"
+      ]
+    },
+    {
+      "id": "tech-313",
+      "text": "Spanner TrueTime bounds clock uncertainty using GPS and atomic clocks, enabling external consistency for globally ordered commits. Application developers still choose keys to avoid hotspots because throughput remains sensitive to shard load imbalance.",
+      "confidence": 0.87,
+      "tags": [
+        "spanner",
+        "distributed-sql",
+        "timestamps"
+      ]
+    },
+    {
+      "id": "tech-314",
+      "text": "Amazon Aurora separates storage volume from compute; the storage layer handles redo replication and crash recovery across AZs. Teams integrate services with IAM least privilege, CloudTrail auditing, and infrastructure-as-code for repeatable environments.",
+      "confidence": 0.9,
+      "tags": [
+        "aurora",
+        "aws",
+        "database"
+      ]
+    },
+    {
+      "id": "tech-315",
+      "text": "Neptune supports both property graph Gremlin and RDF SPARQL endpoints, targeting graph workloads with managed operations. Query planners optimize traversals differently from relational joins; indexing strategies follow access patterns.",
+      "confidence": 0.87,
+      "tags": [
+        "neptune",
+        "graph-database",
+        "aws"
+      ]
+    },
+    {
+      "id": "tech-316",
+      "text": "SQLite write-ahead logging allows concurrent readers during writes; busy timeouts handle lock contention in embedded scenarios. Resource constraints push developers toward deterministic behavior, careful ISR usage, and minimal dynamic allocation.",
+      "confidence": 0.92,
+      "tags": [
+        "sqlite",
+        "wal",
+        "embedded"
+      ]
+    },
+    {
+      "id": "tech-317",
+      "text": "DuckDB embeds an analytical SQL engine with vectorized execution, suited for local OLAP and data science workflows without a server.",
+      "confidence": 0.9,
+      "tags": [
+        "duckdb",
+        "olap",
+        "analytics"
+      ]
+    },
+    {
+      "id": "tech-318",
+      "text": "ClickHouse merges parts in the background for high ingest; ReplacingMergeTree engines deduplicate rows eventually with caveats. Warehouse design separates ingestion freshness from query SLAs, often using layered models and incremental loads.",
+      "confidence": 0.88,
+      "tags": [
+        "clickhouse",
+        "olap",
+        "analytics"
+      ]
+    },
+    {
+      "id": "tech-319",
+      "text": "CUDA exposes GPU parallelism via kernels, thread blocks, and warps; coalesced memory access patterns dramatically affect throughput. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.93,
+      "tags": [
+        "cuda",
+        "gpu",
+        "parallel"
+      ]
+    },
+    {
+      "id": "tech-320",
+      "text": "Tensor cores on NVIDIA GPUs accelerate mixed-precision matrix multiply-accumulate for deep learning training when frameworks map ops appropriately. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.91,
+      "tags": [
+        "gpu",
+        "tensor-core",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-321",
+      "text": "ROCm provides an open software stack for AMD GPUs; portability from CUDA often requires kernel rewrites or higher-level frameworks. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.88,
+      "tags": [
+        "rocm",
+        "gpu",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-322",
+      "text": "Model serving systems batch requests adaptively to raise GPU utilization while meeting latency SLOs; dynamic batching trades tail latency for throughput.",
+      "confidence": 0.9,
+      "tags": [
+        "model-serving",
+        "gpu",
+        "latency"
+      ]
+    },
+    {
+      "id": "tech-323",
+      "text": "TorchScript and ONNX export graphs for deployment runtimes like TensorRT, enabling operator fusion and kernel autotuning. Serving stacks optimize batching, precision, and hardware placement while meeting tail-latency objectives.",
+      "confidence": 0.89,
+      "tags": [
+        "onnx",
+        "inference",
+        "optimization"
+      ]
+    },
+    {
+      "id": "tech-324",
+      "text": "Triton Inference Server hosts multiple frameworks behind a unified API with ensemble pipelines and concurrent model instances. Serving stacks optimize batching, precision, and hardware placement while meeting tail-latency objectives.",
+      "confidence": 0.88,
+      "tags": [
+        "triton",
+        "inference",
+        "serving"
+      ]
+    },
+    {
+      "id": "tech-325",
+      "text": "Kubernetes device plugins advertise GPUs to the scheduler; fractional GPUs remain vendor-specific though MIG on A100 partitions hardware. Platform teams standardize RBAC, admission policies, and cluster upgrades while protecting etcd availability, isolating workloads with namespaces, quotas, and network policies where appropriate.",
+      "confidence": 0.88,
+      "tags": [
+        "kubernetes",
+        "gpu",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "tech-326",
+      "text": "MLflow tracks experiments, packages models, and registers versions; reproducibility still requires pinning dependencies and data snapshots. Model promotion gates compare offline metrics with production monitoring before aliases move traffic to new versions.",
+      "confidence": 0.9,
+      "tags": [
+        "mlflow",
+        "mlops",
+        "lineage"
+      ]
+    },
+    {
+      "id": "tech-327",
+      "text": "Kubeflow pipelines compile DAGs of containerized steps on Kubernetes, enabling scheduled training and reusable components. Platform teams standardize RBAC, admission policies, and cluster upgrades while protecting etcd availability, isolating workloads with namespaces, quotas, and network policies where appropriate.",
+      "confidence": 0.88,
+      "tags": [
+        "kubeflow",
+        "mlops",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-328",
+      "text": "Feature stores like Feast provide online and offline feature retrieval with point-in-time correctness to prevent training-serving skew. Data scientists coordinate entity keys and TTLs with platform teams so backfills do not silently change historical training labels.",
+      "confidence": 0.91,
+      "tags": [
+        "feature-store",
+        "mlops",
+        "data"
+      ]
+    },
+    {
+      "id": "tech-329",
+      "text": "Vector indexes such as HNSW offer approximate nearest neighbor search with recall/latency tradeoffs; parameters like M and efConstruction tune behavior.",
+      "confidence": 0.9,
+      "tags": [
+        "vector-database",
+        "hnsw",
+        "embeddings"
+      ]
+    },
+    {
+      "id": "tech-330",
+      "text": "FAISS implements GPU and CPU ANN indexes for billion-scale vectors; IVF partitions space to narrow search candidates. Parameter tuning balances recall against query latency, and periodic retraining may require full index rebuilds at scale.",
+      "confidence": 0.89,
+      "tags": [
+        "faiss",
+        "embeddings",
+        "search"
+      ]
+    },
+    {
+      "id": "tech-331",
+      "text": "Embeddings map discrete tokens or documents into dense vectors; cosine similarity often measures semantic proximity in retrieval pipelines. Normalization and distance metrics should match training assumptions so ranking remains calibrated across corpora.",
+      "confidence": 0.92,
+      "tags": [
+        "embeddings",
+        "nlp",
+        "search"
+      ]
+    },
+    {
+      "id": "tech-332",
+      "text": "Mixed-precision training with loss scaling maintains numerical stability while using FP16/BF16 tensors; GradScaler in PyTorch automates dynamic scaling. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.9,
+      "tags": [
+        "mixed-precision",
+        "training",
+        "gpu"
+      ]
+    },
+    {
+      "id": "tech-333",
+      "text": "Gradient checkpointing trades extra forward recomputation for lower activation memory, enabling larger models per GPU. Tuning considers allocator behavior, fragmentation, and NUMA locality for large in-process heaps or databases.",
+      "confidence": 0.89,
+      "tags": [
+        "training",
+        "memory",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "tech-334",
+      "text": "Pipeline parallelism splits layers across devices; microbatch scheduling overlaps compute and communication to hide bubbles. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.88,
+      "tags": [
+        "parallelism",
+        "training",
+        "gpu"
+      ]
+    },
+    {
+      "id": "tech-335",
+      "text": "Tensor parallelism shards individual layers across GPUs with all-reduce collectives; it requires high-bandwidth interconnects for efficiency. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.88,
+      "tags": [
+        "tensor-parallel",
+        "gpu",
+        "nccl"
+      ]
+    },
+    {
+      "id": "tech-336",
+      "text": "NVIDIA Collective Communications Library (NCCL) optimizes all-reduce and all-gather across GPUs and nodes for training frameworks. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.9,
+      "tags": [
+        "nccl",
+        "distributed-training",
+        "gpu"
+      ]
+    },
+    {
+      "id": "tech-337",
+      "text": "Horovod wraps optimizers with ring-allreduce for data-parallel training across clusters using MPI or gloo backends. Production systems version datasets, features, and models while monitoring drift, latency, and error budgets continuously.",
+      "confidence": 0.87,
+      "tags": [
+        "horovod",
+        "distributed-training",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-338",
+      "text": "JAX composes transformations like grad, vmap, and pmap for functional array programs; XLA compiles to efficient GPU/TPU kernels. Production systems version datasets, features, and models while monitoring drift, latency, and error budgets continuously.",
+      "confidence": 0.89,
+      "tags": [
+        "jax",
+        "xla",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-339",
+      "text": "TPUs are systolic arrays optimized for large batched matrix multiplies; host offload and HBM bandwidth dominate performance tuning. Production systems version datasets, features, and models while monitoring drift, latency, and error budgets continuously.",
+      "confidence": 0.88,
+      "tags": [
+        "tpu",
+        "accelerators",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-340",
+      "text": "Model quantization-aware training simulates low-bit weights during optimization, improving accuracy of INT8 deployment compared to post-training quantization alone. Serving stacks optimize batching, precision, and hardware placement while meeting tail-latency objectives.",
+      "confidence": 0.89,
+      "tags": [
+        "quantization",
+        "training",
+        "inference"
+      ]
+    },
+    {
+      "id": "tech-341",
+      "text": "Continuous batching for LLM inference schedules new tokens into running batches to improve throughput on variable-length requests. Serving stacks optimize batching, precision, and hardware placement while meeting tail-latency objectives.",
+      "confidence": 0.88,
+      "tags": [
+        "llm",
+        "inference",
+        "serving"
+      ]
+    },
+    {
+      "id": "tech-342",
+      "text": "Speculative decoding uses a smaller draft model to propose tokens verified by a larger model, reducing steps for latency-sensitive chat.",
+      "confidence": 0.86,
+      "tags": [
+        "llm",
+        "inference",
+        "optimization"
+      ]
+    },
+    {
+      "id": "tech-343",
+      "text": "GPU direct storage paths reduce CPU copies for analytics; similar ideas appear in ML dataloaders with pinned memory and prefetching.",
+      "confidence": 0.87,
+      "tags": [
+        "gpu",
+        "io",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-344",
+      "text": "Synthetic monitoring of inference endpoints tracks p95 latency and error rates; autoscaling policies should avoid flapping on short spikes. SREs connect metrics, logs, and traces with SLOs and runbooks so alerts point to actionable mitigation steps.",
+      "confidence": 0.88,
+      "tags": [
+        "model-serving",
+        "observability",
+        "sre"
+      ]
+    },
+    {
+      "id": "tech-345",
+      "text": "Deterministic GPU operations are challenging; setting seeds and cudnn deterministic flags improves reproducibility at some performance cost. Performance tuning balances kernel occupancy, memory bandwidth, and host-device transfer overlap for target batch sizes.",
+      "confidence": 0.87,
+      "tags": [
+        "reproducibility",
+        "gpu",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-346",
+      "text": "OAuth 2.0 resource owners authorize clients via authorization servers; refresh tokens enable long-lived sessions without repeating user consent when allowed.",
+      "confidence": 0.91,
+      "tags": [
+        "oauth2",
+        "tokens",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-347",
+      "text": "PKCE replaces static client secrets for public clients by proving possession of a code verifier during token exchange, blocking authorization code interception.",
+      "confidence": 0.92,
+      "tags": [
+        "oauth2",
+        "pkce",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-348",
+      "text": "OpenID Connect’s `nonce` claim binds ID tokens to authentication requests, mitigating token replay in implicit-like flows. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.9,
+      "tags": [
+        "oidc",
+        "jwt",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-349",
+      "text": "SAML assertions carry conditions like `NotOnOrAfter`; clock skew between IdP and SP can cause failures if not tolerated. Service providers validate XML signatures against trusted keys and audience restrictions to prevent assertion replay across tenants.",
+      "confidence": 0.89,
+      "tags": [
+        "saml",
+        "sso",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "tech-350",
+      "text": "mTLS requires client certificates issued by a trusted CA; service meshes automate rotation and issuance via SPIFFE identities. Certificate lifetimes, stapling, and cipher suite policy require ongoing maintenance as standards and clients evolve.",
+      "confidence": 0.92,
+      "tags": [
+        "mtls",
+        "tls",
+        "service-mesh"
+      ]
+    },
+    {
+      "id": "tech-351",
+      "text": "HSMs generate and store keys in tamper-resistant hardware; performance limits often push bulk crypto to session keys derived from HSM-wrapped keys.",
+      "confidence": 0.9,
+      "tags": [
+        "hsm",
+        "pki",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-352",
+      "text": "PKI hierarchies anchor trust in root CAs; certificate transparency logs provide append-only monitoring of issued certificates. Trust stores, pinning strategies, and CT monitoring must align with client diversity and enterprise management tools.",
+      "confidence": 0.91,
+      "tags": [
+        "pki",
+        "ct",
+        "tls"
+      ]
+    },
+    {
+      "id": "tech-353",
+      "text": "Certificate pinning embeds expected public keys or SPKI hashes in apps to resist rogue CAs, but rotation requires app updates unless using dynamic pinning.",
+      "confidence": 0.88,
+      "tags": [
+        "certificate-pinning",
+        "tls",
+        "mobile"
+      ]
+    },
+    {
+      "id": "tech-354",
+      "text": "CORS allows browsers to relax same-origin policy with explicit `Access-Control-Allow-Origin`; misconfigured wildcards with credentials are dangerous. Compatibility testing spans engines because subtle differences affect storage APIs, timing, and security boundaries.",
+      "confidence": 0.92,
+      "tags": [
+        "cors",
+        "web-security",
+        "browser"
+      ]
+    },
+    {
+      "id": "tech-355",
+      "text": "Content Security Policy `script-src` restricts JavaScript origins; nonces per response beat unsafe-inline when templating carefully. Report-only mode helps teams discover breakage before enforcement blocks legitimate assets or third-party widgets.",
+      "confidence": 0.91,
+      "tags": [
+        "csp",
+        "xss",
+        "web-security"
+      ]
+    },
+    {
+      "id": "tech-356",
+      "text": "XSS arises when untrusted input becomes executable HTML; context-aware escaping and templating systems reduce injection points. Content Security Policy complements escaping by limiting where scripts may load even when a template bug slips through review.",
+      "confidence": 0.93,
+      "tags": [
+        "xss",
+        "web-security",
+        "html"
+      ]
+    },
+    {
+      "id": "tech-357",
+      "text": "CSRF attacks forge authenticated requests via cookies; SameSite cookies and anti-CSRF tokens reduce risk for state-changing operations. Double-submit cookies and custom headers add defense in depth for APIs consumed by first-party JavaScript.",
+      "confidence": 0.92,
+      "tags": [
+        "csrf",
+        "cookies",
+        "web-security"
+      ]
+    },
+    {
+      "id": "tech-358",
+      "text": "SQL injection concatenates user input into queries; prepared statements bind parameters so the database never interprets input as SQL structure.",
+      "confidence": 0.94,
+      "tags": [
+        "sql-injection",
+        "prepared-statements",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-359",
+      "text": "Command injection in shell wrappers occurs when inputs reach `exec` calls; allowlists and separate argument arrays mitigate it. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.91,
+      "tags": [
+        "injection",
+        "shell",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-360",
+      "text": "Rate limiting with token buckets caps burst traffic; user-based and IP-based keys differ in fairness behind NAT. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.91,
+      "tags": [
+        "rate-limiting",
+        "apis",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-361",
+      "text": "WAF rules inspect HTTP for signatures and anomalies; false positives require tuning and logging in detection-only modes first. Rule tuning balances false positives against coverage; shadow mode helps validate signatures before enforcement.",
+      "confidence": 0.9,
+      "tags": [
+        "waf",
+        "web-security",
+        "operations"
+      ]
+    },
+    {
+      "id": "tech-362",
+      "text": "Zero trust network access brokers authenticate each session and authorize per application, replacing broad VPN lateral movement. Continuous verification replaces implicit trust, combining identity, device health, and least-privilege access policies.",
+      "confidence": 0.9,
+      "tags": [
+        "zero-trust",
+        "ztna",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-363",
+      "text": "Device posture checks verify OS patch levels and EDR health before granting access to sensitive SaaS via conditional access policies.",
+      "confidence": 0.89,
+      "tags": [
+        "zero-trust",
+        "mdm",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-364",
+      "text": "Secrets managers rotate database credentials and inject short-lived leases; embedding secrets in images remains an anti-pattern. Workloads fetch credentials at runtime with IAM-scoped permissions, and audit logs show which principal accessed each secret version.",
+      "confidence": 0.91,
+      "tags": [
+        "secrets-management",
+        "vault",
+        "devops"
+      ]
+    },
+    {
+      "id": "tech-365",
+      "text": "SBOMs enumerate dependencies for vulnerability response; SPDX and CycloneDX are common interchange formats. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.9,
+      "tags": [
+        "sbom",
+        "supply-chain",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-366",
+      "text": "Sigstore Cosign signs OCI images with transparency logs, improving software supply chain assurance for Kubernetes admissions. Platform teams standardize RBAC, admission policies, and cluster upgrades while protecting etcd availability, isolating workloads with namespaces, quotas, and network policies where appropriate.",
+      "confidence": 0.88,
+      "tags": [
+        "cosign",
+        "supply-chain",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-367",
+      "text": "Subresource Integrity hashes for `<script src>` ensure CDNs cannot silently alter JavaScript without detection. Developers pin expected digests after vendor verification and update hashes deliberately when upgrading libraries during maintenance windows.",
+      "confidence": 0.92,
+      "tags": [
+        "sri",
+        "web-security",
+        "integrity"
+      ]
+    },
+    {
+      "id": "tech-368",
+      "text": "LDAP binds authenticate directory users; LDAPS and StartTLS protect credentials in transit against passive eavesdropping. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.9,
+      "tags": [
+        "ldap",
+        "directory",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-369",
+      "text": "Kerberoasting extracts service ticket material offline if service accounts use weak passwords; strong random passwords and gMSAs mitigate. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.87,
+      "tags": [
+        "kerberos",
+        "active-directory",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-370",
+      "text": "Passkeys use WebAuthn with public-key credentials bound to origins, resisting phishing better than passwords alone. Account recovery flows must be designed carefully so attackers cannot swap factors or social-engineer help desks to bypass possession proofs.",
+      "confidence": 0.9,
+      "tags": [
+        "webauthn",
+        "passkeys",
+        "authentication"
+      ]
+    },
+    {
+      "id": "tech-371",
+      "text": "Row-level security in PostgreSQL enforces predicates per role, centralizing authorization close to data for multi-tenant apps. Operators monitor bloat, autovacuum progress, and replication lag while planning major version upgrades carefully.",
+      "confidence": 0.89,
+      "tags": [
+        "rls",
+        "postgres",
+        "authorization"
+      ]
+    },
+    {
+      "id": "tech-372",
+      "text": "Field-level encryption protects especially sensitive columns even when DB backups leak; key management complexity rises accordingly. Key rotation, envelope encryption, and access auditing remain essential even when algorithms are strong.",
+      "confidence": 0.89,
+      "tags": [
+        "encryption",
+        "database",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-373",
+      "text": "DDoS defenses combine scrubbing centers, anycast absorption, and application-layer challenges; volumetric attacks differ from slowloris styles. Capacity planning includes upstream provider mitigations and origin protection because application-layer floods may bypass naive rate limits.",
+      "confidence": 0.9,
+      "tags": [
+        "ddos",
+        "network-security",
+        "availability"
+      ]
+    },
+    {
+      "id": "tech-374",
+      "text": "TLS 1.3 middlebox compatibility issues historically caused fallbacks; enterprises must update inspection appliances to support modern handshakes. Certificate lifetimes, stapling, and cipher suite policy require ongoing maintenance as standards and clients evolve.",
+      "confidence": 0.87,
+      "tags": [
+        "tls",
+        "middlebox",
+        "networking"
+      ]
+    },
+    {
+      "id": "tech-375",
+      "text": "OCSP must-staple encourages servers to staple revocation status, reducing privacy leaks and client failures when OCSP responders are unreachable. Certificate lifetimes, stapling, and cipher suite policy require ongoing maintenance as standards and clients evolve.",
+      "confidence": 0.88,
+      "tags": [
+        "ocsp",
+        "tls",
+        "pki"
+      ]
+    },
+    {
+      "id": "tech-376",
+      "text": "JWT algorithms must be explicitly allowed; `none` algorithm attacks and key confusion between HS256/RS256 have plagued libraries in the past.",
+      "confidence": 0.9,
+      "tags": [
+        "jwt",
+        "security",
+        "crypto"
+      ]
+    },
+    {
+      "id": "tech-377",
+      "text": "API keys identify projects but are not fine-grained user consent; pairing keys with OAuth user tokens improves auditability. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.89,
+      "tags": [
+        "api-keys",
+        "oauth",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-378",
+      "text": "Schedulers balance throughput and latency; Linux CFS approximates fair CPU time with virtual runtime red-black trees per cgroup. Fairness, priority inversion, and cgroup throttling interact; mis-tuning can create tail latency surprises.",
+      "confidence": 0.9,
+      "tags": [
+        "scheduling",
+        "linux",
+        "kernel"
+      ]
+    },
+    {
+      "id": "tech-379",
+      "text": "Real-time scheduling classes like SCHED_FIFO prioritize threads deterministically but can starve lower-priority work if misused. Fairness, priority inversion, and cgroup throttling interact; mis-tuning can create tail latency surprises.",
+      "confidence": 0.89,
+      "tags": [
+        "scheduling",
+        "realtime",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-380",
+      "text": "Monitors and condition variables structure mutex-protected waits; spurious wakeups require rechecking predicates in loops. Bounded queues pair with condition variables to implement backpressure between producer and consumer threads without busy polling.",
+      "confidence": 0.91,
+      "tags": [
+        "concurrency",
+        "threads",
+        "synchronization"
+      ]
+    },
+    {
+      "id": "tech-381",
+      "text": "Readers-writer locks allow concurrent reads but exclusive writes; frequent writes can starve readers without fairness policies. Profiling identifies whether CPU, memory, IO, or coordination dominates before micro-optimizing hot paths.",
+      "confidence": 0.9,
+      "tags": [
+        "locking",
+        "concurrency",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-382",
+      "text": "Futexes in Linux implement userspace fast paths for mutexes, falling back to syscalls only on contention. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.9,
+      "tags": [
+        "futex",
+        "linux",
+        "synchronization"
+      ]
+    },
+    {
+      "id": "tech-383",
+      "text": "POSIX message queues and pipes provide IPC; zero-copy transfers like `sendfile` reduce overhead for bulk data movement. Shared-memory queues and sockets differ in latency and isolation; choose based on trust boundaries between processes.",
+      "confidence": 0.9,
+      "tags": [
+        "ipc",
+        "linux",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-384",
+      "text": "Unix domain sockets offer lower latency than TCP loopback for local RPC; SCM_RIGHTS passes file descriptors between processes. Shared-memory queues and sockets differ in latency and isolation; choose based on trust boundaries between processes.",
+      "confidence": 0.89,
+      "tags": [
+        "ipc",
+        "sockets",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-385",
+      "text": "Memory-mapped files unify filesystem and virtual memory; page faults populate mappings on demand with copy-on-write for `fork`. Kernel page reclaim, swap configuration, and OOM behavior materially affect latency for in-memory services.",
+      "confidence": 0.92,
+      "tags": [
+        "mmap",
+        "virtual-memory",
+        "os"
+      ]
+    },
+    {
+      "id": "tech-386",
+      "text": "Huge pages reduce TLB pressure for large working sets; transparent huge pages can cause latency jitter under memory pressure. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.88,
+      "tags": [
+        "huge-pages",
+        "tlb",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-387",
+      "text": "The Linux OOM killer selects processes to terminate when memory is exhausted; cgroup limits constrain blast radius per service. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.89,
+      "tags": [
+        "oom",
+        "cgroups",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-388",
+      "text": "Control groups v2 unify hierarchy and improve resource accounting; `memory.high` throttles before hard limits to avoid abrupt kills. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.89,
+      "tags": [
+        "cgroups",
+        "linux",
+        "containers"
+      ]
+    },
+    {
+      "id": "tech-389",
+      "text": "Namespaces isolate mount points, PIDs, networks, and users; unprivileged user namespaces enable rootless containers with UID mapping. Supply chain controls, image signing, and runtime policies reduce drift when sharing kernels, while writable mounts and secrets injection still need guardrails.",
+      "confidence": 0.91,
+      "tags": [
+        "namespaces",
+        "containers",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-390",
+      "text": "seccomp-bpf filters syscalls with programmable policies, reducing kernel attack surface for containerized workloads. Supply chain controls, image signing, and runtime policies reduce drift when sharing kernels, while writable mounts and secrets injection still need guardrails.",
+      "confidence": 0.9,
+      "tags": [
+        "seccomp",
+        "containers",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-391",
+      "text": "AppArmor and SELinux apply mandatory access control policies; mislabeled files break services until policies align with file contexts. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.88,
+      "tags": [
+        "selinux",
+        "mac",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-392",
+      "text": "ext4 uses extents and delayed allocation; journal modes trade crash safety for performance on metadata-heavy workloads. Snapshot schedules and replication targets determine recovery point objectives for ransomware and operator errors.",
+      "confidence": 0.89,
+      "tags": [
+        "ext4",
+        "filesystem",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-393",
+      "text": "XFS excels at large files and parallel I/O; reflinks provide copy-on-write file clones similar to btrfs snapshots in some scenarios.",
+      "confidence": 0.88,
+      "tags": [
+        "xfs",
+        "filesystem",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-394",
+      "text": "ZFS combines pooling, checksums, and snapshots; ARC caches adaptively and scrubbing detects silent data corruption. Snapshot schedules and replication targets determine recovery point objectives for ransomware and operator errors.",
+      "confidence": 0.9,
+      "tags": [
+        "zfs",
+        "filesystem",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-395",
+      "text": "The VFS layer dispatches inode operations to concrete filesystems; dentry cache accelerates path lookups. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.88,
+      "tags": [
+        "vfs",
+        "kernel",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-396",
+      "text": "Softirqs and tasklets (older) process network packets in kernel context; RPS/RFS steers interrupts and processing across CPUs. Teams validate designs with lab tests, capacity models, and staged rollouts to limit outage blast radius.",
+      "confidence": 0.87,
+      "tags": [
+        "networking",
+        "kernel",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-397",
+      "text": "io_uring offers asynchronous I/O with submission and completion rings, reducing syscalls for high-IOPS databases. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.9,
+      "tags": [
+        "io-uring",
+        "linux",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-398",
+      "text": "NUMA awareness binds threads and memory to local nodes; remote memory access increases latency and can bottleneck HPC workloads. Tuning considers allocator behavior, fragmentation, and NUMA locality for large in-process heaps or databases.",
+      "confidence": 0.91,
+      "tags": [
+        "numa",
+        "memory",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-399",
+      "text": "fork duplicates page tables with copy-on-write; `exec` replaces the address space image while preserving file descriptors unless flagged. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.92,
+      "tags": [
+        "process",
+        "fork",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-400",
+      "text": "Threads share an address space but have distinct stacks and register contexts; the 1:1 model maps pthreads to kernel tasks on Linux.",
+      "confidence": 0.91,
+      "tags": [
+        "threads",
+        "pthreads",
+        "os"
+      ]
+    },
+    {
+      "id": "tech-401",
+      "text": "Deadlock requires circular waits for resources; lock ordering hierarchies and try-lock policies prevent classic dining-philosopher stalls. Dynamic lock acquisition graphs may still deadlock unless modules expose consistent lock ordering contracts across layers.",
+      "confidence": 0.9,
+      "tags": [
+        "deadlock",
+        "concurrency",
+        "os"
+      ]
+    },
+    {
+      "id": "tech-402",
+      "text": "Priority inversion can block high-priority threads; priority inheritance protocols temporarily boost owners of contended mutexes. Fairness, priority inversion, and cgroup throttling interact; mis-tuning can create tail latency surprises.",
+      "confidence": 0.88,
+      "tags": [
+        "scheduling",
+        "rtos",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "tech-403",
+      "text": "Containers overlay read-only image layers with copy-on-write upperdirs; changes are isolated per container instance. Supply chain controls, image signing, and runtime policies reduce drift when sharing kernels, while writable mounts and secrets injection still need guardrails.",
+      "confidence": 0.91,
+      "tags": [
+        "containers",
+        "overlayfs",
+        "linux"
+      ]
+    },
+    {
+      "id": "tech-404",
+      "text": "systemd uses unit files and dependency graphs to parallelize service startup; socket activation delays process launch until connections arrive. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.89,
+      "tags": [
+        "systemd",
+        "linux",
+        "init"
+      ]
+    },
+    {
+      "id": "tech-405",
+      "text": "Paxos guarantees safety with a quorum of acceptors even if minority fail; liveness needs eventual leader progress and bounded delays.",
+      "confidence": 0.89,
+      "tags": [
+        "paxos",
+        "consensus",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-406",
+      "text": "Multi-Paxos amortizes leader stability by skipping prepare phases when the leader’s instance remains authoritative for a stream of commands. Implementations differ in leader election costs, joint consensus rules, and behavior under sustained partitions.",
+      "confidence": 0.87,
+      "tags": [
+        "paxos",
+        "consensus",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-407",
+      "text": "Raft separates leader election, log replication, and membership changes; joint consensus prevents split-brain during configuration updates. Implementations differ in leader election costs, joint consensus rules, and behavior under sustained partitions.",
+      "confidence": 0.91,
+      "tags": [
+        "raft",
+        "consensus",
+        "etcd"
+      ]
+    },
+    {
+      "id": "tech-408",
+      "text": "Byzantine fault tolerance requires 3f+1 replicas to tolerate f Byzantine faults under partial synchrony assumptions in practical systems. Implementations differ in leader election costs, joint consensus rules, and behavior under sustained partitions.",
+      "confidence": 0.86,
+      "tags": [
+        "bft",
+        "consensus",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-409",
+      "text": "Vector clocks capture causality for versioned objects; concurrent updates yield sibling versions requiring application merge rules. Engineers reason about partial failures, clocks, and messaging guarantees when choosing consistency versus availability.",
+      "confidence": 0.9,
+      "tags": [
+        "vector-clocks",
+        "causality",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-410",
+      "text": "Hybrid logical clocks combine physical time with counters to maintain causality across nodes with loose clock sync. Engineers reason about partial failures, clocks, and messaging guarantees when choosing consistency versus availability.",
+      "confidence": 0.88,
+      "tags": [
+        "hlc",
+        "time",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-411",
+      "text": "CRDTs like G-Counters and PN-Counters provide commutative updates with strong eventual convergence under arbitrary delivery. Product teams choose CRDT types whose merge semantics match user expectations for ordering and deletion.",
+      "confidence": 0.9,
+      "tags": [
+        "crdt",
+        "replication",
+        "eventual-consistency"
+      ]
+    },
+    {
+      "id": "tech-412",
+      "text": "The saga pattern sequences local transactions with compensating actions; orchestration centralizes flow while choreography emits events. Service boundaries should reflect team ownership and data consistency needs, not arbitrary decomposition.",
+      "confidence": 0.9,
+      "tags": [
+        "saga",
+        "transactions",
+        "microservices"
+      ]
+    },
+    {
+      "id": "tech-413",
+      "text": "Two-phase commit blocks if the coordinator fails after prepare; three-phase commit reduces blocking at the cost of extra rounds and complexity.",
+      "confidence": 0.87,
+      "tags": [
+        "2pc",
+        "3pc",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-414",
+      "text": "Outbox pattern writes domain events in the same database transaction as state changes, ensuring reliable publication to brokers. Resilience patterns combine timeouts, retries with idempotency, bulkheads, and graceful degradation under overload.",
+      "confidence": 0.91,
+      "tags": [
+        "outbox",
+        "reliability",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-415",
+      "text": "Idempotent consumers deduplicate messages using natural keys or dedupe tables; at-least-once delivery becomes safe for side effects. Ordering, delivery semantics, and poison-queue handling must match business invariants for each event type.",
+      "confidence": 0.92,
+      "tags": [
+        "idempotency",
+        "messaging",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-416",
+      "text": "Circuit breakers trip after error thresholds, half-open probes test recovery, and bulkheads isolate thread pools per dependency. Tuning thresholds requires correlating breaker trips with upstream saturation and distinguishing transient failures from persistent outages.",
+      "confidence": 0.93,
+      "tags": [
+        "circuit-breaker",
+        "bulkhead",
+        "resilience"
+      ]
+    },
+    {
+      "id": "tech-417",
+      "text": "Backpressure signals upstream producers to slow when downstream buffers fill; reactive streams codify demand signals explicitly. Consumers handle duplicates, ordering scopes, and backpressure while integrating with external side effects safely.",
+      "confidence": 0.91,
+      "tags": [
+        "backpressure",
+        "streaming",
+        "reactive"
+      ]
+    },
+    {
+      "id": "tech-418",
+      "text": "Retry with exponential backoff and jitter reduces thundering herds; idempotency ensures duplicates do not corrupt state. Resilience patterns combine timeouts, retries with idempotency, bulkheads, and graceful degradation under overload.",
+      "confidence": 0.92,
+      "tags": [
+        "retries",
+        "reliability",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-419",
+      "text": "CQRS separates command models from query models; eventual consistency between sides requires careful UX and read-your-writes strategies. Engineers reason about partial failures, clocks, and messaging guarantees when choosing consistency versus availability.",
+      "confidence": 0.89,
+      "tags": [
+        "cqrs",
+        "architecture",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-420",
+      "text": "Event sourcing stores immutable domain events as the system of record; projections rebuild read models and enable temporal queries. Snapshotting strategies cap replay time while keeping enough history to rebuild state after catastrophic projection bugs.",
+      "confidence": 0.9,
+      "tags": [
+        "event-sourcing",
+        "cqrs",
+        "architecture"
+      ]
+    },
+    {
+      "id": "tech-421",
+      "text": "Exactly-once semantics in Kafka transactions coordinate producer and consumer offsets atomically per input partition, though external side effects remain hard.",
+      "confidence": 0.88,
+      "tags": [
+        "kafka",
+        "exactly-once",
+        "streaming"
+      ]
+    },
+    {
+      "id": "tech-422",
+      "text": "Leader-follower replication with automatic failover risks split-brain without quorum; fencing tokens protect shared resources after failover. Operators measure replication lag, conflict rates, and failover drills because assumptions fail during incidents.",
+      "confidence": 0.89,
+      "tags": [
+        "replication",
+        "failover",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-423",
+      "text": "Gossip protocols disseminate membership state with probabilistic guarantees; epidemic broadcast suits large clusters at O(log N) rounds typically. Engineers reason about partial failures, clocks, and messaging guarantees when choosing consistency versus availability.",
+      "confidence": 0.88,
+      "tags": [
+        "gossip",
+        "membership",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-424",
+      "text": "Consistent hashing with virtual nodes balances load and minimizes data movement when nodes join or leave Dynamo-style stores. Operators must still monitor skew because hot keys or uneven virtual node counts can overload individual shards.",
+      "confidence": 0.91,
+      "tags": [
+        "consistent-hashing",
+        "dynamo",
+        "scaling"
+      ]
+    },
+    {
+      "id": "tech-425",
+      "text": "Hedged requests issue duplicate queries to replicas and take the fastest response, cutting tail latency if extra load is acceptable.",
+      "confidence": 0.87,
+      "tags": [
+        "latency",
+        "reliability",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-426",
+      "text": "Load shedding drops excess traffic under overload to protect core functionality; health checks must reflect intentional degradation. Resilience patterns combine timeouts, retries with idempotency, bulkheads, and graceful degradation under overload.",
+      "confidence": 0.9,
+      "tags": [
+        "load-shedding",
+        "reliability",
+        "sre"
+      ]
+    },
+    {
+      "id": "tech-427",
+      "text": "Distributed tracing sampling must balance overhead; tail sampling captures all spans for slow traces while discarding most fast ones. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.89,
+      "tags": [
+        "tracing",
+        "observability",
+        "sampling"
+      ]
+    },
+    {
+      "id": "tech-428",
+      "text": "Per-key ordering in Kafka partitions enables sequence processing but hotspots keys; salting splits hot keys across partitions at read time.",
+      "confidence": 0.88,
+      "tags": [
+        "kafka",
+        "ordering",
+        "scaling"
+      ]
+    },
+    {
+      "id": "tech-429",
+      "text": "ZooKeeper provides coordination primitives like ephemeral nodes and watches; session timeouts influence failure detection speed. Engineers reason about partial failures, clocks, and messaging guarantees when choosing consistency versus availability.",
+      "confidence": 0.88,
+      "tags": [
+        "zookeeper",
+        "coordination",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-430",
+      "text": "etcd leases tie ephemeral keys to TTL for service discovery; keepalives must outlive network blips to avoid accidental deletion. Platform teams standardize RBAC, admission policies, and cluster upgrades while protecting etcd availability, isolating workloads with namespaces, quotas, and network policies where appropriate.",
+      "confidence": 0.89,
+      "tags": [
+        "etcd",
+        "service-discovery",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "tech-431",
+      "text": "Conflict-free replicated JSON merges nested maps with last-writer-wins per leaf or CRDT registers depending on library semantics. Product teams choose CRDT types whose merge semantics match user expectations for ordering and deletion.",
+      "confidence": 0.86,
+      "tags": [
+        "crdt",
+        "json",
+        "offline"
+      ]
+    },
+    {
+      "id": "tech-432",
+      "text": "Distributed locks on top of databases or Redis Redlock remain controversial; fencing tokens align with storage layers that support them.",
+      "confidence": 0.85,
+      "tags": [
+        "distributed-lock",
+        "redis",
+        "correctness"
+      ]
+    },
+    {
+      "id": "tech-433",
+      "text": "Temporal and Cadence provide durable execution where workflows resume after process crashes by replaying deterministic history. Resilience patterns combine timeouts, retries with idempotency, bulkheads, and graceful degradation under overload.",
+      "confidence": 0.88,
+      "tags": [
+        "workflow",
+        "reliability",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-434",
+      "text": "Canary analysis compares error budgets and latency between baseline and candidate versions; automated promotion requires representative traffic. Error budgets connect reliability targets to release velocity, prioritizing fixes when customer-visible risk rises.",
+      "confidence": 0.89,
+      "tags": [
+        "canary",
+        "deployment",
+        "sre"
+      ]
+    },
+    {
+      "id": "tech-435",
+      "text": "Chaos experiments validate that retries actually converge rather than amplifying overload; careful blast radius limits protect production. Game days document hypotheses, abort criteria, and rollback steps so teams learn from controlled failures without customer impact.",
+      "confidence": 0.88,
+      "tags": [
+        "chaos-engineering",
+        "resilience",
+        "testing"
+      ]
+    },
+    {
+      "id": "tech-436",
+      "text": "Read repair in quorum systems fixes stale replicas during reads; hinted handoff temporarily stores writes when nodes are down. Operators measure replication lag, conflict rates, and failover drills because assumptions fail during incidents.",
+      "confidence": 0.87,
+      "tags": [
+        "read-repair",
+        "cassandra",
+        "replication"
+      ]
+    },
+    {
+      "id": "tech-437",
+      "text": "Out-of-order CPUs rename registers to eliminate false dependencies and execute independent micro-ops when dependencies allow. Microarchitectural details like caches and branch predictors dominate hotspots after algorithmic improvements plateau.",
+      "confidence": 0.91,
+      "tags": [
+        "cpu",
+        "microarchitecture",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-438",
+      "text": "Branch predictors reduce pipeline stalls by guessing direction; mispredictions flush deep pipelines, impacting hot branches. Microarchitectural details like caches and branch predictors dominate hotspots after algorithmic improvements plateau.",
+      "confidence": 0.92,
+      "tags": [
+        "cpu",
+        "branch-prediction",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-439",
+      "text": "SIMD ISAs like AVX-512 widen vector units; thermal throttling may lower clocks during heavy vector workloads. Microarchitectural details like caches and branch predictors dominate hotspots after algorithmic improvements plateau.",
+      "confidence": 0.89,
+      "tags": [
+        "simd",
+        "cpu",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-440",
+      "text": "L1 caches are split into instruction and data banks; inclusive vs exclusive policies differ across vendors in LLC design. Microarchitectural details like caches and branch predictors dominate hotspots after algorithmic improvements plateau.",
+      "confidence": 0.9,
+      "tags": [
+        "cache",
+        "cpu",
+        "memory"
+      ]
+    },
+    {
+      "id": "tech-441",
+      "text": "Cache coherency protocols like MESI keep multicore views consistent; false sharing causes unnecessary invalidations on independent variables. Profiling identifies whether CPU, memory, IO, or coordination dominates before micro-optimizing hot paths.",
+      "confidence": 0.92,
+      "tags": [
+        "cache-coherency",
+        "multicore",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-442",
+      "text": "NUMA systems attach memory to sockets; first-touch policies allocate pages locally, impacting memory bandwidth for poorly placed threads. Tuning considers allocator behavior, fragmentation, and NUMA locality for large in-process heaps or databases.",
+      "confidence": 0.91,
+      "tags": [
+        "numa",
+        "memory",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-443",
+      "text": "DDR memory increases bandwidth via prefetching and burst transfers; rank interleaving balances channels for throughput. Tuning considers allocator behavior, fragmentation, and NUMA locality for large in-process heaps or databases.",
+      "confidence": 0.88,
+      "tags": [
+        "dram",
+        "memory",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-444",
+      "text": "ECC memory detects and corrects single-bit errors; multi-bit errors may halt machines depending on firmware policy. Tuning considers allocator behavior, fragmentation, and NUMA locality for large in-process heaps or databases.",
+      "confidence": 0.9,
+      "tags": [
+        "ecc",
+        "memory",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-445",
+      "text": "SSD controllers perform wear leveling across NAND blocks; over-provisioning reserves spare cells to extend endurance. Capacity planning includes growth curves, rebuild times under load, and checksum verification during scrubs.",
+      "confidence": 0.91,
+      "tags": [
+        "ssd",
+        "nand",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-446",
+      "text": "NVMe queues are paired submission and completion rings; multiple queues reduce lock contention compared to legacy AHCI. Capacity planning includes growth curves, rebuild times under load, and checksum verification during scrubs.",
+      "confidence": 0.93,
+      "tags": [
+        "nvme",
+        "storage",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-447",
+      "text": "3D NAND stacks cells vertically to increase density; read disturb and program interference require sophisticated DSP correction. Reliability engineering accounts for ECC events, thermal limits, and firmware updates across heterogeneous fleets.",
+      "confidence": 0.87,
+      "tags": [
+        "nand",
+        "ssd",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-448",
+      "text": "FPGAs reconfigure logic for domain-specific pipelines; partial reconfiguration swaps regions without full-chip reprogramming. Reliability engineering accounts for ECC events, thermal limits, and firmware updates across heterogeneous fleets.",
+      "confidence": 0.89,
+      "tags": [
+        "fpga",
+        "hardware",
+        "acceleration"
+      ]
+    },
+    {
+      "id": "tech-449",
+      "text": "ASICs optimize power-performance for fixed workloads like video encode or mining; NRE costs dominate for low-volume designs. Reliability engineering accounts for ECC events, thermal limits, and firmware updates across heterogeneous fleets.",
+      "confidence": 0.9,
+      "tags": [
+        "asic",
+        "hardware",
+        "acceleration"
+      ]
+    },
+    {
+      "id": "tech-450",
+      "text": "Chiplets connect multiple dies via interconnects like UCIe or vendor-specific bridges, improving yield and mixing process nodes. Reliability engineering accounts for ECC events, thermal limits, and firmware updates across heterogeneous fleets.",
+      "confidence": 0.88,
+      "tags": [
+        "chiplets",
+        "packaging",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-451",
+      "text": "RAS features include machine check exceptions reporting corrected ECC events; OS handlers may offline failing pages. Reliability engineering accounts for ECC events, thermal limits, and firmware updates across heterogeneous fleets.",
+      "confidence": 0.87,
+      "tags": [
+        "ras",
+        "hardware",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-452",
+      "text": "Thermal design power guides cooling requirements; turbo bins raise clocks until power or thermal limits throttle performance. Microarchitectural details like caches and branch predictors dominate hotspots after algorithmic improvements plateau.",
+      "confidence": 0.9,
+      "tags": [
+        "cpu",
+        "power",
+        "thermal"
+      ]
+    },
+    {
+      "id": "tech-453",
+      "text": "Speculative execution vulnerabilities like Spectre exploit cache side channels; microcode and software mitigations reduce leakage at a performance cost. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.88,
+      "tags": [
+        "security",
+        "spectre",
+        "cpu"
+      ]
+    },
+    {
+      "id": "tech-454",
+      "text": "Pointer authentication signs return addresses on ARM; mismatches trap to mitigate ROP-style exploitation. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.87,
+      "tags": [
+        "arm",
+        "security",
+        "cpu"
+      ]
+    },
+    {
+      "id": "tech-455",
+      "text": "CXL enables cache-coherent expansion of memory and accelerators over PCIe fabric, blurring box boundaries for disaggregated systems. Tuning considers allocator behavior, fragmentation, and NUMA locality for large in-process heaps or databases.",
+      "confidence": 0.86,
+      "tags": [
+        "cxl",
+        "memory",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-456",
+      "text": "SMR disks overlap tracks for higher density but require host-managed or drive-managed rewriting strategies unlike CMR. Capacity planning includes growth curves, rebuild times under load, and checksum verification during scrubs.",
+      "confidence": 0.86,
+      "tags": [
+        "smr",
+        "hdd",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-457",
+      "text": "The DOM represents an HTML document as a tree of nodes; scripts mutate the tree, triggering style recalculation and layout passes.",
+      "confidence": 0.92,
+      "tags": [
+        "dom",
+        "browser",
+        "rendering"
+      ]
+    },
+    {
+      "id": "tech-458",
+      "text": "Virtual DOM libraries diff trees to batch updates; direct DOM manipulation remains important for performance-critical cases. Profiling identifies whether CPU, memory, IO, or coordination dominates before micro-optimizing hot paths.",
+      "confidence": 0.89,
+      "tags": [
+        "dom",
+        "react",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-459",
+      "text": "Service workers intercept network requests and cache responses, enabling offline-first PWAs with background sync caveats. Installability and offline behavior depend on HTTPS, service worker caching strategies, and update management UX.",
+      "confidence": 0.91,
+      "tags": [
+        "service-worker",
+        "pwa",
+        "offline"
+      ]
+    },
+    {
+      "id": "tech-460",
+      "text": "Progressive Web Apps install to home screens with web app manifests and service workers; platform APIs vary between browsers. Installability and offline behavior depend on HTTPS, service worker caching strategies, and update management UX.",
+      "confidence": 0.88,
+      "tags": [
+        "pwa",
+        "web",
+        "mobile"
+      ]
+    },
+    {
+      "id": "tech-461",
+      "text": "SSR renders HTML on the server for first paint; hydration attaches client-side event handlers to existing markup. Frontend architecture balances SSR, caching, and client hydration costs against SEO and interactive requirements.",
+      "confidence": 0.9,
+      "tags": [
+        "ssr",
+        "hydration",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-462",
+      "text": "SSG pre-renders pages at build time; incremental regeneration updates stale pages on demand for large sites. Frontend architecture balances SSR, caching, and client hydration costs against SEO and interactive requirements.",
+      "confidence": 0.88,
+      "tags": [
+        "ssg",
+        "nextjs",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-463",
+      "text": "GraphQL introspection exposes schema types to tooling; disabling it in production reduces attack surface for schema discovery. Server teams implement depth limits, query cost analysis, and persisted operations to mitigate abusive queries.",
+      "confidence": 0.89,
+      "tags": [
+        "graphql",
+        "api",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-464",
+      "text": "GraphQL N+1 problems arise when resolvers fetch related objects per row; DataLoader batches and caches within request scope. Server teams implement depth limits, query cost analysis, and persisted operations to mitigate abusive queries.",
+      "confidence": 0.9,
+      "tags": [
+        "graphql",
+        "performance",
+        "api"
+      ]
+    },
+    {
+      "id": "tech-465",
+      "text": "gRPC-Web allows browser clients to call gRPC services through proxies; limitations exist around streaming and binary framing in browsers. Clients configure deadlines, retries with backoff, and load-balancing policies compatible with long-lived channels.",
+      "confidence": 0.87,
+      "tags": [
+        "grpc",
+        "web",
+        "api"
+      ]
+    },
+    {
+      "id": "tech-466",
+      "text": "WebSockets provide full-duplex channels after an HTTP upgrade; proxies must support long-lived connections and may buffer incorrectly. Caches and intermediaries must honor semantics for methods, validators, and conditional requests to avoid corruption.",
+      "confidence": 0.91,
+      "tags": [
+        "websocket",
+        "real-time",
+        "http"
+      ]
+    },
+    {
+      "id": "tech-467",
+      "text": "Server-Sent Events stream one-way server pushes over HTTP with automatic reconnection; simpler than WebSockets for notifications. Caches and intermediaries must honor semantics for methods, validators, and conditional requests to avoid corruption.",
+      "confidence": 0.9,
+      "tags": [
+        "sse",
+        "http",
+        "streaming"
+      ]
+    },
+    {
+      "id": "tech-468",
+      "text": "Import maps in browsers control module resolution for ES modules, enabling CDN-hosted dependencies without bundlers in dev. Compatibility testing spans engines because subtle differences affect storage APIs, timing, and security boundaries.",
+      "confidence": 0.87,
+      "tags": [
+        "esm",
+        "browser",
+        "modules"
+      ]
+    },
+    {
+      "id": "tech-469",
+      "text": "Tree shaking eliminates dead exports in ES modules when bundlers analyze static imports; side-effectful modules need annotations. Bundlers and runtime differences mean performance work should measure real devices, not only developer laptops.",
+      "confidence": 0.89,
+      "tags": [
+        "bundling",
+        "webpack",
+        "javascript"
+      ]
+    },
+    {
+      "id": "tech-470",
+      "text": "Content negotiation via `Accept` headers selects representations; `Vary` ensures caches key correctly on negotiated dimensions. Caches and intermediaries must honor semantics for methods, validators, and conditional requests to avoid corruption.",
+      "confidence": 0.91,
+      "tags": [
+        "http",
+        "caching",
+        "web"
+      ]
+    },
+    {
+      "id": "tech-471",
+      "text": "HTTP conditional requests with `If-None-Match` return 304 when ETags match, saving bandwidth for unchanged resources. Caches and intermediaries must honor semantics for methods, validators, and conditional requests to avoid corruption.",
+      "confidence": 0.92,
+      "tags": [
+        "http",
+        "caching",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-472",
+      "text": "Cross-document messaging with `postMessage` requires origin checks to prevent data exfiltration between windows. Compatibility testing spans engines because subtle differences affect storage APIs, timing, and security boundaries.",
+      "confidence": 0.91,
+      "tags": [
+        "browser",
+        "security",
+        "messaging"
+      ]
+    },
+    {
+      "id": "tech-473",
+      "text": "IndexedDB stores structured data asynchronously in browsers; transactions scope object store mutations atomically. Compatibility testing spans engines because subtle differences affect storage APIs, timing, and security boundaries.",
+      "confidence": 0.9,
+      "tags": [
+        "indexeddb",
+        "browser",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-474",
+      "text": "Web Workers offload CPU-heavy tasks from the main thread; SharedArrayBuffer requires cross-origin isolation headers for security. Compatibility testing spans engines because subtle differences affect storage APIs, timing, and security boundaries.",
+      "confidence": 0.88,
+      "tags": [
+        "web-workers",
+        "browser",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-475",
+      "text": "WASM modules export functions callable from JavaScript; linear memory is isolated unless explicitly shared. Toolchains target Wasm when portability matters, while verifying sandbox limits and host import surfaces carefully.",
+      "confidence": 0.91,
+      "tags": [
+        "wasm",
+        "browser",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "tech-476",
+      "text": "Responsive images use `srcset` and `sizes` to fetch appropriate resolutions; art direction uses `<picture>` with media queries. Profiling identifies whether CPU, memory, IO, or coordination dominates before micro-optimizing hot paths.",
+      "confidence": 0.9,
+      "tags": [
+        "html",
+        "images",
+        "performance"
+      ]
+    },
+    {
+      "id": "tech-477",
+      "text": "RED metrics capture request rate, errors, and duration for services; they complement USE for resources. Cardinality discipline and recording rules keep Prometheus scalable while preserving signals that page humans usefully.",
+      "confidence": 0.91,
+      "tags": [
+        "metrics",
+        "sre",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "tech-478",
+      "text": "USE focuses utilization, saturation, and errors for each resource in capacity planning; saturation signals queuing delays. Cardinality discipline and recording rules keep Prometheus scalable while preserving signals that page humans usefully.",
+      "confidence": 0.9,
+      "tags": [
+        "metrics",
+        "capacity",
+        "sre"
+      ]
+    },
+    {
+      "id": "tech-479",
+      "text": "SLIs quantify service health from user-visible signals; SLOs set target reliability over windows, consuming error budgets when missed. Error budgets connect reliability targets to release velocity, prioritizing fixes when customer-visible risk rises.",
+      "confidence": 0.92,
+      "tags": [
+        "sli",
+        "slo",
+        "sre"
+      ]
+    },
+    {
+      "id": "tech-480",
+      "text": "SLAs contractually bind penalties to SLO breaches; they should be looser than internal SLOs to allow operational margin. Error budgets connect reliability targets to release velocity, prioritizing fixes when customer-visible risk rises.",
+      "confidence": 0.89,
+      "tags": [
+        "sla",
+        "sre",
+        "availability"
+      ]
+    },
+    {
+      "id": "tech-481",
+      "text": "Exemplars link Prometheus histogram buckets to trace IDs, connecting latency spikes to distributed traces. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.88,
+      "tags": [
+        "prometheus",
+        "tracing",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-482",
+      "text": "OpenTelemetry traces comprise spans with parent-child links; span attributes standardize HTTP, RPC, and database semantics. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.91,
+      "tags": [
+        "opentelemetry",
+        "tracing",
+        "standards"
+      ]
+    },
+    {
+      "id": "tech-483",
+      "text": "OpenTelemetry metrics instruments include counters, histograms, and gauges; OTLP exports to collectors for vendor backends. Cardinality discipline and recording rules keep Prometheus scalable while preserving signals that page humans usefully.",
+      "confidence": 0.9,
+      "tags": [
+        "opentelemetry",
+        "metrics",
+        "otlp"
+      ]
+    },
+    {
+      "id": "tech-484",
+      "text": "Structured logs with trace context fields correlate logs to spans; inconsistent field names hinder cross-vendor queries. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.91,
+      "tags": [
+        "logging",
+        "tracing",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-485",
+      "text": "Grafana dashboards visualize Prometheus metrics; recording rules precompute expensive queries to protect data sources. Dashboard designers align charts with SLO burn rates and annotate deployments so regressions correlate with release events.",
+      "confidence": 0.9,
+      "tags": [
+        "grafana",
+        "prometheus",
+        "dashboards"
+      ]
+    },
+    {
+      "id": "tech-486",
+      "text": "Loki indexes labels rather than full text by default; high-cardinality labels explode index size and should be avoided. Teams standardize label sets per service and drop noisy fields at ingestion to keep query costs predictable at scale.",
+      "confidence": 0.89,
+      "tags": [
+        "loki",
+        "logging",
+        "labels"
+      ]
+    },
+    {
+      "id": "tech-487",
+      "text": "Tempo stores traces object-wise with trace ID lookup; exemplars bridge metrics and traces in Grafana stacks. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.87,
+      "tags": [
+        "tempo",
+        "tracing",
+        "grafana"
+      ]
+    },
+    {
+      "id": "tech-488",
+      "text": "eBPF-based profilers capture stack traces with low overhead; flame graphs highlight hot code paths in production. Verifier constraints and probe overhead mean programs must be small, safe, and tested across kernel versions.",
+      "confidence": 0.9,
+      "tags": [
+        "ebpf",
+        "profiling",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-489",
+      "text": "Synthetic monitors probe endpoints from global vantage points; they detect regional outages missed by internal metrics alone. Error budgets connect reliability targets to release velocity, prioritizing fixes when customer-visible risk rises.",
+      "confidence": 0.89,
+      "tags": [
+        "synthetic-monitoring",
+        "sre",
+        "availability"
+      ]
+    },
+    {
+      "id": "tech-490",
+      "text": "Anomaly detection on metrics uses seasonal decomposition or ML models; false alerts require tuning and ownership. Cardinality discipline and recording rules keep Prometheus scalable while preserving signals that page humans usefully.",
+      "confidence": 0.86,
+      "tags": [
+        "anomaly-detection",
+        "metrics",
+        "operations"
+      ]
+    },
+    {
+      "id": "tech-491",
+      "text": "Cardinality explosion occurs when unique label combinations multiply time series; recording rules and aggregation reduce load. Cardinality discipline and recording rules keep Prometheus scalable while preserving signals that page humans usefully.",
+      "confidence": 0.9,
+      "tags": [
+        "prometheus",
+        "metrics",
+        "scaling"
+      ]
+    },
+    {
+      "id": "tech-492",
+      "text": "Service level objectives for queues include age and depth; lag alerts should distinguish transient spikes from sustained backlog. SREs connect metrics, logs, and traces with SLOs and runbooks so alerts point to actionable mitigation steps.",
+      "confidence": 0.89,
+      "tags": [
+        "queues",
+        "observability",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-493",
+      "text": "Trace sampling head-based decisions at ingress may miss rare failures; tail sampling retains interesting traces after completion. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.88,
+      "tags": [
+        "tracing",
+        "sampling",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-494",
+      "text": "Log-based metrics derive counters from logs at ingest; parsing costs motivate moving critical signals to native metrics. Cardinality discipline and recording rules keep Prometheus scalable while preserving signals that page humans usefully.",
+      "confidence": 0.88,
+      "tags": [
+        "logging",
+        "metrics",
+        "pipelines"
+      ]
+    },
+    {
+      "id": "tech-495",
+      "text": "Runbooks linked from alerts encode mitigation steps; actionable alerts specify impact, scope, and verification queries. Error budgets connect reliability targets to release velocity, prioritizing fixes when customer-visible risk rises.",
+      "confidence": 0.9,
+      "tags": [
+        "incident-response",
+        "sre",
+        "operations"
+      ]
+    },
+    {
+      "id": "tech-496",
+      "text": "Black-box monitoring observes externally visible behavior while white-box exposes internals; both views matter for diagnosis. Alert fatigue erodes incident response; SLO-based paging and runbook links improve signal-to-noise for operators.",
+      "confidence": 0.91,
+      "tags": [
+        "monitoring",
+        "sre",
+        "reliability"
+      ]
+    },
+    {
+      "id": "tech-497",
+      "text": "BGP MULTI_EXIT_DISC (MED) suggests preferred entry points between neighboring ASes; lower MED values are often preferred when comparing otherwise equal paths.",
+      "confidence": 0.9,
+      "tags": [
+        "bgp",
+        "med",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-498",
+      "text": "OSPF Type 1 router LSAs describe router links inside an area, while Type 3 summary LSAs advertise inter-area prefixes injected by ABRs.",
+      "confidence": 0.89,
+      "tags": [
+        "ospf",
+        "lsa",
+        "routing"
+      ]
+    },
+    {
+      "id": "tech-499",
+      "text": "Google Cloud Armor attaches WAF and DDoS protections to HTTP(S) load balancers with adaptive protection and geo-based access rules. Architects align VPC networking, organization policies, and IAM bindings with data residency and cost guardrails.",
+      "confidence": 0.88,
+      "tags": [
+        "gcp",
+        "waf",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-500",
+      "text": "Azure Front Door is a global entry point offering SSL offload, path-based routing, and integrated WAF with bot management features.",
+      "confidence": 0.88,
+      "tags": [
+        "azure",
+        "cdn",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-501",
+      "text": "TimescaleDB hypertables partition PostgreSQL tables into chunks by time, optimizing inserts and time-range queries for telemetry workloads. Operators monitor bloat, autovacuum progress, and replication lag while planning major version upgrades carefully.",
+      "confidence": 0.89,
+      "tags": [
+        "timescaledb",
+        "postgres",
+        "timeseries"
+      ]
+    },
+    {
+      "id": "tech-502",
+      "text": "Neon separates storage and compute for PostgreSQL, branching databases for previews and using scale-to-zero compute for idle databases. Operators monitor bloat, autovacuum progress, and replication lag while planning major version upgrades carefully.",
+      "confidence": 0.87,
+      "tags": [
+        "postgres",
+        "serverless",
+        "database"
+      ]
+    },
+    {
+      "id": "tech-503",
+      "text": "ONNX Runtime executes ONNX graphs across CPU, GPU, and accelerators with graph optimizations and execution providers for vendor backends. Serving stacks optimize batching, precision, and hardware placement while meeting tail-latency objectives.",
+      "confidence": 0.9,
+      "tags": [
+        "onnx",
+        "inference",
+        "ml"
+      ]
+    },
+    {
+      "id": "tech-504",
+      "text": "TensorRT builds optimized inference engines from trained models with layer fusion, precision calibration, and kernel autotuning for NVIDIA GPUs. Serving stacks optimize batching, precision, and hardware placement while meeting tail-latency objectives.",
+      "confidence": 0.89,
+      "tags": [
+        "tensorrt",
+        "inference",
+        "gpu"
+      ]
+    },
+    {
+      "id": "tech-505",
+      "text": "OWASP ASVS defines verification levels for application security requirements, helping teams scope testing depth proportional to risk. Defenders layer controls—identity, device posture, encryption, and monitoring—because no single control is sufficient.",
+      "confidence": 0.88,
+      "tags": [
+        "owasp",
+        "asvs",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-506",
+      "text": "Dynamic application security testing crawls running apps to find issues like XSS and SQLi; it complements SAST by exercising real routes.",
+      "confidence": 0.87,
+      "tags": [
+        "dast",
+        "appsec",
+        "testing"
+      ]
+    },
+    {
+      "id": "tech-507",
+      "text": "Linux capabilities split traditional root privileges into fine-grained caps like `CAP_NET_BIND_SERVICE`; containers drop unnecessary caps to reduce risk. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.91,
+      "tags": [
+        "capabilities",
+        "linux",
+        "containers"
+      ]
+    },
+    {
+      "id": "tech-508",
+      "text": "seccomp user-notify allows supervised syscall handling in userspace for specialized sandboxes, balancing flexibility with kernel enforcement. Administrators apply sysctl tuning, cgroup limits, and seccomp profiles appropriate to each workload class.",
+      "confidence": 0.86,
+      "tags": [
+        "seccomp",
+        "linux",
+        "security"
+      ]
+    },
+    {
+      "id": "tech-509",
+      "text": "Lamport logical clocks assign monotonic counters to events for partial ordering; vector clocks extend this to detect concurrency precisely. Engineers reason about partial failures, clocks, and messaging guarantees when choosing consistency versus availability.",
+      "confidence": 0.9,
+      "tags": [
+        "lamport",
+        "vector-clocks",
+        "distributed"
+      ]
+    },
+    {
+      "id": "tech-510",
+      "text": "OR-Set CRDTs add and remove elements with unique tags so deletes win over concurrent adds of the same payload, enabling distributed shopping carts.",
+      "confidence": 0.88,
+      "tags": [
+        "crdt",
+        "or-set",
+        "replication"
+      ]
+    },
+    {
+      "id": "tech-511",
+      "text": "TPM 2.0 provides standardized cryptographic services including sealed storage and attestation quotes bound to PCR measurements of boot software. Remote attestation integrates with identity providers so only healthy devices receive access tokens for sensitive resources.",
+      "confidence": 0.9,
+      "tags": [
+        "tpm",
+        "hardware-security",
+        "attestation"
+      ]
+    },
+    {
+      "id": "tech-512",
+      "text": "Web Components combine custom elements, shadow DOM for style encapsulation, and HTML templates for reusable client-side widgets across frameworks. Compatibility testing spans engines because subtle differences affect storage APIs, timing, and security boundaries.",
+      "confidence": 0.89,
+      "tags": [
+        "web-components",
+        "dom",
+        "browser"
+      ]
+    },
+    {
+      "id": "tech-513",
+      "text": "The Navigation Timing API exposes DNS, TCP, TLS, and response phases in browsers, enabling real user monitoring of page load bottlenecks.",
+      "confidence": 0.91,
+      "tags": [
+        "performance",
+        "browser",
+        "rum"
+      ]
+    },
+    {
+      "id": "tech-514",
+      "text": "Jaeger implements OpenTracing-compatible tracing with agent/collector pipelines; it popularized trace context propagation across microservices. Sampling strategies balance overhead with the need to capture rare failures and critical customer journeys.",
+      "confidence": 0.9,
+      "tags": [
+        "jaeger",
+        "tracing",
+        "observability"
+      ]
+    },
+    {
+      "id": "tech-515",
+      "text": "High-cardinality event analytics platforms index wide attributes per span or log line; cost grows with attribute combinations so sampling and retention policies matter.",
+      "confidence": 0.86,
+      "tags": [
+        "observability",
+        "analytics",
+        "sre"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3100 @@
+{
+  "domain": "zoology",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "zoo-001",
+      "text": "Kingdom Animalia consists of multicellular eukaryotic organisms that are heterotrophic and lack cell walls.",
+      "confidence": 0.99,
+      "tags": [
+        "animalia",
+        "kingdom"
+      ]
+    },
+    {
+      "id": "zoo-002",
+      "text": "Animals are characterized by motility at some stage of their life cycle and the development of distinct tissues from embryonic germ layers.",
+      "confidence": 0.98,
+      "tags": [
+        "animalia",
+        "general-traits"
+      ]
+    },
+    {
+      "id": "zoo-003",
+      "text": "Most animals reproduce sexually and develop from a blastula stage during embryogenesis.",
+      "confidence": 0.98,
+      "tags": [
+        "reproduction",
+        "development"
+      ]
+    },
+    {
+      "id": "zoo-004",
+      "text": "The animal kingdom is divided into roughly 35 extant phyla, with most described species belonging to the phylum Arthropoda.",
+      "confidence": 0.97,
+      "tags": [
+        "phyla",
+        "diversity"
+      ]
+    },
+    {
+      "id": "zoo-005",
+      "text": "Animal cells are connected by junctions including tight junctions, desmosomes, and gap junctions, and are supported by an extracellular matrix.",
+      "confidence": 0.98,
+      "tags": [
+        "cells",
+        "tissue"
+      ]
+    },
+    {
+      "id": "zoo-006",
+      "text": "Animals are informally divided into invertebrates, which lack a vertebral column, and vertebrates, which possess one.",
+      "confidence": 0.99,
+      "tags": [
+        "classification",
+        "overview"
+      ]
+    },
+    {
+      "id": "zoo-007",
+      "text": "Most animals possess specialized nervous and muscular tissue that enables coordinated movement and response to stimuli.",
+      "confidence": 0.98,
+      "tags": [
+        "nervous-system",
+        "muscle"
+      ]
+    },
+    {
+      "id": "zoo-008",
+      "text": "The earliest widely accepted animal fossils come from the Ediacaran period, roughly 600 million years ago.",
+      "confidence": 0.95,
+      "tags": [
+        "evolution",
+        "paleontology"
+      ]
+    },
+    {
+      "id": "zoo-009",
+      "text": "Bilateral symmetry, found in most animals, is associated with cephalization and directional locomotion.",
+      "confidence": 0.98,
+      "tags": [
+        "symmetry",
+        "body-plan"
+      ]
+    },
+    {
+      "id": "zoo-010",
+      "text": "Animals are often grouped into Parazoa, which lack true tissues, and Eumetazoa, which possess true tissues organized into organs.",
+      "confidence": 0.96,
+      "tags": [
+        "body-plan",
+        "classification"
+      ]
+    },
+    {
+      "id": "zoo-011",
+      "text": "Phylum Porifera includes sponges, sessile filter-feeding animals that lack true tissues, organs, and symmetry.",
+      "confidence": 0.99,
+      "tags": [
+        "porifera",
+        "sponges"
+      ]
+    },
+    {
+      "id": "zoo-012",
+      "text": "Sponges feed by drawing water through pores called ostia and expelling it through a larger opening called the osculum.",
+      "confidence": 0.99,
+      "tags": [
+        "porifera",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-013",
+      "text": "Sponge bodies contain specialized flagellated cells called choanocytes that drive water flow and capture food particles.",
+      "confidence": 0.99,
+      "tags": [
+        "porifera",
+        "choanocytes"
+      ]
+    },
+    {
+      "id": "zoo-014",
+      "text": "Phylum Cnidaria includes jellyfish, corals, sea anemones, and hydra, characterized by radial symmetry and stinging cells called cnidocytes.",
+      "confidence": 0.99,
+      "tags": [
+        "cnidaria",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-015",
+      "text": "Cnidocytes contain organelles called nematocysts that fire harpoon-like threads used for prey capture and defense.",
+      "confidence": 0.99,
+      "tags": [
+        "cnidaria",
+        "nematocysts"
+      ]
+    },
+    {
+      "id": "zoo-016",
+      "text": "Cnidarians typically exhibit two body forms: a sessile polyp and a free-swimming medusa.",
+      "confidence": 0.98,
+      "tags": [
+        "cnidaria",
+        "life-cycle"
+      ]
+    },
+    {
+      "id": "zoo-017",
+      "text": "Reef-building stony corals belong to class Anthozoa and form symbioses with photosynthetic dinoflagellates called zooxanthellae.",
+      "confidence": 0.98,
+      "tags": [
+        "cnidaria",
+        "corals",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "zoo-018",
+      "text": "Phylum Ctenophora, the comb jellies, swim using rows of fused cilia called ctenes and capture prey with sticky cells called colloblasts.",
+      "confidence": 0.97,
+      "tags": [
+        "ctenophora",
+        "comb-jellies"
+      ]
+    },
+    {
+      "id": "zoo-019",
+      "text": "Phylum Platyhelminthes contains flatworms, including planarians, flukes (Trematoda), and tapeworms (Cestoda).",
+      "confidence": 0.99,
+      "tags": [
+        "platyhelminthes",
+        "flatworms"
+      ]
+    },
+    {
+      "id": "zoo-020",
+      "text": "Flatworms are acoelomate, lacking a fluid-filled body cavity between the gut and the body wall.",
+      "confidence": 0.98,
+      "tags": [
+        "platyhelminthes",
+        "body-cavity"
+      ]
+    },
+    {
+      "id": "zoo-021",
+      "text": "Tapeworms are intestinal parasites that absorb nutrients directly through their tegument and lack a digestive tract.",
+      "confidence": 0.98,
+      "tags": [
+        "platyhelminthes",
+        "parasites"
+      ]
+    },
+    {
+      "id": "zoo-022",
+      "text": "Phylum Nematoda includes roundworms, unsegmented pseudocoelomates with a tough cuticle and longitudinal muscles only.",
+      "confidence": 0.98,
+      "tags": [
+        "nematoda",
+        "roundworms"
+      ]
+    },
+    {
+      "id": "zoo-023",
+      "text": "Caenorhabditis elegans, a free-living nematode, was the first multicellular organism to have its complete genome sequenced.",
+      "confidence": 0.97,
+      "tags": [
+        "nematoda",
+        "model-organism"
+      ]
+    },
+    {
+      "id": "zoo-024",
+      "text": "Phylum Annelida comprises segmented worms, including earthworms (Oligochaeta), leeches (Hirudinea), and polychaetes.",
+      "confidence": 0.99,
+      "tags": [
+        "annelida",
+        "segmented-worms"
+      ]
+    },
+    {
+      "id": "zoo-025",
+      "text": "Annelids possess a true coelom and metameric body segmentation that is reflected in their internal organs.",
+      "confidence": 0.98,
+      "tags": [
+        "annelida",
+        "body-plan"
+      ]
+    },
+    {
+      "id": "zoo-026",
+      "text": "Phylum Mollusca includes snails (Gastropoda), clams (Bivalvia), squid and octopuses (Cephalopoda), and chitons (Polyplacophora).",
+      "confidence": 0.99,
+      "tags": [
+        "mollusca",
+        "classes"
+      ]
+    },
+    {
+      "id": "zoo-027",
+      "text": "Most molluscs possess a muscular foot, a visceral mass, and a mantle that often secretes a calcium carbonate shell.",
+      "confidence": 0.98,
+      "tags": [
+        "mollusca",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-028",
+      "text": "Cephalopods are the most neurologically complex invertebrates and exhibit advanced problem-solving and camouflage abilities.",
+      "confidence": 0.97,
+      "tags": [
+        "cephalopods",
+        "cognition"
+      ]
+    },
+    {
+      "id": "zoo-029",
+      "text": "Bivalves are filter feeders with two hinged shells and lack a distinct head.",
+      "confidence": 0.99,
+      "tags": [
+        "bivalves",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-030",
+      "text": "Phylum Arthropoda is the most species-rich animal phylum and is characterized by jointed appendages and a chitinous exoskeleton.",
+      "confidence": 0.99,
+      "tags": [
+        "arthropoda",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-031",
+      "text": "Arthropods grow by periodically shedding their exoskeleton in a process called ecdysis.",
+      "confidence": 0.99,
+      "tags": [
+        "arthropoda",
+        "ecdysis"
+      ]
+    },
+    {
+      "id": "zoo-032",
+      "text": "Class Insecta is defined by three body segments (head, thorax, abdomen), three pairs of legs, and usually one or two pairs of wings as adults.",
+      "confidence": 0.98,
+      "tags": [
+        "insecta",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-033",
+      "text": "Class Arachnida includes spiders, scorpions, mites, and ticks, with two body regions and four pairs of walking legs.",
+      "confidence": 0.99,
+      "tags": [
+        "arachnida",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-034",
+      "text": "Crustaceans, including crabs, lobsters, shrimp, and barnacles, typically possess biramous appendages and two pairs of antennae.",
+      "confidence": 0.97,
+      "tags": [
+        "crustacea",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-035",
+      "text": "Myriapods, including centipedes (Chilopoda) and millipedes (Diplopoda), are characterized by elongated bodies with many leg-bearing segments.",
+      "confidence": 0.98,
+      "tags": [
+        "myriapoda",
+        "centipedes"
+      ]
+    },
+    {
+      "id": "zoo-036",
+      "text": "Phylum Echinodermata includes sea stars, sea urchins, sea cucumbers, brittle stars, and crinoids, exhibiting pentaradial symmetry as adults.",
+      "confidence": 0.99,
+      "tags": [
+        "echinodermata",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-037",
+      "text": "Echinoderms possess a unique water vascular system that powers tube feet used for locomotion and feeding.",
+      "confidence": 0.99,
+      "tags": [
+        "echinodermata",
+        "water-vascular-system"
+      ]
+    },
+    {
+      "id": "zoo-038",
+      "text": "Echinoderms are deuterostomes, sharing this developmental pattern with chordates.",
+      "confidence": 0.98,
+      "tags": [
+        "echinodermata",
+        "deuterostomes"
+      ]
+    },
+    {
+      "id": "zoo-039",
+      "text": "Phylum Chordata is defined by four key features at some life stage: a notochord, a dorsal hollow nerve cord, pharyngeal slits, and a post-anal tail.",
+      "confidence": 0.99,
+      "tags": [
+        "chordata",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-040",
+      "text": "Subphylum Urochordata (tunicates) and subphylum Cephalochordata (lancelets) are invertebrate chordates.",
+      "confidence": 0.98,
+      "tags": [
+        "chordata",
+        "invertebrate-chordates"
+      ]
+    },
+    {
+      "id": "zoo-041",
+      "text": "Phylum Rotifera consists of microscopic pseudocoelomate animals with a ciliated crown called a corona.",
+      "confidence": 0.97,
+      "tags": [
+        "rotifera",
+        "microscopic"
+      ]
+    },
+    {
+      "id": "zoo-042",
+      "text": "Phylum Bryozoa, the moss animals, are colonial filter feeders that secrete a hardened exoskeleton in modular zooids.",
+      "confidence": 0.96,
+      "tags": [
+        "bryozoa",
+        "colonial"
+      ]
+    },
+    {
+      "id": "zoo-043",
+      "text": "Phylum Brachiopoda, the lamp shells, superficially resemble bivalves but have dorsal and ventral shells rather than left and right shells.",
+      "confidence": 0.97,
+      "tags": [
+        "brachiopoda",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-044",
+      "text": "Phylum Tardigrada, the water bears, are microscopic ecdysozoans famous for tolerating extreme desiccation, radiation, and vacuum.",
+      "confidence": 0.97,
+      "tags": [
+        "tardigrada",
+        "extremophiles"
+      ]
+    },
+    {
+      "id": "zoo-045",
+      "text": "Phylum Onychophora, the velvet worms, are terrestrial ecdysozoans with unjointed lobopod legs.",
+      "confidence": 0.96,
+      "tags": [
+        "onychophora",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-046",
+      "text": "Phylum Nemertea, the ribbon worms, possess an eversible proboscis used for prey capture.",
+      "confidence": 0.96,
+      "tags": [
+        "nemertea",
+        "phyla"
+      ]
+    },
+    {
+      "id": "zoo-047",
+      "text": "Phylum Hemichordata, the acorn worms, are deuterostomes with pharyngeal slits but no true notochord.",
+      "confidence": 0.96,
+      "tags": [
+        "hemichordata",
+        "deuterostomes"
+      ]
+    },
+    {
+      "id": "zoo-048",
+      "text": "Phylum Placozoa contains some of the simplest known free-living animals, lacking organs, neurons, and muscles.",
+      "confidence": 0.96,
+      "tags": [
+        "placozoa",
+        "simple-animals"
+      ]
+    },
+    {
+      "id": "zoo-049",
+      "text": "Box jellies (class Cubozoa) are cnidarians notable for their image-forming eyes and potent venom.",
+      "confidence": 0.96,
+      "tags": [
+        "cnidaria",
+        "cubozoa"
+      ]
+    },
+    {
+      "id": "zoo-050",
+      "text": "Coral bleaching occurs when corals expel their symbiotic zooxanthellae in response to environmental stress, especially elevated sea temperatures.",
+      "confidence": 0.98,
+      "tags": [
+        "corals",
+        "climate"
+      ]
+    },
+    {
+      "id": "zoo-051",
+      "text": "Subphylum Vertebrata is defined by a vertebral column that replaces the embryonic notochord in adults.",
+      "confidence": 0.99,
+      "tags": [
+        "vertebrata",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-052",
+      "text": "The traditional class Agnatha refers to jawless fishes, with living representatives in the lampreys (Petromyzontiformes) and hagfishes (Myxiniformes).",
+      "confidence": 0.97,
+      "tags": [
+        "agnatha",
+        "jawless-fish"
+      ]
+    },
+    {
+      "id": "zoo-053",
+      "text": "Hagfishes are notable for producing copious slime as a defense mechanism against predators.",
+      "confidence": 0.98,
+      "tags": [
+        "hagfish",
+        "defense"
+      ]
+    },
+    {
+      "id": "zoo-054",
+      "text": "Lampreys have a circular sucker mouth lined with horny teeth and a rasping tongue used to feed on host fishes.",
+      "confidence": 0.98,
+      "tags": [
+        "lamprey",
+        "feeding"
+      ]
+    },
+    {
+      "id": "zoo-055",
+      "text": "Class Chondrichthyes comprises the cartilaginous fishes, including sharks, rays, skates, and chimaeras, with skeletons made of cartilage rather than bone.",
+      "confidence": 0.99,
+      "tags": [
+        "chondrichthyes",
+        "cartilaginous-fish"
+      ]
+    },
+    {
+      "id": "zoo-056",
+      "text": "Sharks have multiple rows of teeth that are continuously replaced throughout life.",
+      "confidence": 0.99,
+      "tags": [
+        "sharks",
+        "teeth"
+      ]
+    },
+    {
+      "id": "zoo-057",
+      "text": "Rays and skates are dorsoventrally flattened cartilaginous fishes with enlarged pectoral fins fused to the head.",
+      "confidence": 0.98,
+      "tags": [
+        "rays",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-058",
+      "text": "Class Osteichthyes, the bony fishes, includes the ray-finned fishes (Actinopterygii) and the lobe-finned fishes (Sarcopterygii).",
+      "confidence": 0.98,
+      "tags": [
+        "osteichthyes",
+        "bony-fish"
+      ]
+    },
+    {
+      "id": "zoo-059",
+      "text": "Ray-finned fishes (Actinopterygii) are the most species-rich group of vertebrates, with more than 30,000 described species.",
+      "confidence": 0.97,
+      "tags": [
+        "actinopterygii",
+        "diversity"
+      ]
+    },
+    {
+      "id": "zoo-060",
+      "text": "Lobe-finned fishes (Sarcopterygii) include coelacanths and lungfishes, and gave rise to tetrapods.",
+      "confidence": 0.97,
+      "tags": [
+        "sarcopterygii",
+        "evolution"
+      ]
+    },
+    {
+      "id": "zoo-061",
+      "text": "Most bony fishes possess a swim bladder, a gas-filled organ used to control buoyancy.",
+      "confidence": 0.98,
+      "tags": [
+        "bony-fish",
+        "swim-bladder"
+      ]
+    },
+    {
+      "id": "zoo-062",
+      "text": "Class Amphibia includes frogs and toads (Anura), salamanders and newts (Urodela), and the limbless caecilians (Gymnophiona).",
+      "confidence": 0.99,
+      "tags": [
+        "amphibia",
+        "orders"
+      ]
+    },
+    {
+      "id": "zoo-063",
+      "text": "Most amphibians undergo metamorphosis from an aquatic larval stage with gills to a more terrestrial adult with lungs.",
+      "confidence": 0.97,
+      "tags": [
+        "amphibia",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "zoo-064",
+      "text": "Amphibian skin is permeable and used in cutaneous gas exchange, making amphibians highly sensitive to environmental pollutants.",
+      "confidence": 0.98,
+      "tags": [
+        "amphibia",
+        "skin"
+      ]
+    },
+    {
+      "id": "zoo-065",
+      "text": "Caecilians are limbless, burrowing amphibians found mainly in tropical regions.",
+      "confidence": 0.97,
+      "tags": [
+        "caecilians",
+        "amphibia"
+      ]
+    },
+    {
+      "id": "zoo-066",
+      "text": "Class Reptilia traditionally includes squamates (lizards and snakes), testudines (turtles and tortoises), crocodilians, and the tuatara (Sphenodontia).",
+      "confidence": 0.98,
+      "tags": [
+        "reptilia",
+        "orders"
+      ]
+    },
+    {
+      "id": "zoo-067",
+      "text": "Reptiles produce amniotic eggs with a leathery or calcified shell, freeing them from dependence on water for reproduction.",
+      "confidence": 0.99,
+      "tags": [
+        "reptilia",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "zoo-068",
+      "text": "The tuatara of New Zealand is the sole living representative of order Sphenodontia, a lineage that diverged from other reptiles in the Triassic.",
+      "confidence": 0.97,
+      "tags": [
+        "tuatara",
+        "sphenodontia"
+      ]
+    },
+    {
+      "id": "zoo-069",
+      "text": "Snakes are limbless squamates that swallow prey whole, aided by a highly flexible kinetic skull.",
+      "confidence": 0.98,
+      "tags": [
+        "snakes",
+        "feeding"
+      ]
+    },
+    {
+      "id": "zoo-070",
+      "text": "Crocodilians are the closest living relatives of birds, sharing a common archosaur ancestry.",
+      "confidence": 0.98,
+      "tags": [
+        "crocodilians",
+        "archosaurs"
+      ]
+    },
+    {
+      "id": "zoo-071",
+      "text": "Turtles and tortoises possess a bony shell composed of a dorsal carapace and a ventral plastron fused to the vertebral column and ribs.",
+      "confidence": 0.99,
+      "tags": [
+        "testudines",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-072",
+      "text": "Class Aves comprises birds, endothermic vertebrates with feathers, beaks, and forelimbs modified into wings.",
+      "confidence": 0.99,
+      "tags": [
+        "aves",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-073",
+      "text": "All modern birds belong to subclass Neornithes, which is divided into Palaeognathae (ratites and tinamous) and Neognathae (all other birds).",
+      "confidence": 0.97,
+      "tags": [
+        "aves",
+        "classification"
+      ]
+    },
+    {
+      "id": "zoo-074",
+      "text": "Birds evolved from theropod dinosaurs in the Jurassic period, with Archaeopteryx serving as a famous transitional fossil.",
+      "confidence": 0.97,
+      "tags": [
+        "aves",
+        "evolution"
+      ]
+    },
+    {
+      "id": "zoo-075",
+      "text": "Bird bones are typically pneumatic, containing internal air spaces that reduce weight while maintaining structural strength.",
+      "confidence": 0.98,
+      "tags": [
+        "aves",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-076",
+      "text": "Class Mammalia is defined by hair, mammary glands, three middle ear bones, and a neocortex in the brain.",
+      "confidence": 0.99,
+      "tags": [
+        "mammalia",
+        "traits"
+      ]
+    },
+    {
+      "id": "zoo-077",
+      "text": "Mammals are divided into three subclasses: Prototheria (monotremes), Metatheria (marsupials), and Eutheria (placentals).",
+      "confidence": 0.98,
+      "tags": [
+        "mammalia",
+        "subclasses"
+      ]
+    },
+    {
+      "id": "zoo-078",
+      "text": "Monotremes, including the platypus and echidnas, are the only egg-laying mammals.",
+      "confidence": 0.99,
+      "tags": [
+        "monotremes",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "zoo-079",
+      "text": "Marsupials give birth to highly altricial young that complete development in an external pouch called a marsupium.",
+      "confidence": 0.98,
+      "tags": [
+        "marsupials",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "zoo-080",
+      "text": "Placental mammals nourish embryos through a placenta and give birth to relatively well-developed young.",
+      "confidence": 0.99,
+      "tags": [
+        "placentals",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "zoo-081",
+      "text": "The mammalian diaphragm is a unique muscular structure that drives ventilation of the lungs.",
+      "confidence": 0.99,
+      "tags": [
+        "mammalia",
+        "respiration"
+      ]
+    },
+    {
+      "id": "zoo-082",
+      "text": "Mammals possess heterodont dentition, with teeth specialized as incisors, canines, premolars, and molars.",
+      "confidence": 0.99,
+      "tags": [
+        "mammalia",
+        "dentition"
+      ]
+    },
+    {
+      "id": "zoo-083",
+      "text": "The platypus is a venomous, electroreceptive monotreme native to eastern Australia.",
+      "confidence": 0.98,
+      "tags": [
+        "platypus",
+        "monotremes"
+      ]
+    },
+    {
+      "id": "zoo-084",
+      "text": "Marsupials are most diverse in Australasia and the Americas, with the Virginia opossum being the only marsupial native to North America north of Mexico.",
+      "confidence": 0.97,
+      "tags": [
+        "marsupials",
+        "biogeography"
+      ]
+    },
+    {
+      "id": "zoo-085",
+      "text": "The earliest known mammals appeared in the Late Triassic, roughly 225 million years ago.",
+      "confidence": 0.95,
+      "tags": [
+        "mammalia",
+        "evolution"
+      ]
+    },
+    {
+      "id": "zoo-086",
+      "text": "Living amphibians, reptiles, birds, and mammals together comprise the tetrapods, descended from a common Devonian ancestor.",
+      "confidence": 0.97,
+      "tags": [
+        "tetrapods",
+        "evolution"
+      ]
+    },
+    {
+      "id": "zoo-087",
+      "text": "Sharks possess electroreceptors called ampullae of Lorenzini that detect weak electric fields produced by prey.",
+      "confidence": 0.98,
+      "tags": [
+        "sharks",
+        "sensory"
+      ]
+    },
+    {
+      "id": "zoo-088",
+      "text": "Bony fishes are characterized by an operculum, a bony flap that covers and protects the gills.",
+      "confidence": 0.99,
+      "tags": [
+        "bony-fish",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-089",
+      "text": "The largest living fish is the whale shark (Rhincodon typus), with documented individuals exceeding 12 meters in length.",
+      "confidence": 0.97,
+      "tags": [
+        "whale-shark",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-090",
+      "text": "The coelacanth, once thought extinct since the late Cretaceous, was rediscovered alive off the coast of South Africa in 1938.",
+      "confidence": 0.98,
+      "tags": [
+        "coelacanth",
+        "rediscovery"
+      ]
+    },
+    {
+      "id": "zoo-091",
+      "text": "Order Primates includes prosimians, monkeys, apes, and humans, generally characterized by grasping hands, forward-facing eyes, and large brains relative to body size.",
+      "confidence": 0.98,
+      "tags": [
+        "primates",
+        "orders"
+      ]
+    },
+    {
+      "id": "zoo-092",
+      "text": "Great apes (family Hominidae) include gorillas, chimpanzees, bonobos, orangutans, and humans.",
+      "confidence": 0.99,
+      "tags": [
+        "great-apes",
+        "hominidae"
+      ]
+    },
+    {
+      "id": "zoo-093",
+      "text": "Lemurs are strepsirrhine primates endemic to Madagascar.",
+      "confidence": 0.99,
+      "tags": [
+        "lemurs",
+        "madagascar"
+      ]
+    },
+    {
+      "id": "zoo-094",
+      "text": "New World monkeys (Platyrrhini) often have prehensile tails, while Old World monkeys (Catarrhini) do not.",
+      "confidence": 0.97,
+      "tags": [
+        "primates",
+        "monkeys"
+      ]
+    },
+    {
+      "id": "zoo-095",
+      "text": "Order Carnivora is divided into the suborders Feliformia (cats, hyenas, mongooses) and Caniformia (dogs, bears, mustelids, and pinnipeds).",
+      "confidence": 0.98,
+      "tags": [
+        "carnivora",
+        "orders"
+      ]
+    },
+    {
+      "id": "zoo-096",
+      "text": "Family Canidae includes domestic dogs, wolves, foxes, coyotes, and jackals.",
+      "confidence": 0.99,
+      "tags": [
+        "canidae",
+        "carnivora"
+      ]
+    },
+    {
+      "id": "zoo-097",
+      "text": "Family Felidae includes domestic cats, lions, tigers, leopards, and cheetahs, characterized in most genera by retractable claws.",
+      "confidence": 0.98,
+      "tags": [
+        "felidae",
+        "carnivora"
+      ]
+    },
+    {
+      "id": "zoo-098",
+      "text": "Family Ursidae comprises the bears, the largest terrestrial members of order Carnivora.",
+      "confidence": 0.98,
+      "tags": [
+        "ursidae",
+        "carnivora"
+      ]
+    },
+    {
+      "id": "zoo-099",
+      "text": "Family Mustelidae includes weasels, otters, badgers, martens, and wolverines.",
+      "confidence": 0.98,
+      "tags": [
+        "mustelidae",
+        "carnivora"
+      ]
+    },
+    {
+      "id": "zoo-100",
+      "text": "Order Cetacea includes whales, dolphins, and porpoises, fully aquatic mammals that breathe through dorsal blowholes.",
+      "confidence": 0.99,
+      "tags": [
+        "cetacea",
+        "marine-mammals"
+      ]
+    },
+    {
+      "id": "zoo-101",
+      "text": "Cetaceans are divided into Mysticeti, the baleen whales, and Odontoceti, the toothed whales.",
+      "confidence": 0.99,
+      "tags": [
+        "cetacea",
+        "classification"
+      ]
+    },
+    {
+      "id": "zoo-102",
+      "text": "Toothed whales use echolocation to navigate and locate prey in the water column.",
+      "confidence": 0.98,
+      "tags": [
+        "odontoceti",
+        "echolocation"
+      ]
+    },
+    {
+      "id": "zoo-103",
+      "text": "Molecular phylogenetics places Cetacea within Artiodactyla, forming the clade Cetartiodactyla, with hippopotamuses as the closest living relatives of cetaceans.",
+      "confidence": 0.96,
+      "tags": [
+        "cetacea",
+        "phylogeny"
+      ]
+    },
+    {
+      "id": "zoo-104",
+      "text": "Order Chiroptera includes bats, the only mammals capable of true sustained flight.",
+      "confidence": 0.99,
+      "tags": [
+        "chiroptera",
+        "bats"
+      ]
+    },
+    {
+      "id": "zoo-105",
+      "text": "Most microbats use echolocation to navigate and capture insects in flight.",
+      "confidence": 0.98,
+      "tags": [
+        "chiroptera",
+        "echolocation"
+      ]
+    },
+    {
+      "id": "zoo-106",
+      "text": "Order Rodentia is the largest mammalian order by species count, containing roughly 40 percent of all mammal species, and is characterized by ever-growing incisors.",
+      "confidence": 0.97,
+      "tags": [
+        "rodentia",
+        "diversity"
+      ]
+    },
+    {
+      "id": "zoo-107",
+      "text": "Order Lagomorpha includes rabbits, hares, and pikas, distinguished from rodents by a second pair of small upper incisors behind the main pair.",
+      "confidence": 0.98,
+      "tags": [
+        "lagomorpha",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-108",
+      "text": "Order Artiodactyla, the even-toed ungulates, includes deer, cattle, pigs, camels, and giraffes.",
+      "confidence": 0.99,
+      "tags": [
+        "artiodactyla",
+        "ungulates"
+      ]
+    },
+    {
+      "id": "zoo-109",
+      "text": "Ruminant artiodactyls have a multi-chambered stomach and regurgitate cud for additional chewing to digest fibrous plant material.",
+      "confidence": 0.98,
+      "tags": [
+        "ruminants",
+        "digestion"
+      ]
+    },
+    {
+      "id": "zoo-110",
+      "text": "Order Perissodactyla, the odd-toed ungulates, includes horses, rhinoceroses, and tapirs.",
+      "confidence": 0.99,
+      "tags": [
+        "perissodactyla",
+        "ungulates"
+      ]
+    },
+    {
+      "id": "zoo-111",
+      "text": "Order Proboscidea contains the elephants, the largest living land animals, characterized by a muscular trunk and tusks.",
+      "confidence": 0.99,
+      "tags": [
+        "proboscidea",
+        "elephants"
+      ]
+    },
+    {
+      "id": "zoo-112",
+      "text": "Order Sirenia includes manatees and dugongs, fully aquatic herbivorous mammals more closely related to elephants than to other marine mammals.",
+      "confidence": 0.98,
+      "tags": [
+        "sirenia",
+        "marine-mammals"
+      ]
+    },
+    {
+      "id": "zoo-113",
+      "text": "Pinnipeds, comprising true seals (Phocidae), eared seals (Otariidae), and the walrus (Odobenidae), are semiaquatic carnivorous mammals nested within Caniformia.",
+      "confidence": 0.97,
+      "tags": [
+        "pinnipeds",
+        "marine-mammals"
+      ]
+    },
+    {
+      "id": "zoo-114",
+      "text": "The traditional order Insectivora has been split into Eulipotyphla (hedgehogs, shrews, moles) and other groups based on molecular phylogenetic evidence.",
+      "confidence": 0.96,
+      "tags": [
+        "insectivora",
+        "phylogeny"
+      ]
+    },
+    {
+      "id": "zoo-115",
+      "text": "Order Xenarthra includes sloths, anteaters, and armadillos, characterized by additional articulations between vertebrae.",
+      "confidence": 0.97,
+      "tags": [
+        "xenarthra",
+        "mammals"
+      ]
+    },
+    {
+      "id": "zoo-116",
+      "text": "Giant anteaters lack teeth entirely and use a long, sticky tongue to consume tens of thousands of ants and termites per day.",
+      "confidence": 0.97,
+      "tags": [
+        "anteater",
+        "feeding"
+      ]
+    },
+    {
+      "id": "zoo-117",
+      "text": "Three-toed sloths have a slow metabolism, and algae and invertebrates often inhabit their fur.",
+      "confidence": 0.96,
+      "tags": [
+        "sloth",
+        "ecology"
+      ]
+    },
+    {
+      "id": "zoo-118",
+      "text": "Marsupials (infraclass Marsupialia) include kangaroos, koalas, possums, opossums, and the Tasmanian devil.",
+      "confidence": 0.99,
+      "tags": [
+        "marsupials",
+        "diversity"
+      ]
+    },
+    {
+      "id": "zoo-119",
+      "text": "Order Diprotodontia is the largest order of marsupials, including kangaroos, wallabies, koalas, and wombats.",
+      "confidence": 0.97,
+      "tags": [
+        "diprotodontia",
+        "marsupials"
+      ]
+    },
+    {
+      "id": "zoo-120",
+      "text": "Order Monotremata contains only five extant species: the platypus and four species of echidnas.",
+      "confidence": 0.97,
+      "tags": [
+        "monotremata",
+        "diversity"
+      ]
+    },
+    {
+      "id": "zoo-121",
+      "text": "The blue whale (Balaenoptera musculus) is the largest animal ever known to have existed, reaching lengths over 30 meters and masses near 200 tonnes.",
+      "confidence": 0.98,
+      "tags": [
+        "blue-whale",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-122",
+      "text": "The African bush elephant (Loxodonta africana) is the largest living land animal, with bulls commonly reaching about 6 tonnes.",
+      "confidence": 0.97,
+      "tags": [
+        "elephant",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-123",
+      "text": "Kitti's hog-nosed bat or bumblebee bat (Craseonycteris thonglongyai) is one of the smallest mammals, weighing about 2 grams.",
+      "confidence": 0.97,
+      "tags": [
+        "bumblebee-bat",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-124",
+      "text": "The cheetah (Acinonyx jubatus) is the fastest land animal, reaching sprinting speeds over 100 kilometers per hour.",
+      "confidence": 0.98,
+      "tags": [
+        "cheetah",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-125",
+      "text": "Order Eulipotyphla includes shrews, moles, hedgehogs, and solenodons, replacing the older polyphyletic order Insectivora.",
+      "confidence": 0.96,
+      "tags": [
+        "eulipotyphla",
+        "mammals"
+      ]
+    },
+    {
+      "id": "zoo-126",
+      "text": "Shrews have very high mass-specific metabolic rates and must feed almost continuously to survive.",
+      "confidence": 0.97,
+      "tags": [
+        "shrews",
+        "physiology"
+      ]
+    },
+    {
+      "id": "zoo-127",
+      "text": "Order Pholidota contains the pangolins, scaly mammals of Africa and Asia heavily threatened by illegal trade.",
+      "confidence": 0.97,
+      "tags": [
+        "pholidota",
+        "pangolins"
+      ]
+    },
+    {
+      "id": "zoo-128",
+      "text": "Order Tubulidentata is monotypic, containing only the aardvark, a nocturnal African mammal that feeds on ants and termites.",
+      "confidence": 0.97,
+      "tags": [
+        "aardvark",
+        "tubulidentata"
+      ]
+    },
+    {
+      "id": "zoo-129",
+      "text": "Order Hyracoidea includes the hyraxes, small herbivorous mammals more closely related to elephants and sirenians than to rodents.",
+      "confidence": 0.96,
+      "tags": [
+        "hyrax",
+        "afrotheria"
+      ]
+    },
+    {
+      "id": "zoo-130",
+      "text": "Order Macroscelidea contains the elephant shrews or sengis of Africa, recognized as part of the Afrotheria clade by molecular evidence.",
+      "confidence": 0.96,
+      "tags": [
+        "sengi",
+        "afrotheria"
+      ]
+    },
+    {
+      "id": "zoo-131",
+      "text": "Order Passeriformes, the perching birds or songbirds, contains more than half of all bird species.",
+      "confidence": 0.98,
+      "tags": [
+        "passeriformes",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-132",
+      "text": "Order Accipitriformes includes hawks, eagles, kites, and Old World vultures.",
+      "confidence": 0.98,
+      "tags": [
+        "accipitriformes",
+        "raptors"
+      ]
+    },
+    {
+      "id": "zoo-133",
+      "text": "Order Falconiformes contains the falcons and caracaras and is now classified separately from other diurnal raptors.",
+      "confidence": 0.96,
+      "tags": [
+        "falconiformes",
+        "raptors"
+      ]
+    },
+    {
+      "id": "zoo-134",
+      "text": "Order Strigiformes comprises the owls, predominantly nocturnal raptors with forward-facing eyes and adaptations for silent flight.",
+      "confidence": 0.98,
+      "tags": [
+        "strigiformes",
+        "owls"
+      ]
+    },
+    {
+      "id": "zoo-135",
+      "text": "Order Anseriformes includes ducks, geese, and swans, characterized by webbed feet and a broad, flattened bill.",
+      "confidence": 0.99,
+      "tags": [
+        "anseriformes",
+        "waterfowl"
+      ]
+    },
+    {
+      "id": "zoo-136",
+      "text": "Order Galliformes includes chickens, turkeys, pheasants, quail, and grouse.",
+      "confidence": 0.98,
+      "tags": [
+        "galliformes",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-137",
+      "text": "Order Columbiformes contains pigeons and doves.",
+      "confidence": 0.99,
+      "tags": [
+        "columbiformes",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-138",
+      "text": "Order Psittaciformes includes parrots, known for vocal mimicry and high cognitive abilities.",
+      "confidence": 0.98,
+      "tags": [
+        "psittaciformes",
+        "parrots"
+      ]
+    },
+    {
+      "id": "zoo-139",
+      "text": "Order Sphenisciformes contains the penguins, flightless seabirds adapted for underwater pursuit of prey.",
+      "confidence": 0.99,
+      "tags": [
+        "sphenisciformes",
+        "penguins"
+      ]
+    },
+    {
+      "id": "zoo-140",
+      "text": "Order Procellariiformes, the albatrosses, petrels, and shearwaters, are pelagic seabirds with characteristic tubular nostrils.",
+      "confidence": 0.97,
+      "tags": [
+        "procellariiformes",
+        "seabirds"
+      ]
+    },
+    {
+      "id": "zoo-141",
+      "text": "Ratites are flightless palaeognath birds including ostriches, emus, rheas, cassowaries, and kiwis.",
+      "confidence": 0.98,
+      "tags": [
+        "ratites",
+        "flightless-birds"
+      ]
+    },
+    {
+      "id": "zoo-142",
+      "text": "The ostrich (Struthio camelus) is the largest living bird, reaching heights over 2.5 meters and masses above 100 kilograms.",
+      "confidence": 0.98,
+      "tags": [
+        "ostrich",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-143",
+      "text": "Order Apodiformes includes swifts and hummingbirds, characterized by very short legs and rapid, agile flight.",
+      "confidence": 0.97,
+      "tags": [
+        "apodiformes",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-144",
+      "text": "The peregrine falcon (Falco peregrinus) is the fastest animal, reaching speeds over 320 kilometers per hour during its hunting stoop.",
+      "confidence": 0.98,
+      "tags": [
+        "peregrine-falcon",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-145",
+      "text": "Order Piciformes includes woodpeckers, toucans, and barbets, with zygodactyl feet adapted for climbing.",
+      "confidence": 0.97,
+      "tags": [
+        "piciformes",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-146",
+      "text": "Order Coleoptera, the beetles, is the largest order of animals, with roughly 400,000 described species.",
+      "confidence": 0.98,
+      "tags": [
+        "coleoptera",
+        "beetles"
+      ]
+    },
+    {
+      "id": "zoo-147",
+      "text": "Beetles are characterized by hardened forewings called elytra that protect membranous hindwings used for flight.",
+      "confidence": 0.99,
+      "tags": [
+        "coleoptera",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-148",
+      "text": "Order Lepidoptera comprises butterflies and moths, characterized by scaled wings and a coiled feeding proboscis in adults.",
+      "confidence": 0.99,
+      "tags": [
+        "lepidoptera",
+        "insects"
+      ]
+    },
+    {
+      "id": "zoo-149",
+      "text": "Most lepidopterans undergo complete metamorphosis through egg, caterpillar (larva), pupa, and adult stages.",
+      "confidence": 0.99,
+      "tags": [
+        "lepidoptera",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "zoo-150",
+      "text": "Order Hymenoptera includes ants, bees, wasps, and sawflies, many of which exhibit eusociality with reproductive division of labor.",
+      "confidence": 0.99,
+      "tags": [
+        "hymenoptera",
+        "insects"
+      ]
+    },
+    {
+      "id": "zoo-151",
+      "text": "Honey bees (Apis mellifera) live in colonies with a single reproductive queen and tens of thousands of largely sterile female workers.",
+      "confidence": 0.99,
+      "tags": [
+        "honey-bees",
+        "eusocial"
+      ]
+    },
+    {
+      "id": "zoo-152",
+      "text": "Order Diptera contains the true flies, including houseflies, mosquitoes, and crane flies, with one pair of functional wings and reduced hindwings called halteres.",
+      "confidence": 0.99,
+      "tags": [
+        "diptera",
+        "flies"
+      ]
+    },
+    {
+      "id": "zoo-153",
+      "text": "Order Hemiptera, the true bugs, are characterized by piercing-sucking mouthparts.",
+      "confidence": 0.98,
+      "tags": [
+        "hemiptera",
+        "true-bugs"
+      ]
+    },
+    {
+      "id": "zoo-154",
+      "text": "Order Odonata contains dragonflies and damselflies, predatory insects with two pairs of long membranous wings and aquatic larvae called nymphs.",
+      "confidence": 0.98,
+      "tags": [
+        "odonata",
+        "dragonflies"
+      ]
+    },
+    {
+      "id": "zoo-155",
+      "text": "Order Orthoptera includes grasshoppers, crickets, and katydids, many of which produce sound by stridulation.",
+      "confidence": 0.98,
+      "tags": [
+        "orthoptera",
+        "insects"
+      ]
+    },
+    {
+      "id": "zoo-156",
+      "text": "Order Blattodea includes cockroaches and termites, the latter previously classified as their own order Isoptera.",
+      "confidence": 0.97,
+      "tags": [
+        "blattodea",
+        "termites"
+      ]
+    },
+    {
+      "id": "zoo-157",
+      "text": "Order Mantodea contains the praying mantises, ambush predators with raptorial forelegs.",
+      "confidence": 0.98,
+      "tags": [
+        "mantodea",
+        "mantis"
+      ]
+    },
+    {
+      "id": "zoo-158",
+      "text": "Order Phasmatodea includes the stick and leaf insects, well known for cryptic camouflage that mimics plant material.",
+      "confidence": 0.98,
+      "tags": [
+        "phasmatodea",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "zoo-159",
+      "text": "Order Ephemeroptera, the mayflies, have aquatic nymphs and short-lived adults that often live for only a single day.",
+      "confidence": 0.97,
+      "tags": [
+        "ephemeroptera",
+        "mayflies"
+      ]
+    },
+    {
+      "id": "zoo-160",
+      "text": "Order Plecoptera, the stoneflies, have aquatic nymphs whose presence is often used as an indicator of clean, well-oxygenated streams.",
+      "confidence": 0.97,
+      "tags": [
+        "plecoptera",
+        "indicator-species"
+      ]
+    },
+    {
+      "id": "zoo-161",
+      "text": "Order Trichoptera, the caddisflies, have aquatic larvae that build protective cases of silk and debris.",
+      "confidence": 0.98,
+      "tags": [
+        "trichoptera",
+        "caddisflies"
+      ]
+    },
+    {
+      "id": "zoo-162",
+      "text": "Order Siphonaptera contains the fleas, wingless ectoparasites with bodies laterally flattened for movement through host fur.",
+      "confidence": 0.98,
+      "tags": [
+        "siphonaptera",
+        "fleas"
+      ]
+    },
+    {
+      "id": "zoo-163",
+      "text": "Order Phthiraptera includes the lice, wingless ectoparasites of birds and mammals.",
+      "confidence": 0.98,
+      "tags": [
+        "phthiraptera",
+        "lice"
+      ]
+    },
+    {
+      "id": "zoo-164",
+      "text": "Order Dermaptera contains the earwigs, characterized by forceps-like cerci at the end of the abdomen.",
+      "confidence": 0.97,
+      "tags": [
+        "dermaptera",
+        "earwigs"
+      ]
+    },
+    {
+      "id": "zoo-165",
+      "text": "Insects develop by either incomplete metamorphosis (hemimetabolous) or complete metamorphosis (holometabolous), with the latter group containing most insect species diversity.",
+      "confidence": 0.98,
+      "tags": [
+        "insects",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "zoo-166",
+      "text": "Innate behaviors are genetically programmed and performed without prior experience, while learned behaviors are modified by experience.",
+      "confidence": 0.98,
+      "tags": [
+        "behavior",
+        "innate-vs-learned"
+      ]
+    },
+    {
+      "id": "zoo-167",
+      "text": "Habituation is a simple form of learning in which an animal reduces its response to a repeated, inconsequential stimulus.",
+      "confidence": 0.99,
+      "tags": [
+        "learning",
+        "habituation"
+      ]
+    },
+    {
+      "id": "zoo-168",
+      "text": "Sensitization is a form of learning in which an animal increases its response to stimuli after exposure to a strong or noxious stimulus.",
+      "confidence": 0.98,
+      "tags": [
+        "learning",
+        "sensitization"
+      ]
+    },
+    {
+      "id": "zoo-169",
+      "text": "Classical conditioning, demonstrated by Ivan Pavlov with dogs, pairs a neutral stimulus with an unconditioned stimulus to produce a conditioned response.",
+      "confidence": 0.99,
+      "tags": [
+        "learning",
+        "classical-conditioning"
+      ]
+    },
+    {
+      "id": "zoo-170",
+      "text": "Operant conditioning, formalized by B. F. Skinner, modifies behavior through reinforcement and punishment that follow the behavior.",
+      "confidence": 0.99,
+      "tags": [
+        "learning",
+        "operant-conditioning"
+      ]
+    },
+    {
+      "id": "zoo-171",
+      "text": "Imprinting is a rapid form of learning during a critical period in early life, famously demonstrated by Konrad Lorenz with greylag goslings that followed him as a parent.",
+      "confidence": 0.98,
+      "tags": [
+        "imprinting",
+        "lorenz"
+      ]
+    },
+    {
+      "id": "zoo-172",
+      "text": "Territoriality involves the defense of a specific area against conspecifics, often to secure resources for feeding or breeding.",
+      "confidence": 0.98,
+      "tags": [
+        "behavior",
+        "territoriality"
+      ]
+    },
+    {
+      "id": "zoo-173",
+      "text": "Dominance hierarchies, such as the pecking order in chickens described by Schjelderup-Ebbe, regulate access to resources within social groups.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "dominance-hierarchy"
+      ]
+    },
+    {
+      "id": "zoo-174",
+      "text": "Monogamy is a mating system in which one male and one female form a pair bond, common in many bird species.",
+      "confidence": 0.98,
+      "tags": [
+        "mating-systems",
+        "monogamy"
+      ]
+    },
+    {
+      "id": "zoo-175",
+      "text": "Polygyny is a mating system in which one male mates with multiple females.",
+      "confidence": 0.99,
+      "tags": [
+        "mating-systems",
+        "polygyny"
+      ]
+    },
+    {
+      "id": "zoo-176",
+      "text": "Polyandry is a mating system in which one female mates with multiple males, seen in jacanas and some other shorebirds.",
+      "confidence": 0.97,
+      "tags": [
+        "mating-systems",
+        "polyandry"
+      ]
+    },
+    {
+      "id": "zoo-177",
+      "text": "Promiscuous mating systems involve multiple matings by both sexes without lasting pair bonds.",
+      "confidence": 0.97,
+      "tags": [
+        "mating-systems",
+        "promiscuous"
+      ]
+    },
+    {
+      "id": "zoo-178",
+      "text": "Parental care varies from none in many invertebrates and fishes to extended care in mammals and birds.",
+      "confidence": 0.98,
+      "tags": [
+        "behavior",
+        "parental-care"
+      ]
+    },
+    {
+      "id": "zoo-179",
+      "text": "Altricial young are born helpless and require extensive parental care, while precocial young are relatively independent at birth.",
+      "confidence": 0.99,
+      "tags": [
+        "development",
+        "altricial-precocial"
+      ]
+    },
+    {
+      "id": "zoo-180",
+      "text": "Ethology is the scientific study of animal behavior under natural conditions, with foundational contributions from Konrad Lorenz, Niko Tinbergen, and Karl von Frisch, who shared the 1973 Nobel Prize in Physiology or Medicine.",
+      "confidence": 0.98,
+      "tags": [
+        "ethology",
+        "history"
+      ]
+    },
+    {
+      "id": "zoo-181",
+      "text": "Niko Tinbergen proposed four complementary questions for understanding behavior: causation (mechanism), ontogeny (development), function (adaptive value), and evolution (phylogeny).",
+      "confidence": 0.98,
+      "tags": [
+        "ethology",
+        "tinbergen"
+      ]
+    },
+    {
+      "id": "zoo-182",
+      "text": "Optimal foraging theory predicts that animals should forage in ways that maximize net energy gain per unit time.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "foraging"
+      ]
+    },
+    {
+      "id": "zoo-183",
+      "text": "Kin selection, formalized by W. D. Hamilton, explains altruistic behavior toward relatives in terms of inclusive fitness.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "kin-selection"
+      ]
+    },
+    {
+      "id": "zoo-184",
+      "text": "Eusociality, the highest level of social organization, is defined by overlapping generations, cooperative care of young, and reproductive division of labor.",
+      "confidence": 0.98,
+      "tags": [
+        "behavior",
+        "eusociality"
+      ]
+    },
+    {
+      "id": "zoo-185",
+      "text": "Lek mating systems involve aggregations of males that display competitively at a communal site visited by females for mate choice.",
+      "confidence": 0.97,
+      "tags": [
+        "mating-systems",
+        "lek"
+      ]
+    },
+    {
+      "id": "zoo-186",
+      "text": "Sexual selection, proposed by Charles Darwin, explains the evolution of secondary sexual characteristics through competition for mates and mate choice.",
+      "confidence": 0.99,
+      "tags": [
+        "evolution",
+        "sexual-selection"
+      ]
+    },
+    {
+      "id": "zoo-187",
+      "text": "Fixed action patterns are stereotyped behavioral sequences triggered by specific sign stimuli, such as the egg-rolling behavior of greylag geese.",
+      "confidence": 0.97,
+      "tags": [
+        "ethology",
+        "fixed-action-pattern"
+      ]
+    },
+    {
+      "id": "zoo-188",
+      "text": "Migration in many species is triggered by environmental cues such as photoperiod and is guided by celestial, magnetic, and landmark cues.",
+      "confidence": 0.97,
+      "tags": [
+        "migration",
+        "navigation"
+      ]
+    },
+    {
+      "id": "zoo-189",
+      "text": "Circadian rhythms are endogenous behavioral and physiological cycles with a period of approximately 24 hours, entrained by environmental cues called zeitgebers.",
+      "confidence": 0.98,
+      "tags": [
+        "physiology",
+        "circadian"
+      ]
+    },
+    {
+      "id": "zoo-190",
+      "text": "Hibernation is a state of greatly reduced metabolic activity used by some mammals to survive cold seasons with limited food availability.",
+      "confidence": 0.98,
+      "tags": [
+        "physiology",
+        "hibernation"
+      ]
+    },
+    {
+      "id": "zoo-191",
+      "text": "Pheromones are chemical signals released by one individual that influence the behavior or physiology of conspecifics.",
+      "confidence": 0.99,
+      "tags": [
+        "communication",
+        "pheromones"
+      ]
+    },
+    {
+      "id": "zoo-192",
+      "text": "Alarm calls warn conspecifics of predators and may be costly to the caller, as in vervet monkeys, which use distinct calls for leopards, eagles, and snakes.",
+      "confidence": 0.97,
+      "tags": [
+        "communication",
+        "alarm-calls"
+      ]
+    },
+    {
+      "id": "zoo-193",
+      "text": "Bird song is primarily produced by male songbirds in defense of territory and attraction of mates and is generated by a vocal organ called the syrinx.",
+      "confidence": 0.98,
+      "tags": [
+        "communication",
+        "bird-song"
+      ]
+    },
+    {
+      "id": "zoo-194",
+      "text": "The waggle dance, decoded by Karl von Frisch, is used by honey bee foragers to communicate the direction and distance of food sources to nestmates.",
+      "confidence": 0.98,
+      "tags": [
+        "communication",
+        "waggle-dance"
+      ]
+    },
+    {
+      "id": "zoo-195",
+      "text": "Many primates communicate through a rich repertoire of facial expressions, gestures, and vocalizations.",
+      "confidence": 0.98,
+      "tags": [
+        "communication",
+        "primates"
+      ]
+    },
+    {
+      "id": "zoo-196",
+      "text": "Some weakly electric fishes generate and detect electric fields for communication and navigation in murky water.",
+      "confidence": 0.97,
+      "tags": [
+        "communication",
+        "electric-fish"
+      ]
+    },
+    {
+      "id": "zoo-197",
+      "text": "Bioluminescence, the production of light by living organisms, is used in communication, prey attraction, and defense in fireflies, deep-sea fishes, and many marine invertebrates.",
+      "confidence": 0.98,
+      "tags": [
+        "bioluminescence",
+        "communication"
+      ]
+    },
+    {
+      "id": "zoo-198",
+      "text": "Cetaceans produce complex vocalizations, with male humpback whales singing structured songs that change over time within populations.",
+      "confidence": 0.97,
+      "tags": [
+        "communication",
+        "whale-song"
+      ]
+    },
+    {
+      "id": "zoo-199",
+      "text": "Cuttlefish and other cephalopods communicate by rapidly changing skin color and pattern using specialized cells called chromatophores.",
+      "confidence": 0.98,
+      "tags": [
+        "communication",
+        "cephalopods"
+      ]
+    },
+    {
+      "id": "zoo-200",
+      "text": "Stridulation, the production of sound by rubbing body parts together, is used by crickets, grasshoppers, and many other insects for communication.",
+      "confidence": 0.98,
+      "tags": [
+        "communication",
+        "stridulation"
+      ]
+    },
+    {
+      "id": "zoo-201",
+      "text": "Monarch butterflies (Danaus plexippus) of eastern North America undertake a multi-generational annual migration to overwintering sites in central Mexico.",
+      "confidence": 0.98,
+      "tags": [
+        "migration",
+        "monarch"
+      ]
+    },
+    {
+      "id": "zoo-202",
+      "text": "The Arctic tern (Sterna paradisaea) makes the longest known annual migration of any animal, traveling between Arctic breeding grounds and Antarctic wintering areas.",
+      "confidence": 0.98,
+      "tags": [
+        "migration",
+        "arctic-tern"
+      ]
+    },
+    {
+      "id": "zoo-203",
+      "text": "Salmon migrate from the ocean back to their natal freshwater streams to spawn, navigating in part by olfactory imprinting.",
+      "confidence": 0.98,
+      "tags": [
+        "migration",
+        "salmon"
+      ]
+    },
+    {
+      "id": "zoo-204",
+      "text": "The Great Migration of wildebeest, zebra, and gazelle moves annually between the Serengeti in Tanzania and the Maasai Mara in Kenya in pursuit of seasonal rains and forage.",
+      "confidence": 0.98,
+      "tags": [
+        "migration",
+        "serengeti"
+      ]
+    },
+    {
+      "id": "zoo-205",
+      "text": "Gray whales (Eschrichtius robustus) undertake one of the longest mammalian migrations, between Arctic feeding grounds and warm Mexican lagoons used for calving.",
+      "confidence": 0.97,
+      "tags": [
+        "migration",
+        "gray-whale"
+      ]
+    },
+    {
+      "id": "zoo-206",
+      "text": "The ruby-throated hummingbird (Archilochus colubris) migrates across the Gulf of Mexico in a single nonstop flight.",
+      "confidence": 0.97,
+      "tags": [
+        "migration",
+        "hummingbird"
+      ]
+    },
+    {
+      "id": "zoo-207",
+      "text": "Sandhill cranes (Antigone canadensis) gather in massive flocks along the Platte River in Nebraska during their spring migration.",
+      "confidence": 0.97,
+      "tags": [
+        "migration",
+        "sandhill-crane"
+      ]
+    },
+    {
+      "id": "zoo-208",
+      "text": "Many migratory birds use the Earth's magnetic field for orientation, detected via specialized magnetoreceptors.",
+      "confidence": 0.96,
+      "tags": [
+        "migration",
+        "magnetoreception"
+      ]
+    },
+    {
+      "id": "zoo-209",
+      "text": "The bar-headed goose (Anser indicus) migrates over the Himalayas, with individuals recorded at altitudes above 7,000 meters.",
+      "confidence": 0.96,
+      "tags": [
+        "migration",
+        "bar-headed-goose"
+      ]
+    },
+    {
+      "id": "zoo-210",
+      "text": "The European eel (Anguilla anguilla) migrates from European freshwaters to the Sargasso Sea to spawn.",
+      "confidence": 0.97,
+      "tags": [
+        "migration",
+        "eel"
+      ]
+    },
+    {
+      "id": "zoo-211",
+      "text": "Mirror self-recognition, tested with the mark test devised by Gordon Gallup, has been demonstrated in great apes, bottlenose dolphins, Asian elephants, and Eurasian magpies.",
+      "confidence": 0.96,
+      "tags": [
+        "cognition",
+        "self-recognition"
+      ]
+    },
+    {
+      "id": "zoo-212",
+      "text": "Tool use has been documented in chimpanzees (termite fishing), New Caledonian crows (hooked stick tools), bottlenose dolphins (sponge foraging), and sea otters (using stones to crack shells).",
+      "confidence": 0.97,
+      "tags": [
+        "cognition",
+        "tool-use"
+      ]
+    },
+    {
+      "id": "zoo-213",
+      "text": "Jane Goodall's 1960 observations of chimpanzees stripping leaves to fish for termites at Gombe were among the first documented cases of tool manufacture by a non-human animal.",
+      "confidence": 0.97,
+      "tags": [
+        "cognition",
+        "chimpanzees"
+      ]
+    },
+    {
+      "id": "zoo-214",
+      "text": "The gorilla Koko was reported to use over a thousand signs of a modified American Sign Language, although the linguistic status of such ape-language studies remains debated.",
+      "confidence": 0.92,
+      "tags": [
+        "cognition",
+        "ape-language"
+      ]
+    },
+    {
+      "id": "zoo-215",
+      "text": "Washoe was a chimpanzee raised by Allen and Beatrix Gardner who learned signs from American Sign Language.",
+      "confidence": 0.96,
+      "tags": [
+        "cognition",
+        "ape-language"
+      ]
+    },
+    {
+      "id": "zoo-216",
+      "text": "Alex was an African grey parrot studied by Irene Pepperberg who could identify objects, colors, shapes, and small numbers.",
+      "confidence": 0.97,
+      "tags": [
+        "cognition",
+        "parrots"
+      ]
+    },
+    {
+      "id": "zoo-217",
+      "text": "Episodic-like memory has been demonstrated in scrub jays, which remember what food they cached, where, and when.",
+      "confidence": 0.96,
+      "tags": [
+        "cognition",
+        "memory"
+      ]
+    },
+    {
+      "id": "zoo-218",
+      "text": "Corvids and parrots are widely regarded as among the most intelligent birds, with brain-to-body ratios comparable to those of great apes.",
+      "confidence": 0.95,
+      "tags": [
+        "cognition",
+        "birds"
+      ]
+    },
+    {
+      "id": "zoo-219",
+      "text": "Octopuses display problem-solving and both short- and long-term memory despite a nervous system organized very differently from that of vertebrates.",
+      "confidence": 0.96,
+      "tags": [
+        "cognition",
+        "octopus"
+      ]
+    },
+    {
+      "id": "zoo-220",
+      "text": "Theory of mind, the attribution of mental states to others, has been studied with mixed evidence in great apes, corvids, and dogs.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "theory-of-mind"
+      ]
+    },
+    {
+      "id": "zoo-221",
+      "text": "The IUCN Red List classifies species in categories including Least Concern (LC), Near Threatened (NT), Vulnerable (VU), Endangered (EN), Critically Endangered (CR), Extinct in the Wild (EW), and Extinct (EX).",
+      "confidence": 0.99,
+      "tags": [
+        "iucn",
+        "conservation"
+      ]
+    },
+    {
+      "id": "zoo-222",
+      "text": "The IUCN Red List also recognizes the categories Data Deficient (DD) and Not Evaluated (NE) for species lacking sufficient assessment.",
+      "confidence": 0.98,
+      "tags": [
+        "iucn",
+        "conservation"
+      ]
+    },
+    {
+      "id": "zoo-223",
+      "text": "Critically Endangered species face an extremely high risk of extinction in the wild and include the vaquita and the Sumatran rhinoceros.",
+      "confidence": 0.97,
+      "tags": [
+        "iucn",
+        "endangered"
+      ]
+    },
+    {
+      "id": "zoo-224",
+      "text": "The vaquita (Phocoena sinus) is a small porpoise endemic to the Gulf of California and is widely regarded as the most endangered marine mammal.",
+      "confidence": 0.97,
+      "tags": [
+        "vaquita",
+        "endangered"
+      ]
+    },
+    {
+      "id": "zoo-225",
+      "text": "The passenger pigeon (Ectopistes migratorius) was once one of the most abundant birds in North America and went extinct when the last known individual, Martha, died in the Cincinnati Zoo in 1914.",
+      "confidence": 0.98,
+      "tags": [
+        "extinction",
+        "passenger-pigeon"
+      ]
+    },
+    {
+      "id": "zoo-226",
+      "text": "The dodo (Raphus cucullatus), a flightless pigeon endemic to Mauritius, went extinct in the late 17th century, with the last widely accepted sighting in 1662.",
+      "confidence": 0.96,
+      "tags": [
+        "extinction",
+        "dodo"
+      ]
+    },
+    {
+      "id": "zoo-227",
+      "text": "The thylacine or Tasmanian tiger (Thylacinus cynocephalus) was a marsupial carnivore declared extinct after the last known individual died in Hobart Zoo in 1936.",
+      "confidence": 0.98,
+      "tags": [
+        "extinction",
+        "thylacine"
+      ]
+    },
+    {
+      "id": "zoo-228",
+      "text": "Steller's sea cow (Hydrodamalis gigas), a large North Pacific sirenian, was hunted to extinction within roughly 27 years of its discovery, by 1768.",
+      "confidence": 0.97,
+      "tags": [
+        "extinction",
+        "stellers-sea-cow"
+      ]
+    },
+    {
+      "id": "zoo-229",
+      "text": "The great auk (Pinguinus impennis), a flightless North Atlantic seabird, went extinct when the last known pair was killed in 1844 off Iceland.",
+      "confidence": 0.98,
+      "tags": [
+        "extinction",
+        "great-auk"
+      ]
+    },
+    {
+      "id": "zoo-230",
+      "text": "The quagga (Equus quagga quagga), a partly striped subspecies of plains zebra, went extinct when the last captive individual died in Amsterdam in 1883.",
+      "confidence": 0.98,
+      "tags": [
+        "extinction",
+        "quagga"
+      ]
+    },
+    {
+      "id": "zoo-231",
+      "text": "The Yangtze river dolphin or baiji (Lipotes vexillifer) was declared functionally extinct in the early 21st century after surveys failed to detect any individuals.",
+      "confidence": 0.96,
+      "tags": [
+        "extinction",
+        "baiji"
+      ]
+    },
+    {
+      "id": "zoo-232",
+      "text": "The northern white rhinoceros (Ceratotherium simum cottoni) is functionally extinct, with only two living females remaining as of recent surveys.",
+      "confidence": 0.95,
+      "tags": [
+        "endangered",
+        "rhinoceros"
+      ]
+    },
+    {
+      "id": "zoo-233",
+      "text": "Habitat loss, overexploitation, invasive species, pollution, and climate change are the leading drivers of contemporary biodiversity loss.",
+      "confidence": 0.98,
+      "tags": [
+        "conservation",
+        "threats"
+      ]
+    },
+    {
+      "id": "zoo-234",
+      "text": "The Pinta Island tortoise subspecies went extinct with the death of Lonesome George in 2012 in the Galápagos.",
+      "confidence": 0.97,
+      "tags": [
+        "extinction",
+        "galapagos"
+      ]
+    },
+    {
+      "id": "zoo-235",
+      "text": "The Pyrenean ibex (Capra pyrenaica pyrenaica) became extinct in 2000 and was briefly cloned in 2003 in the first attempted de-extinction of an extinct subspecies.",
+      "confidence": 0.95,
+      "tags": [
+        "extinction",
+        "de-extinction"
+      ]
+    },
+    {
+      "id": "zoo-236",
+      "text": "Darwin's finches of the Galápagos Islands are a textbook example of adaptive radiation, with beak shapes specialized for different food sources.",
+      "confidence": 0.98,
+      "tags": [
+        "endemic",
+        "galapagos"
+      ]
+    },
+    {
+      "id": "zoo-237",
+      "text": "Lemurs are a group of strepsirrhine primates endemic to Madagascar, with over 100 recognized species.",
+      "confidence": 0.97,
+      "tags": [
+        "endemic",
+        "madagascar"
+      ]
+    },
+    {
+      "id": "zoo-238",
+      "text": "Australia's mammal fauna is dominated by marsupials, including kangaroos, koalas, and wombats, due in part to long isolation from other landmasses.",
+      "confidence": 0.97,
+      "tags": [
+        "endemic",
+        "australia"
+      ]
+    },
+    {
+      "id": "zoo-239",
+      "text": "The kiwi birds (Apteryx) are flightless ratites endemic to New Zealand.",
+      "confidence": 0.99,
+      "tags": [
+        "endemic",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "zoo-240",
+      "text": "The Komodo dragon (Varanus komodoensis), the largest living lizard, is endemic to a few Indonesian islands including Komodo, Rinca, and Flores.",
+      "confidence": 0.98,
+      "tags": [
+        "komodo-dragon",
+        "endemic"
+      ]
+    },
+    {
+      "id": "zoo-241",
+      "text": "The saltwater crocodile (Crocodylus porosus) is the largest living reptile, with large males exceeding 6 meters in length.",
+      "confidence": 0.97,
+      "tags": [
+        "saltwater-crocodile",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-242",
+      "text": "The giant squid (Architeuthis dux) is among the largest invertebrates, with documented total lengths exceeding 12 meters.",
+      "confidence": 0.96,
+      "tags": [
+        "giant-squid",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-243",
+      "text": "The Greenland shark (Somniosus microcephalus) is among the longest-lived vertebrates, with individuals estimated to exceed 250 years of age based on eye-lens dating.",
+      "confidence": 0.96,
+      "tags": [
+        "greenland-shark",
+        "longevity"
+      ]
+    },
+    {
+      "id": "zoo-244",
+      "text": "The colossal squid (Mesonychoteuthis hamiltoni) is the heaviest known invertebrate and possesses the largest eyes of any animal.",
+      "confidence": 0.96,
+      "tags": [
+        "colossal-squid",
+        "records"
+      ]
+    },
+    {
+      "id": "zoo-245",
+      "text": "Many species are considered indicator species because their population health reflects broader environmental conditions, such as amphibians for freshwater ecosystem quality.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "indicator-species"
+      ]
+    },
+    {
+      "id": "zoo-246",
+      "text": "Mutualism is a symbiotic relationship in which both species benefit, exemplified by clownfish and sea anemones.",
+      "confidence": 0.99,
+      "tags": [
+        "symbiosis",
+        "mutualism"
+      ]
+    },
+    {
+      "id": "zoo-247",
+      "text": "Commensalism is a symbiotic relationship in which one species benefits while the other is essentially unaffected, as in remoras attached to sharks.",
+      "confidence": 0.97,
+      "tags": [
+        "symbiosis",
+        "commensalism"
+      ]
+    },
+    {
+      "id": "zoo-248",
+      "text": "Parasitism is a symbiotic relationship in which one species benefits at the expense of the host, as in tapeworms within vertebrate intestines.",
+      "confidence": 0.99,
+      "tags": [
+        "symbiosis",
+        "parasitism"
+      ]
+    },
+    {
+      "id": "zoo-249",
+      "text": "Batesian mimicry is a form of protective mimicry in which a harmless species evolves to resemble a harmful or unpalatable model species, as in some hoverflies that resemble stinging bees and wasps.",
+      "confidence": 0.98,
+      "tags": [
+        "mimicry",
+        "batesian"
+      ]
+    },
+    {
+      "id": "zoo-250",
+      "text": "Müllerian mimicry occurs when two or more harmful or unpalatable species evolve to resemble one another, sharing the cost of educating predators, as in many Heliconius butterflies.",
+      "confidence": 0.97,
+      "tags": [
+        "mimicry",
+        "mullerian"
+      ]
+    },
+    {
+      "id": "zoo-251",
+      "text": "Phylum Porifera (sponges) comprises about 8,500 species of sessile filter-feeders lacking true tissues, with bodies organized around a system of pores, canals, and choanocyte-lined chambers.",
+      "confidence": 0.97,
+      "tags": [
+        "porifera",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-252",
+      "text": "Sponges have three main body plans of increasing complexity: asconoid (simplest tubular), syconoid (folded walls), and leuconoid (most complex with choanocyte chambers).",
+      "confidence": 0.96,
+      "tags": [
+        "porifera",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "zoo-253",
+      "text": "Choanocytes are flagellated collar cells that drive water flow through sponges and capture food particles, structurally similar to choanoflagellates that are the closest single-celled relatives of animals.",
+      "confidence": 0.97,
+      "tags": [
+        "porifera",
+        "choanocyte"
+      ]
+    },
+    {
+      "id": "zoo-254",
+      "text": "Sponge spicules of silica or calcium carbonate provide structural support, with class Hexactinellida (glass sponges) producing six-rayed siliceous spicules.",
+      "confidence": 0.96,
+      "tags": [
+        "porifera",
+        "spicules"
+      ]
+    },
+    {
+      "id": "zoo-255",
+      "text": "Phylum Cnidaria includes about 11,000 species of jellyfish, corals, sea anemones, and hydroids characterized by stinging cells called cnidocytes containing nematocysts.",
+      "confidence": 0.97,
+      "tags": [
+        "cnidaria",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-256",
+      "text": "Cnidarians exhibit two body forms: the sessile polyp and the free-swimming medusa, often alternating in the life cycle of class Scyphozoa (true jellyfish).",
+      "confidence": 0.97,
+      "tags": [
+        "cnidaria",
+        "polyp-medusa"
+      ]
+    },
+    {
+      "id": "zoo-257",
+      "text": "Reef-building corals (class Anthozoa, order Scleractinia) deposit calcium carbonate skeletons and harbor symbiotic dinoflagellates (Symbiodinium) that supply photosynthate.",
+      "confidence": 0.97,
+      "tags": [
+        "cnidaria",
+        "coral"
+      ]
+    },
+    {
+      "id": "zoo-258",
+      "text": "Coral bleaching is the expulsion of zooxanthellae under thermal or other stress, causing white appearance and starvation of host coral tissues.",
+      "confidence": 0.97,
+      "tags": [
+        "cnidaria",
+        "bleaching"
+      ]
+    },
+    {
+      "id": "zoo-259",
+      "text": "The box jellyfish Chironex fleckeri of northern Australia carries one of the most potent animal venoms, capable of causing human cardiac arrest within minutes.",
+      "confidence": 0.96,
+      "tags": [
+        "cnidaria",
+        "box-jelly",
+        "venom"
+      ]
+    },
+    {
+      "id": "zoo-260",
+      "text": "The Portuguese man o' war (Physalia physalis) is not a true jellyfish but a colonial siphonophore composed of specialized polyps with division of labor.",
+      "confidence": 0.96,
+      "tags": [
+        "cnidaria",
+        "siphonophore"
+      ]
+    },
+    {
+      "id": "zoo-261",
+      "text": "Hydra is a small freshwater cnidarian polyp used as a model for regeneration; severed pieces can re-form complete individuals due to its high stem cell capacity.",
+      "confidence": 0.97,
+      "tags": [
+        "cnidaria",
+        "hydra"
+      ]
+    },
+    {
+      "id": "zoo-262",
+      "text": "The immortal jellyfish Turritopsis dohrnii can revert from medusa back to polyp stage through cellular transdifferentiation, theoretically permitting indefinite survival.",
+      "confidence": 0.94,
+      "tags": [
+        "cnidaria",
+        "turritopsis"
+      ]
+    },
+    {
+      "id": "zoo-263",
+      "text": "Phylum Ctenophora (comb jellies) comprises about 200 species of gelatinous marine animals propelled by eight rows of fused cilia called comb plates.",
+      "confidence": 0.96,
+      "tags": [
+        "ctenophora",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-264",
+      "text": "Phylum Platyhelminthes (flatworms) includes free-living planarians, parasitic flukes (Trematoda), and tapeworms (Cestoda), all bilaterally symmetric and acoelomate.",
+      "confidence": 0.97,
+      "tags": [
+        "platyhelminthes",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-265",
+      "text": "Schistosoma blood flukes infect over 200 million people in tropical regions, causing schistosomiasis with chronic inflammation and organ damage.",
+      "confidence": 0.97,
+      "tags": [
+        "platyhelminthes",
+        "schistosoma"
+      ]
+    },
+    {
+      "id": "zoo-266",
+      "text": "Taenia solium (pork tapeworm) and T. saginata (beef tapeworm) reside in human intestines and can grow several meters long; cysticercosis from T. solium larvae can affect the brain.",
+      "confidence": 0.96,
+      "tags": [
+        "platyhelminthes",
+        "taenia"
+      ]
+    },
+    {
+      "id": "zoo-267",
+      "text": "Echinococcus granulosus causes hydatid disease through cysts in the liver and lungs of intermediate hosts, with dogs as definitive hosts.",
+      "confidence": 0.95,
+      "tags": [
+        "platyhelminthes",
+        "echinococcus"
+      ]
+    },
+    {
+      "id": "zoo-268",
+      "text": "Phylum Nematoda (roundworms) includes over 25,000 described species and an estimated million unnamed species, occupying nearly every habitat on Earth.",
+      "confidence": 0.97,
+      "tags": [
+        "nematoda",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-269",
+      "text": "Caenorhabditis elegans is a 1 mm soil nematode used as a model organism with a fully mapped cell lineage of exactly 959 somatic cells in the adult hermaphrodite.",
+      "confidence": 0.97,
+      "tags": [
+        "nematoda",
+        "c-elegans"
+      ]
+    },
+    {
+      "id": "zoo-270",
+      "text": "Ascaris lumbricoides infects roughly 800 million people worldwide as the largest human intestinal nematode, reaching up to 35 cm long.",
+      "confidence": 0.96,
+      "tags": [
+        "nematoda",
+        "ascaris"
+      ]
+    },
+    {
+      "id": "zoo-271",
+      "text": "Wuchereria bancrofti and Brugia malayi are mosquito-borne filarial nematodes causing lymphatic filariasis, sometimes progressing to disfiguring elephantiasis.",
+      "confidence": 0.96,
+      "tags": [
+        "nematoda",
+        "filaria"
+      ]
+    },
+    {
+      "id": "zoo-272",
+      "text": "Onchocerca volvulus is transmitted by black flies and causes river blindness (onchocerciasis), formerly endemic across sub-Saharan Africa and Latin America.",
+      "confidence": 0.96,
+      "tags": [
+        "nematoda",
+        "onchocerca"
+      ]
+    },
+    {
+      "id": "zoo-273",
+      "text": "Phylum Mollusca contains about 85,000 living species and includes seven major classes: Polyplacophora, Monoplacophora, Gastropoda, Bivalvia, Cephalopoda, Scaphopoda, and Aplacophora.",
+      "confidence": 0.97,
+      "tags": [
+        "mollusca",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-274",
+      "text": "Class Gastropoda (snails and slugs) is the largest molluscan class with about 60,000 species and exhibits torsion of the visceral mass during development.",
+      "confidence": 0.97,
+      "tags": [
+        "mollusca",
+        "gastropoda"
+      ]
+    },
+    {
+      "id": "zoo-275",
+      "text": "Cone snails (genus Conus) inject potent peptide toxins through a harpoon-like radular tooth; conotoxins from Conus magus yielded the analgesic ziconotide.",
+      "confidence": 0.96,
+      "tags": [
+        "mollusca",
+        "conus"
+      ]
+    },
+    {
+      "id": "zoo-276",
+      "text": "Class Bivalvia (clams, oysters, mussels, scallops) comprises about 9,200 species of laterally compressed mollusks with two shells joined by a hinge.",
+      "confidence": 0.97,
+      "tags": [
+        "mollusca",
+        "bivalvia"
+      ]
+    },
+    {
+      "id": "zoo-277",
+      "text": "The giant clam Tridacna gigas of Indo-Pacific reefs grows to over 1.2 m and 200 kg, hosting symbiotic zooxanthellae in fleshy mantle tissue.",
+      "confidence": 0.96,
+      "tags": [
+        "mollusca",
+        "tridacna"
+      ]
+    },
+    {
+      "id": "zoo-278",
+      "text": "Class Cephalopoda (squids, octopuses, cuttlefish, nautilus) comprises about 800 species and possesses the most advanced nervous systems of any invertebrate.",
+      "confidence": 0.97,
+      "tags": [
+        "mollusca",
+        "cephalopoda"
+      ]
+    },
+    {
+      "id": "zoo-279",
+      "text": "Octopuses have eight arms with chromatophore-controlled color cells, large image-forming eyes, and complex problem-solving and tool-use behaviors documented in laboratory studies.",
+      "confidence": 0.97,
+      "tags": [
+        "mollusca",
+        "octopus"
+      ]
+    },
+    {
+      "id": "zoo-280",
+      "text": "The colossal squid Mesonychoteuthis hamiltoni of the Antarctic deep sea may exceed 14 m total length and possesses the largest eyes of any animal, up to 27 cm in diameter.",
+      "confidence": 0.95,
+      "tags": [
+        "mollusca",
+        "colossal-squid"
+      ]
+    },
+    {
+      "id": "zoo-281",
+      "text": "The blue-ringed octopus (Hapalochlaena) carries tetrodotoxin, the same neurotoxin found in pufferfish, sufficient to kill a human within minutes.",
+      "confidence": 0.96,
+      "tags": [
+        "mollusca",
+        "blue-ringed",
+        "venom"
+      ]
+    },
+    {
+      "id": "zoo-282",
+      "text": "Nautilus species are the only living cephalopods with external shells; they use buoyancy regulation in chambered shells and have many simple tentacles without suckers.",
+      "confidence": 0.96,
+      "tags": [
+        "mollusca",
+        "nautilus"
+      ]
+    },
+    {
+      "id": "zoo-283",
+      "text": "Phylum Annelida (segmented worms) comprises about 22,000 species in three classes: Polychaeta (marine bristle worms), Oligochaeta (earthworms), and Hirudinea (leeches).",
+      "confidence": 0.96,
+      "tags": [
+        "annelida",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-284",
+      "text": "Earthworms aerate and mix soil through bioturbation; Charles Darwin estimated they could process 25 tons of soil per hectare per year in his 1881 monograph.",
+      "confidence": 0.96,
+      "tags": [
+        "annelida",
+        "earthworm"
+      ]
+    },
+    {
+      "id": "zoo-285",
+      "text": "Medicinal leeches (Hirudo medicinalis) secrete the anticoagulant hirudin and are used in modern microsurgery to relieve venous congestion in reattached tissues.",
+      "confidence": 0.96,
+      "tags": [
+        "annelida",
+        "leech"
+      ]
+    },
+    {
+      "id": "zoo-286",
+      "text": "Polychaete fan worms and feather duster worms construct calcareous or organic tubes from which they extend feathery radioles for filter feeding.",
+      "confidence": 0.95,
+      "tags": [
+        "annelida",
+        "polychaeta"
+      ]
+    },
+    {
+      "id": "zoo-287",
+      "text": "Phylum Arthropoda contains about 80% of all described animal species, with insects (class Insecta) alone exceeding one million described species.",
+      "confidence": 0.97,
+      "tags": [
+        "arthropoda",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-288",
+      "text": "Arthropods possess a chitinous exoskeleton, segmented body, and jointed appendages, and grow by molting (ecdysis) under the control of ecdysone.",
+      "confidence": 0.97,
+      "tags": [
+        "arthropoda",
+        "exoskeleton"
+      ]
+    },
+    {
+      "id": "zoo-289",
+      "text": "Subphylum Chelicerata includes spiders (Araneae), scorpions (Scorpiones), mites and ticks (Acari), and horseshoe crabs (Xiphosura), characterized by chelicerae instead of antennae.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "chelicerata"
+      ]
+    },
+    {
+      "id": "zoo-290",
+      "text": "Spiders comprise about 50,000 species and produce silk from spinneret glands, with web architecture varying from sheet, funnel, and orb webs to non-web hunters.",
+      "confidence": 0.97,
+      "tags": [
+        "arthropoda",
+        "spider"
+      ]
+    },
+    {
+      "id": "zoo-291",
+      "text": "The funnel-web spider Atrax robustus of Sydney, Australia, produces neurotoxic delta-atracotoxin and was historically responsible for human fatalities before antivenom development.",
+      "confidence": 0.95,
+      "tags": [
+        "arthropoda",
+        "funnel-web",
+        "venom"
+      ]
+    },
+    {
+      "id": "zoo-292",
+      "text": "Black widow spiders (Latrodectus) produce alpha-latrotoxin that triggers massive neurotransmitter release in vertebrates; bites can cause severe pain and muscle cramps.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "black-widow",
+        "venom"
+      ]
+    },
+    {
+      "id": "zoo-293",
+      "text": "Brown recluse spiders (Loxosceles reclusa) carry sphingomyelinase D and can cause necrotic skin lesions, though most bites resolve without intervention.",
+      "confidence": 0.95,
+      "tags": [
+        "arthropoda",
+        "brown-recluse"
+      ]
+    },
+    {
+      "id": "zoo-294",
+      "text": "Scorpions deliver venom through a stinger at the tail tip; the deathstalker scorpion Leiurus quinquestriatus is among the most venomous, with chlorotoxin used as a tumor-targeting probe.",
+      "confidence": 0.95,
+      "tags": [
+        "arthropoda",
+        "scorpion"
+      ]
+    },
+    {
+      "id": "zoo-295",
+      "text": "Ticks transmit more pathogens to humans than any other arthropod except mosquitoes, including Borrelia (Lyme), Rickettsia (Rocky Mountain spotted fever), and Babesia.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "tick"
+      ]
+    },
+    {
+      "id": "zoo-296",
+      "text": "Horseshoe crabs (Limulus polyphemus) have copper-based hemocyanin and amebocytes used to produce Limulus amebocyte lysate (LAL) for endotoxin testing.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "horseshoe-crab"
+      ]
+    },
+    {
+      "id": "zoo-297",
+      "text": "Subphylum Crustacea includes crabs, lobsters, shrimp, krill, copepods, and barnacles; copepods are the most numerous multicellular animals on Earth.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "crustacea"
+      ]
+    },
+    {
+      "id": "zoo-298",
+      "text": "Antarctic krill (Euphausia superba) form swarms with biomass exceeding 300 million tonnes and form the dietary base for whales, seals, fish, and seabirds in the Southern Ocean.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "krill"
+      ]
+    },
+    {
+      "id": "zoo-299",
+      "text": "Mantis shrimp (order Stomatopoda) deliver club strikes among the fastest accelerations in the animal kingdom and possess the most complex compound eyes known, with up to 16 photoreceptor types.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "mantis-shrimp"
+      ]
+    },
+    {
+      "id": "zoo-300",
+      "text": "Subphylum Myriapoda includes centipedes (Chilopoda) with one pair of legs per body segment and millipedes (Diplopoda) with two pairs per apparent segment.",
+      "confidence": 0.96,
+      "tags": [
+        "arthropoda",
+        "myriapoda"
+      ]
+    },
+    {
+      "id": "zoo-301",
+      "text": "Class Insecta is divided into about 30 orders, with the largest being Coleoptera (beetles) at over 380,000 described species.",
+      "confidence": 0.97,
+      "tags": [
+        "arthropoda",
+        "insecta"
+      ]
+    },
+    {
+      "id": "zoo-302",
+      "text": "Order Coleoptera (beetles) is characterized by hardened forewings called elytra that protect the membranous hindwings used for flight.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "coleoptera"
+      ]
+    },
+    {
+      "id": "zoo-303",
+      "text": "Order Lepidoptera comprises about 180,000 species of butterflies and moths, characterized by scaled wings and a coiled siphoning proboscis.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "lepidoptera"
+      ]
+    },
+    {
+      "id": "zoo-304",
+      "text": "The monarch butterfly (Danaus plexippus) of North America undertakes annual multi-generational migrations of up to 4,800 km to overwintering sites in central Mexico.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "monarch",
+        "migration"
+      ]
+    },
+    {
+      "id": "zoo-305",
+      "text": "Order Hymenoptera comprises about 150,000 species of bees, ants, wasps, and sawflies, many with eusocial colonies organized around a reproductive queen.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "hymenoptera"
+      ]
+    },
+    {
+      "id": "zoo-306",
+      "text": "Honey bees (Apis mellifera) communicate the distance and direction of food sources via the waggle dance decoded by Karl von Frisch, who shared the 1973 Nobel Prize.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "honeybee",
+        "behavior"
+      ]
+    },
+    {
+      "id": "zoo-307",
+      "text": "Leafcutter ants (Atta and Acromyrmex) farm fungus gardens by harvesting leaf fragments and form some of the largest and most complex insect societies, with colonies of millions.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "leafcutter"
+      ]
+    },
+    {
+      "id": "zoo-308",
+      "text": "Order Diptera (true flies) comprises about 160,000 species characterized by a single pair of functional wings and modified hindwings called halteres for balance.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "diptera"
+      ]
+    },
+    {
+      "id": "zoo-309",
+      "text": "Mosquitoes (family Culicidae) transmit pathogens responsible for malaria, dengue, yellow fever, Zika, chikungunya, and lymphatic filariasis, killing hundreds of thousands of people each year.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "mosquito"
+      ]
+    },
+    {
+      "id": "zoo-310",
+      "text": "Drosophila melanogaster, the fruit fly, is a foundational model organism in genetics, with Thomas Hunt Morgan's white-eye discovery establishing chromosomal inheritance.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "drosophila"
+      ]
+    },
+    {
+      "id": "zoo-311",
+      "text": "Order Orthoptera includes grasshoppers, crickets, and katydids, characterized by hindlegs modified for jumping and stridulation for sound production.",
+      "confidence": 0.96,
+      "tags": [
+        "insect",
+        "orthoptera"
+      ]
+    },
+    {
+      "id": "zoo-312",
+      "text": "Locust outbreaks of Schistocerca gregaria (desert locust) form swarms of billions of individuals capable of consuming the food of 35,000 people in a single day.",
+      "confidence": 0.96,
+      "tags": [
+        "insect",
+        "locust"
+      ]
+    },
+    {
+      "id": "zoo-313",
+      "text": "Order Hemiptera (true bugs) includes cicadas, aphids, leafhoppers, and stink bugs, all with piercing-sucking mouthparts forming a beak.",
+      "confidence": 0.96,
+      "tags": [
+        "insect",
+        "hemiptera"
+      ]
+    },
+    {
+      "id": "zoo-314",
+      "text": "Periodical cicadas (Magicicada) of eastern North America emerge synchronously every 13 or 17 years in massive broods, a strategy thought to satiate predators.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "cicada"
+      ]
+    },
+    {
+      "id": "zoo-315",
+      "text": "Order Odonata (dragonflies and damselflies) are aerial predators with paired large compound eyes and two pairs of independently moving wings enabling hovering and reverse flight.",
+      "confidence": 0.96,
+      "tags": [
+        "insect",
+        "odonata"
+      ]
+    },
+    {
+      "id": "zoo-316",
+      "text": "Order Blattodea includes cockroaches and termites; recent molecular phylogenetics places termites as eusocial wood-eating cockroaches within Blattodea.",
+      "confidence": 0.95,
+      "tags": [
+        "insect",
+        "blattodea"
+      ]
+    },
+    {
+      "id": "zoo-317",
+      "text": "Termites (infraorder Isoptera) are major decomposers in tropical ecosystems and host symbiotic protozoa or bacteria that enable cellulose digestion.",
+      "confidence": 0.96,
+      "tags": [
+        "insect",
+        "termite"
+      ]
+    },
+    {
+      "id": "zoo-318",
+      "text": "Holometabolous insects (Endopterygota) undergo complete metamorphosis with egg, larva, pupa, and adult stages, including beetles, butterflies, flies, and bees.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "zoo-319",
+      "text": "Hemimetabolous insects undergo incomplete metamorphosis through nymphal stages that gradually develop adult features, including grasshoppers, true bugs, and dragonflies.",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "zoo-320",
+      "text": "Phylum Echinodermata (sea stars, sea urchins, sand dollars, sea cucumbers, crinoids) is characterized by pentaradial symmetry, a water vascular system, and tube feet.",
+      "confidence": 0.97,
+      "tags": [
+        "echinodermata",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-321",
+      "text": "Sea stars (class Asteroidea) can regenerate lost arms and a few species, including Linckia, can regenerate an entire body from a single severed arm with a portion of the central disc.",
+      "confidence": 0.96,
+      "tags": [
+        "echinodermata",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "zoo-322",
+      "text": "The crown-of-thorns starfish (Acanthaster planci) is a major predator of corals on Indo-Pacific reefs and outbreaks have caused widespread reef damage.",
+      "confidence": 0.96,
+      "tags": [
+        "echinodermata",
+        "crown-of-thorns"
+      ]
+    },
+    {
+      "id": "zoo-323",
+      "text": "Phylum Chordata is defined by four embryonic synapomorphies: notochord, dorsal hollow nerve cord, pharyngeal slits or pouches, and post-anal tail.",
+      "confidence": 0.97,
+      "tags": [
+        "chordata",
+        "phylum"
+      ]
+    },
+    {
+      "id": "zoo-324",
+      "text": "Subphylum Tunicata (sea squirts) are sessile marine filter feeders whose larvae bear a notochord and tail that are lost in the adult.",
+      "confidence": 0.96,
+      "tags": [
+        "chordata",
+        "tunicata"
+      ]
+    },
+    {
+      "id": "zoo-325",
+      "text": "Subphylum Cephalochordata (lancelets, Branchiostoma) retain all four chordate features as adults and are the closest living relatives of vertebrates.",
+      "confidence": 0.96,
+      "tags": [
+        "chordata",
+        "cephalochordata"
+      ]
+    },
+    {
+      "id": "zoo-326",
+      "text": "Subphylum Vertebrata is characterized by a backbone of vertebrae, cranium, and neural crest tissue and contains about 70,000 living species.",
+      "confidence": 0.97,
+      "tags": [
+        "chordata",
+        "vertebrata"
+      ]
+    },
+    {
+      "id": "zoo-327",
+      "text": "Class Agnatha includes the jawless lampreys (Petromyzontiformes) and hagfish (Myxiniformes), with hagfish producing prodigious volumes of slime as a defense.",
+      "confidence": 0.96,
+      "tags": [
+        "vertebrate",
+        "agnatha"
+      ]
+    },
+    {
+      "id": "zoo-328",
+      "text": "Class Chondrichthyes (cartilaginous fish) comprises sharks, rays, skates, and chimaeras, with skeletons of cartilage and placoid scales bearing dentine and enamel.",
+      "confidence": 0.97,
+      "tags": [
+        "vertebrate",
+        "chondrichthyes"
+      ]
+    },
+    {
+      "id": "zoo-329",
+      "text": "The whale shark (Rhincodon typus) is the largest living fish, reaching lengths of 12-18 m, and is a planktivorous filter feeder despite its size.",
+      "confidence": 0.97,
+      "tags": [
+        "vertebrate",
+        "whale-shark"
+      ]
+    },
+    {
+      "id": "zoo-330",
+      "text": "The great white shark (Carcharodon carcharias) maintains body temperature above ambient water through endothermic muscle, increasing burst-swimming performance.",
+      "confidence": 0.96,
+      "tags": [
+        "vertebrate",
+        "great-white"
+      ]
+    },
+    {
+      "id": "zoo-331",
+      "text": "Class Osteichthyes (bony fish) is the most diverse vertebrate class with over 32,000 species, divided into ray-finned (Actinopterygii) and lobe-finned (Sarcopterygii) lineages.",
+      "confidence": 0.97,
+      "tags": [
+        "vertebrate",
+        "osteichthyes"
+      ]
+    },
+    {
+      "id": "zoo-332",
+      "text": "Lobe-finned fish (Sarcopterygii) include the coelacanths (Latimeria) and lungfish (Dipnoi) and are the lineage from which tetrapods evolved.",
+      "confidence": 0.96,
+      "tags": [
+        "vertebrate",
+        "sarcopterygii"
+      ]
+    },
+    {
+      "id": "zoo-333",
+      "text": "The coelacanth Latimeria chalumnae was discovered alive off South Africa in 1938 after being known previously only from Cretaceous fossils.",
+      "confidence": 0.96,
+      "tags": [
+        "vertebrate",
+        "coelacanth"
+      ]
+    },
+    {
+      "id": "zoo-334",
+      "text": "Class Amphibia comprises three orders: Anura (frogs and toads), Caudata (salamanders), and Gymnophiona (caecilians), all dependent on moist environments and bimodal life cycles.",
+      "confidence": 0.96,
+      "tags": [
+        "vertebrate",
+        "amphibia"
+      ]
+    },
+    {
+      "id": "zoo-335",
+      "text": "Frogs of the genus Phyllobates of Colombia secrete batrachotoxin, one of the most potent natural neurotoxins, used by Indigenous peoples on blow dart tips.",
+      "confidence": 0.96,
+      "tags": [
+        "amphibia",
+        "poison-dart-frog"
+      ]
+    },
+    {
+      "id": "zoo-336",
+      "text": "The axolotl (Ambystoma mexicanum) of central Mexican lakes retains larval features into sexual maturity (paedomorphosis) and is a leading model for vertebrate regeneration.",
+      "confidence": 0.96,
+      "tags": [
+        "amphibia",
+        "axolotl"
+      ]
+    },
+    {
+      "id": "zoo-337",
+      "text": "Global amphibian populations have declined sharply due to chytridiomycosis caused by Batrachochytrium dendrobatidis, with hundreds of species driven to extinction or near-extinction.",
+      "confidence": 0.96,
+      "tags": [
+        "amphibia",
+        "chytrid"
+      ]
+    },
+    {
+      "id": "zoo-338",
+      "text": "Class Reptilia in modern classification includes turtles, crocodilians, lizards, snakes, and birds (a derived reptile lineage); traditional reptiles excluding birds are paraphyletic.",
+      "confidence": 0.95,
+      "tags": [
+        "vertebrate",
+        "reptilia"
+      ]
+    },
+    {
+      "id": "zoo-339",
+      "text": "Order Testudines (turtles, tortoises, terrapins) is characterized by a bony shell of dermal plates fused to ribs and vertebrae.",
+      "confidence": 0.96,
+      "tags": [
+        "reptilia",
+        "testudines"
+      ]
+    },
+    {
+      "id": "zoo-340",
+      "text": "The leatherback turtle (Dermochelys coriacea) is the largest living turtle, exceeding 900 kg, and migrates between tropical nesting beaches and high-latitude feeding grounds.",
+      "confidence": 0.96,
+      "tags": [
+        "reptilia",
+        "leatherback"
+      ]
+    },
+    {
+      "id": "zoo-341",
+      "text": "Crocodilians (order Crocodilia) include alligators, crocodiles, caimans, and gharials, all sharing a four-chambered heart and parental care of nests.",
+      "confidence": 0.96,
+      "tags": [
+        "reptilia",
+        "crocodilia"
+      ]
+    },
+    {
+      "id": "zoo-342",
+      "text": "The saltwater crocodile (Crocodylus porosus) is the largest living reptile, with confirmed males exceeding 6 m and 1,000 kg.",
+      "confidence": 0.96,
+      "tags": [
+        "reptilia",
+        "saltwater-croc"
+      ]
+    },
+    {
+      "id": "zoo-343",
+      "text": "Squamata (lizards and snakes) is the most diverse reptilian order with over 11,000 species and includes the venomous Helodermatidae lizards and many snake families.",
+      "confidence": 0.96,
+      "tags": [
+        "reptilia",
+        "squamata"
+      ]
+    }
+  ]
+}

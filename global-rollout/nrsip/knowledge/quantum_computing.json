@@ -1,0 +1,4623 @@
+{
+  "domain": "quantum_computing",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "qc-001",
+      "text": "A qubit is a two-level quantum system whose state is a complex unit vector in a 2-dimensional Hilbert space.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-002",
+      "text": "A qubit's pure state can be written |ψ⟩ = α|0⟩ + β|1⟩ with |α|² + |β|² = 1.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "state"
+      ]
+    },
+    {
+      "id": "qc-003",
+      "text": "Measurement of a qubit in the computational basis yields 0 with probability |α|² and 1 with probability |β|², collapsing the state.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "measurement"
+      ]
+    },
+    {
+      "id": "qc-004",
+      "text": "A mixed quantum state is described by a density matrix ρ that is Hermitian, positive semidefinite, and has trace 1.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "density-matrix"
+      ]
+    },
+    {
+      "id": "qc-005",
+      "text": "The Bloch sphere visualizes a single-qubit pure state as a point on the surface of a 3D unit sphere.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "bloch-sphere"
+      ]
+    },
+    {
+      "id": "qc-006",
+      "text": "Mixed states correspond to points inside the Bloch sphere.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "bloch-sphere"
+      ]
+    },
+    {
+      "id": "qc-007",
+      "text": "A system of n qubits has a state vector of dimension 2^n.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "scaling"
+      ]
+    },
+    {
+      "id": "qc-008",
+      "text": "Two qubits can be entangled, meaning their joint state cannot be written as a tensor product of individual qubit states.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "entanglement"
+      ]
+    },
+    {
+      "id": "qc-009",
+      "text": "The four Bell states are maximally entangled two-qubit states forming an orthonormal basis of the two-qubit Hilbert space.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "bell-states",
+        "entanglement"
+      ]
+    },
+    {
+      "id": "qc-010",
+      "text": "The no-cloning theorem states an unknown quantum state cannot be exactly copied.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "no-cloning"
+      ]
+    },
+    {
+      "id": "qc-011",
+      "text": "The no-deletion theorem states an unknown quantum state cannot be deleted given two copies.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "no-deletion"
+      ]
+    },
+    {
+      "id": "qc-012",
+      "text": "Quantum teleportation transmits an unknown qubit state using one entangled pair and two classical bits.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "teleportation"
+      ]
+    },
+    {
+      "id": "qc-013",
+      "text": "Superdense coding sends two classical bits per qubit by exploiting prior entanglement.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "superdense-coding"
+      ]
+    },
+    {
+      "id": "qc-014",
+      "text": "Superconducting qubits are tiny LC oscillators with anharmonicity introduced by Josephson junctions.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "superconducting"
+      ]
+    },
+    {
+      "id": "qc-015",
+      "text": "Transmon qubits are a widely used superconducting qubit design that suppresses charge noise via a large shunting capacitor.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "transmon"
+      ]
+    },
+    {
+      "id": "qc-016",
+      "text": "Superconducting qubits operate at millikelvin temperatures inside dilution refrigerators.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "superconducting",
+        "cryogenics"
+      ]
+    },
+    {
+      "id": "qc-017",
+      "text": "Trapped-ion qubits store information in long-lived electronic states of individual ions held in electromagnetic traps.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "trapped-ion"
+      ]
+    },
+    {
+      "id": "qc-018",
+      "text": "Trapped-ion qubits typically have very high gate fidelities and long coherence times but slower gate speeds than superconducting qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "trapped-ion"
+      ]
+    },
+    {
+      "id": "qc-019",
+      "text": "Photonic qubits encode quantum information in degrees of freedom of single photons such as polarization or path.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "photonic"
+      ]
+    },
+    {
+      "id": "qc-020",
+      "text": "Neutral-atom qubits trap individual atoms (e.g., rubidium, cesium) in optical tweezer arrays and entangle them via Rydberg interactions.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "neutral-atom"
+      ]
+    },
+    {
+      "id": "qc-021",
+      "text": "Topological qubits aim to encode quantum information in non-local degrees of freedom that are intrinsically protected from local noise.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "topological"
+      ]
+    },
+    {
+      "id": "qc-022",
+      "text": "Majorana zero modes are sought as a building block for topological qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "topological",
+        "majorana"
+      ]
+    },
+    {
+      "id": "qc-023",
+      "text": "Nitrogen-vacancy (NV) centers in diamond can serve as qubits operable at room temperature for sensing and small-scale processors.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "nv-center",
+        "diamond"
+      ]
+    },
+    {
+      "id": "qc-024",
+      "text": "Spin qubits in silicon use the spin states of electrons or nuclei in semiconductor quantum dots.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "silicon",
+        "spin"
+      ]
+    },
+    {
+      "id": "qc-025",
+      "text": "Quantum-dot qubits leverage CMOS-compatible fabrication, which may aid scaling.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "quantum-dots"
+      ]
+    },
+    {
+      "id": "qc-026",
+      "text": "A quantum gate on n qubits is a unitary 2^n × 2^n matrix acting on the joint state vector.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-027",
+      "text": "The Pauli X gate flips |0⟩ ↔ |1⟩ and acts as a quantum NOT.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "pauli",
+        "x"
+      ]
+    },
+    {
+      "id": "qc-028",
+      "text": "The Pauli Y gate maps |0⟩ → i|1⟩ and |1⟩ → -i|0⟩.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "pauli",
+        "y"
+      ]
+    },
+    {
+      "id": "qc-029",
+      "text": "The Pauli Z gate flips the phase of |1⟩ relative to |0⟩.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "pauli",
+        "z"
+      ]
+    },
+    {
+      "id": "qc-030",
+      "text": "The Hadamard gate creates equal superpositions: H|0⟩ = (|0⟩ + |1⟩)/√2 and H|1⟩ = (|0⟩ - |1⟩)/√2.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "hadamard"
+      ]
+    },
+    {
+      "id": "qc-031",
+      "text": "The S gate is a phase gate equal to diag(1, i), or a square root of Z.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "s-gate"
+      ]
+    },
+    {
+      "id": "qc-032",
+      "text": "The T gate is diag(1, e^{iπ/4}), or an eighth root of Z, and is essential for universal quantum computation.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "t-gate"
+      ]
+    },
+    {
+      "id": "qc-033",
+      "text": "The CNOT (controlled-NOT) gate flips the target qubit when the control qubit is |1⟩.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "cnot"
+      ]
+    },
+    {
+      "id": "qc-034",
+      "text": "The controlled-Z (CZ) gate applies a -1 phase only to the |11⟩ component.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "cz"
+      ]
+    },
+    {
+      "id": "qc-035",
+      "text": "The SWAP gate exchanges the states of two qubits and can be decomposed into three CNOTs.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "swap"
+      ]
+    },
+    {
+      "id": "qc-036",
+      "text": "The Toffoli (CCNOT) gate flips the target if both controls are |1⟩ and is universal for classical reversible logic.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "toffoli"
+      ]
+    },
+    {
+      "id": "qc-037",
+      "text": "The Fredkin (controlled-SWAP) gate swaps two qubits conditionally on a control qubit.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "fredkin"
+      ]
+    },
+    {
+      "id": "qc-038",
+      "text": "Single-qubit rotations RX(θ), RY(θ), and RZ(θ) rotate the Bloch vector around the X, Y, or Z axis by angle θ.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "rotations"
+      ]
+    },
+    {
+      "id": "qc-039",
+      "text": "Universal gate set examples include {H, T, CNOT} and {Clifford gates + T}.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "universal"
+      ]
+    },
+    {
+      "id": "qc-040",
+      "text": "The Solovay-Kitaev theorem says any single-qubit unitary can be approximated to ε accuracy by a product of O(log^c (1/ε)) gates from a universal set.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "solovay-kitaev"
+      ]
+    },
+    {
+      "id": "qc-041",
+      "text": "The Clifford group consists of unitaries that map Pauli operators to Pauli operators under conjugation.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "clifford"
+      ]
+    },
+    {
+      "id": "qc-042",
+      "text": "The Gottesman-Knill theorem states circuits composed only of Clifford gates and computational-basis measurements can be simulated efficiently classically.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "gottesman-knill"
+      ]
+    },
+    {
+      "id": "qc-043",
+      "text": "Parametrized gates with continuous angles are common in variational quantum algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "parametrized"
+      ]
+    },
+    {
+      "id": "qc-044",
+      "text": "Shor's algorithm factors an n-bit integer in polynomial time on a quantum computer using the quantum Fourier transform.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "shor",
+        "factoring"
+      ]
+    },
+    {
+      "id": "qc-045",
+      "text": "Shor's algorithm threatens classical public-key cryptosystems based on integer factorization (RSA) and discrete logarithms.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "shor",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "qc-046",
+      "text": "Grover's algorithm finds a marked item in an unstructured database of N entries in O(√N) queries.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "grover",
+        "search"
+      ]
+    },
+    {
+      "id": "qc-047",
+      "text": "Grover's algorithm gives a quadratic speedup, not exponential, over classical search.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "grover"
+      ]
+    },
+    {
+      "id": "qc-048",
+      "text": "The Deutsch-Jozsa algorithm distinguishes constant from balanced Boolean functions with a single quantum query.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "deutsch-jozsa"
+      ]
+    },
+    {
+      "id": "qc-049",
+      "text": "The Bernstein-Vazirani algorithm finds a hidden bit string with one quantum query rather than n classical queries.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "bernstein-vazirani"
+      ]
+    },
+    {
+      "id": "qc-050",
+      "text": "Simon's algorithm finds a hidden period of a function exponentially faster than any classical algorithm.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "simon"
+      ]
+    },
+    {
+      "id": "qc-051",
+      "text": "The Quantum Fourier Transform (QFT) maps |x⟩ → (1/√N) Σ_y e^{2πixy/N} |y⟩ and underlies Shor's algorithm.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qft"
+      ]
+    },
+    {
+      "id": "qc-052",
+      "text": "Quantum phase estimation extracts the eigenphase of a unitary acting on an eigenstate using QFT.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qpe"
+      ]
+    },
+    {
+      "id": "qc-053",
+      "text": "HHL (Harrow-Hassidim-Lloyd) algorithm solves certain sparse linear systems exponentially faster than known classical algorithms under specific assumptions.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "hhl"
+      ]
+    },
+    {
+      "id": "qc-054",
+      "text": "Amplitude amplification generalizes Grover's idea to amplify the amplitude of marked states.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "amplitude-amplification"
+      ]
+    },
+    {
+      "id": "qc-055",
+      "text": "Amplitude estimation provides a quadratic speedup for Monte Carlo estimation problems.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "amplitude-estimation"
+      ]
+    },
+    {
+      "id": "qc-056",
+      "text": "QAOA (Quantum Approximate Optimization Algorithm) alternates problem and mixing Hamiltonian evolutions to approximate combinatorial optimization solutions.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qaoa"
+      ]
+    },
+    {
+      "id": "qc-057",
+      "text": "VQE (Variational Quantum Eigensolver) estimates ground-state energies via a hybrid quantum-classical loop using parametrized circuits.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "vqe"
+      ]
+    },
+    {
+      "id": "qc-058",
+      "text": "Quantum walks generalize classical random walks and provide speedups for certain search and graph problems.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "quantum-walk"
+      ]
+    },
+    {
+      "id": "qc-059",
+      "text": "Hamiltonian simulation algorithms approximate evolution under a Hamiltonian H for time t using techniques such as Trotter-Suzuki, qubitization, and quantum signal processing.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "hamiltonian-simulation"
+      ]
+    },
+    {
+      "id": "qc-060",
+      "text": "Quantum signal processing implements polynomial transformations of a block-encoded operator with optimal query complexity.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qsp"
+      ]
+    },
+    {
+      "id": "qc-061",
+      "text": "QSVT (Quantum Singular Value Transformation) generalizes QSP to non-Hermitian operators and unifies many quantum algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qsvt"
+      ]
+    },
+    {
+      "id": "qc-062",
+      "text": "Quantum machine learning algorithms include quantum kernel methods, variational classifiers, and quantum-enhanced sampling.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qml"
+      ]
+    },
+    {
+      "id": "qc-063",
+      "text": "Decoherence is the loss of quantum coherence as a system entangles with its environment.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "decoherence"
+      ]
+    },
+    {
+      "id": "qc-064",
+      "text": "T1 (energy relaxation time) characterizes how long a qubit stays in its excited state before decaying to the ground state.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "t1"
+      ]
+    },
+    {
+      "id": "qc-065",
+      "text": "T2 (dephasing time) characterizes how long a qubit maintains phase coherence and satisfies T2 ≤ 2 T1.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "t2"
+      ]
+    },
+    {
+      "id": "qc-066",
+      "text": "T2* is the dephasing time including inhomogeneous broadening, typically shorter than the intrinsic T2.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "t2-star"
+      ]
+    },
+    {
+      "id": "qc-067",
+      "text": "Quantum error correction encodes a logical qubit into many physical qubits to detect and correct errors without measuring the encoded state.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "qec"
+      ]
+    },
+    {
+      "id": "qc-068",
+      "text": "The threshold theorem says fault-tolerant quantum computation is possible if physical error rates are below a code-dependent threshold.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "threshold-theorem"
+      ]
+    },
+    {
+      "id": "qc-069",
+      "text": "The Shor code encodes one logical qubit into nine physical qubits and corrects an arbitrary single-qubit error.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "shor-code"
+      ]
+    },
+    {
+      "id": "qc-070",
+      "text": "The Steane code is a 7-qubit CSS code that corrects an arbitrary single-qubit error.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "steane-code"
+      ]
+    },
+    {
+      "id": "qc-071",
+      "text": "CSS (Calderbank-Shor-Steane) codes are stabilizer codes built from a pair of classical linear codes.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "css-codes"
+      ]
+    },
+    {
+      "id": "qc-072",
+      "text": "The 5-qubit code is the smallest code that can correct an arbitrary single-qubit error.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "five-qubit-code"
+      ]
+    },
+    {
+      "id": "qc-073",
+      "text": "The surface code is a topological stabilizer code on a 2D lattice with high thresholds (~1%) and only nearest-neighbor interactions.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "surface-code"
+      ]
+    },
+    {
+      "id": "qc-074",
+      "text": "Color codes are 2D topological codes that allow transversal implementation of Clifford gates.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "color-code"
+      ]
+    },
+    {
+      "id": "qc-075",
+      "text": "Repetition codes correct only bit-flip or only phase-flip errors and are not full quantum codes by themselves.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "repetition-code"
+      ]
+    },
+    {
+      "id": "qc-076",
+      "text": "GKP (Gottesman-Kitaev-Preskill) codes encode a qubit in the infinite-dimensional Hilbert space of a harmonic oscillator.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "gkp"
+      ]
+    },
+    {
+      "id": "qc-077",
+      "text": "Bosonic codes (cat codes, binomial codes, GKP) protect quantum information using oscillator modes.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "bosonic-codes"
+      ]
+    },
+    {
+      "id": "qc-078",
+      "text": "Magic state distillation produces high-fidelity non-Clifford resource states needed for universal fault-tolerant computation.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "magic-states"
+      ]
+    },
+    {
+      "id": "qc-079",
+      "text": "Decoders such as minimum-weight perfect matching (MWPM) and union-find map syndrome measurements to correction operators in the surface code.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "decoders"
+      ]
+    },
+    {
+      "id": "qc-080",
+      "text": "Logical error rate decreases exponentially with code distance d once physical errors are below threshold.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "distance"
+      ]
+    },
+    {
+      "id": "qc-081",
+      "text": "Google demonstrated logical error suppression with surface code distance 3, 5, and 7 in 2023–2024 experiments.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "google",
+        "experiments"
+      ]
+    },
+    {
+      "id": "qc-082",
+      "text": "IBM Quantum builds superconducting transmon processors and provides cloud access via the IBM Quantum Platform.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "ibm"
+      ]
+    },
+    {
+      "id": "qc-083",
+      "text": "IBM Condor was announced in 2023 as a 1,121-qubit superconducting processor.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "ibm",
+        "condor"
+      ]
+    },
+    {
+      "id": "qc-084",
+      "text": "IBM Heron is a 133-qubit processor designed for higher gate fidelity than Condor.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "ibm",
+        "heron"
+      ]
+    },
+    {
+      "id": "qc-085",
+      "text": "Google Quantum AI develops superconducting processors including Sycamore and Willow.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "google"
+      ]
+    },
+    {
+      "id": "qc-086",
+      "text": "Google Sycamore demonstrated quantum supremacy in 2019 on a sampling problem.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "google",
+        "sycamore"
+      ]
+    },
+    {
+      "id": "qc-087",
+      "text": "Google Willow (2024) is a 105-qubit superconducting processor that demonstrated below-threshold logical-error suppression.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "google",
+        "willow"
+      ]
+    },
+    {
+      "id": "qc-088",
+      "text": "IonQ produces trapped-ion quantum computers and offers them via cloud platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "ionq"
+      ]
+    },
+    {
+      "id": "qc-089",
+      "text": "Quantinuum (formed by merger of Honeywell Quantum Solutions and Cambridge Quantum) builds trapped-ion systems and quantum software.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "quantinuum"
+      ]
+    },
+    {
+      "id": "qc-090",
+      "text": "Rigetti Computing builds superconducting quantum processors and an integrated software stack.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "rigetti"
+      ]
+    },
+    {
+      "id": "qc-091",
+      "text": "PsiQuantum is developing photonic fault-tolerant quantum computing.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "psiquantum"
+      ]
+    },
+    {
+      "id": "qc-092",
+      "text": "Xanadu develops photonic quantum hardware (e.g., Borealis) and the PennyLane software framework.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "xanadu"
+      ]
+    },
+    {
+      "id": "qc-093",
+      "text": "Atom Computing builds neutral-atom quantum processors and announced a 1,180-qubit system in 2023.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "atom-computing"
+      ]
+    },
+    {
+      "id": "qc-094",
+      "text": "QuEra Computing is a neutral-atom quantum company spun out of Harvard/MIT research.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "quera"
+      ]
+    },
+    {
+      "id": "qc-095",
+      "text": "Pasqal is a French neutral-atom quantum computing company founded by Alain Aspect's group.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "pasqal"
+      ]
+    },
+    {
+      "id": "qc-096",
+      "text": "D-Wave Systems builds quantum annealers based on superconducting flux qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "d-wave"
+      ]
+    },
+    {
+      "id": "qc-097",
+      "text": "Quantum annealers solve QUBO/Ising problems by analog evolution rather than universal gate-based computation.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "quantum-annealing"
+      ]
+    },
+    {
+      "id": "qc-098",
+      "text": "Microsoft pursues topological qubits based on Majorana zero modes and provides Azure Quantum cloud access.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "microsoft"
+      ]
+    },
+    {
+      "id": "qc-099",
+      "text": "Intel develops silicon spin qubits in collaboration with QuTech.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "intel"
+      ]
+    },
+    {
+      "id": "qc-100",
+      "text": "Alice & Bob is a French startup developing cat qubits for hardware-efficient error correction.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "alice-bob"
+      ]
+    },
+    {
+      "id": "qc-101",
+      "text": "IBM Quantum (formerly IBM Quantum Experience) was the first publicly accessible cloud quantum computing platform, launched in 2016.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "ibm",
+        "history"
+      ]
+    },
+    {
+      "id": "qc-102",
+      "text": "AWS Braket provides cloud access to multiple quantum hardware providers (IonQ, Rigetti, QuEra, Oxford Quantum Circuits).",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "braket"
+      ]
+    },
+    {
+      "id": "qc-103",
+      "text": "Azure Quantum provides cloud access to multiple quantum hardware providers and a unified Q# development environment.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "azure"
+      ]
+    },
+    {
+      "id": "qc-104",
+      "text": "Qiskit is IBM's open-source Python SDK for designing, simulating, and running quantum circuits.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "qiskit"
+      ]
+    },
+    {
+      "id": "qc-105",
+      "text": "Cirq is Google's open-source Python framework for writing quantum circuits for NISQ devices.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "cirq",
+        "google"
+      ]
+    },
+    {
+      "id": "qc-106",
+      "text": "PennyLane is Xanadu's library focused on differentiable programming for quantum machine learning.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "pennylane",
+        "xanadu"
+      ]
+    },
+    {
+      "id": "qc-107",
+      "text": "Q# is Microsoft's domain-specific language for quantum programs, integrated with the Quantum Development Kit.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "qsharp",
+        "microsoft"
+      ]
+    },
+    {
+      "id": "qc-108",
+      "text": "OpenQASM (Open Quantum Assembly Language) is an intermediate representation for quantum circuits, with OpenQASM 3.0 supporting classical control flow.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "openqasm"
+      ]
+    },
+    {
+      "id": "qc-109",
+      "text": "Strawberry Fields is Xanadu's library for photonic continuous-variable quantum computing.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "strawberry-fields"
+      ]
+    },
+    {
+      "id": "qc-110",
+      "text": "ProjectQ, pyQuil (Rigetti), and t|ket⟩ (Quantinuum) are additional open-source quantum software stacks.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "stacks"
+      ]
+    },
+    {
+      "id": "qc-111",
+      "text": "Quantum circuit simulators include statevector, density matrix, stabilizer, and tensor-network backends.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "simulators"
+      ]
+    },
+    {
+      "id": "qc-112",
+      "text": "State-vector simulation of n qubits requires storing 2^n complex amplitudes, limiting practical exact simulation to ~50 qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "simulation",
+        "scaling"
+      ]
+    },
+    {
+      "id": "qc-113",
+      "text": "Tensor-network simulation can exploit limited entanglement to simulate larger systems efficiently when feasible.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "simulation",
+        "tensor-network"
+      ]
+    },
+    {
+      "id": "qc-114",
+      "text": "BQP (Bounded-error Quantum Polynomial time) is the class of problems solvable by a quantum computer in polynomial time with bounded error.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "bqp"
+      ]
+    },
+    {
+      "id": "qc-115",
+      "text": "It is widely believed that BPP ⊆ BQP, with strict inclusion suspected (e.g., factoring is in BQP but not known to be in BPP).",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "bpp",
+        "bqp"
+      ]
+    },
+    {
+      "id": "qc-116",
+      "text": "BQP is contained in PSPACE.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "bqp",
+        "pspace"
+      ]
+    },
+    {
+      "id": "qc-117",
+      "text": "QMA (Quantum Merlin-Arthur) is the quantum analog of NP, with quantum proofs verified in polynomial time.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "qma"
+      ]
+    },
+    {
+      "id": "qc-118",
+      "text": "The quantum complexity class QMA is contained in PP, which itself is contained in PSPACE.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "qma"
+      ]
+    },
+    {
+      "id": "qc-119",
+      "text": "The local Hamiltonian problem is QMA-complete.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "local-hamiltonian"
+      ]
+    },
+    {
+      "id": "qc-120",
+      "text": "It is unknown whether NP ⊆ BQP; Grover's algorithm gives only a quadratic speedup for NP-complete problems.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "np",
+        "bqp"
+      ]
+    },
+    {
+      "id": "qc-121",
+      "text": "Quantum supremacy (or quantum advantage) refers to a quantum computer performing a task no classical computer can in feasible time.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "supremacy"
+      ]
+    },
+    {
+      "id": "qc-122",
+      "text": "Random circuit sampling and boson sampling are the principal proposals for demonstrating quantum supremacy.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "supremacy",
+        "sampling"
+      ]
+    },
+    {
+      "id": "qc-123",
+      "text": "In 2019, Google reported quantum supremacy on a random-circuit-sampling task using Sycamore.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "google",
+        "supremacy"
+      ]
+    },
+    {
+      "id": "qc-124",
+      "text": "In 2020 and 2021, USTC reported quantum advantage demonstrations using the Jiuzhang photonic boson sampler.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "ustc",
+        "jiuzhang"
+      ]
+    },
+    {
+      "id": "qc-125",
+      "text": "NISQ (Noisy Intermediate-Scale Quantum) refers to current devices with 50–1000s of imperfect qubits without full error correction.",
+      "confidence": 0.97,
+      "tags": [
+        "era",
+        "nisq"
+      ]
+    },
+    {
+      "id": "qc-126",
+      "text": "The term NISQ was coined by John Preskill in 2018.",
+      "confidence": 0.97,
+      "tags": [
+        "era",
+        "nisq",
+        "preskill"
+      ]
+    },
+    {
+      "id": "qc-127",
+      "text": "Fault-tolerant quantum computing requires error rates below threshold and substantial qubit overhead per logical qubit.",
+      "confidence": 0.97,
+      "tags": [
+        "era",
+        "ftqc"
+      ]
+    },
+    {
+      "id": "qc-128",
+      "text": "BB84 (Bennett & Brassard, 1984) was the first quantum key distribution protocol.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bb84",
+        "qkd"
+      ]
+    },
+    {
+      "id": "qc-129",
+      "text": "E91 (Ekert, 1991) is a QKD protocol based on entanglement and Bell-inequality tests.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "e91",
+        "qkd"
+      ]
+    },
+    {
+      "id": "qc-130",
+      "text": "Quantum key distribution provides information-theoretic security based on the laws of quantum mechanics.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "qkd"
+      ]
+    },
+    {
+      "id": "qc-131",
+      "text": "Decoy-state QKD uses additional pulse intensities to defeat photon-number-splitting attacks in practical systems.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "qkd",
+        "decoy-state"
+      ]
+    },
+    {
+      "id": "qc-132",
+      "text": "Continuous-variable QKD encodes keys in quadratures of light measured by homodyne or heterodyne detection.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "cv-qkd"
+      ]
+    },
+    {
+      "id": "qc-133",
+      "text": "Post-quantum cryptography (PQC) refers to classical cryptosystems believed secure against quantum attacks.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc"
+      ]
+    },
+    {
+      "id": "qc-134",
+      "text": "NIST selected CRYSTALS-Kyber for post-quantum key encapsulation and CRYSTALS-Dilithium, Falcon, and SPHINCS+ for digital signatures in its 2022 standardization.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc",
+        "nist"
+      ]
+    },
+    {
+      "id": "qc-135",
+      "text": "Lattice-based cryptography (e.g., LWE, Ring-LWE) is the basis for most NIST PQC selections.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc",
+        "lattice"
+      ]
+    },
+    {
+      "id": "qc-136",
+      "text": "Hash-based signatures (e.g., SPHINCS+, XMSS, LMS) provide quantum-resistant signatures with conservative security assumptions.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc",
+        "hash-based"
+      ]
+    },
+    {
+      "id": "qc-137",
+      "text": "Code-based cryptography (e.g., Classic McEliece) is another PQC approach with very large public keys.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc",
+        "code-based"
+      ]
+    },
+    {
+      "id": "qc-138",
+      "text": "Quantum-resistant TLS (e.g., hybrid X25519+Kyber) is being deployed in major browsers and CDNs as of 2023–2024.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc",
+        "tls"
+      ]
+    },
+    {
+      "id": "qc-139",
+      "text": "The NSA Commercial National Security Algorithm Suite 2.0 (CNSA 2.0) mandates a transition to PQC by the mid-2030s.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pqc",
+        "nsa"
+      ]
+    },
+    {
+      "id": "qc-140",
+      "text": "Quantum sensing exploits quantum coherence to measure physical quantities (magnetic fields, time, gravity) below classical limits.",
+      "confidence": 0.97,
+      "tags": [
+        "sensing",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-141",
+      "text": "Atomic clocks based on optical transitions in Sr or Yb achieve fractional frequency uncertainties below 10^-18.",
+      "confidence": 0.97,
+      "tags": [
+        "sensing",
+        "clocks"
+      ]
+    },
+    {
+      "id": "qc-142",
+      "text": "NV-center magnetometry uses optically detected magnetic resonance to image magnetic fields with nanoscale resolution.",
+      "confidence": 0.97,
+      "tags": [
+        "sensing",
+        "nv-center"
+      ]
+    },
+    {
+      "id": "qc-143",
+      "text": "Quantum-enhanced interferometry (e.g., LIGO squeezed-light upgrades) reduces shot noise below the classical limit.",
+      "confidence": 0.97,
+      "tags": [
+        "sensing",
+        "ligo",
+        "squeezing"
+      ]
+    },
+    {
+      "id": "qc-144",
+      "text": "Quantum simulation uses controllable quantum systems to model other intractable quantum systems (e.g., Hubbard models, lattice gauge theories).",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-145",
+      "text": "Cold-atom optical lattices and trapped ions are leading analog quantum simulators.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "platforms"
+      ]
+    },
+    {
+      "id": "qc-146",
+      "text": "Quantum networks transmit qubits between nodes using photonic links and quantum memories.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-147",
+      "text": "Quantum repeaters extend QKD over long distances by entanglement swapping and purification.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "repeaters"
+      ]
+    },
+    {
+      "id": "qc-148",
+      "text": "The eventual quantum internet would interconnect quantum computers, sensors, and clocks via shared entanglement.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "quantum-internet"
+      ]
+    },
+    {
+      "id": "qc-149",
+      "text": "Bell's theorem (1964) shows no local hidden-variable theory can reproduce all predictions of quantum mechanics.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "bell"
+      ]
+    },
+    {
+      "id": "qc-150",
+      "text": "Bell inequality experiments by Clauser, Aspect, and many others have decisively ruled out local realism.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "bell"
+      ]
+    },
+    {
+      "id": "qc-151",
+      "text": "Loophole-free Bell tests by groups in Delft, NIST, and Vienna (2015) closed both the locality and detection loopholes.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "bell",
+        "loophole-free"
+      ]
+    },
+    {
+      "id": "qc-152",
+      "text": "The 2022 Nobel Prize in Physics was awarded to Aspect, Clauser, and Zeilinger for entanglement experiments and Bell-inequality tests.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "nobel",
+        "bell"
+      ]
+    },
+    {
+      "id": "qc-153",
+      "text": "CHSH inequality bounds correlations achievable by local hidden-variable theories at S ≤ 2; quantum mechanics allows up to 2√2 (Tsirelson's bound).",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "chsh"
+      ]
+    },
+    {
+      "id": "qc-154",
+      "text": "GHZ states are multipartite entangled states (e.g., (|000⟩ + |111⟩)/√2) used to demonstrate quantum non-locality without inequalities.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "ghz"
+      ]
+    },
+    {
+      "id": "qc-155",
+      "text": "Quantum entanglement does not allow faster-than-light signaling because measurement outcomes appear locally random.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "entanglement",
+        "no-signaling"
+      ]
+    },
+    {
+      "id": "qc-156",
+      "text": "The double-slit experiment with single photons or electrons demonstrates wave-particle duality.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "double-slit"
+      ]
+    },
+    {
+      "id": "qc-157",
+      "text": "Schrödinger's cat is a thought experiment illustrating superposition applied to macroscopic systems.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "schrodinger-cat"
+      ]
+    },
+    {
+      "id": "qc-158",
+      "text": "The measurement problem is the open question of how/why quantum measurement produces definite outcomes.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "measurement-problem"
+      ]
+    },
+    {
+      "id": "qc-159",
+      "text": "Decoherence theory explains the apparent classicality of macroscopic systems through entanglement with the environment.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "decoherence"
+      ]
+    },
+    {
+      "id": "qc-160",
+      "text": "Quantum Zeno effect: frequent measurement can freeze the evolution of a quantum system.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "quantum-zeno"
+      ]
+    },
+    {
+      "id": "qc-161",
+      "text": "Variational quantum algorithms parameterize a circuit and use a classical optimizer to minimize an expectation value.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "vqa"
+      ]
+    },
+    {
+      "id": "qc-162",
+      "text": "Barren plateaus refer to vanishing gradients in deep parametrized quantum circuits, hindering training.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "vqa",
+        "barren-plateaus"
+      ]
+    },
+    {
+      "id": "qc-163",
+      "text": "Quantum Boltzmann machines and quantum GANs are speculative quantum analogs of classical generative models.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qml",
+        "qgan"
+      ]
+    },
+    {
+      "id": "qc-164",
+      "text": "Quantum kernel methods compute inner products in exponentially large feature spaces via quantum circuits.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qml",
+        "kernels"
+      ]
+    },
+    {
+      "id": "qc-165",
+      "text": "Iterative quantum phase estimation reduces ancilla overhead at the cost of more circuit repetitions.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qpe",
+        "iterative"
+      ]
+    },
+    {
+      "id": "qc-166",
+      "text": "Quantum amplitude estimation has been proposed for accelerating risk analysis and option pricing in finance.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "finance"
+      ]
+    },
+    {
+      "id": "qc-167",
+      "text": "Quantum chemistry algorithms estimate molecular ground-state energies using methods like UCCSD ansatz with VQE or QPE.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "chemistry",
+        "vqe"
+      ]
+    },
+    {
+      "id": "qc-168",
+      "text": "Trotter decomposition approximates e^{-iHt} for a sum of non-commuting Hamiltonians by alternating short evolutions.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "trotter"
+      ]
+    },
+    {
+      "id": "qc-169",
+      "text": "Higher-order Trotter formulas reduce error per step at the cost of more gates per step.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "trotter"
+      ]
+    },
+    {
+      "id": "qc-170",
+      "text": "Variational quantum eigensolver and QAOA are the leading near-term hybrid algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "vqe",
+        "qaoa"
+      ]
+    },
+    {
+      "id": "qc-171",
+      "text": "Single-qubit gate fidelities above 99.9% have been demonstrated in superconducting and trapped-ion systems.",
+      "confidence": 0.97,
+      "tags": [
+        "fidelity",
+        "single-qubit"
+      ]
+    },
+    {
+      "id": "qc-172",
+      "text": "Two-qubit gate fidelities above 99% have been demonstrated; reaching 99.9%+ is an active research goal.",
+      "confidence": 0.97,
+      "tags": [
+        "fidelity",
+        "two-qubit"
+      ]
+    },
+    {
+      "id": "qc-173",
+      "text": "Cross-resonance gates implement entangling operations between two superconducting qubits using microwave drives.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "cross-resonance"
+      ]
+    },
+    {
+      "id": "qc-174",
+      "text": "CZ gates in superconducting hardware are often implemented via flux pulses tuning qubits into resonance with a coupler.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "cz",
+        "implementation"
+      ]
+    },
+    {
+      "id": "qc-175",
+      "text": "Trapped-ion two-qubit gates use Mølmer-Sørensen interactions mediated by shared motional modes.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "molmer-sorensen"
+      ]
+    },
+    {
+      "id": "qc-176",
+      "text": "Photonic CNOTs are non-deterministic without nonlinearities or measurement-based schemes (KLM protocol).",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "photonic",
+        "klm"
+      ]
+    },
+    {
+      "id": "qc-177",
+      "text": "Measurement-based quantum computing performs computation by adaptive single-qubit measurements on a pre-prepared cluster state.",
+      "confidence": 0.97,
+      "tags": [
+        "models",
+        "mbqc"
+      ]
+    },
+    {
+      "id": "qc-178",
+      "text": "Adiabatic quantum computing evolves a system slowly from a simple ground state to that of a problem Hamiltonian.",
+      "confidence": 0.97,
+      "tags": [
+        "models",
+        "adiabatic"
+      ]
+    },
+    {
+      "id": "qc-179",
+      "text": "The adiabatic theorem requires evolution slower than the inverse-square minimum gap to remain in the ground state with high probability.",
+      "confidence": 0.97,
+      "tags": [
+        "models",
+        "adiabatic",
+        "theorem"
+      ]
+    },
+    {
+      "id": "qc-180",
+      "text": "Topological quantum computing aims to perform gates by braiding non-Abelian anyons.",
+      "confidence": 0.97,
+      "tags": [
+        "models",
+        "topological"
+      ]
+    },
+    {
+      "id": "qc-181",
+      "text": "Quantum random access memory (QRAM) is a hypothetical primitive enabling efficient superposition queries to classical data.",
+      "confidence": 0.97,
+      "tags": [
+        "models",
+        "qram"
+      ]
+    },
+    {
+      "id": "qc-182",
+      "text": "Many quantum algorithms (e.g., HHL) require efficient state preparation, which can be a hidden bottleneck.",
+      "confidence": 0.97,
+      "tags": [
+        "models",
+        "state-prep"
+      ]
+    },
+    {
+      "id": "qc-183",
+      "text": "Randomized benchmarking estimates average gate fidelity using sequences of random Clifford gates.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "rb"
+      ]
+    },
+    {
+      "id": "qc-184",
+      "text": "Quantum volume, gate-set tomography, and cross-entropy benchmarking are common metrics for quantum hardware quality.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "qv"
+      ]
+    },
+    {
+      "id": "qc-185",
+      "text": "Quantum volume measures the largest random circuit a device can run with above-2/3 fidelity.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "qv",
+        "ibm"
+      ]
+    },
+    {
+      "id": "qc-186",
+      "text": "CLOPS (Circuit Layer Operations Per Second) is an IBM-proposed metric for quantum processing speed.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "clops"
+      ]
+    },
+    {
+      "id": "qc-187",
+      "text": "Richard Feynman's 1981 talk 'Simulating Physics with Computers' helped launch quantum computing.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "feynman"
+      ]
+    },
+    {
+      "id": "qc-188",
+      "text": "David Deutsch formulated the universal quantum computer in 1985.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "deutsch"
+      ]
+    },
+    {
+      "id": "qc-189",
+      "text": "Peter Shor published his factoring algorithm in 1994.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "shor"
+      ]
+    },
+    {
+      "id": "qc-190",
+      "text": "Lov Grover published his unstructured search algorithm in 1996.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "grover"
+      ]
+    },
+    {
+      "id": "qc-191",
+      "text": "Peter Shor proposed the first quantum error-correcting code in 1995.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "shor",
+        "qec"
+      ]
+    },
+    {
+      "id": "qc-192",
+      "text": "Charles Bennett and Gilles Brassard introduced QKD with BB84 in 1984.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "bb84"
+      ]
+    },
+    {
+      "id": "qc-193",
+      "text": "John Preskill coined the term 'quantum supremacy' in 2012.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "preskill",
+        "supremacy"
+      ]
+    },
+    {
+      "id": "qc-194",
+      "text": "Charles Bennett, Brassard, Crepeau, Jozsa, Peres, and Wootters proposed quantum teleportation in 1993.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "teleportation"
+      ]
+    },
+    {
+      "id": "qc-195",
+      "text": "The 2012 Nobel Prize in Physics went to Serge Haroche and David Wineland for measuring and manipulating individual quantum systems.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "nobel",
+        "haroche",
+        "wineland"
+      ]
+    },
+    {
+      "id": "qc-196",
+      "text": "The Schrödinger equation iℏ ∂|ψ⟩/∂t = H|ψ⟩ governs the time evolution of quantum states.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "schrodinger"
+      ]
+    },
+    {
+      "id": "qc-197",
+      "text": "Closed-system quantum evolution is unitary: |ψ(t)⟩ = U(t)|ψ(0)⟩ with U(t) = exp(-iHt/ℏ).",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "unitary"
+      ]
+    },
+    {
+      "id": "qc-198",
+      "text": "Observables are represented by Hermitian operators; possible measurement outcomes are their eigenvalues.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "observables"
+      ]
+    },
+    {
+      "id": "qc-199",
+      "text": "The Born rule states the probability of outcome m is |⟨m|ψ⟩|² for a state |ψ⟩ and eigenstate |m⟩.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "born-rule"
+      ]
+    },
+    {
+      "id": "qc-200",
+      "text": "The Heisenberg uncertainty principle bounds the product of standard deviations of conjugate observables: ΔxΔp ≥ ℏ/2.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "qc-201",
+      "text": "Pauli matrices σ_x, σ_y, σ_z together with the identity span the space of 2×2 Hermitian operators.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "pauli"
+      ]
+    },
+    {
+      "id": "qc-202",
+      "text": "The commutator [A, B] = AB - BA encodes incompatibility of observables; [σ_x, σ_y] = 2i σ_z.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "commutator"
+      ]
+    },
+    {
+      "id": "qc-203",
+      "text": "Quantum tunneling allows particles to pass through energy barriers higher than their classical kinetic energy.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "tunneling"
+      ]
+    },
+    {
+      "id": "qc-204",
+      "text": "The Pauli exclusion principle states no two identical fermions can occupy the same quantum state.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "pauli-exclusion"
+      ]
+    },
+    {
+      "id": "qc-205",
+      "text": "Bosons obey Bose-Einstein statistics and can occupy the same state, enabling phenomena like Bose-Einstein condensation.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "bosons"
+      ]
+    },
+    {
+      "id": "qc-206",
+      "text": "Fermions (electrons, protons, neutrons) have half-integer spin; bosons (photons, gluons) have integer spin.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "fermions-bosons"
+      ]
+    },
+    {
+      "id": "qc-207",
+      "text": "Quantum harmonic oscillator energy levels are E_n = ℏω(n + 1/2) for n = 0, 1, 2, ....",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "harmonic-oscillator"
+      ]
+    },
+    {
+      "id": "qc-208",
+      "text": "Cavity quantum electrodynamics studies interaction of atoms with quantized electromagnetic modes inside cavities.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "cqed"
+      ]
+    },
+    {
+      "id": "qc-209",
+      "text": "Circuit quantum electrodynamics (cQED) is the superconducting analog where transmons couple to microwave resonators.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "cqed"
+      ]
+    },
+    {
+      "id": "qc-210",
+      "text": "The Jaynes-Cummings model describes a two-level atom coupled to a single cavity mode under the rotating-wave approximation.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "jaynes-cummings"
+      ]
+    },
+    {
+      "id": "qc-211",
+      "text": "Rabi oscillations are coherent population oscillations of a driven two-level system.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "rabi"
+      ]
+    },
+    {
+      "id": "qc-212",
+      "text": "The rotating frame and rotating-wave approximation are standard tools for analyzing driven qubit dynamics.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "rwa"
+      ]
+    },
+    {
+      "id": "qc-213",
+      "text": "Quantum noise sources include thermal photons, two-level systems (TLS) defects, and 1/f charge or flux noise.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "noise"
+      ]
+    },
+    {
+      "id": "qc-214",
+      "text": "A quantum circuit is a sequence of gates applied to qubits, often visualized as a wire diagram.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-215",
+      "text": "Circuit depth is the number of layers of gates that must be executed sequentially.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "depth"
+      ]
+    },
+    {
+      "id": "qc-216",
+      "text": "Circuit width is the number of qubits used.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "width"
+      ]
+    },
+    {
+      "id": "qc-217",
+      "text": "Mid-circuit measurement and conditional reset enable dynamic circuits and certain error-correction protocols.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "mid-circuit"
+      ]
+    },
+    {
+      "id": "qc-218",
+      "text": "Ancilla qubits are extra qubits used for measurement or computation but not part of the algorithmic input/output.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "ancilla"
+      ]
+    },
+    {
+      "id": "qc-219",
+      "text": "Uncomputation reverses intermediate computations to restore ancilla qubits to a known state and avoid leaking information.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "uncomputation"
+      ]
+    },
+    {
+      "id": "qc-220",
+      "text": "Reversible classical circuits can be embedded into quantum circuits using Toffoli gates.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "reversible"
+      ]
+    },
+    {
+      "id": "qc-221",
+      "text": "Quantum compilers map high-level circuits onto a hardware-native gate set and qubit topology.",
+      "confidence": 0.97,
+      "tags": [
+        "compilation",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-222",
+      "text": "SWAP insertion is required when entangling gates are needed between qubits not directly connected on the chip.",
+      "confidence": 0.97,
+      "tags": [
+        "compilation",
+        "swap"
+      ]
+    },
+    {
+      "id": "qc-223",
+      "text": "Pulse-level control (e.g., OpenPulse) lets developers specify microwave or laser pulses implementing logical gates.",
+      "confidence": 0.97,
+      "tags": [
+        "compilation",
+        "pulse"
+      ]
+    },
+    {
+      "id": "qc-224",
+      "text": "Dynamical decoupling sequences (e.g., XY4, CPMG) suppress dephasing by interleaving Pauli pulses.",
+      "confidence": 0.97,
+      "tags": [
+        "control",
+        "dynamical-decoupling"
+      ]
+    },
+    {
+      "id": "qc-225",
+      "text": "Composite pulses make qubit operations robust to specific control errors.",
+      "confidence": 0.97,
+      "tags": [
+        "control",
+        "composite-pulses"
+      ]
+    },
+    {
+      "id": "qc-226",
+      "text": "Quantum optimal control synthesizes pulse shapes via algorithms such as GRAPE or Krotov.",
+      "confidence": 0.97,
+      "tags": [
+        "control",
+        "grape"
+      ]
+    },
+    {
+      "id": "qc-227",
+      "text": "Two-qubit fidelity is generally the limiting factor for current NISQ algorithm depths.",
+      "confidence": 0.97,
+      "tags": [
+        "fidelity",
+        "two-qubit"
+      ]
+    },
+    {
+      "id": "qc-228",
+      "text": "Crosstalk between neighboring qubits is a major error source in dense superconducting layouts.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "crosstalk"
+      ]
+    },
+    {
+      "id": "qc-229",
+      "text": "Leakage errors take a qubit out of the computational subspace into higher excited states (common in transmons).",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "leakage"
+      ]
+    },
+    {
+      "id": "qc-230",
+      "text": "State preparation and measurement (SPAM) errors are characterized separately from gate errors.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "spam"
+      ]
+    },
+    {
+      "id": "qc-231",
+      "text": "Quantum error mitigation techniques (e.g., zero-noise extrapolation, probabilistic error cancellation) reduce errors without full QEC.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "mitigation"
+      ]
+    },
+    {
+      "id": "qc-232",
+      "text": "Zero-noise extrapolation deliberately scales noise and extrapolates expectation values back to the noiseless limit.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "zne"
+      ]
+    },
+    {
+      "id": "qc-233",
+      "text": "Probabilistic error cancellation (PEC) inverts a noise model by sampling from quasi-probability distributions.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "pec"
+      ]
+    },
+    {
+      "id": "qc-234",
+      "text": "Fidelity F(ρ, σ) = (Tr √(√ρ σ √ρ))² measures closeness of two quantum states.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "fidelity"
+      ]
+    },
+    {
+      "id": "qc-235",
+      "text": "Trace distance D(ρ, σ) = (1/2) Tr|ρ - σ| is a metric on density matrices and bounds distinguishability.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "trace-distance"
+      ]
+    },
+    {
+      "id": "qc-236",
+      "text": "Von Neumann entropy S(ρ) = -Tr(ρ log ρ) is the quantum analog of Shannon entropy.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "von-neumann-entropy"
+      ]
+    },
+    {
+      "id": "qc-237",
+      "text": "Holevo's theorem bounds the classical information extractable from a quantum state.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "holevo"
+      ]
+    },
+    {
+      "id": "qc-238",
+      "text": "Quantum mutual information I(A:B) = S(A) + S(B) - S(AB) measures total correlations.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "mutual-information"
+      ]
+    },
+    {
+      "id": "qc-239",
+      "text": "Entanglement entropy is the von Neumann entropy of the reduced density matrix and quantifies bipartite entanglement of pure states.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "entanglement-entropy"
+      ]
+    },
+    {
+      "id": "qc-240",
+      "text": "Schmidt decomposition expresses any pure bipartite state as Σ_i √λ_i |u_i⟩|v_i⟩ for orthonormal bases.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "schmidt"
+      ]
+    },
+    {
+      "id": "qc-241",
+      "text": "Concurrence and negativity are entanglement measures useful for two-qubit and small mixed states.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "concurrence"
+      ]
+    },
+    {
+      "id": "qc-242",
+      "text": "Quantum channels are completely positive trace-preserving (CPTP) maps modeling general quantum operations.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "channels"
+      ]
+    },
+    {
+      "id": "qc-243",
+      "text": "Kraus representation expresses a CPTP map as ρ → Σ_k K_k ρ K_k† with Σ_k K_k† K_k = I.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "kraus"
+      ]
+    },
+    {
+      "id": "qc-244",
+      "text": "The Stinespring dilation theorem says any CPTP map can be implemented as a unitary on a larger system.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "stinespring"
+      ]
+    },
+    {
+      "id": "qc-245",
+      "text": "Common noise channels include depolarizing, dephasing, amplitude damping, and bit-flip channels.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "channels",
+        "noise"
+      ]
+    },
+    {
+      "id": "qc-246",
+      "text": "Quantum process tomography reconstructs the Choi matrix of a CPTP map from many measurement outcomes.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "tomography"
+      ]
+    },
+    {
+      "id": "qc-247",
+      "text": "Quantum state tomography reconstructs an unknown density matrix from measurements on many copies.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "tomography"
+      ]
+    },
+    {
+      "id": "qc-248",
+      "text": "Compressed sensing tomography reduces measurement requirements when states are low-rank.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "tomography",
+        "compressed-sensing"
+      ]
+    },
+    {
+      "id": "qc-249",
+      "text": "Classical shadows efficiently estimate many properties of an unknown state from few random measurements.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "classical-shadows"
+      ]
+    },
+    {
+      "id": "qc-250",
+      "text": "Sycamore's 2019 supremacy experiment used 53 qubits to sample from random circuits in 200 seconds; classical estimates were on the order of days for naive simulation.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "google",
+        "sycamore"
+      ]
+    },
+    {
+      "id": "qc-251",
+      "text": "USTC's Zuchongzhi 2.1 demonstrated random circuit sampling on 60 superconducting qubits in 2021.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "ustc",
+        "zuchongzhi"
+      ]
+    },
+    {
+      "id": "qc-252",
+      "text": "USTC's Jiuzhang 2.0 (2021) demonstrated Gaussian boson sampling claimed beyond classical simulation.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "ustc",
+        "jiuzhang"
+      ]
+    },
+    {
+      "id": "qc-253",
+      "text": "Xanadu's Borealis (2022) demonstrated photonic Gaussian boson sampling at programmable scale.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "xanadu",
+        "borealis"
+      ]
+    },
+    {
+      "id": "qc-254",
+      "text": "In 2023, IBM ran a Trotterized 2D Ising simulation on Eagle (127 qubits) using error mitigation, prompting competing classical results.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "ibm",
+        "eagle"
+      ]
+    },
+    {
+      "id": "qc-255",
+      "text": "Quantinuum demonstrated repeated logical-qubit operations with the [[7,1,3]] color code on H-series ion traps.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "quantinuum"
+      ]
+    },
+    {
+      "id": "qc-256",
+      "text": "In December 2024, Google's Willow processor demonstrated logical-error suppression scaling exponentially with code distance up to d=7.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "google",
+        "willow"
+      ]
+    },
+    {
+      "id": "qc-257",
+      "text": "Atom Computing announced the first 1000+ neutral-atom qubit array in late 2023.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "atom-computing"
+      ]
+    },
+    {
+      "id": "qc-258",
+      "text": "IBM's roadmap targets quantum-centric supercomputing combining classical HPC with growing quantum processors.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "ibm",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "qc-259",
+      "text": "Quantum chemistry is widely viewed as one of the earliest practical use cases for quantum computers, e.g., simulating reaction mechanisms.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "qc-260",
+      "text": "Estimated quantum resources to break RSA-2048 are millions of physical qubits with current code overheads.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "cryptanalysis",
+        "rsa"
+      ]
+    },
+    {
+      "id": "qc-261",
+      "text": "Combinatorial optimization (e.g., MaxCut, traveling salesman) is a popular benchmark for QAOA.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "optimization"
+      ]
+    },
+    {
+      "id": "qc-262",
+      "text": "Portfolio optimization and risk analysis have been studied as candidate finance applications of quantum computing.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "finance"
+      ]
+    },
+    {
+      "id": "qc-263",
+      "text": "Quantum machine learning is an active research area but firm asymptotic advantages on classical data remain elusive.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "qml"
+      ]
+    },
+    {
+      "id": "qc-264",
+      "text": "Drug discovery and materials science motivate large-scale quantum chemistry simulations of correlated electron systems.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "materials"
+      ]
+    },
+    {
+      "id": "qc-265",
+      "text": "Nitrogen fixation (Haber-Bosch alternatives) is a prototypical hard quantum chemistry target sometimes cited as a quantum-advantage candidate.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "qc-266",
+      "text": "Lattice gauge theory simulations on quantum hardware aim to study high-energy physics phenomena beyond classical reach.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "physics"
+      ]
+    },
+    {
+      "id": "qc-267",
+      "text": "Quantum annealing has been explored for problems like traffic optimization and protein folding (with caveats about advantage).",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "annealing"
+      ]
+    },
+    {
+      "id": "qc-268",
+      "text": "Quantum money proposals (Wiesner, 1969) use no-cloning to make uncopyable banknotes.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "quantum-money"
+      ]
+    },
+    {
+      "id": "qc-269",
+      "text": "Blind quantum computing lets a client delegate a computation while keeping inputs and outputs private.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "blind-qc"
+      ]
+    },
+    {
+      "id": "qc-270",
+      "text": "Verifiable quantum computing protocols enable a classical client to verify a quantum server's results.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "verifiable-qc"
+      ]
+    },
+    {
+      "id": "qc-271",
+      "text": "Device-independent QKD bases security on Bell-inequality violations rather than trusting hardware specifications.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "di-qkd"
+      ]
+    },
+    {
+      "id": "qc-272",
+      "text": "Measurement-device-independent QKD (MDI-QKD) removes side channels in detectors.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "mdi-qkd"
+      ]
+    },
+    {
+      "id": "qc-273",
+      "text": "Twin-field QKD extends practical QKD distances by using single-photon interference at an untrusted relay.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "tf-qkd"
+      ]
+    },
+    {
+      "id": "qc-274",
+      "text": "Quantum coin flipping protocols achieve security guarantees impossible classically without trusted parties.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "coin-flipping"
+      ]
+    },
+    {
+      "id": "qc-275",
+      "text": "Quantum bit commitment is impossible to make unconditionally secure (Mayers; Lo & Chau, 1997).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bit-commitment"
+      ]
+    },
+    {
+      "id": "qc-276",
+      "text": "Quantum digital signatures use sequences of single-photon states to achieve information-theoretic message authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "qds"
+      ]
+    },
+    {
+      "id": "qc-277",
+      "text": "Coherence times for current superconducting qubits are typically 100 µs to a few ms.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "coherence",
+        "superconducting"
+      ]
+    },
+    {
+      "id": "qc-278",
+      "text": "Trapped-ion qubits routinely demonstrate coherence times of seconds to minutes.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "coherence",
+        "ion"
+      ]
+    },
+    {
+      "id": "qc-279",
+      "text": "Neutral-atom qubits trapped in optical tweezers have coherence times of seconds with appropriate decoupling.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "coherence",
+        "neutral-atom"
+      ]
+    },
+    {
+      "id": "qc-280",
+      "text": "Superconducting qubit gate times are typically 10–200 ns; trapped-ion gate times are typically tens to hundreds of microseconds.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "gate-times"
+      ]
+    },
+    {
+      "id": "qc-281",
+      "text": "Dilution refrigerators reach base temperatures around 10 mK using helium-3/helium-4 mixtures.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "cryogenics"
+      ]
+    },
+    {
+      "id": "qc-282",
+      "text": "Microwave control electronics, attenuators, and amplifiers are critical components of superconducting qubit setups.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "control"
+      ]
+    },
+    {
+      "id": "qc-283",
+      "text": "Josephson junctions formed from Al/AlOx/Al sandwiches are the nonlinear element behind transmon qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "josephson"
+      ]
+    },
+    {
+      "id": "qc-284",
+      "text": "Surface 17 and surface 49 are surface-code patches used in early experimental demonstrations.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "surface-code"
+      ]
+    },
+    {
+      "id": "qc-285",
+      "text": "Heavy-hexagon lattice topology is used by IBM Quantum to balance connectivity and crosstalk.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "ibm",
+        "topology"
+      ]
+    },
+    {
+      "id": "qc-286",
+      "text": "Ion-trap chains are typically limited in length by motional mode crowding; modular architectures interconnect smaller traps.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "ion-trap"
+      ]
+    },
+    {
+      "id": "qc-287",
+      "text": "Photonic loss is the dominant error in linear-optical quantum computing and is mitigated by error-correcting codes.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "photonic",
+        "loss"
+      ]
+    },
+    {
+      "id": "qc-288",
+      "text": "The Hidden Subgroup Problem unifies many quantum algorithms (Shor, Simon, Deutsch-Jozsa) over Abelian groups.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "hsp"
+      ]
+    },
+    {
+      "id": "qc-289",
+      "text": "Efficient quantum algorithms for the non-Abelian hidden subgroup problem (e.g., over the symmetric group) are not known and would imply efficient graph isomorphism.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "hsp",
+        "non-abelian"
+      ]
+    },
+    {
+      "id": "qc-290",
+      "text": "Quantum walks on graphs underlie algorithms for element distinctness and triangle finding with polynomial speedups.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "quantum-walk"
+      ]
+    },
+    {
+      "id": "qc-291",
+      "text": "Element distinctness can be solved in O(N^{2/3}) quantum queries (Ambainis, 2003) versus Ω(N) classically.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "element-distinctness"
+      ]
+    },
+    {
+      "id": "qc-292",
+      "text": "Quantum algorithms for solving sparse linear systems and differential equations have appeared in numerous works post-HHL.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "linear-systems"
+      ]
+    },
+    {
+      "id": "qc-293",
+      "text": "Block encodings of matrices are central to modern quantum algorithm design via QSVT.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "block-encoding"
+      ]
+    },
+    {
+      "id": "qc-294",
+      "text": "Quantum signal processing achieves optimal query complexity for many algorithmic primitives.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qsp"
+      ]
+    },
+    {
+      "id": "qc-295",
+      "text": "Linear combinations of unitaries (LCU) lemma allows implementing weighted sums of unitaries with constant overhead.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "lcu"
+      ]
+    },
+    {
+      "id": "qc-296",
+      "text": "Quantum singular value transformation generalizes phase estimation, amplitude amplification, and Hamiltonian simulation under one framework.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qsvt"
+      ]
+    },
+    {
+      "id": "qc-297",
+      "text": "Tensor-network methods are competitive classical baselines for many quantum-simulation tasks.",
+      "confidence": 0.97,
+      "tags": [
+        "theory",
+        "tensor-networks"
+      ]
+    },
+    {
+      "id": "qc-298",
+      "text": "DMRG (Density Matrix Renormalization Group) accurately solves 1D quantum systems and limits the perceived advantage of quantum simulation in low dimensions.",
+      "confidence": 0.97,
+      "tags": [
+        "theory",
+        "dmrg"
+      ]
+    },
+    {
+      "id": "qc-299",
+      "text": "Quantum advantage on practical problems requires both fault-tolerant hardware and algorithms with proven asymptotic speedups.",
+      "confidence": 0.97,
+      "tags": [
+        "theory",
+        "advantage"
+      ]
+    },
+    {
+      "id": "qc-300",
+      "text": "Qiskit Runtime provides primitives like Sampler and Estimator that abstract circuit execution and error mitigation.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "qiskit",
+        "runtime"
+      ]
+    },
+    {
+      "id": "qc-301",
+      "text": "Qiskit Aer is a high-performance simulator backend supporting state-vector, density-matrix, MPS, and stabilizer simulation.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "qiskit",
+        "aer"
+      ]
+    },
+    {
+      "id": "qc-302",
+      "text": "Mitiq is an open-source library focused on error mitigation techniques for NISQ devices.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "mitiq"
+      ]
+    },
+    {
+      "id": "qc-303",
+      "text": "Stim is a fast simulator for stabilizer circuits, widely used in QEC research.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "stim"
+      ]
+    },
+    {
+      "id": "qc-304",
+      "text": "PyMatching is a fast minimum-weight perfect matching decoder for surface codes.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "pymatching"
+      ]
+    },
+    {
+      "id": "qc-305",
+      "text": "CUDA-Q (formerly CUDA Quantum) is NVIDIA's framework for quantum-classical hybrid programming.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "cuda-q",
+        "nvidia"
+      ]
+    },
+    {
+      "id": "qc-306",
+      "text": "Yao.jl is a Julia framework for differentiable quantum programming.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "yao",
+        "julia"
+      ]
+    },
+    {
+      "id": "qc-307",
+      "text": "OpenFermion is an open-source library for translating quantum chemistry problems into qubit form.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "openfermion",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "qc-308",
+      "text": "Quantum chemistry methods commonly mapped onto qubits include Jordan-Wigner, parity, and Bravyi-Kitaev encodings.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "chemistry",
+        "encodings"
+      ]
+    },
+    {
+      "id": "qc-309",
+      "text": "Estimates suggest factoring 2048-bit RSA could take on the order of 10^7 physical qubits and many hours with current surface-code overheads.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "cryptanalysis"
+      ]
+    },
+    {
+      "id": "qc-310",
+      "text": "Most experts believe useful fault-tolerant quantum computers are at least several years away, with timelines varying widely.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "ftqc"
+      ]
+    },
+    {
+      "id": "qc-311",
+      "text": "Hybrid quantum-classical workflows are expected to dominate near-term applications.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "qc-312",
+      "text": "National investments in quantum (e.g., U.S. National Quantum Initiative, EU Quantum Flagship, China's quantum efforts) total tens of billions globally.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "policy"
+      ]
+    },
+    {
+      "id": "qc-313",
+      "text": "The U.S. CHIPS and Science Act of 2022 includes funding for quantum information science research.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "qc-314",
+      "text": "Quantum-classical resource estimation tools (e.g., Microsoft Azure Quantum Resource Estimator, Qiskit Resource Estimator) project hardware needs for fault-tolerant algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "resource-estimation"
+      ]
+    },
+    {
+      "id": "qc-315",
+      "text": "Paul Benioff proposed a quantum mechanical model of Turing machines in 1980.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "benioff"
+      ]
+    },
+    {
+      "id": "qc-316",
+      "text": "Yuri Manin independently proposed quantum computers in 1980.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "manin"
+      ]
+    },
+    {
+      "id": "qc-317",
+      "text": "Isaac Chuang and Neil Gershenfeld implemented Shor's algorithm on a 7-qubit NMR system in 2001 (factoring 15).",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "chuang",
+        "nmr"
+      ]
+    },
+    {
+      "id": "qc-318",
+      "text": "D-Wave released the first commercial quantum annealer in 2011.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "d-wave",
+        "commercial"
+      ]
+    },
+    {
+      "id": "qc-319",
+      "text": "Google's Hartmut Neven and John Martinis led much of the early Sycamore work.",
+      "confidence": 0.97,
+      "tags": [
+        "history",
+        "google"
+      ]
+    },
+    {
+      "id": "qc-320",
+      "text": "The 2025 Nobel Prize in Physics was awarded for the discovery of macroscopic quantum mechanical tunneling and energy quantization in superconducting circuits, foundational to qubit hardware.",
+      "confidence": 0.92,
+      "tags": [
+        "history",
+        "nobel",
+        "2025"
+      ]
+    },
+    {
+      "id": "qc-321",
+      "text": "Grover's algorithm achieves optimal query complexity O(√N) for unstructured search by Bennett-Bernstein-Brassard-Vazirani 1997 lower bound.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "grover",
+        "lower-bound"
+      ]
+    },
+    {
+      "id": "qc-322",
+      "text": "Shor's algorithm requires O((log N)^3) gates for factoring an N-bit integer.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "shor",
+        "complexity"
+      ]
+    },
+    {
+      "id": "qc-323",
+      "text": "Simon's problem demonstrates an exponential separation between quantum and classical query complexity.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "simon",
+        "separation"
+      ]
+    },
+    {
+      "id": "qc-324",
+      "text": "Quantum Fourier Transform on n qubits uses O(n²) gates in the basic implementation and O(n log n) with approximations.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qft",
+        "complexity"
+      ]
+    },
+    {
+      "id": "qc-325",
+      "text": "VQE typically uses ansätze such as UCCSD (chemistry) or hardware-efficient parametrized circuits.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "vqe",
+        "ansatz"
+      ]
+    },
+    {
+      "id": "qc-326",
+      "text": "QAOA's parameter optimization landscape can be highly non-convex, motivating heuristics like layer-wise training.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qaoa",
+        "optimization"
+      ]
+    },
+    {
+      "id": "qc-327",
+      "text": "Quantum-inspired classical algorithms (e.g., Tang's recommendation systems) sometimes match purported quantum speedups under specific access models.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "quantum-inspired"
+      ]
+    },
+    {
+      "id": "qc-328",
+      "text": "A Pauli twirl converts an arbitrary noise channel into a stochastic Pauli channel by averaging over random Pauli conjugations.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "pauli-twirl"
+      ]
+    },
+    {
+      "id": "qc-329",
+      "text": "Randomized compiling uses Pauli twirls to convert coherent errors into stochastic ones for better predictability.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "randomized-compiling"
+      ]
+    },
+    {
+      "id": "qc-330",
+      "text": "Cycle benchmarking estimates fidelities of specific gate cycles relevant to a target algorithm.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "cycle"
+      ]
+    },
+    {
+      "id": "qc-331",
+      "text": "Direct fidelity estimation uses measurements of a small number of Pauli observables to estimate state fidelity.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "dfe"
+      ]
+    },
+    {
+      "id": "qc-332",
+      "text": "Volumetric benchmarks (e.g., quantum volume, mirror circuits) characterize devices across both width and depth.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "volumetric"
+      ]
+    },
+    {
+      "id": "qc-333",
+      "text": "Application-oriented benchmarks (e.g., QED-C suite, SupermarQ) measure performance on representative algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "applications"
+      ]
+    },
+    {
+      "id": "qc-334",
+      "text": "Hilbert space is a complete inner product space; quantum states live in such spaces.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "hilbert-space"
+      ]
+    },
+    {
+      "id": "qc-335",
+      "text": "Bra-ket (Dirac) notation writes a state as |ψ⟩ and its dual as ⟨ψ|.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "dirac-notation"
+      ]
+    },
+    {
+      "id": "qc-336",
+      "text": "The inner product ⟨φ|ψ⟩ yields a complex number whose modulus squared gives transition probabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "inner-product"
+      ]
+    },
+    {
+      "id": "qc-337",
+      "text": "Tensor product space H_A ⊗ H_B describes composite quantum systems.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "tensor-product"
+      ]
+    },
+    {
+      "id": "qc-338",
+      "text": "Partial trace over subsystem B yields the reduced density matrix on subsystem A: ρ_A = Tr_B(ρ_AB).",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "partial-trace"
+      ]
+    },
+    {
+      "id": "qc-339",
+      "text": "Purification: any mixed state on H can be expressed as the partial trace of a pure state on H ⊗ H_aux.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "purification"
+      ]
+    },
+    {
+      "id": "qc-340",
+      "text": "Fubini-Study metric is the natural Riemannian metric on the space of pure quantum states.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "fubini-study"
+      ]
+    },
+    {
+      "id": "qc-341",
+      "text": "Geometric phases (Berry phase) arise from adiabatic transport of a quantum state along a closed loop in parameter space.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "berry-phase"
+      ]
+    },
+    {
+      "id": "qc-342",
+      "text": "Time-dependent perturbation theory underlies Fermi's golden rule for transition rates.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "perturbation-theory"
+      ]
+    },
+    {
+      "id": "qc-343",
+      "text": "Master equations (e.g., Lindblad) describe Markovian open quantum system dynamics.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "lindblad"
+      ]
+    },
+    {
+      "id": "qc-344",
+      "text": "Quantum trajectories (stochastic Schrödinger equations) unravel master equations into individual measurement realizations.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "trajectories"
+      ]
+    },
+    {
+      "id": "qc-345",
+      "text": "Coherent states |α⟩ are eigenstates of the annihilation operator and saturate the position-momentum uncertainty bound.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "coherent-states"
+      ]
+    },
+    {
+      "id": "qc-346",
+      "text": "Squeezed states reduce uncertainty in one quadrature at the expense of the conjugate quadrature.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "squeezed-states"
+      ]
+    },
+    {
+      "id": "qc-347",
+      "text": "Wigner functions are quasiprobability distributions in phase space; negativity indicates non-classical behavior.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "wigner"
+      ]
+    },
+    {
+      "id": "qc-348",
+      "text": "The Glauber-Sudarshan P representation expresses density matrices as integrals over coherent state projectors.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "p-representation"
+      ]
+    },
+    {
+      "id": "qc-349",
+      "text": "Entanglement is monotone under local operations and classical communication (LOCC).",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "loccc"
+      ]
+    },
+    {
+      "id": "qc-350",
+      "text": "Distillable entanglement is the asymptotic rate at which Bell pairs can be extracted from a state via LOCC.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "distillation"
+      ]
+    },
+    {
+      "id": "qc-351",
+      "text": "Entanglement of formation is the minimum average entanglement entropy over decompositions of a mixed state.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "eof"
+      ]
+    },
+    {
+      "id": "qc-352",
+      "text": "Werner states are mixtures of maximally entangled and maximally mixed states with rotational symmetry.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "werner-states"
+      ]
+    },
+    {
+      "id": "qc-353",
+      "text": "Bound entanglement is entanglement that cannot be distilled into pure Bell pairs by LOCC.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "bound-entanglement"
+      ]
+    },
+    {
+      "id": "qc-354",
+      "text": "Entanglement swapping creates entanglement between two systems that have never directly interacted, via Bell-state measurements at an intermediary.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "swap"
+      ]
+    },
+    {
+      "id": "qc-355",
+      "text": "Quantum steering is a form of quantum nonlocality intermediate between entanglement and Bell nonlocality.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "steering"
+      ]
+    },
+    {
+      "id": "qc-356",
+      "text": "Contextuality, formalized by Kochen-Specker, shows quantum measurement outcomes cannot be assigned in a context-independent way.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "contextuality"
+      ]
+    },
+    {
+      "id": "qc-357",
+      "text": "PR (Popescu-Rohrlich) boxes hypothetically achieve maximal CHSH violations of S=4, exceeding quantum mechanics' Tsirelson bound of 2√2.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "pr-boxes"
+      ]
+    },
+    {
+      "id": "qc-358",
+      "text": "Stabilizer formalism describes a class of quantum codes via Pauli operators that fix encoded states.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "stabilizer"
+      ]
+    },
+    {
+      "id": "qc-359",
+      "text": "[[n, k, d]] notation describes a quantum code encoding k logical qubits in n physical qubits with distance d.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "code-notation"
+      ]
+    },
+    {
+      "id": "qc-360",
+      "text": "A code with distance d can detect d-1 errors and correct ⌊(d-1)/2⌋ errors.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "distance"
+      ]
+    },
+    {
+      "id": "qc-361",
+      "text": "Logical operators in the surface code are strings of Pauli operators connecting opposite boundaries of the code patch.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "surface-code",
+        "logical"
+      ]
+    },
+    {
+      "id": "qc-362",
+      "text": "Lattice surgery merges and splits surface code patches to perform two-qubit logical operations.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "lattice-surgery"
+      ]
+    },
+    {
+      "id": "qc-363",
+      "text": "Transversal gates apply identical single-qubit operations across all physical qubits of a codeword.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "transversal"
+      ]
+    },
+    {
+      "id": "qc-364",
+      "text": "The Eastin-Knill theorem prohibits any non-trivial QEC code from having a universal transversal gate set.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "eastin-knill"
+      ]
+    },
+    {
+      "id": "qc-365",
+      "text": "Code switching, magic-state distillation, and gauge fixing are common techniques to circumvent the Eastin-Knill obstruction.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "techniques"
+      ]
+    },
+    {
+      "id": "qc-366",
+      "text": "Quantum LDPC codes generalize classical low-density parity-check codes and offer constant-rate fault tolerance asymptotically.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "ldpc"
+      ]
+    },
+    {
+      "id": "qc-367",
+      "text": "Bivariate bicycle codes (IBM, 2024) are quantum LDPC codes with high rates suitable for near-term hardware.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "bivariate-bicycle",
+        "ibm"
+      ]
+    },
+    {
+      "id": "qc-368",
+      "text": "Floquet codes use periodically rotating measurement sequences to perform fault-tolerant computation with fewer connectivity requirements.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "floquet"
+      ]
+    },
+    {
+      "id": "qc-369",
+      "text": "Gauge color codes allow transversal implementation of a universal gate set across multiple code patches via dimension jumping.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "gauge-color"
+      ]
+    },
+    {
+      "id": "qc-370",
+      "text": "Concatenated codes combine multiple layers of a code recursively to suppress errors below threshold.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "concatenation"
+      ]
+    },
+    {
+      "id": "qc-371",
+      "text": "Subsystem codes have additional gauge degrees of freedom and can simplify syndrome measurement.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "subsystem"
+      ]
+    },
+    {
+      "id": "qc-372",
+      "text": "Cat codes encode qubits in superpositions of coherent states with opposite phase, naturally biased toward phase-flip errors.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "cat-codes"
+      ]
+    },
+    {
+      "id": "qc-373",
+      "text": "Biased-noise architectures exploit asymmetric error channels (e.g., dominant phase flips) to reduce QEC overhead.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "biased-noise"
+      ]
+    },
+    {
+      "id": "qc-374",
+      "text": "Hubbard model simulations on quantum hardware are a key target for understanding high-temperature superconductivity.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "hubbard"
+      ]
+    },
+    {
+      "id": "qc-375",
+      "text": "Lattice gauge theory simulation aims to compute scattering amplitudes intractable for classical lattice QCD.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "qcd"
+      ]
+    },
+    {
+      "id": "qc-376",
+      "text": "Topological phases of matter (e.g., toric code ground states) have been prepared on small quantum processors.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "topological"
+      ]
+    },
+    {
+      "id": "qc-377",
+      "text": "Quantum simulation of chemistry uses second-quantized Hamiltonians mapped to qubits via Jordan-Wigner or Bravyi-Kitaev encodings.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "qc-378",
+      "text": "Trotter step error scales with commutator norms of the Hamiltonian terms.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "trotter"
+      ]
+    },
+    {
+      "id": "qc-379",
+      "text": "qDRIFT randomly samples Hamiltonian terms in proportion to their norms to approximate evolution.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "qdrift"
+      ]
+    },
+    {
+      "id": "qc-380",
+      "text": "Quantum simulation can in principle compute thermodynamic quantities and dynamical correlation functions of strongly correlated materials.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "applications"
+      ]
+    },
+    {
+      "id": "qc-381",
+      "text": "Analog quantum simulators (e.g., Rydberg-atom arrays) directly implement target Hamiltonians without gate decomposition.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "analog"
+      ]
+    },
+    {
+      "id": "qc-382",
+      "text": "Continuous-variable (CV) quantum computing uses infinite-dimensional modes (e.g., light) instead of discrete qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "cv",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "qc-383",
+      "text": "Gaussian states (e.g., coherent, squeezed) are entirely characterized by their first and second moments.",
+      "confidence": 0.97,
+      "tags": [
+        "cv",
+        "gaussian"
+      ]
+    },
+    {
+      "id": "qc-384",
+      "text": "Universal CV computation requires at least one non-Gaussian operation (e.g., cubic phase gate) in addition to Gaussian operations.",
+      "confidence": 0.97,
+      "tags": [
+        "cv",
+        "non-gaussian"
+      ]
+    },
+    {
+      "id": "qc-385",
+      "text": "Linear optical quantum computing (KLM scheme, 2001) achieves universal computation with single photons, linear optics, and feedforward.",
+      "confidence": 0.97,
+      "tags": [
+        "photonic",
+        "klm"
+      ]
+    },
+    {
+      "id": "qc-386",
+      "text": "Boson sampling samples from the distribution of indistinguishable photons through a linear optical network and is believed classically hard.",
+      "confidence": 0.97,
+      "tags": [
+        "photonic",
+        "boson-sampling"
+      ]
+    },
+    {
+      "id": "qc-387",
+      "text": "Gaussian boson sampling uses squeezed light input instead of single photons and admits efficient hardware implementations.",
+      "confidence": 0.97,
+      "tags": [
+        "photonic",
+        "gbs"
+      ]
+    },
+    {
+      "id": "qc-388",
+      "text": "Photon-number-resolving detectors and superconducting nanowire single-photon detectors are key components of photonic quantum tech.",
+      "confidence": 0.97,
+      "tags": [
+        "photonic",
+        "detectors"
+      ]
+    },
+    {
+      "id": "qc-389",
+      "text": "Cluster states are entangled multi-qubit resource states used in measurement-based quantum computing.",
+      "confidence": 0.97,
+      "tags": [
+        "photonic",
+        "cluster-states"
+      ]
+    },
+    {
+      "id": "qc-390",
+      "text": "IBM Eagle (2021) was a 127-qubit superconducting processor with heavy-hex topology.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "ibm",
+        "eagle"
+      ]
+    },
+    {
+      "id": "qc-391",
+      "text": "IBM Osprey (2022) was a 433-qubit superconducting processor.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "ibm",
+        "osprey"
+      ]
+    },
+    {
+      "id": "qc-392",
+      "text": "IBM Condor (2023) reached 1,121 qubits, focusing on scaling integration challenges.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "ibm",
+        "condor"
+      ]
+    },
+    {
+      "id": "qc-393",
+      "text": "Google Bristlecone (2018) was a 72-qubit superconducting chip preceding Sycamore.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "google",
+        "bristlecone"
+      ]
+    },
+    {
+      "id": "qc-394",
+      "text": "IonQ Forte (2023) is a 32-qubit trapped-ion system using barium ions.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "ionq",
+        "forte"
+      ]
+    },
+    {
+      "id": "qc-395",
+      "text": "Quantinuum H2 (2023) is a 32-qubit trapped-ion system with all-to-all connectivity via ion shuttling.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "quantinuum",
+        "h2"
+      ]
+    },
+    {
+      "id": "qc-396",
+      "text": "Rigetti Aspen-M-3 (2023) is an 80-qubit superconducting processor.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "rigetti",
+        "aspen"
+      ]
+    },
+    {
+      "id": "qc-397",
+      "text": "QuEra Aquila (2023) is a 256-qubit neutral-atom analog quantum computer accessible via AWS Braket.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "quera",
+        "aquila"
+      ]
+    },
+    {
+      "id": "qc-398",
+      "text": "Pasqal Fresnel (2024) is a 100-qubit neutral-atom processor available via Azure Quantum.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "pasqal",
+        "fresnel"
+      ]
+    },
+    {
+      "id": "qc-399",
+      "text": "Atom Computing Phoenix (2023) used 100 ytterbium atoms; Atom's next-gen system reached 1,180 qubits.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "atom-computing"
+      ]
+    },
+    {
+      "id": "qc-400",
+      "text": "D-Wave Advantage (2020) and Advantage2 (2024) reached 5000+ and 7000+ qubits respectively in their annealers.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "d-wave",
+        "advantage"
+      ]
+    },
+    {
+      "id": "qc-401",
+      "text": "Oxford Quantum Circuits offers cloud access to its Lucy superconducting processor through AWS Braket.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "oxford-quantum",
+        "lucy"
+      ]
+    },
+    {
+      "id": "qc-402",
+      "text": "Anyons are quasiparticles in 2D systems with exchange statistics interpolating between bosons and fermions.",
+      "confidence": 0.97,
+      "tags": [
+        "topological",
+        "anyons"
+      ]
+    },
+    {
+      "id": "qc-403",
+      "text": "Non-Abelian anyons have exchange operations described by matrices that need not commute, enabling topological gates by braiding.",
+      "confidence": 0.97,
+      "tags": [
+        "topological",
+        "non-abelian"
+      ]
+    },
+    {
+      "id": "qc-404",
+      "text": "Fibonacci anyons admit a universal gate set via braiding alone.",
+      "confidence": 0.97,
+      "tags": [
+        "topological",
+        "fibonacci"
+      ]
+    },
+    {
+      "id": "qc-405",
+      "text": "Ising anyons are non-Abelian but require additional gates beyond braiding to be universal.",
+      "confidence": 0.97,
+      "tags": [
+        "topological",
+        "ising"
+      ]
+    },
+    {
+      "id": "qc-406",
+      "text": "The toric code (Kitaev, 2003) is the simplest example of a topologically ordered system and underlies the surface code.",
+      "confidence": 0.97,
+      "tags": [
+        "topological",
+        "toric-code"
+      ]
+    },
+    {
+      "id": "qc-407",
+      "text": "Topological codes' protection comes from the global topology of the underlying manifold rather than local symmetry.",
+      "confidence": 0.97,
+      "tags": [
+        "topological",
+        "codes"
+      ]
+    },
+    {
+      "id": "qc-408",
+      "text": "Entanglement distribution rates over fiber decay exponentially with distance due to photon loss.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "entanglement-distribution"
+      ]
+    },
+    {
+      "id": "qc-409",
+      "text": "Satellite QKD experiments (e.g., Micius, 2017) have demonstrated entanglement distribution over thousands of kilometers.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "satellite",
+        "micius"
+      ]
+    },
+    {
+      "id": "qc-410",
+      "text": "DLCZ (Duan-Lukin-Cirac-Zoller) protocol enables quantum repeaters using atomic ensembles and linear optics.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "dlcz"
+      ]
+    },
+    {
+      "id": "qc-411",
+      "text": "Quantum memories store photonic qubits via mapping onto matter degrees of freedom such as atomic spins.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "quantum-memory"
+      ]
+    },
+    {
+      "id": "qc-412",
+      "text": "Heralded entanglement generation conditions on detection events to create entanglement between distant nodes.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "heralded"
+      ]
+    },
+    {
+      "id": "qc-413",
+      "text": "Trusted-node QKD networks chain pairwise QKD links and rely on trusted intermediaries.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "trusted-node"
+      ]
+    },
+    {
+      "id": "qc-414",
+      "text": "China's Beijing-Shanghai backbone is the world's longest deployed QKD network at over 2000 km.",
+      "confidence": 0.97,
+      "tags": [
+        "networks",
+        "china",
+        "qkd-network"
+      ]
+    },
+    {
+      "id": "qc-415",
+      "text": "The Surface Code Threshold Theorem combined with magic-state distillation gives concrete resource estimates for fault-tolerant algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "resource",
+        "surface-code"
+      ]
+    },
+    {
+      "id": "qc-416",
+      "text": "A logical qubit using surface code distance 25 may require thousands of physical qubits, depending on physical error rates.",
+      "confidence": 0.97,
+      "tags": [
+        "resource",
+        "surface-code"
+      ]
+    },
+    {
+      "id": "qc-417",
+      "text": "Estimated runtimes for cryptographically relevant quantum factoring depend strongly on assumed cycle times and code distances.",
+      "confidence": 0.97,
+      "tags": [
+        "resource",
+        "shor"
+      ]
+    },
+    {
+      "id": "qc-418",
+      "text": "Modular architectures interconnect smaller quantum processors via photonic links to scale beyond single-chip limits.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "modular"
+      ]
+    },
+    {
+      "id": "qc-419",
+      "text": "The class P^#P is contained between BQP and PSPACE.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "sharp-p"
+      ]
+    },
+    {
+      "id": "qc-420",
+      "text": "Quantum interactive proofs (QIP) equal PSPACE (Jain, Ji, Upadhyay, Watrous 2010).",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "qip"
+      ]
+    },
+    {
+      "id": "qc-421",
+      "text": "MIP* = RE (Ji, Natarajan, Vidick, Wright, Yuen, 2020) shows quantum multiprover interactive proofs decide all recursively enumerable languages.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "mip"
+      ]
+    },
+    {
+      "id": "qc-422",
+      "text": "The PCP theorem has a quantum analog (gap amplification by Aharonov, Arad, Eldar) related to the local Hamiltonian problem.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "pcp"
+      ]
+    },
+    {
+      "id": "qc-423",
+      "text": "Quantum supremacy claims rely on conjectured classical hardness assumptions like the polynomial hierarchy not collapsing.",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "supremacy"
+      ]
+    },
+    {
+      "id": "qc-424",
+      "text": "A qubit can be in a superposition of |0⟩ and |1⟩ simultaneously, but each measurement still yields a single classical bit.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "superposition"
+      ]
+    },
+    {
+      "id": "qc-425",
+      "text": "Quantum parallelism refers to evaluating a function on a superposition of inputs in a single quantum operation.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "parallelism"
+      ]
+    },
+    {
+      "id": "qc-426",
+      "text": "Quantum interference is what allows quantum algorithms to amplify probabilities of correct answers and cancel wrong ones.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "interference"
+      ]
+    },
+    {
+      "id": "qc-427",
+      "text": "Quantum computers do not provide exponential speedups for all problems; they require structure that quantum algorithms can exploit.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "limits"
+      ]
+    },
+    {
+      "id": "qc-428",
+      "text": "Unlike randomized classical computers, quantum computers can interfere amplitudes that may have negative or complex values.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "amplitudes"
+      ]
+    },
+    {
+      "id": "qc-429",
+      "text": "'Quantum advantage' has largely supplanted 'quantum supremacy' as the preferred term in the field.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "terminology"
+      ]
+    },
+    {
+      "id": "qc-430",
+      "text": "Practical quantum cryptanalysis of RSA-2048 has not been demonstrated and is widely judged to be more than a decade away.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "cryptanalysis"
+      ]
+    },
+    {
+      "id": "qc-431",
+      "text": "Quantum random number generators (QRNGs) exploit quantum measurement randomness to produce certified random bits.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "qrng"
+      ]
+    },
+    {
+      "id": "qc-432",
+      "text": "The Bloch vector r satisfies |r| = 1 for pure states and |r| < 1 for mixed states.",
+      "confidence": 0.97,
+      "tags": [
+        "qubit",
+        "bloch"
+      ]
+    },
+    {
+      "id": "qc-433",
+      "text": "A two-qubit unitary requires up to three CNOTs and additional single-qubit rotations to be exactly decomposed.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "two-qubit-decomp"
+      ]
+    },
+    {
+      "id": "qc-434",
+      "text": "Universal sets like {Hadamard, T, CNOT} approximate any unitary to arbitrary precision.",
+      "confidence": 0.97,
+      "tags": [
+        "gates",
+        "universal"
+      ]
+    },
+    {
+      "id": "qc-435",
+      "text": "The diamond norm measures the worst-case distinguishability between two quantum channels.",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "diamond-norm"
+      ]
+    },
+    {
+      "id": "qc-436",
+      "text": "Average gate fidelity and process fidelity are linearly related: F_avg = (d F_proc + 1) / (d + 1).",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "fidelity"
+      ]
+    },
+    {
+      "id": "qc-437",
+      "text": "The CHSH game is a two-player nonlocal game whose maximum quantum win probability is cos²(π/8).",
+      "confidence": 0.97,
+      "tags": [
+        "info",
+        "chsh-game"
+      ]
+    },
+    {
+      "id": "qc-438",
+      "text": "Magic state distillation factories often dominate the resource cost of fault-tolerant quantum algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "magic-distillation"
+      ]
+    },
+    {
+      "id": "qc-439",
+      "text": "Reed-Muller codes underlie certain transversal T-gate constructions for fault-tolerant quantum computing.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "reed-muller"
+      ]
+    },
+    {
+      "id": "qc-440",
+      "text": "Pauli frame tracking maintains classical bookkeeping of Pauli corrections to defer their physical application.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "pauli-frame"
+      ]
+    },
+    {
+      "id": "qc-441",
+      "text": "Stim simulates Clifford circuits over millions of qubits efficiently using stabilizer tableaux.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "stim"
+      ]
+    },
+    {
+      "id": "qc-442",
+      "text": "Quantum-classical co-processing pairs CPUs/GPUs with QPUs for algorithms like VQE and QAOA.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "co-processing"
+      ]
+    },
+    {
+      "id": "qc-443",
+      "text": "Cryogenic CMOS controllers aim to scale qubit control electronics by operating close to the qubit temperature.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "cryo-cmos"
+      ]
+    },
+    {
+      "id": "qc-444",
+      "text": "Wiring fan-out is a major engineering challenge as superconducting qubit counts scale into the thousands.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "scaling"
+      ]
+    },
+    {
+      "id": "qc-445",
+      "text": "Trapped-ion shuttling moves ions between trap zones to enable larger logical operations than a single chain supports.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "shuttling"
+      ]
+    },
+    {
+      "id": "qc-446",
+      "text": "Photonic integrated circuits enable on-chip linear optical operations using waveguides, beam splitters, and phase shifters.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "photonic-pic"
+      ]
+    },
+    {
+      "id": "qc-447",
+      "text": "Cryogenic packaging stack-ups include filtered DC lines, attenuated microwave lines, and low-noise amplifiers.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "packaging"
+      ]
+    },
+    {
+      "id": "qc-448",
+      "text": "The kicked top and Ising chain are textbook test problems for quantum simulation hardware.",
+      "confidence": 0.97,
+      "tags": [
+        "simulation",
+        "test-problems"
+      ]
+    },
+    {
+      "id": "qc-449",
+      "text": "Hadamard test estimates the real or imaginary part of ⟨ψ|U|ψ⟩ using a single ancilla qubit.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "hadamard-test"
+      ]
+    },
+    {
+      "id": "qc-450",
+      "text": "Variational imaginary time evolution implements imaginary-time evolution via parametrized circuits and classical optimization.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "vite"
+      ]
+    },
+    {
+      "id": "qc-451",
+      "text": "Quantum natural gradient adapts variational updates to the geometry of the parametrized state manifold.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qng"
+      ]
+    },
+    {
+      "id": "qc-452",
+      "text": "Parameter shift rule computes exact gradients of certain parametrized quantum circuits via differences of expectation values.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "parameter-shift"
+      ]
+    },
+    {
+      "id": "qc-453",
+      "text": "Quantum embedding maps classical data into Hilbert space (e.g., amplitude, basis, or angle encoding).",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "embeddings"
+      ]
+    },
+    {
+      "id": "qc-454",
+      "text": "Amplitude encoding represents N classical features in O(log N) qubits but requires costly state preparation.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "amplitude-encoding"
+      ]
+    },
+    {
+      "id": "qc-455",
+      "text": "Cost of simulating quantum chemistry scales exponentially with electron correlation; this motivates quantum approaches.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "qc-456",
+      "text": "Quantum gate teleportation uses pre-prepared resource states and Bell measurements to apply gates fault-tolerantly.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "gate-teleportation"
+      ]
+    },
+    {
+      "id": "qc-457",
+      "text": "CNOT count is a common proxy for circuit cost on near-term hardware due to high two-qubit error rates.",
+      "confidence": 0.97,
+      "tags": [
+        "circuits",
+        "cnot-count"
+      ]
+    },
+    {
+      "id": "qc-458",
+      "text": "Quantum error mitigation is generally not scalable to arbitrarily deep circuits; it is a stopgap until fault tolerance is achieved.",
+      "confidence": 0.97,
+      "tags": [
+        "errors",
+        "mitigation"
+      ]
+    },
+    {
+      "id": "qc-459",
+      "text": "OpenQASM 3.0 supports classical control flow, real-time feedback, and pulse-level extensions.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "openqasm-3"
+      ]
+    },
+    {
+      "id": "qc-460",
+      "text": "The Pauli decomposition expresses any 2^n × 2^n Hermitian matrix uniquely as a sum of tensor products of Pauli matrices.",
+      "confidence": 0.97,
+      "tags": [
+        "math",
+        "pauli-decomposition"
+      ]
+    },
+    {
+      "id": "qc-461",
+      "text": "The Bloch sphere only generalizes to higher dimensions via more complex generalized Bloch vectors with additional constraints.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "bloch-generalization"
+      ]
+    },
+    {
+      "id": "qc-462",
+      "text": "Quantum reservoir computing uses random quantum dynamics as a feature map for classical learning tasks.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "qrc"
+      ]
+    },
+    {
+      "id": "qc-463",
+      "text": "Echo experiments (e.g., spin echo) measure decoherence by reversing dephasing through pi pulses.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "echo"
+      ]
+    },
+    {
+      "id": "qc-464",
+      "text": "Hahn echo is the prototypical pulse sequence to extract T2 from T2*.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "hahn-echo"
+      ]
+    },
+    {
+      "id": "qc-465",
+      "text": "Pulse-shaping techniques like DRAG (Derivative Removal by Adiabatic Gate) suppress leakage in transmon gates.",
+      "confidence": 0.97,
+      "tags": [
+        "control",
+        "drag"
+      ]
+    },
+    {
+      "id": "qc-466",
+      "text": "Tunable couplers can switch on/off interactions between superconducting qubits to suppress always-on crosstalk.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "tunable-coupler"
+      ]
+    },
+    {
+      "id": "qc-467",
+      "text": "Single-shot readout of superconducting qubits is performed via dispersive measurement of a coupled resonator.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "dispersive-readout"
+      ]
+    },
+    {
+      "id": "qc-468",
+      "text": "Quantum nondemolition (QND) measurements preserve the eigenstate structure of the measured observable across repeated measurements.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "qnd"
+      ]
+    },
+    {
+      "id": "qc-469",
+      "text": "Stabilizer measurement extracts error syndromes without disturbing encoded logical information.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "syndrome"
+      ]
+    },
+    {
+      "id": "qc-470",
+      "text": "Logical qubit encoding rates increase with quantum LDPC codes but require longer-range qubit connectivity.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "ldpc"
+      ]
+    },
+    {
+      "id": "qc-471",
+      "text": "Quantum supremacy experiments are spot-checked by linear cross-entropy benchmarking (XEB).",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "xeb"
+      ]
+    },
+    {
+      "id": "qc-472",
+      "text": "Quantum error rates are typically reported per gate, per layer, or per logical operation depending on context.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "error-rates"
+      ]
+    },
+    {
+      "id": "qc-473",
+      "text": "Achieving algorithmic quantum advantage on a useful problem remains an open challenge as of 2025.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "advantage"
+      ]
+    },
+    {
+      "id": "qc-474",
+      "text": "National laboratories like Sandia, ORNL, LBNL, and FNAL operate quantum hardware and software programs.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "national-labs"
+      ]
+    },
+    {
+      "id": "qc-475",
+      "text": "Open-source quantum compilers include Qiskit transpiler, t|ket⟩, BQSKit, and Staq.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "compilers"
+      ]
+    },
+    {
+      "id": "qc-476",
+      "text": "Quantum benchmarking suites must report not only fidelity but also runtime and resource overheads.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "reporting"
+      ]
+    },
+    {
+      "id": "qc-477",
+      "text": "'NISQ era algorithms' typically have shallow circuit depth, error mitigation built in, and hybrid classical optimization loops.",
+      "confidence": 0.97,
+      "tags": [
+        "era",
+        "nisq"
+      ]
+    },
+    {
+      "id": "qc-478",
+      "text": "End-to-end fault-tolerant cryptanalysis demonstrations have not yet been performed at any scale relevant to deployed cryptography.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "cryptanalysis"
+      ]
+    },
+    {
+      "id": "qc-479",
+      "text": "Hardware roadmaps from IBM, Google, and others target millions of physical qubits with substantial integration challenges.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "roadmaps"
+      ]
+    },
+    {
+      "id": "qc-480",
+      "text": "Quantum-classical hybrid optimization frameworks include OpenQAOA, Tequila, and JaqalPaq.",
+      "confidence": 0.97,
+      "tags": [
+        "software",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "qc-481",
+      "text": "Cryogenic optical photon-microwave transducers are an active research area for connecting superconducting nodes via optical fiber.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "transducers"
+      ]
+    },
+    {
+      "id": "qc-482",
+      "text": "Fluxonium qubits combine large inductance and Josephson junctions to offer long T1 times and growing two-qubit fidelities.",
+      "confidence": 0.97,
+      "tags": [
+        "modalities",
+        "fluxonium"
+      ]
+    },
+    {
+      "id": "qc-483",
+      "text": "Bosonic encoding combined with QEC ('outer code on cat qubits') is being pursued by Alice & Bob and AWS.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "bosonic"
+      ]
+    },
+    {
+      "id": "qc-484",
+      "text": "AWS Center for Quantum Computing in Pasadena pursues bosonic and surface-code architectures.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "aws",
+        "research"
+      ]
+    },
+    {
+      "id": "qc-485",
+      "text": "Microsoft's StationQ pursued topological qubits with mixed experimental progress through the early 2020s.",
+      "confidence": 0.97,
+      "tags": [
+        "companies",
+        "microsoft",
+        "stationq"
+      ]
+    },
+    {
+      "id": "qc-486",
+      "text": "Quantum algorithms for partial differential equations and graph problems remain active research areas.",
+      "confidence": 0.97,
+      "tags": [
+        "algorithms",
+        "research"
+      ]
+    },
+    {
+      "id": "qc-487",
+      "text": "'Quantum-safe' or 'crypto-agility' frameworks help organizations migrate to post-quantum cryptography incrementally.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "migration"
+      ]
+    },
+    {
+      "id": "qc-488",
+      "text": "Quantum-resistant TLS hybrid handshakes (e.g., X25519+Kyber768) are deployed by Cloudflare, Google, and AWS as of 2024.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "tls",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "qc-489",
+      "text": "Cloudflare publishes telemetry showing increasing post-quantum TLS adoption since 2023.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "tls",
+        "cloudflare"
+      ]
+    },
+    {
+      "id": "qc-490",
+      "text": "Quantum advantage has not yet been demonstrated for practically useful problems beyond contrived sampling tasks.",
+      "confidence": 0.97,
+      "tags": [
+        "outlook",
+        "advantage"
+      ]
+    },
+    {
+      "id": "qc-491",
+      "text": "'BosonSampling 2.0' refers to scaled-up Gaussian boson sampling experiments with claimed classical-hardness improvements.",
+      "confidence": 0.97,
+      "tags": [
+        "milestones",
+        "boson-sampling"
+      ]
+    },
+    {
+      "id": "qc-492",
+      "text": "Quantum stack from physics to algorithms is increasingly modular: device physics → control → QEC → logical operations → applications.",
+      "confidence": 0.97,
+      "tags": [
+        "pedagogy",
+        "stack"
+      ]
+    },
+    {
+      "id": "qc-493",
+      "text": "Research on quantum-classical hybrid neural networks explores adding quantum layers to deep learning models.",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "qml-hybrid"
+      ]
+    },
+    {
+      "id": "qc-494",
+      "text": "Many proposed near-term quantum machine learning advantages have been challenged by improved classical algorithms (e.g., Tang's dequantizations).",
+      "confidence": 0.97,
+      "tags": [
+        "applications",
+        "qml-caveat"
+      ]
+    },
+    {
+      "id": "qc-495",
+      "text": "Quantum supremacy claims have been periodically re-evaluated as classical simulation algorithms improve (e.g., tensor-network simulations of Sycamore).",
+      "confidence": 0.97,
+      "tags": [
+        "complexity",
+        "supremacy"
+      ]
+    },
+    {
+      "id": "qc-496",
+      "text": "Surface code threshold under depolarizing noise is approximately 1% per gate.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "threshold"
+      ]
+    },
+    {
+      "id": "qc-497",
+      "text": "Effective logical error rate scales as p_L ~ A (p/p_th)^((d+1)/2) below threshold.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "logical-error"
+      ]
+    },
+    {
+      "id": "qc-498",
+      "text": "Color codes have higher transversal capability than surface codes but slightly lower thresholds.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "color-code"
+      ]
+    },
+    {
+      "id": "qc-499",
+      "text": "Lattice surgery on color codes combines the transversal advantages with surface-code-like locality.",
+      "confidence": 0.97,
+      "tags": [
+        "error-correction",
+        "lattice-surgery"
+      ]
+    },
+    {
+      "id": "qc-500",
+      "text": "'Quantum-classical' coprocessor systems envision QPUs as accelerators called from CPU/GPU programs much like GPUs today.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "coprocessor"
+      ]
+    },
+    {
+      "id": "qc-501",
+      "text": "Quantum simulation experiments often validate against exact diagonalization on small system sizes.",
+      "confidence": 0.97,
+      "tags": [
+        "benchmark",
+        "validation"
+      ]
+    }
+  ]
+}

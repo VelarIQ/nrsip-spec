@@ -1,0 +1,4813 @@
+{
+  "domain": "sports_games",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "sport-001",
+      "text": "Association football (soccer) is played by two teams of 11 players over two 45-minute halves on a rectangular pitch with goals at each end.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-002",
+      "text": "A soccer match is governed by 17 Laws of the Game maintained by IFAB (International Football Association Board).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-003",
+      "text": "Offside in soccer occurs when an attacking player is nearer to the opponents' goal line than both the ball and the second-last opponent at the moment the ball is played to them.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-004",
+      "text": "Soccer fouls within the penalty area by the defending team result in a penalty kick taken from 11 meters (12 yards).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-005",
+      "text": "VAR (Video Assistant Referee) reviews clear and obvious errors in goals, penalties, red cards, and mistaken identity.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-006",
+      "text": "Yellow cards in soccer caution players; two yellows in one match equal a red, requiring the player to leave without replacement.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-007",
+      "text": "American football is played by two teams of 11 on a 100-yard field with end zones, advancing the ball to score touchdowns (6 pts), extra points (1 or 2), field goals (3), and safeties (2).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-008",
+      "text": "American football offenses have four downs to advance 10 yards for a new set of downs.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-009",
+      "text": "The NFL uses 15-minute quarters with a 12-minute halftime; tied regular-season games may end in a tie after one 10-minute overtime.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-010",
+      "text": "Basketball is played by two teams of five on a rectangular court, scoring 1, 2, or 3 points per made basket depending on location and free throws.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-011",
+      "text": "An NBA game has four 12-minute quarters; FIBA uses four 10-minute quarters; college (NCAA men) uses two 20-minute halves.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-012",
+      "text": "Three-point line distances vary: NBA 23'9\" at the top, FIBA 6.75 m, NCAA men 22'1.75\".",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-013",
+      "text": "Shot clock in basketball requires a shot attempt within a fixed time: NBA 24 s, FIBA 24 s, NCAA men 30 s.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-014",
+      "text": "Baseball is played by two teams of nine over nine innings, with each team batting until three outs and scoring runs by completing the bases.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-015",
+      "text": "MLB uses a designated hitter (DH) in both leagues since 2022; pitchers do not bat unless special circumstances apply.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-016",
+      "text": "A baseball strike zone is the area over home plate from the batter's knees to the midpoint between shoulders and waist.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-017",
+      "text": "Cricket Test matches are played over up to five days with two innings per side; ODIs are 50 overs per side; T20 matches are 20 overs per side.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-018",
+      "text": "An over in cricket consists of six legal deliveries from the same end by a single bowler.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-019",
+      "text": "Cricket scoring includes runs from running between wickets, boundaries (4 runs), and sixes (over the boundary on the full).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-020",
+      "text": "LBW (leg before wicket) dismisses a batter when the ball would have hit the stumps but was intercepted by their pads, subject to umpire judgment and DRS.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-021",
+      "text": "Rugby union is played by two teams of 15 over two 40-minute halves, with tries (5 pts), conversions (2 pts), penalty kicks (3 pts), and drop goals (3 pts).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-022",
+      "text": "Rugby league is played by two teams of 13 over two 40-minute halves with a six-tackle rule and similar but distinct laws from rugby union.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-023",
+      "text": "Rugby scrums and lineouts restart play after specific infringements or the ball going into touch.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-024",
+      "text": "Ice hockey is played by two teams of six (including goaltender) over three 20-minute periods on an ice rink.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-025",
+      "text": "NHL overtime is 5 minutes 3-on-3, followed by a shootout in regular season; playoffs use 20-minute 5-on-5 periods until a goal.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-026",
+      "text": "Power play in hockey occurs when one team has a penalty served, giving the opposing team a numerical advantage for the duration.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-027",
+      "text": "Volleyball is played by two teams of six on a court divided by a net, scoring rally points to 25 (best of 5 sets, fifth to 15) in indoor international play.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-028",
+      "text": "Beach volleyball is played by two teams of two on sand with sets to 21 (best of 3, third to 15) and a slightly larger ball.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-029",
+      "text": "Lacrosse is played by 10 (men) or 12 (women) per side using a stick with a netted head to scoop, throw, and shoot a hard rubber ball into the goal.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-030",
+      "text": "Field handball is played by two teams of seven over two 30-minute halves on a court 40 by 20 meters, scoring by throwing the ball into the goal.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-031",
+      "text": "Water polo is played by two teams of seven (one goalkeeper) over four quarters in a pool, scoring by throwing or pushing the ball into the goal.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-032",
+      "text": "Australian Rules football is played by two teams of 18 over four 20-minute quarters on a large oval, scoring 6 points for goals and 1 for behinds.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-033",
+      "text": "Gaelic football is played by two teams of 15 with goals (3 pts) and points (1 pt over the crossbar) in two 35-minute halves.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-034",
+      "text": "Hurling is an Irish stick-and-ball field sport played by two teams of 15 with a hurley (camán) and small ball (sliotar).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "team"
+      ]
+    },
+    {
+      "id": "sport-035",
+      "text": "Tennis matches are played as best-of-three or best-of-five sets; sets are won by the first to six games with a two-game margin (or via tiebreak).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-036",
+      "text": "Grand Slam tennis tournaments are the Australian Open (hard), Roland Garros (clay), Wimbledon (grass), and US Open (hard).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-037",
+      "text": "Wimbledon is the oldest tennis tournament, first held in 1877 at the All England Lawn Tennis and Croquet Club.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-038",
+      "text": "Serena Williams won 23 Grand Slam singles titles, the most in the Open Era.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-039",
+      "text": "Roger Federer, Rafael Nadal, and Novak Djokovic each surpassed 20 men's Grand Slam singles titles, with Djokovic holding the record at 24.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-040",
+      "text": "Golf scoring uses strokes played; par is the expected number for a hole, with terms including birdie (-1), eagle (-2), bogey (+1), and double bogey (+2).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-041",
+      "text": "The four major championships in men's golf are the Masters, PGA Championship, U.S. Open, and the Open Championship (British Open).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-042",
+      "text": "Jack Nicklaus holds the record for major championships with 18 (1962-1986); Tiger Woods has 15.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-043",
+      "text": "Boxing rounds last 3 minutes (men) or 2 minutes (women) with 1-minute rest; professional title fights are typically 12 rounds.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-044",
+      "text": "Knockout (KO) ends a boxing match when a fighter cannot rise within 10 seconds; technical knockout (TKO) when continuation would be unsafe.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-045",
+      "text": "MMA (mixed martial arts) combines striking and grappling; UFC matches are typically three 5-minute rounds (five for championship and main events).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-046",
+      "text": "Swimming Olympic events include freestyle, backstroke, breaststroke, butterfly, individual medley, relays, marathon (10 km open water), and (in some events) mixed relays.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-047",
+      "text": "Olympic swimming pools are 50 m long with 10 lanes; short course events use 25 m pools.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-048",
+      "text": "Track and field events include sprints, middle and long distances, hurdles, relays, throws (shot, discus, hammer, javelin), jumps (long, triple, high, pole vault), and combined (decathlon/heptathlon).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-049",
+      "text": "The marathon distance is 42.195 km (26 miles 385 yards), set at the 1908 London Olympics.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-050",
+      "text": "Usain Bolt holds the men's 100 m world record at 9.58 seconds (Berlin 2009) and 200 m at 19.19 seconds.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-051",
+      "text": "Florence Griffith Joyner holds the women's 100 m world record at 10.49 seconds (1988) and the 200 m at 21.34 seconds.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-052",
+      "text": "Gymnastics events include men's (floor, pommel horse, rings, vault, parallel bars, horizontal bar) and women's (vault, uneven bars, balance beam, floor).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-053",
+      "text": "Artistic gymnastics has been an Olympic sport for women since 1928 and rhythmic gymnastics since 1984.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-054",
+      "text": "Figure skating disciplines include men's singles, women's singles, pairs, and ice dance, scored on technical and presentation components.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-055",
+      "text": "Alpine skiing events include downhill, super-G, giant slalom, slalom, alpine combined, and parallel events.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-056",
+      "text": "Nordic skiing comprises cross-country skiing, ski jumping, and Nordic combined.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-057",
+      "text": "Snowboarding events at the Olympics include parallel giant slalom, snowboard cross, halfpipe, slopestyle, and big air.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-058",
+      "text": "Surfing was added to the Olympic program at Tokyo 2020, contested at Tsurigasaki Beach with shortboard format.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-059",
+      "text": "Cycling road races include one-day classics, stage races (Grand Tours: Tour de France, Giro d'Italia, Vuelta a España), and time trials.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-060",
+      "text": "The Tour de France is contested over 21 stages and ~3,500 km in July, with the maillot jaune (yellow jersey) for the overall leader.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-061",
+      "text": "Eddy Merckx, Bernard Hinault, Jacques Anquetil, and Miguel Induráin each won the Tour de France five times.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-062",
+      "text": "Triathlon combines swimming, cycling, and running; the Olympic distance is 1.5 km swim, 40 km bike, 10 km run.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-063",
+      "text": "Ironman triathlon comprises 3.86 km swim, 180.25 km bike, and 42.2 km marathon, with the world championship held in Kailua-Kona, Hawaii.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-064",
+      "text": "Equestrian Olympic disciplines are dressage, show jumping, and eventing (combined dressage, cross-country, jumping).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-065",
+      "text": "Sailing Olympic events use one-design classes such as 470, 49er, ILCA (Laser), Nacra 17, and iQFOiL.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-066",
+      "text": "Rowing Olympic events include single, double, quadruple sculls, pair, four, and eight boats, contested over 2 km.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-067",
+      "text": "The modern Olympic Games were founded by Pierre de Coubertin and first held in Athens in 1896.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-068",
+      "text": "The Summer Olympics are held every four years, alternating with the Winter Olympics on a two-year offset since 1994.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-069",
+      "text": "The Olympic motto Citius, Altius, Fortius (Faster, Higher, Stronger) was adopted in 1894; Communiter (Together) was added in 2021.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-070",
+      "text": "The five Olympic rings represent the five inhabited continents and were designed by Pierre de Coubertin in 1913.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-071",
+      "text": "Tokyo 2020 was held in 2021 due to the COVID-19 pandemic, the first Olympics postponed but not canceled in peacetime.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-072",
+      "text": "Paris 2024 was the third time Paris hosted the Olympics (after 1900 and 1924) and featured opening ceremonies along the Seine.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-073",
+      "text": "Los Angeles will host the 2028 Summer Olympics, its third time after 1932 and 1984.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-074",
+      "text": "Brisbane will host the 2032 Summer Olympics.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-075",
+      "text": "Beijing 2022 was the first city to host both Summer (2008) and Winter (2022) Olympics.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-076",
+      "text": "Common Winter Olympic sports include alpine skiing, biathlon, bobsleigh, cross-country skiing, curling, figure skating, freestyle skiing, ice hockey, luge, Nordic combined, short-track speed skating, skeleton, ski jumping, snowboarding, and speed skating.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-077",
+      "text": "Skateboarding, sport climbing, surfing, and karate debuted at Tokyo 2020; breaking debuted at Paris 2024.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-078",
+      "text": "The Paralympic Games are held shortly after each Olympic Games in the same host city for athletes with disabilities.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-079",
+      "text": "Michael Phelps holds the record for most Olympic medals with 28 (23 gold) across the 2004-2016 Games.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-080",
+      "text": "Larisa Latynina, Soviet gymnast, held the most Olympic medals (18) until surpassed by Phelps in 2012.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-081",
+      "text": "Carl Lewis won 9 Olympic gold medals across four Games (1984-1996) in sprinting and long jump.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-082",
+      "text": "Allyson Felix has 11 Olympic medals (7 gold), the most for any U.S. track athlete.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-083",
+      "text": "The NFL (National Football League) consists of 32 teams across AFC and NFC, with regular season followed by playoffs culminating in the Super Bowl.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-084",
+      "text": "Super Bowl LIX (February 2025) was won by the Philadelphia Eagles over the Kansas City Chiefs, 40-22.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-085",
+      "text": "The NBA has 30 teams in two conferences, with an 82-game regular season followed by playoffs and the NBA Finals.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-086",
+      "text": "The Boston Celtics and Los Angeles Lakers are tied for most NBA championships at 18.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-087",
+      "text": "MLB consists of 30 teams in the American League and National League, with a 162-game season culminating in the World Series.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-088",
+      "text": "The New York Yankees have won the most MLB World Series titles with 27 championships.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-089",
+      "text": "The NHL consists of 32 teams in two conferences, with playoffs concluding in the Stanley Cup Finals.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-090",
+      "text": "The Montreal Canadiens have won the most Stanley Cups with 24 championships.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-091",
+      "text": "MLS (Major League Soccer) had 30 teams as of 2024 across Eastern and Western Conferences, with the MLS Cup as season finale.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-092",
+      "text": "The English Premier League features 20 clubs with a season of 38 matches each (home and away), with the bottom three relegated to the Championship.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-093",
+      "text": "Manchester United and Liverpool have each won 20 English top-flight titles, with Liverpool reaching that mark in 2024-25.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-094",
+      "text": "La Liga is Spain's top division of 20 clubs; Real Madrid and Barcelona dominate league and European honors.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-095",
+      "text": "Bundesliga is Germany's top division of 18 clubs; Bayern Munich won 11 consecutive titles from 2012-13 to 2022-23.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-096",
+      "text": "Serie A is Italy's top division of 20 clubs; Juventus has won the most Scudetti (36 recognized).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-097",
+      "text": "Ligue 1 is France's top division of 18 clubs; Paris Saint-Germain has dominated since the 2010s with multiple consecutive titles.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-098",
+      "text": "UEFA Champions League is Europe's premier club competition, contested by 32 teams in the group stage (36 in 2024-25 league phase) and concluding with a single-leg final.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-099",
+      "text": "Real Madrid has won the European Cup/Champions League a record 15 times, including 2023-24.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-100",
+      "text": "FIFA World Cup is contested every four years; Brazil holds the record with 5 titles (1958, 1962, 1970, 1994, 2002).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-101",
+      "text": "Argentina won the 2022 FIFA World Cup in Qatar, defeating France in the final on penalties after a 3-3 draw.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-102",
+      "text": "FIFA Women's World Cup, first held in 1991, has been won most by the United States with four titles.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-103",
+      "text": "Spain won the 2023 FIFA Women's World Cup, defeating England 1-0 in the final in Sydney.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-104",
+      "text": "Indian Premier League (IPL) is a Twenty20 cricket league founded in 2008; Mumbai Indians and Chennai Super Kings have each won 5 titles.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-105",
+      "text": "NRL (National Rugby League) is the top rugby league competition in Australia and New Zealand, concluding with the Grand Final.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-106",
+      "text": "AFL (Australian Football League) features 18 clubs and concludes with the AFL Grand Final at the MCG in Melbourne.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-107",
+      "text": "Formula 1 World Championship features Constructors' and Drivers' titles across ~22-24 Grand Prix races per season.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-108",
+      "text": "Lewis Hamilton and Michael Schumacher are tied with 7 Formula 1 World Championships each.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-109",
+      "text": "Max Verstappen won four consecutive Formula 1 World Championships from 2021 to 2024 with Red Bull Racing.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-110",
+      "text": "NASCAR Cup Series is the top stock car racing series in the U.S., with the Daytona 500 as its marquee race.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-111",
+      "text": "MotoGP is the premier class of motorcycle road racing, with race weekends including practice, qualifying, sprint (since 2023), and main race.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-112",
+      "text": "ATP and WTA Tours organize men's and women's professional tennis circuits, with rankings updated weekly based on a rolling 52-week period.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-113",
+      "text": "PGA Tour organizes professional men's golf in North America with the FedExCup as season-long competition; the LPGA Tour serves women's professional golf.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-114",
+      "text": "The Commonwealth Games are held every four years among 56 nations of the Commonwealth of Nations; the 2022 Games were in Birmingham.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-115",
+      "text": "The Asian Games (Asiad) are held every four years for athletes representing Asian nations; Hangzhou hosted in 2022 (held 2023).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-116",
+      "text": "The Pan American Games occur every four years for nations of the Americas.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-117",
+      "text": "The CONCACAF Gold Cup is the championship of national soccer teams of North America, Central America, and the Caribbean.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-118",
+      "text": "Copa América is the senior men's soccer championship of South America, contested by CONMEBOL nations.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-119",
+      "text": "AFC Asian Cup is the men's national-team soccer championship of the Asian Football Confederation.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-120",
+      "text": "African Cup of Nations (AFCON) is the men's national-team soccer championship of CAF, held biennially.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-121",
+      "text": "EuroLeague is the top European professional basketball competition, played by clubs from across the continent.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-122",
+      "text": "Stanley Cup is the oldest professional sports trophy in North America, first awarded in 1893.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-123",
+      "text": "Larry O'Brien Trophy is awarded to the NBA Finals champion (renamed in 1984 from the Walter A. Brown Trophy).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-124",
+      "text": "Vince Lombardi Trophy is awarded to the Super Bowl champion, named for the legendary Green Bay Packers head coach.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-125",
+      "text": "Commissioner's Trophy is awarded to the MLB World Series champion.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-126",
+      "text": "Pelé (Edson Arantes do Nascimento, 1940-2022) won three FIFA World Cups with Brazil (1958, 1962, 1970), the only player to do so.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-127",
+      "text": "Diego Maradona (1960-2020) led Argentina to the 1986 World Cup title and is famous for his 'Goal of the Century' and 'Hand of God' against England.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-128",
+      "text": "Lionel Messi led Argentina to the 2022 FIFA World Cup, won 8 Ballon d'Or awards through 2023, and remains FC Barcelona's all-time leading scorer.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-129",
+      "text": "Cristiano Ronaldo became the first male player to win 5 Ballon d'Or awards (since matched by Messi) and is the all-time leading goalscorer in men's international soccer.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-130",
+      "text": "Michael Jordan won 6 NBA championships with the Chicago Bulls and was named Finals MVP in each.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-131",
+      "text": "LeBron James, NBA all-time leading scorer (surpassed Kareem Abdul-Jabbar in 2023), has won 4 NBA championships.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-132",
+      "text": "Kareem Abdul-Jabbar held the NBA all-time scoring record from 1984 to 2023 with 38,387 points.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-133",
+      "text": "Tom Brady won 7 Super Bowls (most ever) across his career with the New England Patriots and Tampa Bay Buccaneers.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-134",
+      "text": "Roger Federer won 20 Grand Slam singles titles, including 8 at Wimbledon, before retiring in 2022.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-135",
+      "text": "Rafael Nadal won 22 Grand Slam singles titles including a record 14 at Roland Garros.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-136",
+      "text": "Novak Djokovic holds the men's record of 24 Grand Slam singles titles and the most weeks at world No. 1.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-137",
+      "text": "Steffi Graf is the only player to win the Calendar Year Golden Slam (all four majors plus Olympic gold) in 1988.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-138",
+      "text": "Martina Navratilova won 18 Grand Slam singles titles and a record 31 women's doubles majors.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-139",
+      "text": "Usain Bolt won 8 Olympic gold medals across the 2008, 2012, and 2016 Games in 100 m, 200 m, and 4x100 m relay.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-140",
+      "text": "Michael Phelps's 23 Olympic gold medals (and 28 total) make him the most decorated Olympian in history.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-141",
+      "text": "Simone Biles has won 7 Olympic medals (4 gold) and 30 World Championship medals through 2023.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-142",
+      "text": "Wayne Gretzky holds the NHL records for most career goals (894) and points (2,857), earning the title 'The Great One.'",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-143",
+      "text": "Don Bradman finished his Test cricket career with a batting average of 99.94, the highest of any batter in history.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-144",
+      "text": "Sachin Tendulkar scored 100 international centuries (51 Test, 49 ODI), a feat unmatched in cricket.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-145",
+      "text": "Pelé scored over 1,200 career goals; Romário and Cristiano Ronaldo are also credited with surpassing 1,000 senior career goals.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-146",
+      "text": "Babe Ruth hit 714 career MLB home runs, set the single-season record of 60 in 1927, and helped popularize the modern power game.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-147",
+      "text": "Hank Aaron broke Babe Ruth's career home-run record in 1974 and finished with 755.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-148",
+      "text": "Barry Bonds holds the MLB single-season (73 in 2001) and career (762) home-run records.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-149",
+      "text": "Wayne Gretzky scored 92 goals in the 1981-82 NHL season, an all-time single-season record.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-150",
+      "text": "Jack Nicklaus won 18 men's golf majors (1962-1986), the all-time record.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-151",
+      "text": "Tiger Woods has won 15 men's golf majors and 82 PGA Tour titles, tied with Sam Snead.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-152",
+      "text": "Annika Sörenstam won 10 LPGA major championships and 72 LPGA Tour victories during her career.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-153",
+      "text": "Mia Hamm scored 158 international goals for the U.S. women's national soccer team between 1987 and 2004.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-154",
+      "text": "Marta Vieira da Silva is the all-time leading scorer at the FIFA World Cup (men's or women's) with 17 goals.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-155",
+      "text": "Megan Rapinoe and Alex Morgan led the U.S. to the 2019 FIFA Women's World Cup with Rapinoe winning the Golden Boot.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-156",
+      "text": "Babe Didrikson Zaharias won 2 Olympic golds in track in 1932, then dominated women's golf with 10 majors.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-157",
+      "text": "Allyson Felix has more Olympic track and field medals than any U.S. athlete in history.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-158",
+      "text": "Pete Sampras held the men's Grand Slam singles record (14) from 2000 to 2009 before being passed by Federer.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-159",
+      "text": "Tiger Woods's 'Tiger Slam' from 2000-2001 saw him hold all four professional majors simultaneously, though not in the same calendar year.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "athletes"
+      ]
+    },
+    {
+      "id": "sport-160",
+      "text": "Chess is played on an 8x8 board with 32 pieces of two colors; checkmate ends the game when a king cannot escape attack.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-161",
+      "text": "Each chess player begins with one king, one queen, two rooks, two bishops, two knights, and eight pawns.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-162",
+      "text": "Castling is a special chess move involving the king and one rook under conditions including no prior movement of either piece and an unobstructed, unattacked path.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-163",
+      "text": "En passant is a chess pawn capture allowed immediately after an enemy pawn advances two squares from its starting position past the capturing pawn.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-164",
+      "text": "Common chess opening principles include controlling the center, developing minor pieces, castling early, and connecting rooks.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-165",
+      "text": "Famous chess openings include Ruy López, Italian Game, Sicilian Defense, French Defense, Caro-Kann, English Opening, Queen's Gambit, and King's Indian Defense.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-166",
+      "text": "Magnus Carlsen of Norway is widely regarded as the strongest player of his era and held the world classical title from 2013 to 2023.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-167",
+      "text": "Garry Kasparov was world chess champion from 1985 to 2000 and famously lost a 1997 match to IBM's Deep Blue computer.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-168",
+      "text": "Bobby Fischer became the first American world chess champion in 1972 by defeating Boris Spassky during the Cold War 'Match of the Century.'",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-169",
+      "text": "FIDE rates players with the Elo system; super-grandmaster level is generally considered Elo 2700+.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-170",
+      "text": "The 'Immortal Game' (Anderssen vs. Kieseritzky, 1851) and the 'Game of the Century' (Byrne vs. Fischer, 1956) are among the most famous in chess history.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-171",
+      "text": "Go is played on a 19x19 grid with black and white stones; players capture by surrounding opponents and aim to control the most territory.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-172",
+      "text": "Go originated in China over 2,500 years ago and is also widely played in Japan, Korea, and Taiwan.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-173",
+      "text": "Lee Sedol's loss to AlphaGo in 2016 was a landmark in artificial intelligence, beating one of the world's top Go players 4-1.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-174",
+      "text": "Checkers (draughts) is played on an 8x8 board (American) or 10x10 (international); pieces move diagonally and capture by jumping.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-175",
+      "text": "Checkers was 'weakly solved' by the Chinook program (Jonathan Schaeffer et al., 2007), proving perfect play results in a draw.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-176",
+      "text": "Backgammon combines luck and skill, using two dice on a board of 24 points; players race to bear off all checkers.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-177",
+      "text": "Monopoly is a property-trading board game derived from The Landlord's Game (1903) by Elizabeth Magie; the modern version was published by Parker Brothers in 1935.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-178",
+      "text": "Scrabble is a word game on a 15x15 grid using letter tiles, with point values determined by letter rarity and bonus squares.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-179",
+      "text": "Catan (formerly Settlers of Catan), designed by Klaus Teuber and published in 1995, popularized 'Eurogame' style mechanics worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sport-180",
+      "text": "Texas Hold'em is the most popular variant of poker; each player receives two hole cards and shares five community cards.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-181",
+      "text": "Standard poker hand rankings (high to low) are: royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, one pair, high card.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-182",
+      "text": "Omaha poker deals each player four hole cards; players must use exactly two hole and three community cards in their hand.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-183",
+      "text": "Seven-card stud was the dominant poker variant before Texas Hold'em; each player receives seven cards (three down, four up).",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-184",
+      "text": "The World Series of Poker (WSOP), held annually in Las Vegas since 1970, awards bracelets including the Main Event championship.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-185",
+      "text": "Bridge is a four-player partnership trick-taking game with bidding (auction) followed by play; contracts include suits and notrump with grand-slam bonuses.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-186",
+      "text": "Bridge was invented in the early 20th century from whist and developed by Ely Culbertson and later Charles Goren.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-187",
+      "text": "Blackjack (21) is a casino card game where players try to beat the dealer by getting closer to 21 without busting.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-188",
+      "text": "Basic blackjack strategy minimizes house edge to roughly 0.5 percent through proper play of hits, stands, doubles, and splits.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-189",
+      "text": "Card counting in blackjack tracks the ratio of high to low cards remaining; the Hi-Lo system assigns +1, 0, or −1 to cards.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-190",
+      "text": "Baccarat is a casino card game with three possible outcomes: player win, banker win, or tie, with low house edges on player and banker bets.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-191",
+      "text": "Hearts is a trick-taking game in which players try to avoid taking hearts (1 point each) and the queen of spades (13 points).",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-192",
+      "text": "Spades is a partnership trick-taking game where players bid the number of tricks their team will take, with spades always trump.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-193",
+      "text": "Solitaire (Klondike) is the most familiar single-player card game, included in Microsoft Windows since 1990.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-194",
+      "text": "Magic: The Gathering, designed by Richard Garfield and published in 1993, is the original collectible card game.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-195",
+      "text": "Pokémon Trading Card Game launched in Japan in 1996 (English release 1999) and remains one of the largest CCGs worldwide.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-196",
+      "text": "Yu-Gi-Oh! Trading Card Game launched in 1999 and is recognized by Guinness as the best-selling trading card game.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "cards"
+      ]
+    },
+    {
+      "id": "sport-197",
+      "text": "Esports refers to organized, competitive video gaming with professional teams, leagues, and tournaments worldwide.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-198",
+      "text": "League of Legends World Championship (Worlds) is held annually by Riot Games; T1 (formerly SK Telecom T1) has won 5 titles, the most of any team.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-199",
+      "text": "Faker (Lee Sang-hyeok) is widely considered the greatest League of Legends player of all time, with multiple World Championships across more than a decade.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-200",
+      "text": "Dota 2's The International (TI) is held annually by Valve and historically had the largest crowdfunded prize pool in esports.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-201",
+      "text": "Counter-Strike Major Championships (Valve-sponsored) crown world champions in Counter-Strike (formerly CS:GO, now CS2).",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-202",
+      "text": "VALORANT Champions is the premier annual tournament for Riot Games' tactical FPS, the season-ending event of the VCT.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-203",
+      "text": "Fortnite World Cup 2019 awarded $30 million in total prize money, with Bugha (Kyle Giersdorf) winning the solo title at age 16.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-204",
+      "text": "Overwatch League launched in 2018 with city-based franchises; the league concluded in 2023.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-205",
+      "text": "StarCraft II remains a major esport, particularly in South Korea, with players such as Maru, Serral, and Reynor as multiple-time premier event champions.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-206",
+      "text": "Hearthstone Masters Tour and World Championship are the top tournaments in Blizzard's digital card game.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-207",
+      "text": "Rocket League Championship Series (RLCS) is the global pro circuit for vehicular soccer game Rocket League.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-208",
+      "text": "Mobile Legends: Bang Bang and PUBG Mobile have driven mobile esports growth particularly in Southeast Asia and South America.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-209",
+      "text": "FIFA / EA SPORTS FC has long held official esports competitions including the eFIFA / FC World Cup.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-210",
+      "text": "Major esports organizations include T1, G2 Esports, Cloud9, Team Liquid, FaZe Clan, Fnatic, OG, and Evil Geniuses.",
+      "confidence": 0.93,
+      "tags": [
+        "games",
+        "esports"
+      ]
+    },
+    {
+      "id": "sport-211",
+      "text": "Boxing weight classes (men professional) include flyweight, bantamweight, featherweight, lightweight, welterweight, middleweight, light heavyweight, cruiserweight, and heavyweight.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-212",
+      "text": "The four major boxing sanctioning bodies are WBA, WBC, IBF, and WBO; an undisputed champion holds all four major belts in a division.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-213",
+      "text": "Muhammad Ali (Cassius Clay) was a three-time heavyweight champion and one of the most influential boxers in history.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-214",
+      "text": "UFC weight classes for men include flyweight (125 lbs), bantamweight (135), featherweight (145), lightweight (155), welterweight (170), middleweight (185), light heavyweight (205), and heavyweight (265).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-215",
+      "text": "UFC women's weight classes include strawweight (115 lbs), flyweight (125), bantamweight (135), and featherweight (145).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-216",
+      "text": "Brazilian Jiu-Jitsu adult belt ranks (in order) are white, blue, purple, brown, and black; coral and red belts denote senior black belts.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-217",
+      "text": "Judo dan ranks run from shodan (1st dan) to judan (10th dan); the highest worn black-belt color and the white-and-red belt are conventions of high rank.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-218",
+      "text": "Karate styles include Shotokan, Goju-ryu, Shito-ryu, Wado-ryu, and Kyokushin, each with distinct kata and emphasis.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-219",
+      "text": "Taekwondo, originating in Korea, has been an Olympic sport since 2000 and uses electronic scoring for striking torsos and head.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-220",
+      "text": "Wrestling Olympic styles are freestyle (men and women) and Greco-Roman (men only, no leg attacks).",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-221",
+      "text": "Sumo wrestling, Japan's national sport, is contested in dohyō rings; bouts are won by forcing the opponent out or to touch the ground with anything but the soles of the feet.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-222",
+      "text": "Fencing has three Olympic weapons: foil, épée, and sabre, each with different target areas and right-of-way rules.",
+      "confidence": 0.95,
+      "tags": [
+        "sports",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-223",
+      "text": "Curling is played on ice by two teams of four sliding granite stones toward a target ('house'); strategy involves stones, sweeping, and the hammer (last-rock advantage).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-224",
+      "text": "Bowling (ten-pin) is played by rolling a ball down a 60-foot lane to knock down 10 pins; perfect game is 12 strikes for 300 points.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-225",
+      "text": "Darts in professional play uses a board divided into 20 sectors (1-20) with bull and outer bull; standard 501 format requires finishing on a double.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-226",
+      "text": "Snooker is a cue sport played with 22 balls (15 reds, 6 colors, 1 cue ball); the maximum break is 147 with all reds and blacks plus colors.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-227",
+      "text": "Pool (billiards) variants include 8-ball, 9-ball, 10-ball, and straight pool, contested on a 7-foot, 8-foot, or 9-foot table.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-228",
+      "text": "Squash is played in an enclosed court with a small rubber ball, scored to 11 points (rally scoring); served from alternating service boxes.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-229",
+      "text": "Badminton is the world's fastest racquet sport; matches are best of 3 games to 21 with rally point scoring.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-230",
+      "text": "Table tennis games are played to 11 points (or 21 in older formats), with players alternating service every 2 points.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-231",
+      "text": "Track cycling Olympic events include sprint, keirin, team sprint, individual pursuit, team pursuit, omnium, and Madison.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-232",
+      "text": "Rowing crews include sweep (one oar per rower) and sculling (two oars per rower) boats, with or without a coxswain.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-233",
+      "text": "Sailing competitions use one-design or handicap-rated fleets; America's Cup is the oldest active trophy in international sport (since 1851).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-234",
+      "text": "Skateboarding Olympic events are park (bowl-style course) and street (urban-style course), with judges scoring difficulty, execution, and creativity.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-235",
+      "text": "Sport climbing Olympic format combines lead climbing, bouldering, and (formerly) speed climbing; Paris 2024 separated speed into a standalone medal event.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-236",
+      "text": "Modern pentathlon combines fencing, swimming, equestrian show jumping, pistol shooting, and cross-country running over a single day.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-237",
+      "text": "Triple Crown of Thoroughbred Racing in the U.S. comprises the Kentucky Derby, Preakness Stakes, and Belmont Stakes; only 13 horses have won all three.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-238",
+      "text": "America's Cup yacht racing is contested between defender and challenger using class rules that have evolved from monohulls to foiling multihulls.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-239",
+      "text": "Le Mans 24 Hours is the premier endurance sports car race, held annually since 1923 in France.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-240",
+      "text": "Indianapolis 500, first held in 1911, is one of motorsport's three crown jewels alongside the Monaco Grand Prix and Le Mans 24 Hours.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-241",
+      "text": "Tour de France stages include flat, hilly, mountain, and individual time trials; the polka-dot jersey is for the King of the Mountains classification.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-242",
+      "text": "Rugby Sevens (rugby union variant) is contested in tournaments with 7 players per side and 7-minute halves, becoming an Olympic sport at Rio 2016.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-243",
+      "text": "World Marathon Majors comprise Tokyo, Boston, London, Berlin, Chicago, and New York City marathons.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "id": "sport-244",
+      "text": "FIFA was founded in 1904 in Paris with seven member federations from Europe.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-245",
+      "text": "UEFA, the governing body of European soccer, was founded in 1954 in Basel.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "uefa"
+      ]
+    },
+    {
+      "id": "sport-246",
+      "text": "CONMEBOL is the oldest continental soccer confederation, founded in 1916.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "conmebol"
+      ]
+    },
+    {
+      "id": "sport-247",
+      "text": "CAF (Confederation of African Football) was founded in 1957 and runs the Africa Cup of Nations.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "caf"
+      ]
+    },
+    {
+      "id": "sport-248",
+      "text": "AFC (Asian Football Confederation) was founded in 1954 and runs the AFC Asian Cup.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "afc"
+      ]
+    },
+    {
+      "id": "sport-249",
+      "text": "CONCACAF governs soccer in North and Central America and the Caribbean and was founded in 1961.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "concacaf"
+      ]
+    },
+    {
+      "id": "sport-250",
+      "text": "OFC (Oceania Football Confederation) is the smallest of the six continental confederations.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "ofc"
+      ]
+    },
+    {
+      "id": "sport-251",
+      "text": "The Ballon d'Or, awarded by France Football since 1956, is given to the world's best men's player; the women's award began in 2018.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "ballon-dor"
+      ]
+    },
+    {
+      "id": "sport-252",
+      "text": "The FIFA Best awards have been presented annually since 2016 in cooperation with FIFPro.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "awards"
+      ]
+    },
+    {
+      "id": "sport-253",
+      "text": "VAR was first used at a FIFA World Cup at Russia 2018.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "var"
+      ]
+    },
+    {
+      "id": "sport-254",
+      "text": "Goal-line technology, introduced at the 2014 FIFA World Cup, uses cameras to determine if the ball has fully crossed the goal line.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "glt"
+      ]
+    },
+    {
+      "id": "sport-255",
+      "text": "UEFA Euro is contested every four years between European national teams; Germany and Spain have each won three titles.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "euro"
+      ]
+    },
+    {
+      "id": "sport-256",
+      "text": "Spain won three consecutive major tournaments: Euro 2008, World Cup 2010, and Euro 2012.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "spain"
+      ]
+    },
+    {
+      "id": "sport-257",
+      "text": "Brazil's Selecão is the only national team to have appeared in every FIFA World Cup since 1930.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "brazil"
+      ]
+    },
+    {
+      "id": "sport-258",
+      "text": "Italy won the FIFA World Cup four times (1934, 1938, 1982, 2006).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "italy"
+      ]
+    },
+    {
+      "id": "sport-259",
+      "text": "Germany won the FIFA World Cup four times (1954, 1974, 1990, 2014).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "germany"
+      ]
+    },
+    {
+      "id": "sport-260",
+      "text": "France won the FIFA World Cup in 1998 and 2018.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "france"
+      ]
+    },
+    {
+      "id": "sport-261",
+      "text": "Uruguay won the inaugural FIFA World Cup in 1930 and again in 1950.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "uruguay"
+      ]
+    },
+    {
+      "id": "sport-262",
+      "text": "England won the FIFA World Cup once, on home soil in 1966.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "england"
+      ]
+    },
+    {
+      "id": "sport-263",
+      "text": "Lionel Messi has won the Ballon d'Or a record eight times through 2023.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "messi"
+      ]
+    },
+    {
+      "id": "sport-264",
+      "text": "Cristiano Ronaldo has won the Ballon d'Or five times.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "ronaldo"
+      ]
+    },
+    {
+      "id": "sport-265",
+      "text": "The NFL was founded in 1920 as the American Professional Football Association, renamed in 1922.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-266",
+      "text": "The Super Bowl has been played annually since January 1967, with Roman numerals used since SB V (1971).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "superbowl"
+      ]
+    },
+    {
+      "id": "sport-267",
+      "text": "The Pittsburgh Steelers and New England Patriots are tied with six Super Bowl titles each.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-268",
+      "text": "Green Bay Packers won the first two Super Bowls (I and II) under coach Vince Lombardi.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-269",
+      "text": "Peyton Manning is the only quarterback to win Super Bowls with two different franchises (Colts, Broncos).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "manning"
+      ]
+    },
+    {
+      "id": "sport-270",
+      "text": "Patrick Mahomes won Super Bowls LIV, LVII, and LVIII, becoming the first quarterback to win back-to-back since Tom Brady.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "mahomes"
+      ]
+    },
+    {
+      "id": "sport-271",
+      "text": "Jerry Rice holds NFL career records for receiving yards (22,895) and receiving touchdowns (197).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-272",
+      "text": "Emmitt Smith is the NFL career rushing leader with 18,355 yards.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-273",
+      "text": "The NBA was founded in 1946 as the BAA, merging with the NBL in 1949 to form the NBA.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-274",
+      "text": "The Boston Celtics won 11 NBA titles in 13 seasons from 1957 to 1969 under coach Red Auerbach.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "celtics"
+      ]
+    },
+    {
+      "id": "sport-275",
+      "text": "Bill Russell won 11 NBA championships with the Celtics, the most of any player.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "russell"
+      ]
+    },
+    {
+      "id": "sport-276",
+      "text": "Wilt Chamberlain scored an NBA-record 100 points in a single game on March 2, 1962.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "chamberlain"
+      ]
+    },
+    {
+      "id": "sport-277",
+      "text": "Kareem Abdul-Jabbar's signature shot was the skyhook, considered nearly unblockable.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "abdul-jabbar"
+      ]
+    },
+    {
+      "id": "sport-278",
+      "text": "Magic Johnson and Larry Bird's rivalry helped revive NBA popularity in the 1980s.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "rivalry"
+      ]
+    },
+    {
+      "id": "sport-279",
+      "text": "Stephen Curry is the NBA's all-time leader in three-point field goals made.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "curry"
+      ]
+    },
+    {
+      "id": "sport-280",
+      "text": "Kobe Bryant scored 81 points against the Toronto Raptors on January 22, 2006, second-highest in NBA history.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "bryant"
+      ]
+    },
+    {
+      "id": "sport-281",
+      "text": "The NBA Finals MVP award is named the Bill Russell Trophy, renamed in 2009.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "awards"
+      ]
+    },
+    {
+      "id": "sport-282",
+      "text": "MLB's modern World Series began in 1903 between the Boston Americans and Pittsburgh Pirates.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-283",
+      "text": "Babe Ruth was sold from the Boston Red Sox to the New York Yankees after the 1919 season, beginning the 'Curse of the Bambino' until 2004.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "ruth"
+      ]
+    },
+    {
+      "id": "sport-284",
+      "text": "Cy Young won 511 games in his career, an MLB record likely never to be broken.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-285",
+      "text": "Nolan Ryan threw seven no-hitters in his career, the most in MLB history.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "ryan"
+      ]
+    },
+    {
+      "id": "sport-286",
+      "text": "The Designated Hitter rule was introduced by the American League in 1973.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "dh"
+      ]
+    },
+    {
+      "id": "sport-287",
+      "text": "The MLB All-Star Game has been held annually since 1933 (with a few exceptions).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "allstar"
+      ]
+    },
+    {
+      "id": "sport-288",
+      "text": "Cal Ripken Jr. played in 2,632 consecutive games from 1982 to 1998, breaking Lou Gehrig's 56-year record.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "ripken"
+      ]
+    },
+    {
+      "id": "sport-289",
+      "text": "The NHL was founded in 1917 in Montreal with four Canadian teams.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nhl",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-290",
+      "text": "The Stanley Cup is named after Lord Stanley of Preston, then Governor General of Canada, who donated it in 1892.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nhl",
+        "stanley-cup"
+      ]
+    },
+    {
+      "id": "sport-291",
+      "text": "Wayne Gretzky's number 99 was retired league-wide by the NHL in 2000.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nhl",
+        "gretzky"
+      ]
+    },
+    {
+      "id": "sport-292",
+      "text": "The Montreal Canadiens won 5 consecutive Stanley Cups from 1956 to 1960.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nhl",
+        "canadiens"
+      ]
+    },
+    {
+      "id": "sport-293",
+      "text": "Tennis scoring uses 0 (love), 15, 30, 40, and game; deuce occurs at 40-40 with advantage required to win.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "scoring"
+      ]
+    },
+    {
+      "id": "sport-294",
+      "text": "Wimbledon's grass courts are the only Grand Slam still played on grass.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "wimbledon"
+      ]
+    },
+    {
+      "id": "sport-295",
+      "text": "The US Open was the first Grand Slam to use tiebreakers in all sets including the final.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "us-open"
+      ]
+    },
+    {
+      "id": "sport-296",
+      "text": "ATP Finals (men) and WTA Finals (women) bring together the year's top eight singles players and doubles teams.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "finals"
+      ]
+    },
+    {
+      "id": "sport-297",
+      "text": "Davis Cup, founded in 1900, is the premier international men's team event in tennis.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "davis-cup"
+      ]
+    },
+    {
+      "id": "sport-298",
+      "text": "Billie Jean King Cup (formerly Federation Cup) is the women's equivalent of the Davis Cup.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "bjk-cup"
+      ]
+    },
+    {
+      "id": "sport-299",
+      "text": "The Calendar Year Grand Slam (winning all four majors in one year) has been achieved by Donald Budge (1938), Maureen Connolly (1953), Rod Laver (1962, 1969), Margaret Court (1970), and Steffi Graf (1988).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "gs"
+      ]
+    },
+    {
+      "id": "sport-300",
+      "text": "Augusta National Golf Club hosts the Masters Tournament every April.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "masters"
+      ]
+    },
+    {
+      "id": "sport-301",
+      "text": "The Open Championship (British Open) is the oldest of the four men's golf majors, first played in 1860.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "open"
+      ]
+    },
+    {
+      "id": "sport-302",
+      "text": "The Ryder Cup is a biennial men's team event between Europe and the United States.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "ryder-cup"
+      ]
+    },
+    {
+      "id": "sport-303",
+      "text": "The Solheim Cup is the women's biennial team event between Europe and the United States.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "solheim"
+      ]
+    },
+    {
+      "id": "sport-304",
+      "text": "Bobby Jones won all four pre-Masters era majors in 1930 (the original Grand Slam) and was a co-founder of Augusta National.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "jones"
+      ]
+    },
+    {
+      "id": "sport-305",
+      "text": "A hole-in-one (ace) on a par-3 is golf's most celebrated single-shot achievement.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "ace"
+      ]
+    },
+    {
+      "id": "sport-306",
+      "text": "The Olympic Truce (Ekecheiria) calls for cessation of hostilities during the Games, an ancient Greek tradition revived by the IOC.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "truce"
+      ]
+    },
+    {
+      "id": "sport-307",
+      "text": "The Olympic flame is lit at Olympia, Greece, and carried by torch relay to the host city.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "torch"
+      ]
+    },
+    {
+      "id": "sport-308",
+      "text": "The 1980 Moscow and 1984 Los Angeles Olympics each saw major Cold War boycotts.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "boycott"
+      ]
+    },
+    {
+      "id": "sport-309",
+      "text": "Tokyo first hosted the Summer Olympics in 1964; the 1940 Tokyo Games were canceled due to World War II.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "tokyo"
+      ]
+    },
+    {
+      "id": "sport-310",
+      "text": "Atlanta hosted the 1996 Summer Olympics, the centennial Games of the modern era.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "atlanta"
+      ]
+    },
+    {
+      "id": "sport-311",
+      "text": "Sydney hosted the 2000 Summer Olympics, the first Olympics of the new millennium.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "sydney"
+      ]
+    },
+    {
+      "id": "sport-312",
+      "text": "Athens hosted the 2004 Summer Olympics, returning the Games to their birthplace.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "athens"
+      ]
+    },
+    {
+      "id": "sport-313",
+      "text": "Beijing hosted the 2008 Summer Olympics with the opening ceremony on 8/8/08 at 8:08 PM.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "beijing"
+      ]
+    },
+    {
+      "id": "sport-314",
+      "text": "London hosted the 2012 Summer Olympics, becoming the first city to host three times.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "london"
+      ]
+    },
+    {
+      "id": "sport-315",
+      "text": "Rio de Janeiro hosted the 2016 Summer Olympics, the first Olympics in South America.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "rio"
+      ]
+    },
+    {
+      "id": "sport-316",
+      "text": "Salt Lake City will host the 2034 Winter Olympics.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "slc"
+      ]
+    },
+    {
+      "id": "sport-317",
+      "text": "ICC Cricket World Cup (ODI) is held every four years; Australia has won it five times.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cricket",
+        "worldcup"
+      ]
+    },
+    {
+      "id": "sport-318",
+      "text": "ICC T20 World Cup is held biennially; West Indies and India have each won it twice.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cricket",
+        "t20wc"
+      ]
+    },
+    {
+      "id": "sport-319",
+      "text": "The Ashes is a Test cricket series between England and Australia, contested since 1882.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cricket",
+        "ashes"
+      ]
+    },
+    {
+      "id": "sport-320",
+      "text": "The Indian Premier League features franchises across major Indian cities and operates a player auction system.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cricket",
+        "ipl"
+      ]
+    },
+    {
+      "id": "sport-321",
+      "text": "Brian Lara scored an unbeaten 400 against England in 2004, the highest individual Test innings score.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cricket",
+        "lara"
+      ]
+    },
+    {
+      "id": "sport-322",
+      "text": "Sachin Tendulkar is the only batter to score over 15,000 Test runs and over 18,000 ODI runs.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cricket",
+        "tendulkar"
+      ]
+    },
+    {
+      "id": "sport-323",
+      "text": "Rugby Union World Cup is held every four years; New Zealand and South Africa have each won it three times, with South Africa as 2023 champions.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "rugby",
+        "worldcup"
+      ]
+    },
+    {
+      "id": "sport-324",
+      "text": "The Six Nations Championship contests Test rugby annually among England, France, Ireland, Italy, Scotland, and Wales.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "rugby",
+        "six-nations"
+      ]
+    },
+    {
+      "id": "sport-325",
+      "text": "The All Blacks (New Zealand) perform the haka before matches, a Maori ceremonial war dance.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "rugby",
+        "all-blacks"
+      ]
+    },
+    {
+      "id": "sport-326",
+      "text": "Floyd Mayweather Jr. retired with a 50-0 professional boxing record across five weight classes.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "boxing",
+        "mayweather"
+      ]
+    },
+    {
+      "id": "sport-327",
+      "text": "Manny Pacquiao is the only boxer to win world titles in eight different weight divisions.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "boxing",
+        "pacquiao"
+      ]
+    },
+    {
+      "id": "sport-328",
+      "text": "Muhammad Ali's 'Rumble in the Jungle' against George Foreman in 1974 was held in Kinshasa, Zaire.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "boxing",
+        "ali"
+      ]
+    },
+    {
+      "id": "sport-329",
+      "text": "Mike Tyson became the youngest heavyweight world champion at age 20 in 1986.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "boxing",
+        "tyson"
+      ]
+    },
+    {
+      "id": "sport-330",
+      "text": "League of Legends Worlds 2023 was won by T1, with Faker capturing his fourth world title.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "lol"
+      ]
+    },
+    {
+      "id": "sport-331",
+      "text": "The International 2023 (Dota 2) was won by Team Spirit, claiming a multimillion-dollar prize.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "ti"
+      ]
+    },
+    {
+      "id": "sport-332",
+      "text": "Counter-Strike 2 (CS2) launched in 2023 as a free upgrade replacing CS:GO with the Source 2 engine.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "cs"
+      ]
+    },
+    {
+      "id": "sport-333",
+      "text": "Magnus Carlsen relinquished his classical world title in 2023; Ding Liren of China defeated Ian Nepomniachtchi to become the new champion.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "chess",
+        "champion"
+      ]
+    },
+    {
+      "id": "sport-334",
+      "text": "Gukesh Dommaraju of India won the FIDE World Chess Championship in 2024 at age 18, becoming the youngest undisputed world champion.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "chess",
+        "gukesh"
+      ]
+    },
+    {
+      "id": "sport-335",
+      "text": "World Bridge Championships have been held since 1937 under the World Bridge Federation.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "bridge",
+        "wbf"
+      ]
+    },
+    {
+      "id": "sport-336",
+      "text": "Formula 1 cars produce downforce equal to several times their weight at high speeds, theoretically enabling them to drive upside-down at speed.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "f1",
+        "downforce"
+      ]
+    },
+    {
+      "id": "sport-337",
+      "text": "DRS (Drag Reduction System) opens a flap in the rear wing on straights to allow overtaking attempts in F1.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "f1",
+        "drs"
+      ]
+    },
+    {
+      "id": "sport-338",
+      "text": "Formula 1 power units since 2014 are 1.6L V6 hybrid turbocharged engines with energy recovery systems (MGU-K, MGU-H).",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "f1",
+        "engine"
+      ]
+    },
+    {
+      "id": "sport-339",
+      "text": "Le Mans Hypercar (LMH) class replaced LMP1 as Le Mans 24 Hours' top class in 2021.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "motorsport",
+        "wec"
+      ]
+    },
+    {
+      "id": "sport-340",
+      "text": "Dakar Rally is an annual off-road endurance race; relocated from Africa to South America in 2009 and to Saudi Arabia in 2020.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "motorsport",
+        "dakar"
+      ]
+    },
+    {
+      "id": "sport-341",
+      "text": "Yellow jersey (maillot jaune) leads the Tour de France general classification; green for points (sprint), polka dot for mountains, white for best young rider.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cycling",
+        "jerseys"
+      ]
+    },
+    {
+      "id": "sport-342",
+      "text": "UCI World Championships crown elite road, track, mountain bike, BMX, cyclo-cross, and other cycling world champions.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cycling",
+        "uci"
+      ]
+    },
+    {
+      "id": "sport-343",
+      "text": "Tadej Pogačar of Slovenia won the Tour de France in 2020, 2021, and 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cycling",
+        "pogacar"
+      ]
+    },
+    {
+      "id": "sport-344",
+      "text": "The pentathlon was contested at ancient Olympics with running, long jump, javelin, discus, and wrestling.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "history",
+        "ancient-olympics"
+      ]
+    },
+    {
+      "id": "sport-345",
+      "text": "Curling stones are made from rare granite quarried at Ailsa Craig in Scotland.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "curling",
+        "stones"
+      ]
+    },
+    {
+      "id": "sport-346",
+      "text": "Ten-pin bowling pins are placed on a 12-inch triangular grid; pins are 15 inches tall and weigh 3 lb 6 oz to 3 lb 10 oz.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "bowling",
+        "equipment"
+      ]
+    },
+    {
+      "id": "sport-347",
+      "text": "Snooker's professional tour culminates in the World Championship at the Crucible Theatre, Sheffield, every spring.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "snooker",
+        "worlds"
+      ]
+    },
+    {
+      "id": "sport-348",
+      "text": "Ronnie O'Sullivan has won the snooker World Championship seven times, tied with Stephen Hendry as the most in the modern era.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "snooker",
+        "osullivan"
+      ]
+    },
+    {
+      "id": "sport-349",
+      "text": "Olympic gold medals are silver gilt with at least 6 grams of gold plating.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "medals"
+      ]
+    },
+    {
+      "id": "sport-350",
+      "text": "The marathon was added to the Olympic program in 1896 in honor of the Greek messenger Pheidippides.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "marathon"
+      ]
+    },
+    {
+      "id": "sport-351",
+      "text": "Eric Liddell, depicted in Chariots of Fire, won the 400 m at the 1924 Paris Olympics.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "liddell"
+      ]
+    },
+    {
+      "id": "sport-352",
+      "text": "Jesse Owens won 4 gold medals at the 1936 Berlin Olympics, refuting Nazi propaganda of Aryan supremacy.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "owens"
+      ]
+    },
+    {
+      "id": "sport-353",
+      "text": "Nadia Comăneci of Romania scored the first perfect 10 in Olympic gymnastics history at Montreal 1976.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "comaneci"
+      ]
+    },
+    {
+      "id": "sport-354",
+      "text": "Mark Spitz won 7 swimming gold medals at the 1972 Munich Olympics, then a single-Games record until Phelps's 8 in Beijing 2008.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "spitz"
+      ]
+    },
+    {
+      "id": "sport-355",
+      "text": "Eddie 'the Eagle' Edwards became Britain's first Olympic ski jumper at Calgary 1988 and a beloved underdog.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "edwards"
+      ]
+    },
+    {
+      "id": "sport-356",
+      "text": "MLS expanded to 30 teams with the addition of San Diego FC in 2025.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "mls"
+      ]
+    },
+    {
+      "id": "sport-357",
+      "text": "The National Women's Soccer League (NWSL) is the top professional women's soccer league in the U.S.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "nwsl"
+      ]
+    },
+    {
+      "id": "sport-358",
+      "text": "UEFA Women's Champions League is the top European club competition in women's soccer.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "soccer",
+        "uwcl"
+      ]
+    },
+    {
+      "id": "sport-359",
+      "text": "The WNBA, founded in 1996, is the premier women's professional basketball league in the U.S.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "basketball",
+        "wnba"
+      ]
+    },
+    {
+      "id": "sport-360",
+      "text": "Caitlin Clark broke the NCAA women's all-time scoring record in 2024, then went first overall in the WNBA Draft to the Indiana Fever.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "basketball",
+        "clark"
+      ]
+    },
+    {
+      "id": "sport-361",
+      "text": "Eliud Kipchoge ran a marathon in 1:59:40.2 in Vienna in 2019 in unofficial pacing conditions, the first sub-2-hour marathon.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "athletics",
+        "kipchoge"
+      ]
+    },
+    {
+      "id": "sport-362",
+      "text": "Kelvin Kiptum set the official marathon world record at 2:00:35 in Chicago 2023 before his death in February 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "athletics",
+        "marathon"
+      ]
+    },
+    {
+      "id": "sport-363",
+      "text": "Tigist Assefa set the women's marathon world record at 2:11:53 in Berlin 2023.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "athletics",
+        "marathon-women"
+      ]
+    },
+    {
+      "id": "sport-364",
+      "text": "Sydney McLaughlin-Levrone has lowered the women's 400 m hurdles world record multiple times, holding 50.37 from 2022.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "athletics",
+        "mclaughlin"
+      ]
+    },
+    {
+      "id": "sport-365",
+      "text": "Armand Duplantis of Sweden has progressively raised the men's pole vault world record past 6.25 m.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "athletics",
+        "duplantis"
+      ]
+    },
+    {
+      "id": "sport-366",
+      "text": "The NFL Draft is held annually with seven rounds; the team with the worst regular-season record picks first.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "draft"
+      ]
+    },
+    {
+      "id": "sport-367",
+      "text": "The franchise tag allows NFL teams to retain a single pending free agent at a one-year salary set by position averages.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "cap"
+      ]
+    },
+    {
+      "id": "sport-368",
+      "text": "The NBA's Larry O'Brien Trophy is awarded to the championship team and was renamed in 1984.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "trophy"
+      ]
+    },
+    {
+      "id": "sport-369",
+      "text": "The NBA Draft Lottery determines the top picks for non-playoff teams; the Cleveland Cavaliers won three lotteries between 2003 and 2014.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "lottery"
+      ]
+    },
+    {
+      "id": "sport-370",
+      "text": "The NBA salary cap is a soft cap with luxury tax penalties for exceeding thresholds.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "cap"
+      ]
+    },
+    {
+      "id": "sport-371",
+      "text": "Shohei Ohtani became the first MLB player to record 50 home runs and 50 stolen bases in the same season in 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "ohtani"
+      ]
+    },
+    {
+      "id": "sport-372",
+      "text": "Aaron Judge set the AL single-season home run record with 62 in 2022.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "judge"
+      ]
+    },
+    {
+      "id": "sport-373",
+      "text": "Connor McDavid is widely regarded as the best player of the 2020s and has won four Hart (MVP) Trophies through 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nhl",
+        "mcdavid"
+      ]
+    },
+    {
+      "id": "sport-374",
+      "text": "Alex Ovechkin holds many NHL goal-scoring records and is closing on Wayne Gretzky's all-time mark.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nhl",
+        "ovechkin"
+      ]
+    },
+    {
+      "id": "sport-375",
+      "text": "Conor McGregor became the first UFC fighter to hold championship belts in two weight classes simultaneously.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mma",
+        "mcgregor"
+      ]
+    },
+    {
+      "id": "sport-376",
+      "text": "Khabib Nurmagomedov retired undefeated at 29-0 as UFC lightweight champion.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mma",
+        "khabib"
+      ]
+    },
+    {
+      "id": "sport-377",
+      "text": "Jon Jones is widely regarded as one of the greatest MMA fighters of all time, having held UFC light heavyweight and heavyweight titles.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mma",
+        "jones"
+      ]
+    },
+    {
+      "id": "sport-378",
+      "text": "Athletes from Russia and Belarus competed at Paris 2024 as Individual Neutral Athletes due to the war in Ukraine.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "ina"
+      ]
+    },
+    {
+      "id": "sport-379",
+      "text": "Refugee Olympic Team has competed at every Olympics since Rio 2016.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "refugee-team"
+      ]
+    },
+    {
+      "id": "sport-380",
+      "text": "Risk, designed by Albert Lamorisse and published in 1957, is a strategic war board game played on a stylized world map.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "games",
+        "risk"
+      ]
+    },
+    {
+      "id": "sport-381",
+      "text": "Settlers of Catan launched the modern German-style board game era and has sold over 30 million copies in 30+ languages.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "games",
+        "catan"
+      ]
+    },
+    {
+      "id": "sport-382",
+      "text": "Puerto Rico, designed by Andreas Seyfarth in 2002, is a foundational role-selection 'Eurogame.'",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "games",
+        "puerto-rico"
+      ]
+    },
+    {
+      "id": "sport-383",
+      "text": "Ticket to Ride, designed by Alan R. Moon in 2004, is a railway-themed family Eurogame with over 12 million copies sold.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "games",
+        "ticket-to-ride"
+      ]
+    },
+    {
+      "id": "sport-384",
+      "text": "Pandemic, designed by Matt Leacock in 2008, popularized cooperative board games where players collectively work against the system.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "games",
+        "pandemic"
+      ]
+    },
+    {
+      "id": "sport-385",
+      "text": "Riot Games, publisher of League of Legends and Valorant, was founded in 2006 and is a subsidiary of Tencent.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "riot"
+      ]
+    },
+    {
+      "id": "sport-386",
+      "text": "Activision Blizzard's Esports League closed Overwatch League in 2023 and shifted to a new tournament structure.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "blizzard"
+      ]
+    },
+    {
+      "id": "sport-387",
+      "text": "Twitch, launched in 2011 from Justin.tv, is the largest live-streaming platform for esports and gaming.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "twitch"
+      ]
+    },
+    {
+      "id": "sport-388",
+      "text": "The Esports World Cup launched in Riyadh in 2024 with one of the largest combined prize pools in esports history.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "esports",
+        "ewc"
+      ]
+    },
+    {
+      "id": "sport-389",
+      "text": "Triple Crown of harness racing in the U.S. comprises Yonkers Trot, Hambletonian, and Kentucky Futurity.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "equestrian",
+        "harness"
+      ]
+    },
+    {
+      "id": "sport-390",
+      "text": "Olympic show jumping requires horses to clear a course of fences within a time limit; faults occur for knockdowns, refusals, and exceeding time.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "equestrian",
+        "jumping"
+      ]
+    },
+    {
+      "id": "sport-391",
+      "text": "The Iron Man Triathlon World Championship has been held annually since 1978; the men's course record is under 7 hours 22 minutes.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "triathlon",
+        "ironman"
+      ]
+    },
+    {
+      "id": "sport-392",
+      "text": "The Olympic flag has five interlocking rings on a white background, symbolizing the union of the five continents.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "flag"
+      ]
+    },
+    {
+      "id": "sport-393",
+      "text": "Skateboarding's Olympic debut was at Tokyo 2020, with Yuto Horigome and Momiji Nishiya winning street gold for Japan.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "skateboarding"
+      ]
+    },
+    {
+      "id": "sport-394",
+      "text": "Surfing's Paris 2024 events were held in Teahupo'o, Tahiti, more than 15,000 km from the host city.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "surfing"
+      ]
+    },
+    {
+      "id": "sport-395",
+      "text": "Breaking (breakdancing) made its Olympic debut at Paris 2024 with B-Boys and B-Girls competing in head-to-head battles.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "olympics",
+        "breaking"
+      ]
+    },
+    {
+      "id": "sport-396",
+      "text": "Spades originated in the U.S. in the 1930s and became popular among college students and the U.S. military.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cards",
+        "spades"
+      ]
+    },
+    {
+      "id": "sport-397",
+      "text": "Pinochle, derived from the French game Bezique, is played with a 48-card double pinochle deck.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cards",
+        "pinochle"
+      ]
+    },
+    {
+      "id": "sport-398",
+      "text": "Cribbage uses a board with pegs to track scores and special card combinations such as 'fifteens' and 'pairs.'",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cards",
+        "cribbage"
+      ]
+    },
+    {
+      "id": "sport-399",
+      "text": "Euchre is a trick-taking card game popular in the American Midwest and parts of Canada and the UK.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cards",
+        "euchre"
+      ]
+    },
+    {
+      "id": "sport-400",
+      "text": "Canasta originated in Uruguay around 1939 and became a worldwide craze in the 1950s.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "cards",
+        "canasta"
+      ]
+    },
+    {
+      "id": "sport-401",
+      "text": "Field hockey is contested by men and women at the Olympics; India dominated men's hockey from 1928 to 1956.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "sports",
+        "hockey"
+      ]
+    },
+    {
+      "id": "sport-402",
+      "text": "Ultimate (frisbee) is a non-contact, self-officiated team sport played with a flying disc.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "sports",
+        "ultimate"
+      ]
+    },
+    {
+      "id": "sport-403",
+      "text": "Sepak takraw, a Southeast Asian sport, is similar to volleyball but uses a rattan ball and allows only feet, knees, chest, and head.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "sports",
+        "sepak-takraw"
+      ]
+    },
+    {
+      "id": "sport-404",
+      "text": "Kabaddi is a contact sport originating in South Asia, with two teams alternating raids; in 2016 it was contested at the Asian Indoor and Martial Arts Games.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "sports",
+        "kabaddi"
+      ]
+    },
+    {
+      "id": "sport-405",
+      "text": "Shinty is a Scottish team sport similar to hurling, played with a hooked stick (caman) and a ball.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "sports",
+        "shinty"
+      ]
+    },
+    {
+      "id": "sport-406",
+      "text": "The world's longest field-goal in NFL history is 66 yards by Justin Tucker, set in 2021.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nfl",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-407",
+      "text": "Hank Aaron's career home run record (755) was broken by Barry Bonds in 2007.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-408",
+      "text": "Diana Taurasi became the WNBA's all-time leading scorer in 2017 and reached 10,000 career points in 2023.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "wnba",
+        "taurasi"
+      ]
+    },
+    {
+      "id": "sport-409",
+      "text": "LeBron James became the first NBA player to score 40,000 career points in 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "nba",
+        "lebron"
+      ]
+    },
+    {
+      "id": "sport-410",
+      "text": "Coco Gauff won her first Grand Slam at the 2023 US Open at age 19.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "gauff"
+      ]
+    },
+    {
+      "id": "sport-411",
+      "text": "Iga Świątek of Poland has won multiple French Open titles and reached world No. 1 multiple times.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "swiatek"
+      ]
+    },
+    {
+      "id": "sport-412",
+      "text": "Jannik Sinner became the first Italian man to win the Australian Open singles title in 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "sinner"
+      ]
+    },
+    {
+      "id": "sport-413",
+      "text": "Carlos Alcaraz of Spain became the youngest world No. 1 in ATP history at age 19 in 2022.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "alcaraz"
+      ]
+    },
+    {
+      "id": "sport-414",
+      "text": "Naomi Osaka won 4 Grand Slam singles titles by age 23.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "tennis",
+        "osaka"
+      ]
+    },
+    {
+      "id": "sport-415",
+      "text": "Rory McIlroy of Northern Ireland has won 4 men's golf majors and reached world No. 1 multiple times.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "mcilroy"
+      ]
+    },
+    {
+      "id": "sport-416",
+      "text": "Brooks Koepka has won 5 men's golf majors, including back-to-back PGA Championships and US Opens.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "koepka"
+      ]
+    },
+    {
+      "id": "sport-417",
+      "text": "Scottie Scheffler reached world No. 1 in 2022 and won the Masters in 2022 and 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "scheffler"
+      ]
+    },
+    {
+      "id": "sport-418",
+      "text": "Jin Young Ko of South Korea has reached world No. 1 in women's golf and is a multiple major champion.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "golf",
+        "ko"
+      ]
+    },
+    {
+      "id": "sport-419",
+      "text": "Babe Ruth pitched in addition to hitting; his career ERA was 2.28 over 163 games pitched.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "ruth"
+      ]
+    },
+    {
+      "id": "sport-420",
+      "text": "Pete Rose holds the MLB career hits record with 4,256, reached in 1985.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "rose"
+      ]
+    },
+    {
+      "id": "sport-421",
+      "text": "Alex Rodriguez hit 696 career home runs, fourth on the all-time MLB list.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "mlb",
+        "arod"
+      ]
+    },
+    {
+      "id": "sport-422",
+      "text": "The Paralympic Games include sports such as wheelchair basketball, blind football (5-a-side), goalball, and sitting volleyball.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "paralympics",
+        "sports"
+      ]
+    },
+    {
+      "id": "sport-423",
+      "text": "Tatyana McFadden has won 20 Paralympic medals across track events, becoming a defining figure in wheelchair athletics.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "paralympics",
+        "mcfadden"
+      ]
+    },
+    {
+      "id": "sport-424",
+      "text": "Trischa Zorn is the most decorated Paralympian ever with 55 medals (41 gold) in swimming.",
+      "confidence": 0.94,
+      "tags": [
+        "sports",
+        "paralympics",
+        "zorn"
+      ]
+    },
+    {
+      "id": "sport-425",
+      "text": "FIFA World Cup 2026 will be co-hosted by the United States, Canada, and Mexico, expanding to 48 national teams.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "wc26"
+      ]
+    },
+    {
+      "id": "sport-426",
+      "text": "UEFA Nations League, launched in 2018, replaces most international friendlies with competitive tiered matches.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "nations-league"
+      ]
+    },
+    {
+      "id": "sport-427",
+      "text": "Copa Libertadores is South America's premier club soccer tournament, run by CONMEBOL since 1960.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "libertadores"
+      ]
+    },
+    {
+      "id": "sport-428",
+      "text": "Manchester City won an unprecedented continental treble (Premier League, FA Cup, UEFA Champions League) in 2022-23.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "mancity"
+      ]
+    },
+    {
+      "id": "sport-429",
+      "text": "FIFA Club World Cup expands to 32 teams in 2025, hosted in the United States.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "club-wc"
+      ]
+    },
+    {
+      "id": "sport-430",
+      "text": "Erling Haaland set the Premier League single-season record with 36 goals in his debut 2022-23 season.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "haaland"
+      ]
+    },
+    {
+      "id": "sport-431",
+      "text": "Sam Kerr is one of the all-time leading scorers in Australian women's soccer history and a captain of the Matildas.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "kerr"
+      ]
+    },
+    {
+      "id": "sport-432",
+      "text": "Marta has been named FIFA World Player of the Year (women) a record six times.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "marta"
+      ]
+    },
+    {
+      "id": "sport-433",
+      "text": "Sun Wen of China and Mia Hamm were inaugural FIFA World Player of the Year (women) co-recipients in 2002.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "sun-mia"
+      ]
+    },
+    {
+      "id": "sport-434",
+      "text": "UEFA Women's Euro 2022 was won by England on home soil, defeating Germany in extra time.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "weuro"
+      ]
+    },
+    {
+      "id": "sport-435",
+      "text": "Spain won the inaugural FIFA Nations League final in 2023.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "soccer",
+        "nations-league"
+      ]
+    },
+    {
+      "id": "sport-436",
+      "text": "The handball Euros and IHF World Championship are the major international tournaments in team handball.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "handball"
+      ]
+    },
+    {
+      "id": "sport-437",
+      "text": "Field hockey's FIH Pro League runs annually for men and women between top national teams.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "field-hockey"
+      ]
+    },
+    {
+      "id": "sport-438",
+      "text": "Volleyball Nations League (VNL), launched 2018, succeeded the World League and Grand Prix as the premier annual tournament.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "vnl"
+      ]
+    },
+    {
+      "id": "sport-439",
+      "text": "FIVB Volleyball World Championship is held every 4 years for men and women.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "fivb"
+      ]
+    },
+    {
+      "id": "sport-440",
+      "text": "Curling at the Olympics has been contested since 1998 (men and women) and 2018 (mixed doubles).",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "curling"
+      ]
+    },
+    {
+      "id": "sport-441",
+      "text": "Skeleton was reintroduced to the Winter Olympics in 2002 after a long absence; it is contested headfirst on small sleds.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "sport-442",
+      "text": "Bobsleigh events at the Olympics include 2-man, 4-man, and 2-woman; women's monobob debuted at Beijing 2022.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "bobsleigh"
+      ]
+    },
+    {
+      "id": "sport-443",
+      "text": "Luge differs from skeleton in that competitors lie supine, feet-first; sliding speeds exceed 130 km/h.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "luge"
+      ]
+    },
+    {
+      "id": "sport-444",
+      "text": "Biathlon combines cross-country skiing with rifle shooting at prone and standing targets, with penalty laps for misses.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "biathlon"
+      ]
+    },
+    {
+      "id": "sport-445",
+      "text": "Cricket will return to the Olympic program at LA 2028 after an absence since 1900.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "cricket"
+      ]
+    },
+    {
+      "id": "sport-446",
+      "text": "Lacrosse will be reintroduced to the Olympic program at LA 2028 in the Sixes format.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "lacrosse"
+      ]
+    },
+    {
+      "id": "sport-447",
+      "text": "Flag football will debut at the Olympics at LA 2028.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "flag-football"
+      ]
+    },
+    {
+      "id": "sport-448",
+      "text": "Squash will debut at the Olympics at LA 2028.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "squash"
+      ]
+    },
+    {
+      "id": "sport-449",
+      "text": "Speed skating Olympic events include long-track (400 m oval) and short-track (111 m oval), each with multiple distances.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "speed-skating"
+      ]
+    },
+    {
+      "id": "sport-450",
+      "text": "Figure skating's six-minute warm-up has been used at Olympic competitions since the 1990s; the modern judging system is the IJS adopted in 2004.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "figure-skating"
+      ]
+    },
+    {
+      "id": "sport-451",
+      "text": "Yuzuru Hanyu won back-to-back Olympic men's figure skating golds in 2014 and 2018.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "olympics",
+        "hanyu"
+      ]
+    },
+    {
+      "id": "sport-452",
+      "text": "Mikaela Shiffrin holds the record for most World Cup alpine skiing wins by any skier, having surpassed Ingemar Stenmark's record in 2023.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "alpine",
+        "shiffrin"
+      ]
+    },
+    {
+      "id": "sport-453",
+      "text": "Marcel Hirscher won 8 consecutive overall World Cup alpine skiing titles from 2012 to 2019.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "alpine",
+        "hirscher"
+      ]
+    },
+    {
+      "id": "sport-454",
+      "text": "Lindsey Vonn won 82 World Cup races, the women's record until surpassed by Mikaela Shiffrin.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "alpine",
+        "vonn"
+      ]
+    },
+    {
+      "id": "sport-455",
+      "text": "Tour de Ski is a multi-stage cross-country skiing event in the FIS World Cup.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "nordic",
+        "tdc"
+      ]
+    },
+    {
+      "id": "sport-456",
+      "text": "Ski jumping events are held on Normal Hill (~K90), Large Hill (~K120), and Flying Hill (≥K185) sizes.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "nordic",
+        "ski-jumping"
+      ]
+    },
+    {
+      "id": "sport-457",
+      "text": "MotoGP champion of 2023 was Francesco Bagnaia, defending the title he won in 2022.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "motogp",
+        "bagnaia"
+      ]
+    },
+    {
+      "id": "sport-458",
+      "text": "Valentino Rossi won 9 Grand Prix motorcycle racing world championships across 125cc, 250cc, and MotoGP/500cc.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "motogp",
+        "rossi"
+      ]
+    },
+    {
+      "id": "sport-459",
+      "text": "WRC (World Rally Championship) crowns annual driver and manufacturer champions across stage rallies on varied surfaces.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "motorsport",
+        "wrc"
+      ]
+    },
+    {
+      "id": "sport-460",
+      "text": "Sebastien Loeb won 9 consecutive WRC titles from 2004 to 2012; Sébastien Ogier has won 8.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "motorsport",
+        "loeb-ogier"
+      ]
+    },
+    {
+      "id": "sport-461",
+      "text": "IndyCar's premier event, the Indianapolis 500, is part of motorsport's 'Triple Crown' alongside Monaco GP and Le Mans 24h.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "motorsport",
+        "indycar"
+      ]
+    },
+    {
+      "id": "sport-462",
+      "text": "NASCAR's premier race is the Daytona 500, the season-opening event each February.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "nascar",
+        "daytona"
+      ]
+    },
+    {
+      "id": "sport-463",
+      "text": "Stock car racing legend Richard Petty won 200 NASCAR Cup races and 7 championships, both records.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "nascar",
+        "petty"
+      ]
+    },
+    {
+      "id": "sport-464",
+      "text": "Dale Earnhardt won 7 NASCAR Cup championships before his death at Daytona in 2001.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "nascar",
+        "earnhardt"
+      ]
+    },
+    {
+      "id": "sport-465",
+      "text": "Jimmie Johnson won 5 consecutive NASCAR Cup championships from 2006 to 2010 and a record-tying 7 overall.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "nascar",
+        "johnson"
+      ]
+    },
+    {
+      "id": "sport-466",
+      "text": "FIH Hockey5s is a 5-a-side variant of field hockey; FIH plans wider adoption ahead of LA 2028.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "hockey5s"
+      ]
+    },
+    {
+      "id": "sport-467",
+      "text": "World Athletics Championships have been held biennially since 1991 (after irregular early editions starting 1983).",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "athletics",
+        "worlds"
+      ]
+    },
+    {
+      "id": "sport-468",
+      "text": "Diamond League is the annual elite track and field circuit, comprising 14 meetings worldwide and a final.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "athletics",
+        "diamond-league"
+      ]
+    },
+    {
+      "id": "sport-469",
+      "text": "Wanda Diamond League sponsors many of the major Diamond League meetings, including Eugene's Prefontaine Classic.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "athletics",
+        "diamond-league"
+      ]
+    },
+    {
+      "id": "sport-470",
+      "text": "World Para Athletics Championships, contested biennially, is the top global championship for Paralympic track and field.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "athletics",
+        "para"
+      ]
+    },
+    {
+      "id": "sport-471",
+      "text": "Wheelchair Tennis Grand Slam tournaments are held alongside the regular Grand Slams; the Quad division includes athletes with restrictions in three or more limbs.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "tennis",
+        "wheelchair"
+      ]
+    },
+    {
+      "id": "sport-472",
+      "text": "Esteban Bullrich, Esther Vergeer, and Diede de Groot are among wheelchair tennis's most decorated champions.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "tennis",
+        "wheelchair"
+      ]
+    },
+    {
+      "id": "sport-473",
+      "text": "Squash uses a yellow double-dot ball at professional level for slow bounce, requiring strong shot placement.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "squash"
+      ]
+    },
+    {
+      "id": "sport-474",
+      "text": "Pickleball, invented in 1965 in Washington state, is one of the fastest-growing sports in the U.S. with millions of new players annually.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "pickleball"
+      ]
+    },
+    {
+      "id": "sport-475",
+      "text": "Cornhole has organized professional leagues such as the American Cornhole League with televised events.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "cornhole"
+      ]
+    },
+    {
+      "id": "sport-476",
+      "text": "Disc golf players throw flying discs into raised baskets across courses similar to golf; the sport's professional tour grew rapidly in the 2010s and 2020s.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "disc-golf"
+      ]
+    },
+    {
+      "id": "sport-477",
+      "text": "Australian rules football's Grand Final is held at the Melbourne Cricket Ground each September.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "afl",
+        "grand-final"
+      ]
+    },
+    {
+      "id": "sport-478",
+      "text": "Gaelic football and hurling All-Ireland finals are played at Croke Park, Dublin, each summer.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "gaelic"
+      ]
+    },
+    {
+      "id": "sport-479",
+      "text": "Cricket's One Day International (ODI) format was introduced after rain-affected Tests in the 1970s and standardized at 50 overs per side.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "odi"
+      ]
+    },
+    {
+      "id": "sport-480",
+      "text": "Twenty20 (T20) cricket debuted in English county cricket in 2003 and now dominates global commercial cricket.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "t20"
+      ]
+    },
+    {
+      "id": "sport-481",
+      "text": "World Test Championship final is held at the conclusion of each two-year cycle to crown the top Test cricket nation.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "wtc"
+      ]
+    },
+    {
+      "id": "sport-482",
+      "text": "MS Dhoni led India to victories in the ICC T20 World Cup (2007), Cricket World Cup (2011), and ICC Champions Trophy (2013).",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "dhoni"
+      ]
+    },
+    {
+      "id": "sport-483",
+      "text": "Virat Kohli is widely considered one of the greatest modern batters across all three cricket formats.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "kohli"
+      ]
+    },
+    {
+      "id": "sport-484",
+      "text": "Jasprit Bumrah's unique fast-bowling action has made him one of the world's premier modern fast bowlers across formats.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "bumrah"
+      ]
+    },
+    {
+      "id": "sport-485",
+      "text": "Ben Stokes led England to its first Cricket World Cup title in 2019 and starred in the famed Headingley Test of the same year.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "stokes"
+      ]
+    },
+    {
+      "id": "sport-486",
+      "text": "Steve Smith is widely regarded as one of the greatest Test batters of his generation despite a quirky technique.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "smith"
+      ]
+    },
+    {
+      "id": "sport-487",
+      "text": "Australia won 5 consecutive ICC ODI World Cups (1987, 1999, 2003, 2007, 2015 with Allan Border, Steve Waugh, Ricky Ponting, and Michael Clarke as captains across that span; the 2023 final added another title).",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "australia"
+      ]
+    },
+    {
+      "id": "sport-488",
+      "text": "New Zealand's Black Caps reached three consecutive ICC Cricket World Cup finals (2015, 2019) without winning, but won the inaugural World Test Championship in 2021.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "cricket",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "sport-489",
+      "text": "Boxing's pound-for-pound rankings (P4P) compare fighters across weight classes by skill rather than absolute size.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "boxing",
+        "p4p"
+      ]
+    },
+    {
+      "id": "sport-490",
+      "text": "Heavyweight unification: Oleksandr Usyk became the undisputed world heavyweight champion in 2024 by defeating Tyson Fury, the first since Lennox Lewis in 1999.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "boxing",
+        "usyk"
+      ]
+    },
+    {
+      "id": "sport-491",
+      "text": "Saul 'Canelo' Álvarez became the first undisputed super middleweight champion in the four-belt era in 2021.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "boxing",
+        "canelo"
+      ]
+    },
+    {
+      "id": "sport-492",
+      "text": "Esports prize pools rival many traditional sports; The International 2021 (Dota 2) reached US$40 million.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "esports",
+        "prizes"
+      ]
+    },
+    {
+      "id": "sport-493",
+      "text": "Fortnite's Battle Royale mode launched in 2017 and helped popularize the genre alongside PUBG.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "esports",
+        "fortnite"
+      ]
+    },
+    {
+      "id": "sport-494",
+      "text": "Apex Legends Global Series (ALGS) is the official esports circuit for Respawn's hero shooter battle royale.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "esports",
+        "apex"
+      ]
+    },
+    {
+      "id": "sport-495",
+      "text": "Mobile Legends: Bang Bang M-Series World Championship attracts huge audiences in Southeast Asia.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "esports",
+        "mobile"
+      ]
+    },
+    {
+      "id": "sport-496",
+      "text": "Tetris was first developed by Alexey Pajitnov in 1984 in the Soviet Union; the Tetris World Championship continues annually.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "games",
+        "tetris"
+      ]
+    },
+    {
+      "id": "sport-497",
+      "text": "Speedrunning communities (e.g., Games Done Quick events) raise millions for charity through marathon broadcasts of fast video game playthroughs.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "games",
+        "speedrunning"
+      ]
+    },
+    {
+      "id": "sport-498",
+      "text": "World of Warcraft, launched in 2004, became one of the most successful MMORPGs ever, peaking at over 12 million subscribers.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "games",
+        "wow"
+      ]
+    },
+    {
+      "id": "sport-499",
+      "text": "Minecraft, released in 2011 by Mojang and acquired by Microsoft in 2014, has sold over 300 million copies, the best-selling video game of all time.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "games",
+        "minecraft"
+      ]
+    },
+    {
+      "id": "sport-500",
+      "text": "Grand Theft Auto V is the second-best-selling video game ever, with over 200 million copies sold by 2024.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "games",
+        "gta5"
+      ]
+    },
+    {
+      "id": "sport-501",
+      "text": "Fall sports for U.S. high schools and colleges typically include football, soccer, volleyball, cross country, and field hockey.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "scholastic"
+      ]
+    },
+    {
+      "id": "sport-502",
+      "text": "Title IX (1972) significantly expanded U.S. women's participation in scholastic and intercollegiate athletics.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "title-ix"
+      ]
+    },
+    {
+      "id": "sport-503",
+      "text": "NCAA March Madness men's and women's tournaments crown college basketball champions over three weeks each spring.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "ncaa"
+      ]
+    },
+    {
+      "id": "sport-504",
+      "text": "UConn women's basketball under Geno Auriemma has won 11 NCAA championships, the most of any program.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "ncaa"
+      ]
+    },
+    {
+      "id": "sport-505",
+      "text": "UCLA men's basketball under John Wooden won 10 NCAA championships in 12 seasons (1964-1975), including 7 in a row.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "sports",
+        "ncaa-wooden"
+      ]
+    }
+  ]
+}

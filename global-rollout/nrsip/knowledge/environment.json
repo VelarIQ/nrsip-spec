@@ -1,0 +1,2006 @@
+{
+  "domain": "environment",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "env-001",
+      "text": "Greenhouse gas radiative forcing and climate sensitivity show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "env-002",
+      "text": "Greenhouse gas radiative forcing and climate sensitivity highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "env-003",
+      "text": "Greenhouse gas radiative forcing and climate sensitivity depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "env-004",
+      "text": "Greenhouse gas radiative forcing and climate sensitivity intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "env-005",
+      "text": "Greenhouse gas radiative forcing and climate sensitivity raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "env-006",
+      "text": "Carbon dioxide sources, sinks, and atmospheric lifetime show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-007",
+      "text": "Carbon dioxide sources, sinks, and atmospheric lifetime highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-008",
+      "text": "Carbon dioxide sources, sinks, and atmospheric lifetime depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-009",
+      "text": "Carbon dioxide sources, sinks, and atmospheric lifetime intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-010",
+      "text": "Carbon dioxide sources, sinks, and atmospheric lifetime raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-011",
+      "text": "IPCC assessment reports and scenario methodologies show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "ipcc"
+      ]
+    },
+    {
+      "id": "env-012",
+      "text": "IPCC assessment reports and scenario methodologies highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "ipcc"
+      ]
+    },
+    {
+      "id": "env-013",
+      "text": "IPCC assessment reports and scenario methodologies depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "ipcc"
+      ]
+    },
+    {
+      "id": "env-014",
+      "text": "IPCC assessment reports and scenario methodologies intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "ipcc"
+      ]
+    },
+    {
+      "id": "env-015",
+      "text": "IPCC assessment reports and scenario methodologies raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "ipcc"
+      ]
+    },
+    {
+      "id": "env-016",
+      "text": "Tropical rainforest carbon stocks and fragmentation show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "tropical"
+      ]
+    },
+    {
+      "id": "env-017",
+      "text": "Tropical rainforest carbon stocks and fragmentation highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "tropical"
+      ]
+    },
+    {
+      "id": "env-018",
+      "text": "Tropical rainforest carbon stocks and fragmentation depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "tropical"
+      ]
+    },
+    {
+      "id": "env-019",
+      "text": "Tropical rainforest carbon stocks and fragmentation intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "tropical"
+      ]
+    },
+    {
+      "id": "env-020",
+      "text": "Tropical rainforest carbon stocks and fragmentation raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "tropical"
+      ]
+    },
+    {
+      "id": "env-021",
+      "text": "Coral reef bleaching and ocean heat stress show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "coral"
+      ]
+    },
+    {
+      "id": "env-022",
+      "text": "Coral reef bleaching and ocean heat stress highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "coral"
+      ]
+    },
+    {
+      "id": "env-023",
+      "text": "Coral reef bleaching and ocean heat stress depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "coral"
+      ]
+    },
+    {
+      "id": "env-024",
+      "text": "Coral reef bleaching and ocean heat stress intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "coral"
+      ]
+    },
+    {
+      "id": "env-025",
+      "text": "Coral reef bleaching and ocean heat stress raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "coral"
+      ]
+    },
+    {
+      "id": "env-026",
+      "text": "Arctic tundra permafrost thaw feedback risks shows how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "arctic"
+      ]
+    },
+    {
+      "id": "env-027",
+      "text": "Arctic tundra permafrost thaw feedback risks highlights tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "arctic"
+      ]
+    },
+    {
+      "id": "env-028",
+      "text": "Arctic tundra permafrost thaw feedback risks depends on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "arctic"
+      ]
+    },
+    {
+      "id": "env-029",
+      "text": "Arctic tundra permafrost thaw feedback risks intersects technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "arctic"
+      ]
+    },
+    {
+      "id": "env-030",
+      "text": "Arctic tundra permafrost thaw feedback risks raises ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "arctic"
+      ]
+    },
+    {
+      "id": "env-031",
+      "text": "Wetland ecosystem services and methane dynamics show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "wetland"
+      ]
+    },
+    {
+      "id": "env-032",
+      "text": "Wetland ecosystem services and methane dynamics highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "wetland"
+      ]
+    },
+    {
+      "id": "env-033",
+      "text": "Wetland ecosystem services and methane dynamics depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "wetland"
+      ]
+    },
+    {
+      "id": "env-034",
+      "text": "Wetland ecosystem services and methane dynamics intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "wetland"
+      ]
+    },
+    {
+      "id": "env-035",
+      "text": "Wetland ecosystem services and methane dynamics raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "wetland"
+      ]
+    },
+    {
+      "id": "env-036",
+      "text": "Grassland fire regimes and pastoral land use show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "grassland"
+      ]
+    },
+    {
+      "id": "env-037",
+      "text": "Grassland fire regimes and pastoral land use highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "grassland"
+      ]
+    },
+    {
+      "id": "env-038",
+      "text": "Grassland fire regimes and pastoral land use depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "grassland"
+      ]
+    },
+    {
+      "id": "env-039",
+      "text": "Grassland fire regimes and pastoral land use intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "grassland"
+      ]
+    },
+    {
+      "id": "env-040",
+      "text": "Grassland fire regimes and pastoral land use raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "grassland"
+      ]
+    },
+    {
+      "id": "env-041",
+      "text": "Biodiversity hotspots and endemic species pressures show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "env-042",
+      "text": "Biodiversity hotspots and endemic species pressures highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "env-043",
+      "text": "Biodiversity hotspots and endemic species pressures depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "env-044",
+      "text": "Biodiversity hotspots and endemic species pressures intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "env-045",
+      "text": "Biodiversity hotspots and endemic species pressures raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "env-046",
+      "text": "Species extinction risk criteria and Red List practice show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "species"
+      ]
+    },
+    {
+      "id": "env-047",
+      "text": "Species extinction risk criteria and Red List practice highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "species"
+      ]
+    },
+    {
+      "id": "env-048",
+      "text": "Species extinction risk criteria and Red List practice depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "species"
+      ]
+    },
+    {
+      "id": "env-049",
+      "text": "Species extinction risk criteria and Red List practice intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "species"
+      ]
+    },
+    {
+      "id": "env-050",
+      "text": "Species extinction risk criteria and Red List practice raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "species"
+      ]
+    },
+    {
+      "id": "env-051",
+      "text": "Protected areas, connectivity, and enforcement challenges show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "protected"
+      ]
+    },
+    {
+      "id": "env-052",
+      "text": "Protected areas, connectivity, and enforcement challenges highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "protected"
+      ]
+    },
+    {
+      "id": "env-053",
+      "text": "Protected areas, connectivity, and enforcement challenges depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "protected"
+      ]
+    },
+    {
+      "id": "env-054",
+      "text": "Protected areas, connectivity, and enforcement challenges intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "protected"
+      ]
+    },
+    {
+      "id": "env-055",
+      "text": "Protected areas, connectivity, and enforcement challenges raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "protected"
+      ]
+    },
+    {
+      "id": "env-056",
+      "text": "Air pollution chemistry from NOx, VOCs, and PM2.5 show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "air"
+      ]
+    },
+    {
+      "id": "env-057",
+      "text": "Air pollution chemistry from NOx, VOCs, and PM2.5 highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "air"
+      ]
+    },
+    {
+      "id": "env-058",
+      "text": "Air pollution chemistry from NOx, VOCs, and PM2.5 depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "air"
+      ]
+    },
+    {
+      "id": "env-059",
+      "text": "Air pollution chemistry from NOx, VOCs, and PM2.5 intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "air"
+      ]
+    },
+    {
+      "id": "env-060",
+      "text": "Air pollution chemistry from NOx, VOCs, and PM2.5 raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "air"
+      ]
+    },
+    {
+      "id": "env-061",
+      "text": "Water pollution from nutrients, heavy metals, and pathogens show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "water"
+      ]
+    },
+    {
+      "id": "env-062",
+      "text": "Water pollution from nutrients, heavy metals, and pathogens highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "water"
+      ]
+    },
+    {
+      "id": "env-063",
+      "text": "Water pollution from nutrients, heavy metals, and pathogens depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "water"
+      ]
+    },
+    {
+      "id": "env-064",
+      "text": "Water pollution from nutrients, heavy metals, and pathogens intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "water"
+      ]
+    },
+    {
+      "id": "env-065",
+      "text": "Water pollution from nutrients, heavy metals, and pathogens raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "water"
+      ]
+    },
+    {
+      "id": "env-066",
+      "text": "Soil contamination, brownfields, and remediation science show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "soil"
+      ]
+    },
+    {
+      "id": "env-067",
+      "text": "Soil contamination, brownfields, and remediation science highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "soil"
+      ]
+    },
+    {
+      "id": "env-068",
+      "text": "Soil contamination, brownfields, and remediation science depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "soil"
+      ]
+    },
+    {
+      "id": "env-069",
+      "text": "Soil contamination, brownfields, and remediation science intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "soil"
+      ]
+    },
+    {
+      "id": "env-070",
+      "text": "Soil contamination, brownfields, and remediation science raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "soil"
+      ]
+    },
+    {
+      "id": "env-071",
+      "text": "Plastic waste streams and microplastic pathways show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "plastic"
+      ]
+    },
+    {
+      "id": "env-072",
+      "text": "Plastic waste streams and microplastic pathways highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "plastic"
+      ]
+    },
+    {
+      "id": "env-073",
+      "text": "Plastic waste streams and microplastic pathways depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "plastic"
+      ]
+    },
+    {
+      "id": "env-074",
+      "text": "Plastic waste streams and microplastic pathways intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "plastic"
+      ]
+    },
+    {
+      "id": "env-075",
+      "text": "Plastic waste streams and microplastic pathways raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "plastic"
+      ]
+    },
+    {
+      "id": "env-076",
+      "text": "Solar photovoltaic deployment and grid integration show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "solar"
+      ]
+    },
+    {
+      "id": "env-077",
+      "text": "Solar photovoltaic deployment and grid integration highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "solar"
+      ]
+    },
+    {
+      "id": "env-078",
+      "text": "Solar photovoltaic deployment and grid integration depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "solar"
+      ]
+    },
+    {
+      "id": "env-079",
+      "text": "Solar photovoltaic deployment and grid integration intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "solar"
+      ]
+    },
+    {
+      "id": "env-080",
+      "text": "Solar photovoltaic deployment and grid integration raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "solar"
+      ]
+    },
+    {
+      "id": "env-081",
+      "text": "Onshore and offshore wind power scaling show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "onshore"
+      ]
+    },
+    {
+      "id": "env-082",
+      "text": "Onshore and offshore wind power scaling highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "onshore"
+      ]
+    },
+    {
+      "id": "env-083",
+      "text": "Onshore and offshore wind power scaling depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "onshore"
+      ]
+    },
+    {
+      "id": "env-084",
+      "text": "Onshore and offshore wind power scaling intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "onshore"
+      ]
+    },
+    {
+      "id": "env-085",
+      "text": "Onshore and offshore wind power scaling raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "onshore"
+      ]
+    },
+    {
+      "id": "env-086",
+      "text": "Hydropower environmental tradeoffs and sediment issues show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "hydropower"
+      ]
+    },
+    {
+      "id": "env-087",
+      "text": "Hydropower environmental tradeoffs and sediment issues highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "hydropower"
+      ]
+    },
+    {
+      "id": "env-088",
+      "text": "Hydropower environmental tradeoffs and sediment issues depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "hydropower"
+      ]
+    },
+    {
+      "id": "env-089",
+      "text": "Hydropower environmental tradeoffs and sediment issues intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "hydropower"
+      ]
+    },
+    {
+      "id": "env-090",
+      "text": "Hydropower environmental tradeoffs and sediment issues raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "hydropower"
+      ]
+    },
+    {
+      "id": "env-091",
+      "text": "Geothermal energy resources and induced seismicity debates show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "env-092",
+      "text": "Geothermal energy resources and induced seismicity debates highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "env-093",
+      "text": "Geothermal energy resources and induced seismicity debates depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "env-094",
+      "text": "Geothermal energy resources and induced seismicity debates intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "env-095",
+      "text": "Geothermal energy resources and induced seismicity debates raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "env-096",
+      "text": "Nuclear energy’s carbon profile and waste stewardship show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "env-097",
+      "text": "Nuclear energy’s carbon profile and waste stewardship highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "env-098",
+      "text": "Nuclear energy’s carbon profile and waste stewardship depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "env-099",
+      "text": "Nuclear energy’s carbon profile and waste stewardship intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "env-100",
+      "text": "Nuclear energy’s carbon profile and waste stewardship raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "env-101",
+      "text": "Deforestation drivers from agriculture and commodity chains show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "deforestation"
+      ]
+    },
+    {
+      "id": "env-102",
+      "text": "Deforestation drivers from agriculture and commodity chains highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "deforestation"
+      ]
+    },
+    {
+      "id": "env-103",
+      "text": "Deforestation drivers from agriculture and commodity chains depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "deforestation"
+      ]
+    },
+    {
+      "id": "env-104",
+      "text": "Deforestation drivers from agriculture and commodity chains intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "deforestation"
+      ]
+    },
+    {
+      "id": "env-105",
+      "text": "Deforestation drivers from agriculture and commodity chains raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "deforestation"
+      ]
+    },
+    {
+      "id": "env-106",
+      "text": "Ocean acidification chemistry and shellfish impacts show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "ocean"
+      ]
+    },
+    {
+      "id": "env-107",
+      "text": "Ocean acidification chemistry and shellfish impacts highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "ocean"
+      ]
+    },
+    {
+      "id": "env-108",
+      "text": "Ocean acidification chemistry and shellfish impacts depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "ocean"
+      ]
+    },
+    {
+      "id": "env-109",
+      "text": "Ocean acidification chemistry and shellfish impacts intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "ocean"
+      ]
+    },
+    {
+      "id": "env-110",
+      "text": "Ocean acidification chemistry and shellfish impacts raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "ocean"
+      ]
+    },
+    {
+      "id": "env-111",
+      "text": "Stratospheric ozone recovery and Montreal Protocol legacy show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "stratospheric"
+      ]
+    },
+    {
+      "id": "env-112",
+      "text": "Stratospheric ozone recovery and Montreal Protocol legacy highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "stratospheric"
+      ]
+    },
+    {
+      "id": "env-113",
+      "text": "Stratospheric ozone recovery and Montreal Protocol legacy depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "stratospheric"
+      ]
+    },
+    {
+      "id": "env-114",
+      "text": "Stratospheric ozone recovery and Montreal Protocol legacy intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "stratospheric"
+      ]
+    },
+    {
+      "id": "env-115",
+      "text": "Stratospheric ozone recovery and Montreal Protocol legacy raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "stratospheric"
+      ]
+    },
+    {
+      "id": "env-116",
+      "text": "Sustainability metrics and planetary boundary frameworks show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "env-117",
+      "text": "Sustainability metrics and planetary boundary frameworks highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "env-118",
+      "text": "Sustainability metrics and planetary boundary frameworks depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "env-119",
+      "text": "Sustainability metrics and planetary boundary frameworks intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "env-120",
+      "text": "Sustainability metrics and planetary boundary frameworks raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "env-121",
+      "text": "Circular economy principles for materials and design show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "circular"
+      ]
+    },
+    {
+      "id": "env-122",
+      "text": "Circular economy principles for materials and design highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "circular"
+      ]
+    },
+    {
+      "id": "env-123",
+      "text": "Circular economy principles for materials and design depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "circular"
+      ]
+    },
+    {
+      "id": "env-124",
+      "text": "Circular economy principles for materials and design intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "circular"
+      ]
+    },
+    {
+      "id": "env-125",
+      "text": "Circular economy principles for materials and design raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "circular"
+      ]
+    },
+    {
+      "id": "env-126",
+      "text": "Carbon footprinting scopes for organizations and products show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-127",
+      "text": "Carbon footprinting scopes for organizations and products highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-128",
+      "text": "Carbon footprinting scopes for organizations and products depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-129",
+      "text": "Carbon footprinting scopes for organizations and products intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-130",
+      "text": "Carbon footprinting scopes for organizations and products raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "carbon"
+      ]
+    },
+    {
+      "id": "env-131",
+      "text": "Freshwater scarcity, aquifers, and transboundary rivers show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "env-132",
+      "text": "Freshwater scarcity, aquifers, and transboundary rivers highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "env-133",
+      "text": "Freshwater scarcity, aquifers, and transboundary rivers depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "env-134",
+      "text": "Freshwater scarcity, aquifers, and transboundary rivers intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "env-135",
+      "text": "Freshwater scarcity, aquifers, and transboundary rivers raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "env-136",
+      "text": "Desertification and dryland degradation monitoring show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "desertification"
+      ]
+    },
+    {
+      "id": "env-137",
+      "text": "Desertification and dryland degradation monitoring highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "desertification"
+      ]
+    },
+    {
+      "id": "env-138",
+      "text": "Desertification and dryland degradation monitoring depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "desertification"
+      ]
+    },
+    {
+      "id": "env-139",
+      "text": "Desertification and dryland degradation monitoring intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "desertification"
+      ]
+    },
+    {
+      "id": "env-140",
+      "text": "Desertification and dryland degradation monitoring raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "desertification"
+      ]
+    },
+    {
+      "id": "env-141",
+      "text": "Environmental law enforcement and liability regimes show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-142",
+      "text": "Environmental law enforcement and liability regimes highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-143",
+      "text": "Environmental law enforcement and liability regimes depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-144",
+      "text": "Environmental law enforcement and liability regimes intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-145",
+      "text": "Environmental law enforcement and liability regimes raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-146",
+      "text": "Conservation genetics and small population management show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "conservation"
+      ]
+    },
+    {
+      "id": "env-147",
+      "text": "Conservation genetics and small population management highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "conservation"
+      ]
+    },
+    {
+      "id": "env-148",
+      "text": "Conservation genetics and small population management depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "conservation"
+      ]
+    },
+    {
+      "id": "env-149",
+      "text": "Conservation genetics and small population management intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "env-150",
+      "text": "Conservation genetics and small population management raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "conservation"
+      ]
+    },
+    {
+      "id": "env-151",
+      "text": "Rewilding debates around predators and land tenure show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "rewilding"
+      ]
+    },
+    {
+      "id": "env-152",
+      "text": "Rewilding debates around predators and land tenure highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "rewilding"
+      ]
+    },
+    {
+      "id": "env-153",
+      "text": "Rewilding debates around predators and land tenure depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "rewilding"
+      ]
+    },
+    {
+      "id": "env-154",
+      "text": "Rewilding debates around predators and land tenure intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "rewilding"
+      ]
+    },
+    {
+      "id": "env-155",
+      "text": "Rewilding debates around predators and land tenure raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "rewilding"
+      ]
+    },
+    {
+      "id": "env-156",
+      "text": "Environmental justice and disproportionate exposure burdens show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-157",
+      "text": "Environmental justice and disproportionate exposure burdens highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-158",
+      "text": "Environmental justice and disproportionate exposure burdens depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-159",
+      "text": "Environmental justice and disproportionate exposure burdens intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-160",
+      "text": "Environmental justice and disproportionate exposure burdens raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "environmental"
+      ]
+    },
+    {
+      "id": "env-161",
+      "text": "Green technology innovation and deployment barriers show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "green"
+      ]
+    },
+    {
+      "id": "env-162",
+      "text": "Green technology innovation and deployment barriers highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "green"
+      ]
+    },
+    {
+      "id": "env-163",
+      "text": "Green technology innovation and deployment barriers depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "green"
+      ]
+    },
+    {
+      "id": "env-164",
+      "text": "Green technology innovation and deployment barriers intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "green"
+      ]
+    },
+    {
+      "id": "env-165",
+      "text": "Green technology innovation and deployment barriers raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "green"
+      ]
+    },
+    {
+      "id": "env-166",
+      "text": "Paris Agreement goals, NDCs, and stocktaking cycles show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "paris"
+      ]
+    },
+    {
+      "id": "env-167",
+      "text": "Paris Agreement goals, NDCs, and stocktaking cycles highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "paris"
+      ]
+    },
+    {
+      "id": "env-168",
+      "text": "Paris Agreement goals, NDCs, and stocktaking cycles depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "paris"
+      ]
+    },
+    {
+      "id": "env-169",
+      "text": "Paris Agreement goals, NDCs, and stocktaking cycles intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "paris"
+      ]
+    },
+    {
+      "id": "env-170",
+      "text": "Paris Agreement goals, NDCs, and stocktaking cycles raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "paris"
+      ]
+    },
+    {
+      "id": "env-171",
+      "text": "Kyoto Protocol mechanisms and historical baselines show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "kyoto"
+      ]
+    },
+    {
+      "id": "env-172",
+      "text": "Kyoto Protocol mechanisms and historical baselines highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "kyoto"
+      ]
+    },
+    {
+      "id": "env-173",
+      "text": "Kyoto Protocol mechanisms and historical baselines depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "kyoto"
+      ]
+    },
+    {
+      "id": "env-174",
+      "text": "Kyoto Protocol mechanisms and historical baselines intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "kyoto"
+      ]
+    },
+    {
+      "id": "env-175",
+      "text": "Kyoto Protocol mechanisms and historical baselines raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "kyoto"
+      ]
+    },
+    {
+      "id": "env-176",
+      "text": "Urban heat islands and nature-based cooling solutions show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "urban"
+      ]
+    },
+    {
+      "id": "env-177",
+      "text": "Urban heat islands and nature-based cooling solutions highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "urban"
+      ]
+    },
+    {
+      "id": "env-178",
+      "text": "Urban heat islands and nature-based cooling solutions depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "urban"
+      ]
+    },
+    {
+      "id": "env-179",
+      "text": "Urban heat islands and nature-based cooling solutions intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "urban"
+      ]
+    },
+    {
+      "id": "env-180",
+      "text": "Urban heat islands and nature-based cooling solutions raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "urban"
+      ]
+    },
+    {
+      "id": "env-181",
+      "text": "Agricultural runoff, eutrophication, and dead zones show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "agricultural"
+      ]
+    },
+    {
+      "id": "env-182",
+      "text": "Agricultural runoff, eutrophication, and dead zones highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "agricultural"
+      ]
+    },
+    {
+      "id": "env-183",
+      "text": "Agricultural runoff, eutrophication, and dead zones depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "agricultural"
+      ]
+    },
+    {
+      "id": "env-184",
+      "text": "Agricultural runoff, eutrophication, and dead zones intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "agricultural"
+      ]
+    },
+    {
+      "id": "env-185",
+      "text": "Agricultural runoff, eutrophication, and dead zones raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "agricultural"
+      ]
+    },
+    {
+      "id": "env-186",
+      "text": "Industrial decarbonization pathways for steel and cement show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "governance-data",
+        "industrial"
+      ]
+    },
+    {
+      "id": "env-187",
+      "text": "Industrial decarbonization pathways for steel and cement highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.92,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "industrial"
+      ]
+    },
+    {
+      "id": "env-188",
+      "text": "Industrial decarbonization pathways for steel and cement depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.99,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "industrial"
+      ]
+    },
+    {
+      "id": "env-189",
+      "text": "Industrial decarbonization pathways for steel and cement intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.91,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "industrial"
+      ]
+    },
+    {
+      "id": "env-190",
+      "text": "Industrial decarbonization pathways for steel and cement raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "industrial"
+      ]
+    },
+    {
+      "id": "env-191",
+      "text": "Climate adaptation finance and loss-and-damage discussions show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.9,
+      "tags": [
+        "environment",
+        "governance-data",
+        "climate"
+      ]
+    },
+    {
+      "id": "env-192",
+      "text": "Climate adaptation finance and loss-and-damage discussions highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "climate"
+      ]
+    },
+    {
+      "id": "env-193",
+      "text": "Climate adaptation finance and loss-and-damage discussions depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "climate"
+      ]
+    },
+    {
+      "id": "env-194",
+      "text": "Climate adaptation finance and loss-and-damage discussions intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.96,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "climate"
+      ]
+    },
+    {
+      "id": "env-195",
+      "text": "Climate adaptation finance and loss-and-damage discussions raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "climate"
+      ]
+    },
+    {
+      "id": "env-196",
+      "text": "Marine protected areas and illegal fishing enforcement show how biophysical processes connect to governance, requiring monitoring networks, transparent data, and international cooperation when pollutants and climate forcers cross borders and affect vulnerable communities disproportionately.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "governance-data",
+        "marine"
+      ]
+    },
+    {
+      "id": "env-197",
+      "text": "Marine protected areas and illegal fishing enforcement highlight tradeoffs between economic development and ecosystem integrity, motivating integrated assessments that weigh livelihoods, biodiversity, and long-term resilience rather than optimizing single indicators in isolation.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "development-tradeoffs",
+        "marine"
+      ]
+    },
+    {
+      "id": "env-198",
+      "text": "Marine protected areas and illegal fishing enforcement depend on credible science communication because uncertainty, nonlinear feedbacks, and regional variability complicate simple narratives, yet delay increases exposure risks and narrows options for lower-cost mitigation pathways over time.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "uncertainty-science",
+        "marine"
+      ]
+    },
+    {
+      "id": "env-199",
+      "text": "Marine protected areas and illegal fishing enforcement intersect technology policy through standards, subsidies, and procurement, shaping whether clean energy, circular materials, and efficient buildings diffuse quickly enough to meet temperature targets and air quality goals.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "technology-policy",
+        "marine"
+      ]
+    },
+    {
+      "id": "env-200",
+      "text": "Marine protected areas and illegal fishing enforcement raise ethical questions about intergenerational responsibility, indigenous stewardship rights, and procedural fairness in decisions about land use, conservation funding, and disaster recovery after climate-fueled extreme events.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "ethics-justice",
+        "marine"
+      ]
+    }
+  ]
+}

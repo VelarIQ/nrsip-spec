@@ -1,0 +1,2506 @@
+{
+  "domain": "law",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "law-001",
+      "text": "Separation of powers divides government into legislative, executive, and judicial branches to reduce tyranny risk; overlapping checks exist, but each branch has distinct core functions in many constitutional democracies.",
+      "confidence": 0.9,
+      "tags": [
+        "constitutional",
+        "separation-powers",
+        "governance"
+      ]
+    },
+    {
+      "id": "law-002",
+      "text": "Judicial review allows courts to invalidate laws or actions that violate a constitution; its scope and legitimacy vary by country, with some systems concentrating review in a constitutional court.",
+      "confidence": 0.89,
+      "tags": [
+        "constitutional",
+        "judicial-review",
+        "courts"
+      ]
+    },
+    {
+      "id": "law-003",
+      "text": "Bills of rights enumerate protections such as speech, religion, assembly, and fair trials; courts interpret how broadly rights apply against government action and sometimes private actors depending on jurisdiction.",
+      "confidence": 0.88,
+      "tags": [
+        "constitutional",
+        "rights",
+        "charter"
+      ]
+    },
+    {
+      "id": "law-004",
+      "text": "Due process requires fair procedures before depriving life, liberty, or property; substantive due process debates address whether some rights are fundamental beyond procedural fairness alone.",
+      "confidence": 0.87,
+      "tags": [
+        "constitutional",
+        "due-process",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-005",
+      "text": "Equal protection doctrines scrutinize classifications by race, sex, and other traits; standards range from strict scrutiny to rational basis depending on classification and rights implicated.",
+      "confidence": 0.88,
+      "tags": [
+        "constitutional",
+        "equal-protection",
+        "discrimination"
+      ]
+    },
+    {
+      "id": "law-006",
+      "text": "Federalism allocates authority between national and subnational governments; conflicts arise over preemption, commerce powers, and fundamental rights that bind both levels in different ways.",
+      "confidence": 0.89,
+      "tags": [
+        "constitutional",
+        "federalism",
+        "governance"
+      ]
+    },
+    {
+      "id": "law-007",
+      "text": "Constitutional amendments formalize supermajority processes to change supreme law; informal change also occurs through judicial interpretation, political practice, and evolving norms over time.",
+      "confidence": 0.88,
+      "tags": [
+        "constitutional",
+        "amendments",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "law-008",
+      "text": "Free speech protections balance expression against harms like incitement, defamation, and national security; boundaries differ sharply across democratic systems and historical periods.",
+      "confidence": 0.87,
+      "tags": [
+        "constitutional",
+        "speech",
+        "first-amendment"
+      ]
+    },
+    {
+      "id": "law-009",
+      "text": "Establishment and free exercise clauses address religion and state entanglement; controversies include funding, school prayer, accommodations, and neutrality among faiths and nonbelief.",
+      "confidence": 0.86,
+      "tags": [
+        "constitutional",
+        "religion",
+        "rights"
+      ]
+    },
+    {
+      "id": "law-010",
+      "text": "The Second Amendment in the United States protects individual firearm rights subject to regulation; litigation continues over permissible restrictions, sensitive places, and licensing schemes.",
+      "confidence": 0.85,
+      "tags": [
+        "constitutional",
+        "firearms",
+        "rights"
+      ]
+    },
+    {
+      "id": "law-011",
+      "text": "Fourth Amendment search and seizure doctrine governs warrants, probable cause, and exceptions; digital surveillance raises novel questions about expectations of privacy in data and devices.",
+      "confidence": 0.88,
+      "tags": [
+        "constitutional",
+        "privacy",
+        "criminal-procedure"
+      ]
+    },
+    {
+      "id": "law-012",
+      "text": "Fifth Amendment protections include grand jury indictment in federal cases, double jeopardy, self-incrimination, and takings; Miranda warnings implement custodial interrogation safeguards.",
+      "confidence": 0.88,
+      "tags": [
+        "constitutional",
+        "fifth-amendment",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-013",
+      "text": "Sixth Amendment guarantees speedy and public trial, impartial jury, confrontation, and counsel; practical access to defense resources remains contested in misdemeanor and indigent defense systems.",
+      "confidence": 0.87,
+      "tags": [
+        "constitutional",
+        "sixth-amendment",
+        "trial"
+      ]
+    },
+    {
+      "id": "law-014",
+      "text": "Eighth Amendment cruel and unusual punishment debates include death penalty methods, juvenile sentencing, and bail excessiveness; evolving standards of decency influence interpretation.",
+      "confidence": 0.86,
+      "tags": [
+        "constitutional",
+        "punishment",
+        "rights"
+      ]
+    },
+    {
+      "id": "law-015",
+      "text": "Fourteenth Amendment citizenship and privileges or immunities clauses anchor incorporation debates; selective incorporation applied most Bill of Rights protections to states over the twentieth century.",
+      "confidence": 0.87,
+      "tags": [
+        "constitutional",
+        "fourteenth-amendment",
+        "incorporation"
+      ]
+    },
+    {
+      "id": "law-016",
+      "text": "Commerce clause interpretations expanded national regulatory reach over economic activity; modern doctrine still generates disputes about activity versus inactivity and local versus interstate effects.",
+      "confidence": 0.86,
+      "tags": [
+        "constitutional",
+        "commerce-clause",
+        "regulation"
+      ]
+    },
+    {
+      "id": "law-017",
+      "text": "Nondelegation doctrine questions how much rulemaking authority Congress may assign to agencies; administrative law balances democratic accountability with technical expertise in modern governance.",
+      "confidence": 0.85,
+      "tags": [
+        "constitutional",
+        "administrative-law",
+        "delegation"
+      ]
+    },
+    {
+      "id": "law-018",
+      "text": "Standing doctrine limits who may sue in federal courts, requiring injury in fact, traceability, and redressability; prudential limits further constrain taxpayer and generalized grievance suits.",
+      "confidence": 0.87,
+      "tags": [
+        "constitutional",
+        "standing",
+        "litigation"
+      ]
+    },
+    {
+      "id": "law-019",
+      "text": "Political question doctrine withholds judicial resolution for issues constitutionally committed to elected branches; contours shift with elections law and inter-branch conflicts in practice.",
+      "confidence": 0.85,
+      "tags": [
+        "constitutional",
+        "justiciability",
+        "courts"
+      ]
+    },
+    {
+      "id": "law-020",
+      "text": "Emergency powers statutes and inherent executive authority create tension with civil liberties; oversight, sunset clauses, and legislative veto debates recur after crises expand executive reach.",
+      "confidence": 0.86,
+      "tags": [
+        "constitutional",
+        "emergency-powers",
+        "executive"
+      ]
+    },
+    {
+      "id": "law-021",
+      "text": "Substantive due process and privacy recognize personal autonomy in intimate decisions; doctrinal stability varies, and debates continue about unenumerated rights and historical tradition tests.",
+      "confidence": 0.85,
+      "tags": [
+        "constitutional",
+        "privacy",
+        "substance"
+      ]
+    },
+    {
+      "id": "law-022",
+      "text": "Affirmative action and race-conscious policies trigger strict scrutiny; jurisdictions differ on permissible goals, duration, and metrics for diversity in education and contracting.",
+      "confidence": 0.85,
+      "tags": [
+        "constitutional",
+        "equal-protection",
+        "education"
+      ]
+    },
+    {
+      "id": "law-023",
+      "text": "Voting rights law addresses districting, ID requirements, and minority vote dilution; courts evaluate intent and effects under statutory frameworks and constitutional equality principles.",
+      "confidence": 0.86,
+      "tags": [
+        "constitutional",
+        "voting-rights",
+        "elections"
+      ]
+    },
+    {
+      "id": "law-024",
+      "text": "Takings clauses require just compensation when government appropriates property or regulation goes too far; Penn Central balancing tests weigh economic impact and investment-backed expectations.",
+      "confidence": 0.86,
+      "tags": [
+        "constitutional",
+        "property",
+        "takings"
+      ]
+    },
+    {
+      "id": "law-025",
+      "text": "State constitutional provisions sometimes grant broader rights than federal minima; litigants forum-shop within state courts when state texts and precedents offer stronger protections.",
+      "confidence": 0.87,
+      "tags": [
+        "constitutional",
+        "state-law",
+        "rights"
+      ]
+    },
+    {
+      "id": "law-026",
+      "text": "Actus reus is the voluntary act or unlawful omission required for criminal liability; status crimes are disfavored, and automatism or absence of conduct may negate the act requirement.",
+      "confidence": 0.9,
+      "tags": [
+        "criminal-law",
+        "actus-reus",
+        "elements"
+      ]
+    },
+    {
+      "id": "law-027",
+      "text": "Mens rea refers to culpable mental states such as intent, knowledge, recklessness, or negligence; modern codes often align with Model Penal Code gradations for clarity.",
+      "confidence": 0.9,
+      "tags": [
+        "criminal-law",
+        "mens-rea",
+        "culpability"
+      ]
+    },
+    {
+      "id": "law-028",
+      "text": "Felonies typically carry longer sentences and collateral consequences than misdemeanors; thresholds vary by jurisdiction and may depend on harm amount, weapon use, or prior convictions.",
+      "confidence": 0.89,
+      "tags": [
+        "criminal-law",
+        "felony",
+        "sentencing"
+      ]
+    },
+    {
+      "id": "law-029",
+      "text": "First-degree murder often requires premeditation or special circumstances; second-degree murder covers intentional killings without that planning, while manslaughter reflects reduced culpability.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "homicide",
+        "degrees"
+      ]
+    },
+    {
+      "id": "law-030",
+      "text": "Felony murder attaches liability for deaths during certain felonies in some jurisdictions; reform movements critique disproportionate punishment when the defendant did not intend killing.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "felony-murder",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-031",
+      "text": "Theft offenses distinguish larceny, embezzlement, and false pretenses by how property is taken; robbery adds force or threat, merging property and violent crime elements.",
+      "confidence": 0.88,
+      "tags": [
+        "criminal-law",
+        "theft",
+        "property"
+      ]
+    },
+    {
+      "id": "law-032",
+      "text": "Fraud crimes require misrepresentation, scienter, materiality, and reliance in wire or mail fraud statutes; enforcement intersects with securities regulation and corporate investigations.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "fraud",
+        "white-collar"
+      ]
+    },
+    {
+      "id": "law-033",
+      "text": "Self-defense justifies force when reasonably necessary to prevent imminent unlawful harm; duty to retreat versus stand-your-ground rules vary by jurisdiction and location.",
+      "confidence": 0.88,
+      "tags": [
+        "criminal-law",
+        "self-defense",
+        "justification"
+      ]
+    },
+    {
+      "id": "law-034",
+      "text": "Double jeopardy bars successive prosecutions or punishments for the same offense after acquittal or conviction; separate sovereigns may prosecute under the dual sovereignty doctrine in the United States.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "double-jeopardy",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-035",
+      "text": "Attempt liability punishes substantial steps toward completed crimes when accompanied by requisite intent; abandonment defenses succeed only under limited statutory conditions.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "inchoate",
+        "attempt"
+      ]
+    },
+    {
+      "id": "law-036",
+      "text": "Conspiracy requires agreement and intent to promote illegal objectives; overt act requirements vary, and Pinkerton liability can extend to foreseeable substantive crimes by co-conspirators.",
+      "confidence": 0.85,
+      "tags": [
+        "criminal-law",
+        "conspiracy",
+        "parties"
+      ]
+    },
+    {
+      "id": "law-037",
+      "text": "Insanity defenses apply legal tests like M'Naghten or Model Penal Code formulations; successful outcomes are rare, and civil commitment may follow acquittal by reason of insanity.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "insanity",
+        "defense"
+      ]
+    },
+    {
+      "id": "law-038",
+      "text": "Fourth Amendment exclusionary rule suppresses evidence from unreasonable searches; good faith exceptions and attenuation doctrine limit remedy scope in federal courts.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "exclusionary-rule",
+        "evidence"
+      ]
+    },
+    {
+      "id": "law-039",
+      "text": "Miranda warnings stem from custodial interrogation doctrine; voluntary statements without custody or interrogation may be admissible even without warnings under current precedent.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "miranda",
+        "confession"
+      ]
+    },
+    {
+      "id": "law-040",
+      "text": "Speedy trial rights protect defendants from undue delay; statutes set presumptive periods, while Barker balancing weighs prejudice and prosecution reasons when constitutional claims arise.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "speedy-trial",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-041",
+      "text": "Plea bargaining resolves most criminal cases through negotiated charges and sentences; critiques address coercion, information asymmetry, and innocence risks from trial penalty pressures.",
+      "confidence": 0.88,
+      "tags": [
+        "criminal-law",
+        "plea",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-042",
+      "text": "Sentencing guidelines and mandatory minimums structure judicial discretion; departures and safety valves respond to cooperation, role adjustments, and compassionate release debates.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "sentencing",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-043",
+      "text": "RICO targets ongoing racketeering enterprises through pattern predicates; civil RICO adds treble damages in some private suits, generating complex litigation in business disputes.",
+      "confidence": 0.85,
+      "tags": [
+        "criminal-law",
+        "rico",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "law-044",
+      "text": "Money laundering statutes criminalize concealing proceeds of specified unlawful activity; international cooperation and bank monitoring programs aim to reduce illicit finance flows.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "money-laundering",
+        "finance"
+      ]
+    },
+    {
+      "id": "law-045",
+      "text": "Sex offense registries and residency restrictions aim to reduce recidivism but raise collateral consequences and empirical debates about effectiveness versus stigma and homelessness.",
+      "confidence": 0.85,
+      "tags": [
+        "criminal-law",
+        "registry",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-046",
+      "text": "Domestic violence prosecutions navigate victim cooperation challenges and safety planning; evidence-based policies include warrantless arrest laws, protective orders, specialized courts, and coordinated community services.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "domestic-violence",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-047",
+      "text": "Juvenile justice balances rehabilitation with accountability; transfer to adult court criteria, confidentiality, and brain development science influence ongoing reform discussions.",
+      "confidence": 0.86,
+      "tags": [
+        "criminal-law",
+        "juvenile",
+        "justice"
+      ]
+    },
+    {
+      "id": "law-048",
+      "text": "Entrapment defenses succeed when government induces otherwise unwilling persons to commit crimes; subjective versus objective tests differ on predisposition and official overreach.",
+      "confidence": 0.85,
+      "tags": [
+        "criminal-law",
+        "entrapment",
+        "defense"
+      ]
+    },
+    {
+      "id": "law-049",
+      "text": "Statutes of limitations bar prosecutions after prescribed periods, with tolling for discovery or absence; some crimes like murder may have no limitation in certain jurisdictions.",
+      "confidence": 0.88,
+      "tags": [
+        "criminal-law",
+        "limitations",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-050",
+      "text": "Complicity and aiding and abetting extend liability to those who assist crimes with intent; withdrawal requires timely and complete renunciation under many formulations.",
+      "confidence": 0.87,
+      "tags": [
+        "criminal-law",
+        "accomplice",
+        "liability"
+      ]
+    },
+    {
+      "id": "law-051",
+      "text": "Intentional torts include battery, assault, false imprisonment, and intentional infliction of emotional distress; damages may include compensatory and sometimes punitive awards for egregious conduct.",
+      "confidence": 0.89,
+      "tags": [
+        "torts",
+        "intentional",
+        "civil"
+      ]
+    },
+    {
+      "id": "law-052",
+      "text": "Negligence requires duty, breach, causation, and damages; the reasonable person standard guides breach analysis, while comparative and contributory negligence rules allocate fault among parties.",
+      "confidence": 0.91,
+      "tags": [
+        "torts",
+        "negligence",
+        "standards"
+      ]
+    },
+    {
+      "id": "law-053",
+      "text": "Strict liability applies to abnormally dangerous activities and defective products in many systems; liability exists without fault though causation and defect definitions remain contested.",
+      "confidence": 0.89,
+      "tags": [
+        "torts",
+        "strict-liability",
+        "products"
+      ]
+    },
+    {
+      "id": "law-054",
+      "text": "Contract formation needs offer, acceptance, and consideration in common law systems; mutual assent may fail when terms are indefinite or when mistakes are material and bilateral.",
+      "confidence": 0.9,
+      "tags": [
+        "contracts",
+        "formation",
+        "civil"
+      ]
+    },
+    {
+      "id": "law-055",
+      "text": "Breach remedies include expectation damages to put the injured party in the position of performance; reliance and restitution measures apply when expectation is impractical or unprovable.",
+      "confidence": 0.89,
+      "tags": [
+        "contracts",
+        "remedies",
+        "damages"
+      ]
+    },
+    {
+      "id": "law-056",
+      "text": "Specific performance orders unique goods or real estate conveyance when money damages are inadequate; courts refuse coercion when performance would be overly burdensome or inequitable.",
+      "confidence": 0.88,
+      "tags": [
+        "contracts",
+        "specific-performance",
+        "equity"
+      ]
+    },
+    {
+      "id": "law-057",
+      "text": "Anticipatory repudiation allows non-breaching parties to sue immediately when the other clearly renounces obligations; adequate assurance doctrines address insecurity before performance dates.",
+      "confidence": 0.87,
+      "tags": [
+        "contracts",
+        "repudiation",
+        "ucc"
+      ]
+    },
+    {
+      "id": "law-058",
+      "text": "Liquidated damages clauses must approximate actual harm rather than penalize; unconscionability and public policy may void excessive stipulated sums in consumer and employment settings.",
+      "confidence": 0.86,
+      "tags": [
+        "contracts",
+        "damages",
+        "clause"
+      ]
+    },
+    {
+      "id": "law-059",
+      "text": "Misrepresentation and fraud vitiate consent when false statements induce reliance; rescission and tort damages differ depending on scienter and whether the misstatement was of fact.",
+      "confidence": 0.88,
+      "tags": [
+        "contracts",
+        "fraud",
+        "rescission"
+      ]
+    },
+    {
+      "id": "law-060",
+      "text": "Statute of frauds requires certain agreements to be written, including land sales and long-term guarantees; partial performance exceptions vary and prevent unjust outcomes in some cases.",
+      "confidence": 0.87,
+      "tags": [
+        "contracts",
+        "statute-of-frauds",
+        "writing"
+      ]
+    },
+    {
+      "id": "law-061",
+      "text": "Products liability merges tort and warranty theories; design defect tests include risk-utility balancing and consumer expectations approaches depending on jurisdiction.",
+      "confidence": 0.88,
+      "tags": [
+        "torts",
+        "products",
+        "liability"
+      ]
+    },
+    {
+      "id": "law-062",
+      "text": "Medical malpractice applies professional negligence standards with expert testimony on customary practice; informed consent claims address material risks omitted during disclosure.",
+      "confidence": 0.89,
+      "tags": [
+        "torts",
+        "malpractice",
+        "professional"
+      ]
+    },
+    {
+      "id": "law-063",
+      "text": "Premises liability duties differ for invitees, licensees, and trespassers in traditional common law; child attractive nuisance doctrines protect young entrants to hazardous conditions.",
+      "confidence": 0.87,
+      "tags": [
+        "torts",
+        "premises",
+        "duty"
+      ]
+    },
+    {
+      "id": "law-064",
+      "text": "Defamation requires false statements harming reputation, with public official and figure plaintiffs showing actual malice about falsity or reckless disregard in U.S. constitutional doctrine.",
+      "confidence": 0.88,
+      "tags": [
+        "torts",
+        "defamation",
+        "speech"
+      ]
+    },
+    {
+      "id": "law-065",
+      "text": "Privacy torts include intrusion upon seclusion and public disclosure of private facts; digital publication and Section 230 complicate intermediary liability for user content online.",
+      "confidence": 0.85,
+      "tags": [
+        "torts",
+        "privacy",
+        "media"
+      ]
+    },
+    {
+      "id": "law-066",
+      "text": "Class actions aggregate small claims when common issues predominate; certification, notice, settlement fairness hearings, and objector rights structure aggregate litigation safeguards.",
+      "confidence": 0.87,
+      "tags": [
+        "civil-procedure",
+        "class-action",
+        "aggregated"
+      ]
+    },
+    {
+      "id": "law-067",
+      "text": "Res judicata and collateral estoppel prevent relitigating decided issues between the same parties; issue preclusion requires actually litigated and necessary determinations in prior suits.",
+      "confidence": 0.88,
+      "tags": [
+        "civil-procedure",
+        "preclusion",
+        "finality"
+      ]
+    },
+    {
+      "id": "law-068",
+      "text": "Summary judgment resolves cases without trial when no genuine dispute exists on material facts; credibility determinations and inferences usually favor nonmovants at this stage.",
+      "confidence": 0.89,
+      "tags": [
+        "civil-procedure",
+        "summary-judgment",
+        "discovery"
+      ]
+    },
+    {
+      "id": "law-069",
+      "text": "Discovery includes depositions, interrogatories, and document production; practical proportionality limits and protective orders balance transparency with privacy and burden concerns.",
+      "confidence": 0.88,
+      "tags": [
+        "civil-procedure",
+        "discovery",
+        "evidence"
+      ]
+    },
+    {
+      "id": "law-070",
+      "text": "Arbitration agreements waive jury trials when valid under contract and statutory protections; consumer and employment arbitration debates focus on fairness, transparency, and class waivers.",
+      "confidence": 0.86,
+      "tags": [
+        "adr",
+        "arbitration",
+        "contracts"
+      ]
+    },
+    {
+      "id": "law-071",
+      "text": "Insurance law addresses coverage interpretation, bad faith claims, and duty to defend; exclusions for intentional acts and pollution trigger frequent coverage litigation.",
+      "confidence": 0.87,
+      "tags": [
+        "insurance",
+        "coverage",
+        "contracts"
+      ]
+    },
+    {
+      "id": "law-072",
+      "text": "Unjust enrichment provides restitution when defendants retain benefits without valid contractual basis; quasi-contract claims measure value transferred rather than promised expectations.",
+      "confidence": 0.87,
+      "tags": [
+        "restitution",
+        "unjust-enrichment",
+        "equity"
+      ]
+    },
+    {
+      "id": "law-073",
+      "text": "Equitable remedies include injunctions to prevent ongoing harm; balancing hardships and public interest shapes whether courts grant prohibitory or mandatory injunctions with bond requirements.",
+      "confidence": 0.88,
+      "tags": [
+        "equity",
+        "injunction",
+        "remedies"
+      ]
+    },
+    {
+      "id": "law-074",
+      "text": "Joint and several liability makes any tortfeasor responsible for the full harm among solvent defendants in some jurisdictions; contribution actions reallocate shares among wrongdoers afterward.",
+      "confidence": 0.86,
+      "tags": [
+        "torts",
+        "joint-liability",
+        "damages"
+      ]
+    },
+    {
+      "id": "law-075",
+      "text": "Wrongful death statutes authorize survivors to recover for lost support and consortium; damage caps and beneficiary definitions vary widely across states and countries.",
+      "confidence": 0.87,
+      "tags": [
+        "torts",
+        "wrongful-death",
+        "damages"
+      ]
+    },
+    {
+      "id": "law-076",
+      "text": "The UN Charter prohibits aggressive war and authorizes Security Council measures for threats to peace; collective security tensions persist with veto politics and enforcement limits.",
+      "confidence": 0.88,
+      "tags": [
+        "international-law",
+        "un-charter",
+        "security"
+      ]
+    },
+    {
+      "id": "law-077",
+      "text": "Geneva Conventions protect wounded, prisoners, and civilians in armed conflict; Additional Protocols expand protections for civilians and combatant status determinations in modern warfare.",
+      "confidence": 0.89,
+      "tags": [
+        "international-law",
+        "geneva",
+        "humanitarian"
+      ]
+    },
+    {
+      "id": "law-078",
+      "text": "The International Criminal Court prosecutes genocide, crimes against humanity, war crimes, and aggression under the Rome Statute; complementarity leaves primary responsibility to national systems first.",
+      "confidence": 0.88,
+      "tags": [
+        "international-law",
+        "icc",
+        "accountability"
+      ]
+    },
+    {
+      "id": "law-079",
+      "text": "State sovereignty includes territorial integrity and nonintervention norms tempered by human rights law and responsibility to protect debates after mass atrocities.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "sovereignty",
+        "human-rights"
+      ]
+    },
+    {
+      "id": "law-080",
+      "text": "International humanitarian law distinguishes combatants and civilians, proportionality in attacks, and precautions; modern urban warfare challenges compliance with distinction principles.",
+      "confidence": 0.87,
+      "tags": [
+        "international-law",
+        "ihl",
+        "armed-conflict"
+      ]
+    },
+    {
+      "id": "law-081",
+      "text": "Law of the Sea treaties allocate navigational rights, exclusive economic zones, continental shelf claims, and dispute settlement; freedom of navigation operations assert interpretations against excessive claims.",
+      "confidence": 0.87,
+      "tags": [
+        "international-law",
+        "unclos",
+        "maritime"
+      ]
+    },
+    {
+      "id": "law-082",
+      "text": "Treaty formation under the Vienna Convention on the Law of Treaties addresses consent, reservations, interpretation, and termination; pacta sunt servanda underpins stability of obligations.",
+      "confidence": 0.88,
+      "tags": [
+        "international-law",
+        "treaties",
+        "vclt"
+      ]
+    },
+    {
+      "id": "law-083",
+      "text": "Customary international law emerges from general practice accepted as law; persistent objectors may resist new customs if consistently opposed, though debates continue on scope.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "custom",
+        "sources"
+      ]
+    },
+    {
+      "id": "law-084",
+      "text": "Universal jurisdiction allows states to prosecute certain international crimes regardless of territorial connection; political and evidentiary hurdles remain significant in practice.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "jurisdiction",
+        "crimes"
+      ]
+    },
+    {
+      "id": "law-085",
+      "text": "International human rights treaties create reporting mechanisms and optional protocols; regional systems in Europe, the Americas, and Africa offer courts or commissions with varying remedies.",
+      "confidence": 0.87,
+      "tags": [
+        "international-law",
+        "human-rights",
+        "treaties"
+      ]
+    },
+    {
+      "id": "law-086",
+      "text": "Refugee law under the 1951 Convention defines persecution grounds and non-refoulement obligations; safe third country rules and border externalization complicate protection in practice.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "refugees",
+        "protection"
+      ]
+    },
+    {
+      "id": "law-087",
+      "text": "International trade law through the WTO addresses tariffs, subsidies, and dispute settlement; panels and appellate review interpret agreements with authorized retaliation for breaches.",
+      "confidence": 0.87,
+      "tags": [
+        "international-law",
+        "trade",
+        "wto"
+      ]
+    },
+    {
+      "id": "law-088",
+      "text": "International investment arbitration resolves investor–state disputes under treaties; critiques cite regulatory chill, inconsistent awards, and transparency deficits leading to reform efforts.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "investment",
+        "arbitration"
+      ]
+    },
+    {
+      "id": "law-089",
+      "text": "Diplomatic immunity shields accredited agents from host state criminal jurisdiction; abuse cases generate diplomatic protests though functional necessity underpins the regime.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "diplomacy",
+        "immunity"
+      ]
+    },
+    {
+      "id": "law-090",
+      "text": "State responsibility rules address attribution of conduct to states and circumstances precluding wrongfulness; countermeasures must be proportional and temporary under ILC articles.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "state-responsibility",
+        "remedies"
+      ]
+    },
+    {
+      "id": "law-091",
+      "text": "International environmental law includes climate agreements, biodiversity conventions, and transboundary harm principles; compliance often depends on national implementation and financing transfers.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "environment",
+        "climate"
+      ]
+    },
+    {
+      "id": "law-092",
+      "text": "Law of armed conflict regulates weapons prohibitions like chemical arms and certain cluster munitions under treaty regimes; enforcement remains challenging in asymmetric conflicts.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "weapons",
+        "treaties"
+      ]
+    },
+    {
+      "id": "law-093",
+      "text": "International organizations possess limited personality and immunity; constituent treaties define powers, while responsibility for wrongful acts involves complex attribution analyses.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "organizations",
+        "immunity"
+      ]
+    },
+    {
+      "id": "law-094",
+      "text": "Maritime boundary delimitation uses equidistance and relevant circumstances for continental shelves and EEZs; ICJ and ITLOS decisions provide precedents though facts differ per dispute.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "maritime",
+        "delimitation"
+      ]
+    },
+    {
+      "id": "law-095",
+      "text": "Sanctions regimes coordinate export controls, asset freezes, and travel bans against targeted persons; private sector screening aims to prevent evasion though overcompliance risks arise.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "sanctions",
+        "compliance"
+      ]
+    },
+    {
+      "id": "law-096",
+      "text": "International criminal tribunals ad hoc for former Yugoslavia and Rwanda advanced accountability; legacy issues include witness protection, sentencing practices, and completion strategies.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "criminal-tribunals",
+        "accountability"
+      ]
+    },
+    {
+      "id": "law-097",
+      "text": "Armed humanitarian intervention debates pit sovereignty against atrocity prevention; Security Council authorization distinguishes contested interventions from unauthorized uses of force.",
+      "confidence": 0.85,
+      "tags": [
+        "international-law",
+        "intervention",
+        "ethics"
+      ]
+    },
+    {
+      "id": "law-098",
+      "text": "International human rights law interacts with domestic constitutional rights; monist and dualist systems differ on whether treaties are self-executing without implementing legislation.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "human-rights",
+        "domestic"
+      ]
+    },
+    {
+      "id": "law-099",
+      "text": "Law of treaties interpretation uses good faith and ordinary meaning in context; supplementary means include travaux préparatoires when ambiguity persists after textual analysis.",
+      "confidence": 0.87,
+      "tags": [
+        "international-law",
+        "interpretation",
+        "vclt"
+      ]
+    },
+    {
+      "id": "law-100",
+      "text": "International humanitarian law protections for medical missions require respect and assistance; attacks on hospitals in conflict zones trigger investigations and accountability pathways.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "ihl",
+        "medical"
+      ]
+    },
+    {
+      "id": "law-101",
+      "text": "Patents grant exclusive rights to useful, novel, and nonobvious inventions for limited terms; claims define scope, while enablement and written description doctrines police disclosure adequacy.",
+      "confidence": 0.89,
+      "tags": [
+        "ip",
+        "patents",
+        "claims"
+      ]
+    },
+    {
+      "id": "law-102",
+      "text": "Copyright protects original expression fixed in tangible media, not ideas or facts; fair use in the United States balances purpose, nature, amount, and market effects in multi-factor tests.",
+      "confidence": 0.88,
+      "tags": [
+        "ip",
+        "copyright",
+        "fair-use"
+      ]
+    },
+    {
+      "id": "law-103",
+      "text": "Trademarks protect source-identifying signs against confusing similarity; likelihood of confusion analyses weigh mark strength, similarity, channels, and actual confusion evidence.",
+      "confidence": 0.89,
+      "tags": [
+        "ip",
+        "trademark",
+        "confusion"
+      ]
+    },
+    {
+      "id": "law-104",
+      "text": "Trade secret law protects confidential information deriving economic value from secrecy; reasonable measures and misappropriation definitions underpin remedies including injunctions and damages.",
+      "confidence": 0.88,
+      "tags": [
+        "ip",
+        "trade-secrets",
+        "uniform-act"
+      ]
+    },
+    {
+      "id": "law-105",
+      "text": "The DMCA safe harbor shields online service providers from monetary liability for user infringement when they implement notice-and-takedown and meet eligibility requirements.",
+      "confidence": 0.86,
+      "tags": [
+        "ip",
+        "dmca",
+        "internet"
+      ]
+    },
+    {
+      "id": "law-106",
+      "text": "Patent trolls acquire portfolios to assert infringement without practicing inventions; reform debates address fee shifting, heightened pleading, and inter partes review procedures at the PTAB.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "patents",
+        "litigation"
+      ]
+    },
+    {
+      "id": "law-107",
+      "text": "Open source licenses like GPL and Apache grant broad use with conditions on distribution and attribution; compliance programs manage copyleft and patent grant clauses in software supply chains.",
+      "confidence": 0.87,
+      "tags": [
+        "ip",
+        "open-source",
+        "licensing"
+      ]
+    },
+    {
+      "id": "law-108",
+      "text": "Design patents protect ornamental appearance of articles; functionality limits prevent monopolizing utilitarian features essential to use, overlapping occasionally with trade dress.",
+      "confidence": 0.86,
+      "tags": [
+        "ip",
+        "design",
+        "patents"
+      ]
+    },
+    {
+      "id": "law-109",
+      "text": "Plant Variety Protection and utility patents cover sexually reproduced plants when novelty and distinctness standards are met; farmers’ seed saving exceptions vary by regime.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "agriculture",
+        "patents"
+      ]
+    },
+    {
+      "id": "law-110",
+      "text": "Copyright term extensions shifted public domain timelines; debates weigh creator incentives against access costs for libraries, education, and cultural reuse.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "copyright",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-111",
+      "text": "Prior art invalidates patents when inventions were known or obvious; inter partes review allows administrative challenges with different claim construction standards than district courts historically.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "patents",
+        "validity"
+      ]
+    },
+    {
+      "id": "law-112",
+      "text": "Trademark dilution protects famous marks from blurring or tarnishment even absent confusion; niche fame thresholds and noncommercial speech carveouts complicate application.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "trademark",
+        "dilution"
+      ]
+    },
+    {
+      "id": "law-113",
+      "text": "Software copyright protects expression while algorithms may be patented if statutory subject matter tests are met; abstraction-filtration-comparison filters code similarity in infringement suits.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "software",
+        "copyright"
+      ]
+    },
+    {
+      "id": "law-114",
+      "text": "Trade dress protects product appearance when nonfunctional and distinctive; secondary meaning requirements for descriptive trade dress resemble trademark acquisition doctrines.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "trade-dress",
+        "unfair-competition"
+      ]
+    },
+    {
+      "id": "law-115",
+      "text": "Moral rights in civil law jurisdictions protect attribution and integrity of works; U.S. law recognizes limited VARA rights for visual art, narrower than European paradigms.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "moral-rights",
+        "copyright"
+      ]
+    },
+    {
+      "id": "law-116",
+      "text": "Standard essential patents commit to FRAND licensing in telecom standards; disputes arise over royalty bases, nondiscrimination, and injunction availability against willing licensees.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "sep",
+        "standards"
+      ]
+    },
+    {
+      "id": "law-117",
+      "text": "Secondary liability includes contributory infringement for material contributions to direct infringement and vicarious liability with financial interest and supervision rights.",
+      "confidence": 0.86,
+      "tags": [
+        "ip",
+        "secondary-liability",
+        "copyright"
+      ]
+    },
+    {
+      "id": "law-118",
+      "text": "Patent marking and false marking inform the public about patent coverage; virtual marking via URLs became common for online products under modern practice.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "patents",
+        "notice"
+      ]
+    },
+    {
+      "id": "law-119",
+      "text": "Work for hire doctrines allocate copyright ownership to employers for employee works within scope; independent contractor agreements require signed contracts for certain commissioned categories.",
+      "confidence": 0.86,
+      "tags": [
+        "ip",
+        "copyright",
+        "ownership"
+      ]
+    },
+    {
+      "id": "law-120",
+      "text": "Geographical indications protect names tied to place and qualities like Champagne; EU systems differ from U.S. certification marks though policy goals overlap in consumer protection.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "geographical-indications",
+        "trademark"
+      ]
+    },
+    {
+      "id": "law-121",
+      "text": "Antitrust and IP intersect when licensing restrains trade; misuse doctrine and rule of reason analyses evaluate exclusivity, tying, and royalty stacking in technology markets.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "antitrust",
+        "licensing"
+      ]
+    },
+    {
+      "id": "law-122",
+      "text": "Orphan works projects seek limits on statutory damages when owners are unfindable; legislative proposals balance rights holder interests with cultural digitization goals.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "copyright",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-123",
+      "text": "Biotechnology patents cover isolated DNA sequences when markedly different from natural products under evolving Supreme Court precedent; diagnostic method claims face subject matter hurdles.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "biotech",
+        "patents"
+      ]
+    },
+    {
+      "id": "law-124",
+      "text": "Copyright registration prerequisites for U.S. infringement suits and enhanced damages incentivize timely filing; online group registration options streamline mass photography portfolios.",
+      "confidence": 0.85,
+      "tags": [
+        "ip",
+        "copyright",
+        "registration"
+      ]
+    },
+    {
+      "id": "law-125",
+      "text": "International IP treaties like TRIPS set minimum standards WTO members must implement; flexibilities include compulsory licensing for patents under public health safeguards.",
+      "confidence": 0.87,
+      "tags": [
+        "ip",
+        "trips",
+        "international"
+      ]
+    },
+    {
+      "id": "law-126",
+      "text": "Incorporation creates a legal entity separate from owners, limiting shareholder liability absent piercing doctrines for fraud, undercapitalization, or alter ego findings in close corporations.",
+      "confidence": 0.89,
+      "tags": [
+        "corporate-law",
+        "incorporation",
+        "liability"
+      ]
+    },
+    {
+      "id": "law-127",
+      "text": "LLCs combine partnership tax flexibility with limited liability; operating agreements allocate management, distributions, and fiduciary duties unless statutory defaults apply.",
+      "confidence": 0.88,
+      "tags": [
+        "corporate-law",
+        "llc",
+        "entities"
+      ]
+    },
+    {
+      "id": "law-128",
+      "text": "Fiduciary duties of loyalty and care bind directors and officers; business judgment rule protects informed good faith decisions absent self-dealing or gross negligence.",
+      "confidence": 0.89,
+      "tags": [
+        "corporate-law",
+        "fiduciary",
+        "directors"
+      ]
+    },
+    {
+      "id": "law-129",
+      "text": "Shareholder derivative suits pursue corporate claims officers refuse; demand futility tests and special litigation committees gate abusive strike suits while policing insider wrongdoing.",
+      "confidence": 0.86,
+      "tags": [
+        "corporate-law",
+        "derivative",
+        "governance"
+      ]
+    },
+    {
+      "id": "law-130",
+      "text": "M&A transactions structure representations, indemnities, escrow, and material adverse change clauses; antitrust filings and foreign investment reviews may condition closing timelines.",
+      "confidence": 0.87,
+      "tags": [
+        "corporate-law",
+        "ma",
+        "transactions"
+      ]
+    },
+    {
+      "id": "law-131",
+      "text": "Antitrust law prohibits unreasonable restraints of trade and monopolization; rule of reason versus per se treatment depends on conduct type like price fixing versus vertical restraints.",
+      "confidence": 0.88,
+      "tags": [
+        "antitrust",
+        "competition",
+        "restraints"
+      ]
+    },
+    {
+      "id": "law-132",
+      "text": "Securities law mandates disclosure in registered offerings and periodic reports; Rule 10b-5 prohibits deceptive devices in connection with securities purchases or sales.",
+      "confidence": 0.88,
+      "tags": [
+        "securities",
+        "disclosure",
+        "fraud"
+      ]
+    },
+    {
+      "id": "law-133",
+      "text": "Insider trading liability attaches to trading on material nonpublic information in breach of duty; tippee liability requires gift or personal benefit tests under evolving precedent.",
+      "confidence": 0.85,
+      "tags": [
+        "securities",
+        "insider-trading",
+        "enforcement"
+      ]
+    },
+    {
+      "id": "law-134",
+      "text": "Proxy contests and activist campaigns challenge board composition; poison pills and staggered boards serve defensive tactics subject to fiduciary review and investor pressure.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "governance",
+        "activism"
+      ]
+    },
+    {
+      "id": "law-135",
+      "text": "Benefit corporations embed explicit public benefit purposes alongside profit; fiduciary duties may expand to consider stakeholder interests under enabling statutes.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "benefit-corp",
+        "governance"
+      ]
+    },
+    {
+      "id": "law-136",
+      "text": "Corporate opportunity doctrine prevents insiders from usurping deals belonging to the corporation; safe harbors exist with disclosure and disinterested approval in some jurisdictions.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "fiduciary",
+        "opportunity"
+      ]
+    },
+    {
+      "id": "law-137",
+      "text": "Secured transactions under Article 9 perfect security interests via filing, possession, or control; priority contests follow first-to-file-or-perfect rules with nuanced exceptions.",
+      "confidence": 0.87,
+      "tags": [
+        "commercial-law",
+        "secured-transactions",
+        "ucc"
+      ]
+    },
+    {
+      "id": "law-138",
+      "text": "Bankruptcy reorganizations under Chapter 11 propose plans dividing creditors into classes; cramdown imposes plans on dissenting classes meeting statutory tests and absolute priority rules.",
+      "confidence": 0.86,
+      "tags": [
+        "bankruptcy",
+        "reorganization",
+        "chapter-11"
+      ]
+    },
+    {
+      "id": "law-139",
+      "text": "Officer and director indemnification and D&O insurance allocate litigation risk; exclusions apply to deliberate fraud or illegal dividends depending on policy language.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "insurance",
+        "indemnity"
+      ]
+    },
+    {
+      "id": "law-140",
+      "text": "Corporate charters and bylaws set quorum, voting, and forum selection; exclusive federal forum provisions for Securities Act claims generated Delaware validation debates.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "charter",
+        "litigation"
+      ]
+    },
+    {
+      "id": "law-141",
+      "text": "Joint ventures combine resources through contractual alliances or new entities; antitrust and tax structuring influence choice between partnership taxation versus corporate forms.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "joint-venture",
+        "tax"
+      ]
+    },
+    {
+      "id": "law-142",
+      "text": "Dividend legality tests cover solvency and balance sheet surplus; fraudulent transfer law may claw back distributions that leave entities insolvent for creditor protection.",
+      "confidence": 0.86,
+      "tags": [
+        "corporate-law",
+        "dividends",
+        "creditors"
+      ]
+    },
+    {
+      "id": "law-143",
+      "text": "Tender offers and takeover defenses like rights plans implicate fiduciary duties; Revlon duties may require auction processes when sale is inevitable.",
+      "confidence": 0.85,
+      "tags": [
+        "corporate-law",
+        "takeover",
+        "fiduciary"
+      ]
+    },
+    {
+      "id": "law-144",
+      "text": "Corporate criminal liability attaches through respondeat superior for employee crimes within scope; compliance programs influence prosecution decisions and fines under guidelines.",
+      "confidence": 0.86,
+      "tags": [
+        "corporate-law",
+        "compliance",
+        "criminal"
+      ]
+    },
+    {
+      "id": "law-145",
+      "text": "Choice of entity decisions weigh taxation, governance, transfer restrictions, and exit rights; S corporations and partnerships differ in eligibility and passive income limitations.",
+      "confidence": 0.86,
+      "tags": [
+        "corporate-law",
+        "tax",
+        "entities"
+      ]
+    },
+    {
+      "id": "law-146",
+      "text": "At-will employment allows termination for any lawful reason without notice in many U.S. states; public policy, contract, and statutory exceptions protect whistleblowers and anti-discrimination rights.",
+      "confidence": 0.88,
+      "tags": [
+        "employment",
+        "at-will",
+        "termination"
+      ]
+    },
+    {
+      "id": "law-147",
+      "text": "Title VII prohibits employment discrimination based on race, color, religion, sex, and national origin; disparate treatment and disparate impact theories address intentional and neutral practices with unequal effects.",
+      "confidence": 0.89,
+      "tags": [
+        "employment",
+        "title-vii",
+        "discrimination"
+      ]
+    },
+    {
+      "id": "law-148",
+      "text": "The ADA requires reasonable accommodations for qualified individuals with disabilities unless undue hardship results; interactive process documentation helps defend failure-to-accommodate claims.",
+      "confidence": 0.88,
+      "tags": [
+        "employment",
+        "ada",
+        "accommodation"
+      ]
+    },
+    {
+      "id": "law-149",
+      "text": "OSHA mandates safe workplaces through federal standards, inspections, and whistleblower protections; general duty clauses cover recognized hazards without specific regulations.",
+      "confidence": 0.87,
+      "tags": [
+        "employment",
+        "osha",
+        "safety"
+      ]
+    },
+    {
+      "id": "law-150",
+      "text": "Workers compensation systems provide no-fault benefits for work-related injuries in exchange for limited employer liability; exclusivity bars most tort suits except intentional harm exceptions.",
+      "confidence": 0.89,
+      "tags": [
+        "employment",
+        "workers-comp",
+        "benefits"
+      ]
+    },
+    {
+      "id": "law-151",
+      "text": "Whistleblower statutes like SOX and False Claims Act protect reporting fraud; anti-retaliation provisions require timely complaints and causal linkage evidence.",
+      "confidence": 0.87,
+      "tags": [
+        "employment",
+        "whistleblower",
+        "retaliation"
+      ]
+    },
+    {
+      "id": "law-152",
+      "text": "Non-compete clauses restrict post-employment competition where reasonable in scope, geography, and duration; states increasingly ban or strictly limit low-wage worker covenants.",
+      "confidence": 0.86,
+      "tags": [
+        "employment",
+        "non-compete",
+        "contracts"
+      ]
+    },
+    {
+      "id": "law-153",
+      "text": "Fair Labor Standards Act governs minimum wage, overtime, and child labor; exempt status turns on salary basis and duties tests for executive, administrative, and professional employees.",
+      "confidence": 0.88,
+      "tags": [
+        "employment",
+        "flsa",
+        "overtime"
+      ]
+    },
+    {
+      "id": "law-154",
+      "text": "Collective bargaining under NLRA requires good faith negotiations over mandatory subjects; unfair labor practice charges address interference, discrimination, and refusal to bargain.",
+      "confidence": 0.87,
+      "tags": [
+        "employment",
+        "labor",
+        "union"
+      ]
+    },
+    {
+      "id": "law-155",
+      "text": "ERISA governs private benefit plans with fiduciary duties, reporting, and enforcement; preemption limits state laws relating to employee benefit plans with exceptions.",
+      "confidence": 0.86,
+      "tags": [
+        "employment",
+        "erisa",
+        "benefits"
+      ]
+    },
+    {
+      "id": "law-156",
+      "text": "Family and medical leave laws provide job-protected unpaid leave for qualifying reasons; eligibility thresholds by employer size and tenure vary between federal and state programs.",
+      "confidence": 0.87,
+      "tags": [
+        "employment",
+        "fmla",
+        "leave"
+      ]
+    },
+    {
+      "id": "law-157",
+      "text": "Sexual harassment law distinguishes quid pro quo and hostile environment claims; employer liability depends on supervisory status and prompt corrective action for known harassment.",
+      "confidence": 0.87,
+      "tags": [
+        "employment",
+        "harassment",
+        "title-vii"
+      ]
+    },
+    {
+      "id": "law-158",
+      "text": "Independent contractor classification tests differ across agencies; misclassification exposes employers to tax, wage, and benefits liabilities under evolving state ABC tests.",
+      "confidence": 0.86,
+      "tags": [
+        "employment",
+        "classification",
+        "gig-economy"
+      ]
+    },
+    {
+      "id": "law-159",
+      "text": "NLRA Section 7 protects concerted activities for mutual aid even without unions; social media discussions about terms and conditions may be protected when employees act together.",
+      "confidence": 0.85,
+      "tags": [
+        "employment",
+        "labor",
+        "concerted-activity"
+      ]
+    },
+    {
+      "id": "law-160",
+      "text": "Pay equity laws require equal pay for substantially similar work; salary history bans aim to reduce perpetuated disparities in hiring and starting offers.",
+      "confidence": 0.86,
+      "tags": [
+        "employment",
+        "pay-equity",
+        "discrimination"
+      ]
+    },
+    {
+      "id": "law-161",
+      "text": "WARN Act notice obligations apply to mass layoffs and plant closings at covered employers; damages and enforcement address inadequate advance notification to workers and agencies.",
+      "confidence": 0.85,
+      "tags": [
+        "employment",
+        "warn",
+        "layoffs"
+      ]
+    },
+    {
+      "id": "law-162",
+      "text": "Immigration work authorization requires I-9 verification; employers face sanctions for knowingly hiring unauthorized workers though anti-discrimination provisions limit overzealous screening.",
+      "confidence": 0.86,
+      "tags": [
+        "employment",
+        "immigration",
+        "compliance"
+      ]
+    },
+    {
+      "id": "law-163",
+      "text": "Employee privacy balances monitoring against reasonable expectations; electronic communications policies and consent frameworks matter for workplace device and email searches.",
+      "confidence": 0.85,
+      "tags": [
+        "employment",
+        "privacy",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "law-164",
+      "text": "Arbitration agreements in employment must be conspicuous and not unconscionable; class action waivers remain enforceable for many claims under Supreme Court precedent.",
+      "confidence": 0.85,
+      "tags": [
+        "employment",
+        "arbitration",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-165",
+      "text": "Occupational licensing laws gate entry into professions; reform debates weigh consumer protection against barriers to mobility and economic opportunity across states.",
+      "confidence": 0.85,
+      "tags": [
+        "employment",
+        "licensing",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-166",
+      "text": "GDPR establishes lawful bases for processing, data subject rights, and data protection impact assessments; fines scale with severity and global turnover for undertakings.",
+      "confidence": 0.89,
+      "tags": [
+        "privacy",
+        "gdpr",
+        "eu"
+      ]
+    },
+    {
+      "id": "law-167",
+      "text": "CCPA/CPRA grant California residents rights to know, delete, and opt out of sale or sharing; service provider contracts and sensitive data limits add operational complexity for businesses.",
+      "confidence": 0.87,
+      "tags": [
+        "privacy",
+        "ccpa",
+        "california"
+      ]
+    },
+    {
+      "id": "law-168",
+      "text": "Data protection by design and default requires technical and organizational measures minimizing personal data; pseudonymization and encryption reduce breach impact and support compliance narratives.",
+      "confidence": 0.88,
+      "tags": [
+        "privacy",
+        "security",
+        "engineering"
+      ]
+    },
+    {
+      "id": "law-169",
+      "text": "Surveillance law balances Fourth Amendment protections with third-party doctrine limits; Carpenter narrowed warrantless cell-site location history access in the United States.",
+      "confidence": 0.86,
+      "tags": [
+        "privacy",
+        "surveillance",
+        "fourth-amendment"
+      ]
+    },
+    {
+      "id": "law-170",
+      "text": "Right to be forgotten involves delisting search results under EU law balancing privacy and public interest; it does not erase all underlying publications globally.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "delisting",
+        "eu"
+      ]
+    },
+    {
+      "id": "law-171",
+      "text": "Section 230(c)(1) immunizes providers from publisher liability for third-party content; exceptions exist for federal criminal and intellectual property claims under separate provisions.",
+      "confidence": 0.87,
+      "tags": [
+        "internet-law",
+        "section-230",
+        "platforms"
+      ]
+    },
+    {
+      "id": "law-172",
+      "text": "AI regulation proposals address transparency, risk classification, and human oversight; the EU AI Act frames prohibited and high-risk systems with conformity obligations.",
+      "confidence": 0.85,
+      "tags": [
+        "technology-law",
+        "ai",
+        "regulation"
+      ]
+    },
+    {
+      "id": "law-173",
+      "text": "Breach notification laws require timely consumer and regulator notice after security incidents; multi-state compliance forces threshold analyses and template processes.",
+      "confidence": 0.88,
+      "tags": [
+        "privacy",
+        "breach",
+        "compliance"
+      ]
+    },
+    {
+      "id": "law-174",
+      "text": "Cross-border data transfers rely on adequacy decisions, standard contractual clauses, and binding corporate rules; Schrems litigation reshaped EU–U.S. transfer mechanisms over time.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "transfers",
+        "international"
+      ]
+    },
+    {
+      "id": "law-175",
+      "text": "Children’s online privacy laws impose parental consent and data minimization for minors; age assurance technologies raise accuracy and exclusion concerns during implementation.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "children",
+        "coppa"
+      ]
+    },
+    {
+      "id": "law-176",
+      "text": "Biometric privacy statutes like BIPA require informed consent, retention schedules, and private rights of action for scans; statutory damages amplify class action exposure.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "biometrics",
+        "bipa"
+      ]
+    },
+    {
+      "id": "law-177",
+      "text": "Net neutrality debates concern ISP blocking, throttling, and paid prioritization; regulatory classification as Title II telecommunications versus information service shifts enforcement tools.",
+      "confidence": 0.85,
+      "tags": [
+        "technology-law",
+        "net-neutrality",
+        "fcc"
+      ]
+    },
+    {
+      "id": "law-178",
+      "text": "Computer Fraud and Abuse Act criminalizes exceeding authorized computer access; employment and research contexts debate terms of service violations as unauthorized access.",
+      "confidence": 0.85,
+      "tags": [
+        "technology-law",
+        "cfaa",
+        "hacking"
+      ]
+    },
+    {
+      "id": "law-179",
+      "text": "Encryption and lawful access tensions pit privacy against investigations; key escrow proposals face technical and human rights critiques from security researchers globally.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "encryption",
+        "policy"
+      ]
+    },
+    {
+      "id": "law-180",
+      "text": "Algorithmic accountability laws seek impact assessments for automated decisions affecting credit, employment, and housing; transparency versus trade secrecy conflicts persist.",
+      "confidence": 0.85,
+      "tags": [
+        "technology-law",
+        "algorithms",
+        "fairness"
+      ]
+    },
+    {
+      "id": "law-181",
+      "text": "Electronic Communications Privacy Act governs government access to stored communications; reform efforts address outdated distinctions between email storage durations and provider policies.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "ecpa",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "law-182",
+      "text": "Platform liability in the EU includes notice-and-action regimes and emerging due diligence duties under the Digital Services Act for illegal content and systemic risks.",
+      "confidence": 0.85,
+      "tags": [
+        "internet-law",
+        "dsa",
+        "eu"
+      ]
+    },
+    {
+      "id": "law-183",
+      "text": "Consumer protection against dark patterns restricts manipulative UI designs impairing autonomy; regulators scrutinize digital subscription flows and data consent nudges.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "ux",
+        "consumer-protection"
+      ]
+    },
+    {
+      "id": "law-184",
+      "text": "Workplace monitoring law intersects with bargaining obligations and state statutes limiting audio or video recording without notice; BYOD policies complicate personal device privacy.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "employment",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "law-185",
+      "text": "Stringent data localization requirements mandate in-country storage for certain sectors; trade agreements and cloud architecture costs challenge multinational compliance strategies.",
+      "confidence": 0.85,
+      "tags": [
+        "privacy",
+        "localization",
+        "international"
+      ]
+    },
+    {
+      "id": "law-186",
+      "text": "Trial courts find facts and apply law with juries in many civil and criminal cases; judges control procedure, evidentiary rulings, and jury instructions defining legal standards.",
+      "confidence": 0.89,
+      "tags": [
+        "courts",
+        "trial",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-187",
+      "text": "Appellate courts review legal errors and preserved issues under deferential standards; fact findings typically stand unless clearly erroneous while legal conclusions receive fresh review.",
+      "confidence": 0.88,
+      "tags": [
+        "courts",
+        "appeal",
+        "standards"
+      ]
+    },
+    {
+      "id": "law-188",
+      "text": "Subject matter jurisdiction limits courts to authorized cases; federal question and diversity statutes gate access to U.S. federal courts with amount-in-controversy thresholds.",
+      "confidence": 0.89,
+      "tags": [
+        "jurisdiction",
+        "federal-courts",
+        "civil-procedure"
+      ]
+    },
+    {
+      "id": "law-189",
+      "text": "Personal jurisdiction requires sufficient minimum contacts so maintenance of suit comports with fair play; specific versus general jurisdiction doctrines evolved through International Shoe lineage.",
+      "confidence": 0.88,
+      "tags": [
+        "jurisdiction",
+        "personal",
+        "due-process"
+      ]
+    },
+    {
+      "id": "law-190",
+      "text": "Common law systems rely on judicial precedent and adversarial procedure; civil law systems often feature codified rules and more active judicial investigation in some contexts.",
+      "confidence": 0.88,
+      "tags": [
+        "legal-systems",
+        "common-law",
+        "comparative"
+      ]
+    },
+    {
+      "id": "law-191",
+      "text": "Stare decisis promotes stability by following prior holdings; courts may overturn precedents when foundations erode though institutional legitimacy cautions against frequent reversals.",
+      "confidence": 0.87,
+      "tags": [
+        "precedent",
+        "stare-decisis",
+        "judiciary"
+      ]
+    },
+    {
+      "id": "law-192",
+      "text": "Jury selection uses voir dire to uncover bias; peremptory challenges cannot rest on race or sex under Batson and its progeny requiring neutral explanations when challenged.",
+      "confidence": 0.86,
+      "tags": [
+        "courts",
+        "jury",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-193",
+      "text": "Bench trials reserve factfinding to judges in complex commercial or equitable cases; speed and specialized expertise motivate waiver of jury rights by agreement.",
+      "confidence": 0.86,
+      "tags": [
+        "courts",
+        "bench-trial",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-194",
+      "text": "Arbitration offers confidential, expert-led resolution with limited appellate review under FAA; unconscionability attacks focus on procedural and substantive fairness of agreements.",
+      "confidence": 0.86,
+      "tags": [
+        "adr",
+        "arbitration",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-195",
+      "text": "Mediation facilitates voluntary settlement with neutral facilitators; confidentiality rules and good-faith participation standards vary by program and court referral requirements.",
+      "confidence": 0.87,
+      "tags": [
+        "adr",
+        "mediation",
+        "settlement"
+      ]
+    },
+    {
+      "id": "law-196",
+      "text": "Forum non conveniens dismisses cases when more appropriate forums exist abroad; private and public interest factors weigh access to evidence and enforceability of judgments.",
+      "confidence": 0.85,
+      "tags": [
+        "civil-procedure",
+        "forum",
+        "international"
+      ]
+    },
+    {
+      "id": "law-197",
+      "text": "Venue statutes assign proper districts for trial; transfer for convenience moves cases within federal system when justice and witness burdens support relocation.",
+      "confidence": 0.86,
+      "tags": [
+        "civil-procedure",
+        "venue",
+        "transfer"
+      ]
+    },
+    {
+      "id": "law-198",
+      "text": "Collateral review through habeas corpus challenges unlawful custody after direct appeals; AEDPA deference limits relief when state courts reasonably apply federal law.",
+      "confidence": 0.85,
+      "tags": [
+        "courts",
+        "habeas",
+        "criminal-procedure"
+      ]
+    },
+    {
+      "id": "law-199",
+      "text": "International courts like ICJ decide state-to-state disputes with consent-based jurisdiction; advisory opinions interpret law though enforcement relies on political cooperation.",
+      "confidence": 0.86,
+      "tags": [
+        "international-law",
+        "icj",
+        "courts"
+      ]
+    },
+    {
+      "id": "law-200",
+      "text": "Administrative law judges preside in agency adjudications with appellate review to commissions or federal courts; Chevron deference to reasonable interpretations is contested in recent jurisprudence.",
+      "confidence": 0.85,
+      "tags": [
+        "administrative-law",
+        "adjudication",
+        "agencies"
+      ]
+    },
+    {
+      "id": "law-201",
+      "text": "Specialized courts handle tax, bankruptcy, and patents; expertise and consolidated dockets improve consistency though forum shopping concerns arise in some transfers.",
+      "confidence": 0.86,
+      "tags": [
+        "courts",
+        "specialization",
+        "procedure"
+      ]
+    },
+    {
+      "id": "law-202",
+      "text": "Contempt powers enforce court orders through civil or criminal sanctions; due process limits punishment length and requires clarity of mandates being enforced.",
+      "confidence": 0.86,
+      "tags": [
+        "courts",
+        "contempt",
+        "enforcement"
+      ]
+    },
+    {
+      "id": "law-203",
+      "text": "Class certification under Rule 23 requires numerosity, commonality, typicality, adequacy, and predominance; issue certification and settlement approval protect absent class members.",
+      "confidence": 0.85,
+      "tags": [
+        "civil-procedure",
+        "class-action",
+        "certification"
+      ]
+    },
+    {
+      "id": "law-204",
+      "text": "Interlocutory appeals are limited absent collateral order doctrine or certification; immediate review balances efficiency against piecemeal appeals undermining final judgment rules.",
+      "confidence": 0.85,
+      "tags": [
+        "civil-procedure",
+        "appeal",
+        "finality"
+      ]
+    },
+    {
+      "id": "law-205",
+      "text": "Judicial independence requires secure tenure, salary protection, and ethical canons; political pressure on courts threatens perceived impartiality essential to rule of law.",
+      "confidence": 0.87,
+      "tags": [
+        "judiciary",
+        "independence",
+        "rule-of-law"
+      ]
+    },
+    {
+      "id": "law-206",
+      "text": "Natural law traditions ground legitimacy in moral truths accessible by reason; conflicts arise when positive law appears unjust, inspiring reform movements and civil disobedience debates.",
+      "confidence": 0.86,
+      "tags": [
+        "jurisprudence",
+        "natural-law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "law-207",
+      "text": "Legal positivism separates law from morality, emphasizing rules recognized by social sources like statutes and customs; validity does not require moral correctness under classic formulations.",
+      "confidence": 0.87,
+      "tags": [
+        "jurisprudence",
+        "positivism",
+        "hart"
+      ]
+    },
+    {
+      "id": "law-208",
+      "text": "American legal realism highlights how judges’ backgrounds and institutional pressures influence outcomes; rules underdetermine decisions in hard cases where policy choices emerge.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "realism",
+        "judges"
+      ]
+    },
+    {
+      "id": "law-209",
+      "text": "Dworkin’s integrity theory urges rights as trumps and law as interpretive; Hercules judge model seeks coherence across principles rather than mere rule following alone.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "dworkin",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "law-210",
+      "text": "Utilitarian justifications evaluate laws by aggregate welfare; distributional concerns and individual rights critiques complicate pure consequentialist policy analysis in criminal punishment.",
+      "confidence": 0.86,
+      "tags": [
+        "jurisprudence",
+        "utilitarianism",
+        "ethics"
+      ]
+    },
+    {
+      "id": "law-211",
+      "text": "Rawlsian justice examines fair institutions behind a veil of ignorance; difference principles tolerate inequalities only if they benefit the least advantaged under some readings.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "rawls",
+        "justice"
+      ]
+    },
+    {
+      "id": "law-212",
+      "text": "Retributivism justifies punishment as deserved condemnation proportional to wrongdoing; deterrence and incapacitation offer different rationales sometimes in tension with desert limits.",
+      "confidence": 0.86,
+      "tags": [
+        "jurisprudence",
+        "punishment",
+        "retribution"
+      ]
+    },
+    {
+      "id": "law-213",
+      "text": "Classical libertarian theories emphasize property rights and minimal state functions; debates address enforcement mechanisms and whether baseline entitlements require redistribution.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "libertarianism",
+        "rights"
+      ]
+    },
+    {
+      "id": "law-214",
+      "text": "Critical legal studies argues law reflects power structures; mainstream responses defend rule-of-law values and incremental reform while acknowledging bias risks.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "cls",
+        "critique"
+      ]
+    },
+    {
+      "id": "law-215",
+      "text": "Feminist jurisprudence critiques patriarchal assumptions in contracts, torts, and criminal law; reforms address domestic violence, workplace equality, and consent definitions.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "feminist",
+        "equality"
+      ]
+    },
+    {
+      "id": "law-216",
+      "text": "Originalism interprets constitutions by textual original public meaning; living constitutionalism allows evolving standards, producing persistent interpretive contests in high courts.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "originalism",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "law-217",
+      "text": "The rule of law requires clarity, stability, and prospectivity; retroactive laws and arbitrary enforcement undermine predictability essential for planning and trust.",
+      "confidence": 0.88,
+      "tags": [
+        "jurisprudence",
+        "rule-of-law",
+        "governance"
+      ]
+    },
+    {
+      "id": "law-218",
+      "text": "Social contract theories justify political obligation through hypothetical or historical consent; public justification standards vary in democratic theory and constitutional design.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "social-contract",
+        "political-theory"
+      ]
+    },
+    {
+      "id": "law-219",
+      "text": "Legal pluralism recognizes multiple normative orders within states; indigenous law and religious tribunals interact with state courts through recognition and human rights limits.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "pluralism",
+        "comparative"
+      ]
+    },
+    {
+      "id": "law-220",
+      "text": "Virtue ethics in professional responsibility emphasizes character and practical wisdom; codes of conduct supplement aspirational ideals with disciplinary enforcement for lawyers.",
+      "confidence": 0.85,
+      "tags": [
+        "legal-ethics",
+        "virtue",
+        "profession"
+      ]
+    },
+    {
+      "id": "law-221",
+      "text": "Economic analysis of law applies price theory to torts, contracts, and crime; critics note distributional blind spots and fairness limits of efficiency-only metrics.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "law-and-economics",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "law-222",
+      "text": "Restorative justice focuses on repairing harm through dialogue and community accountability; it complements but does not replace punitive frameworks in many systems.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "restorative",
+        "criminal-justice"
+      ]
+    },
+    {
+      "id": "law-223",
+      "text": "Legal pragmatism evaluates doctrines by practical consequences; judicial minimalism decides narrow grounds to preserve democratic experimentation in contested social issues.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "pragmatism",
+        "judges"
+      ]
+    },
+    {
+      "id": "law-224",
+      "text": "Human dignity concepts anchor rights in international and constitutional texts; abortion, end-of-life, and biometric surveillance cases invoke competing dignity narratives.",
+      "confidence": 0.85,
+      "tags": [
+        "jurisprudence",
+        "dignity",
+        "rights"
+      ]
+    },
+    {
+      "id": "law-225",
+      "text": "Procedural justice research shows perceived fairness in voice and neutrality boosts compliance; institutional design should reflect transparency and respectful treatment beyond outcomes alone.",
+      "confidence": 0.86,
+      "tags": [
+        "jurisprudence",
+        "procedural-justice",
+        "psychology"
+      ]
+    },
+    {
+      "id": "law-226",
+      "text": "Marbury v Madison established judicial review in the United States, empowering courts to invalidate unconstitutional legislation; Chief Justice Marshall reasoned around jurisdiction to reach the principle.",
+      "confidence": 0.9,
+      "tags": [
+        "landmark",
+        "marbury",
+        "judicial-review"
+      ]
+    },
+    {
+      "id": "law-227",
+      "text": "Brown v Board of Education rejected separate but equal in public education, catalyzing desegregation efforts; implementation faced massive resistance requiring federal enforcement over decades.",
+      "confidence": 0.91,
+      "tags": [
+        "landmark",
+        "brown",
+        "education"
+      ]
+    },
+    {
+      "id": "law-228",
+      "text": "Roe v Wade recognized abortion rights under substantive due process though later overturned in Dobbs; state legislatures now primary forums shaping abortion access and regulation.",
+      "confidence": 0.88,
+      "tags": [
+        "landmark",
+        "abortion",
+        "constitutional"
+      ]
+    },
+    {
+      "id": "law-229",
+      "text": "Miranda v Arizona required warnings before custodial interrogation to protect Fifth Amendment rights; subsequent cases refined definitions of custody and interrogation triggers.",
+      "confidence": 0.9,
+      "tags": [
+        "landmark",
+        "miranda",
+        "criminal-procedure"
+      ]
+    },
+    {
+      "id": "law-230",
+      "text": "Gideon v Wainwright mandated counsel for indigent felony defendants under the Sixth Amendment; resource gaps persist despite the right’s formal recognition nationwide.",
+      "confidence": 0.89,
+      "tags": [
+        "landmark",
+        "gideon",
+        "counsel"
+      ]
+    },
+    {
+      "id": "law-231",
+      "text": "New York Times v Sullivan raised actual malice for defamation suits by public officials, fortifying press freedom against chilling lawsuits in democratic debate.",
+      "confidence": 0.89,
+      "tags": [
+        "landmark",
+        "defamation",
+        "press"
+      ]
+    },
+    {
+      "id": "law-232",
+      "text": "Citizens United expanded corporate political speech protections under the First Amendment, increasing super PAC spending debates and disclosure reform proposals.",
+      "confidence": 0.86,
+      "tags": [
+        "landmark",
+        "campaign-finance",
+        "speech"
+      ]
+    },
+    {
+      "id": "law-233",
+      "text": "Obergefell v Hodges required states to license same-sex marriages under Due Process and Equal Protection; religious accommodation debates continued in commerce and employment contexts.",
+      "confidence": 0.87,
+      "tags": [
+        "landmark",
+        "marriage-equality",
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "law-234",
+      "text": "Youngstown Sheet & Tube v Sawyer limited presidential seizure of steel mills absent congressional authorization, framing inherent executive power debates across administrations.",
+      "confidence": 0.87,
+      "tags": [
+        "landmark",
+        "separation-powers",
+        "executive"
+      ]
+    },
+    {
+      "id": "law-235",
+      "text": "United States v Nixon upheld subpoena power over presidential tapes while acknowledging executive privilege is not absolute in criminal investigations needing evidence.",
+      "confidence": 0.88,
+      "tags": [
+        "landmark",
+        "nixon",
+        "executive-privilege"
+      ]
+    },
+    {
+      "id": "law-236",
+      "text": "Bush v Gore ended Florida recount disputes in the 2000 election with equal protection reasoning; critics note its limited precedential value and partisan perceptions.",
+      "confidence": 0.85,
+      "tags": [
+        "landmark",
+        "elections",
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "law-237",
+      "text": "Plessy v Ferguson upheld segregation under separate but equal before Brown repudiated it; the case symbolizes doctrinal error corrected by social movements and litigation.",
+      "confidence": 0.88,
+      "tags": [
+        "landmark",
+        "plessy",
+        "segregation"
+      ]
+    },
+    {
+      "id": "law-238",
+      "text": "Korematsu v United States upheld Japanese American internment though later viewed as gravely wrong; coram nobis proceedings vacated convictions though the precedent technically lingered.",
+      "confidence": 0.86,
+      "tags": [
+        "landmark",
+        "korematsu",
+        "civil-liberties"
+      ]
+    },
+    {
+      "id": "law-239",
+      "text": "Nuremberg trials prosecuted major war criminals after World War II, advancing crimes against humanity and aggressive war doctrines influencing modern international criminal law institutions.",
+      "confidence": 0.9,
+      "tags": [
+        "landmark",
+        "nuremberg",
+        "international-law"
+      ]
+    },
+    {
+      "id": "law-240",
+      "text": "Van Gend en Loos established direct effect of EU law creating individual rights; foundational for supremacy and uniform application across member states’ courts.",
+      "confidence": 0.87,
+      "tags": [
+        "eu-law",
+        "landmark",
+        "direct-effect"
+      ]
+    },
+    {
+      "id": "law-241",
+      "text": "Francovich introduced state liability for failure to implement EU directives, strengthening enforcement; conditions require serious breach, conferral of rights, and causal damage.",
+      "confidence": 0.85,
+      "tags": [
+        "eu-law",
+        "landmark",
+        "liability"
+      ]
+    },
+    {
+      "id": "law-242",
+      "text": "Google Spain SL v AEPD recognized delisting under data protection law, shaping privacy versus expression balances online for search engines operating in Europe.",
+      "confidence": 0.86,
+      "tags": [
+        "eu-law",
+        "privacy",
+        "google-spain"
+      ]
+    },
+    {
+      "id": "law-243",
+      "text": "Schrems I invalidated Safe Harbor transfers due to U.S. surveillance concerns, prompting replacement frameworks and ongoing transatlantic negotiations over safeguards.",
+      "confidence": 0.85,
+      "tags": [
+        "eu-law",
+        "privacy",
+        "transfers"
+      ]
+    },
+    {
+      "id": "law-244",
+      "text": "Loving v Virginia struck bans on interracial marriage under equal protection; foundational precedent for marriage rights debates expanding in later decades.",
+      "confidence": 0.89,
+      "tags": [
+        "landmark",
+        "loving",
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "law-245",
+      "text": "Lawrence v Texas invalidated sodomy laws under substantive due process, influencing privacy jurisprudence and later equality arguments in marriage cases.",
+      "confidence": 0.87,
+      "tags": [
+        "landmark",
+        "privacy",
+        "lgbtq"
+      ]
+    },
+    {
+      "id": "law-246",
+      "text": "Shelley v Kraemer held courts could not enforce racially restrictive covenants, limiting state action though private bias persisted in housing markets through other mechanisms.",
+      "confidence": 0.86,
+      "tags": [
+        "landmark",
+        "housing",
+        "discrimination"
+      ]
+    },
+    {
+      "id": "law-247",
+      "text": "McCulloch v Maryland upheld national bank creation and implied powers, articulating broad federal authority under necessary and proper clauses within constitutional structure.",
+      "confidence": 0.88,
+      "tags": [
+        "landmark",
+        "federalism",
+        "mcculloch"
+      ]
+    },
+    {
+      "id": "law-248",
+      "text": "West Virginia State Board of Education v Barnette protected students from compelled flag salutes, emphasizing freedom of conscience cannot be overridden by majoritarian ritual demands.",
+      "confidence": 0.88,
+      "tags": [
+        "landmark",
+        "speech",
+        "education"
+      ]
+    },
+    {
+      "id": "law-249",
+      "text": "Terry v Ohio authorized brief investigatory stops with reasonable suspicion and pat-downs for officer safety; scope limits remain contested in policing reform debates.",
+      "confidence": 0.87,
+      "tags": [
+        "landmark",
+        "terry",
+        "fourth-amendment"
+      ]
+    },
+    {
+      "id": "law-250",
+      "text": "Griswold v Connecticut recognized marital privacy rights against contraceptive bans, anchoring later privacy jurisprudence though doctrinal foundations shifted over decades.",
+      "confidence": 0.86,
+      "tags": [
+        "landmark",
+        "privacy",
+        "contraception"
+      ]
+    }
+  ]
+}

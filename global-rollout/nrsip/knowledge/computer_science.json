@@ -1,0 +1,5617 @@
+{
+  "domain": "computer_science",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "cs-001",
+      "text": "Quicksort partitions an array around a pivot and recursively sorts the partitions, with average time O(n log n) and worst case O(n^2) when pivots are poorly chosen.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "quicksort"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-002",
+      "text": "Merge sort recursively splits an array in half, sorts each half, and merges them in O(n log n) time with O(n) auxiliary space; it is stable and well-suited for linked lists and external sorting.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "merge-sort"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-003",
+      "text": "Heap sort builds a binary max-heap and repeatedly extracts the maximum, achieving O(n log n) worst-case time with O(1) extra space, but it is not stable.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "heap"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-004",
+      "text": "Insertion sort runs in O(n^2) worst case but is O(n) on nearly sorted input, making it useful for small arrays and as a base case in hybrid sorts like Timsort and Introsort.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "insertion-sort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-005",
+      "text": "Selection sort repeatedly selects the minimum of the remaining unsorted region and swaps it into place, performing O(n^2) comparisons regardless of input.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "selection-sort"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-006",
+      "text": "Bubble sort iteratively swaps adjacent out-of-order pairs and runs in O(n^2) average and worst case, with O(n) best case if a swap-flag optimization detects sortedness.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "bubble-sort"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-007",
+      "text": "Radix sort sorts integers digit by digit using a stable subroutine like counting sort, achieving O(d * (n + k)) time where d is digit count and k is the radix.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "radix-sort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-008",
+      "text": "Counting sort sorts integers in a known range [0, k) in O(n + k) time and O(n + k) space, but it is impractical when k is much larger than n.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "counting-sort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-009",
+      "text": "Bucket sort distributes elements into k buckets, sorts each bucket, and concatenates them; it runs in expected O(n + k) time when input is uniformly distributed.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "bucket-sort"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-010",
+      "text": "Timsort, Python's and Java's default sort, is a hybrid of merge sort and insertion sort that exploits existing 'runs' of sorted data, with O(n log n) worst case and O(n) best case.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "timsort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-011",
+      "text": "Introsort, used in C++ STL std::sort, begins with quicksort and switches to heapsort when recursion depth exceeds a threshold, guaranteeing O(n log n) worst-case time.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "introsort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-012",
+      "text": "The comparison-based sorting lower bound is Omega(n log n) because any comparison tree must have at least n! leaves to distinguish all permutations.",
+      "tags": [
+        "algorithms",
+        "sorting",
+        "complexity"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-013",
+      "text": "Binary search locates a target in a sorted array in O(log n) time by halving the search interval each step; it requires random access and a total order.",
+      "tags": [
+        "algorithms",
+        "searching",
+        "binary-search"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-014",
+      "text": "Linear search scans an array element by element in O(n) time and is optimal for unsorted data.",
+      "tags": [
+        "algorithms",
+        "searching",
+        "linear-search"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-015",
+      "text": "Breadth-first search (BFS) explores a graph level by level using a FIFO queue, finding shortest paths in unweighted graphs in O(V + E) time.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "bfs"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-016",
+      "text": "Depth-first search (DFS) explores as far as possible along each branch before backtracking, runs in O(V + E), and underlies topological sort, cycle detection, and SCC algorithms.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "dfs"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-017",
+      "text": "Dijkstra's algorithm computes single-source shortest paths in graphs with non-negative edge weights in O((V + E) log V) using a binary heap, or O(E + V log V) with a Fibonacci heap.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "shortest-path"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-018",
+      "text": "Bellman-Ford computes single-source shortest paths in O(VE) time and detects negative-weight cycles, unlike Dijkstra's algorithm.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "bellman-ford"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-019",
+      "text": "Floyd-Warshall computes all-pairs shortest paths in O(V^3) time using dynamic programming over intermediate vertices.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "all-pairs"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-020",
+      "text": "A* search is a best-first graph search that uses f(n) = g(n) + h(n) where h is an admissible heuristic; it is optimal when h never overestimates the true cost.",
+      "tags": [
+        "algorithms",
+        "search",
+        "a-star"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-021",
+      "text": "Kruskal's algorithm builds a minimum spanning tree by sorting edges and adding the cheapest edge that does not form a cycle, using a union-find structure in O(E log E) time.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "mst"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-022",
+      "text": "Prim's algorithm grows a minimum spanning tree from a single vertex by repeatedly adding the cheapest edge to a new vertex, in O(E log V) with a binary heap.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "mst"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-023",
+      "text": "Topological sort orders the vertices of a directed acyclic graph (DAG) so that every edge u->v has u appearing before v, computable in O(V + E) using DFS or Kahn's algorithm.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "topological-sort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-024",
+      "text": "Tarjan's algorithm finds strongly connected components of a directed graph in O(V + E) time using a single DFS and a stack of in-progress vertices.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "scc"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-025",
+      "text": "Kosaraju's algorithm finds strongly connected components by performing DFS on the graph and on its transpose, in O(V + E) total time.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "scc"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-026",
+      "text": "Edmonds-Karp implements Ford-Fulkerson maximum flow with BFS-based augmenting paths, running in O(V * E^2) time.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "max-flow"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-027",
+      "text": "Dinic's algorithm computes maximum flow in O(V^2 * E) general graphs and O(E * sqrt(V)) in bipartite matching graphs by combining level graphs and blocking flows.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "max-flow"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-028",
+      "text": "The Hopcroft-Karp algorithm finds maximum matching in a bipartite graph in O(E * sqrt(V)) time using augmenting paths discovered via BFS.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "matching"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-029",
+      "text": "Greedy algorithms make locally optimal choices and are correct when the problem exhibits the greedy-choice property and optimal substructure, as in MST and Huffman coding.",
+      "tags": [
+        "algorithms",
+        "greedy",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-030",
+      "text": "Huffman coding builds an optimal prefix code by repeatedly merging the two least-frequent symbols, achieving entropy-bounded compression in O(n log n) time.",
+      "tags": [
+        "algorithms",
+        "greedy",
+        "compression"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-031",
+      "text": "Dynamic programming solves problems with overlapping subproblems and optimal substructure by memoizing or tabulating intermediate results, trading space for time.",
+      "tags": [
+        "algorithms",
+        "dynamic-programming",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-032",
+      "text": "The 0/1 knapsack problem is solvable in O(nW) pseudo-polynomial time via dynamic programming over item count and capacity, but is NP-hard in the input size.",
+      "tags": [
+        "algorithms",
+        "dynamic-programming",
+        "knapsack"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-033",
+      "text": "The fractional knapsack problem is solvable greedily by sorting items by value-per-weight ratio in O(n log n) time.",
+      "tags": [
+        "algorithms",
+        "greedy",
+        "knapsack"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-034",
+      "text": "The longest common subsequence (LCS) problem is solvable in O(mn) time and space via dynamic programming and underlies tools like Unix diff.",
+      "tags": [
+        "algorithms",
+        "dynamic-programming",
+        "strings"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-035",
+      "text": "Edit distance (Levenshtein) computes the minimum insertions, deletions, and substitutions to transform one string into another in O(mn) time.",
+      "tags": [
+        "algorithms",
+        "dynamic-programming",
+        "strings"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-036",
+      "text": "Matrix chain multiplication finds the optimal parenthesization of a chain of matrices to minimize scalar multiplications in O(n^3) time using dynamic programming.",
+      "tags": [
+        "algorithms",
+        "dynamic-programming",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-037",
+      "text": "Divide and conquer recursively splits a problem into independent subproblems and combines their solutions; classic examples include merge sort, quicksort, and Strassen's algorithm.",
+      "tags": [
+        "algorithms",
+        "divide-and-conquer",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-038",
+      "text": "Strassen's algorithm multiplies two n x n matrices in O(n^{log2 7}) ≈ O(n^2.807) time using seven recursive multiplications instead of eight.",
+      "tags": [
+        "algorithms",
+        "divide-and-conquer",
+        "matrix"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-039",
+      "text": "The Fast Fourier Transform (FFT) computes the discrete Fourier transform in O(n log n) time using divide-and-conquer; it underlies polynomial multiplication and signal processing.",
+      "tags": [
+        "algorithms",
+        "fft",
+        "divide-and-conquer"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-040",
+      "text": "Karatsuba multiplication multiplies two n-digit numbers in O(n^{log2 3}) ≈ O(n^1.585) time using three recursive multiplications instead of four.",
+      "tags": [
+        "algorithms",
+        "divide-and-conquer",
+        "arithmetic"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-041",
+      "text": "The Traveling Salesman Problem (TSP) is NP-hard, but Held-Karp solves it in O(n^2 * 2^n) time and exponential space via dynamic programming over subsets.",
+      "tags": [
+        "algorithms",
+        "np-hard",
+        "tsp"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-042",
+      "text": "The Christofides-Serdyukov algorithm yields a 1.5-approximation for metric TSP using a minimum spanning tree, minimum-weight perfect matching, and an Eulerian circuit.",
+      "tags": [
+        "algorithms",
+        "approximation",
+        "tsp"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-043",
+      "text": "KMP (Knuth-Morris-Pratt) string search runs in O(n + m) time by precomputing a failure function that avoids re-examining matched prefixes.",
+      "tags": [
+        "algorithms",
+        "strings",
+        "kmp"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-044",
+      "text": "The Boyer-Moore string search uses bad-character and good-suffix heuristics to skip portions of the text, achieving sub-linear average performance in practice.",
+      "tags": [
+        "algorithms",
+        "strings",
+        "boyer-moore"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-045",
+      "text": "Rabin-Karp uses rolling hashes to find a pattern in O(n + m) average time and is well suited to multiple-pattern search.",
+      "tags": [
+        "algorithms",
+        "strings",
+        "hashing"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-046",
+      "text": "The Aho-Corasick algorithm matches multiple patterns simultaneously in O(n + m + z) time using a trie augmented with failure links, where z is the number of matches.",
+      "tags": [
+        "algorithms",
+        "strings",
+        "multi-pattern"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-047",
+      "text": "Suffix arrays support fast substring queries on a string using O(n) or O(n log n) construction and O(m log n) search; they are space-efficient alternatives to suffix trees.",
+      "tags": [
+        "algorithms",
+        "strings",
+        "suffix-array"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-048",
+      "text": "Suffix trees can be built in O(n) time (Ukkonen's algorithm) and support substring search, longest common substring, and many other queries in linear time.",
+      "tags": [
+        "algorithms",
+        "strings",
+        "suffix-tree"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-049",
+      "text": "Union-find with path compression and union by rank performs m operations on n elements in nearly linear O(m * alpha(n)) time, where alpha is the inverse Ackermann function.",
+      "tags": [
+        "algorithms",
+        "data-structures",
+        "union-find"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-050",
+      "text": "Backtracking systematically explores candidate solutions and abandons partial candidates that cannot be extended; it underlies SAT solvers, N-queens, and sudoku solvers.",
+      "tags": [
+        "algorithms",
+        "backtracking",
+        "computer-science"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-051",
+      "text": "Branch and bound explores a search tree but prunes subtrees whose best possible solution is worse than the current best, applied to ILP, TSP, and combinatorial optimization.",
+      "tags": [
+        "algorithms",
+        "branch-and-bound",
+        "computer-science"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-052",
+      "text": "Simulated annealing is a probabilistic optimization heuristic that occasionally accepts worse solutions with probability decreasing over time to escape local optima.",
+      "tags": [
+        "algorithms",
+        "metaheuristic",
+        "simulated-annealing"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-053",
+      "text": "Genetic algorithms maintain a population of candidate solutions and evolve them via selection, crossover, and mutation, inspired by biological evolution.",
+      "tags": [
+        "algorithms",
+        "metaheuristic",
+        "genetic"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-054",
+      "text": "The Master Theorem solves recurrences of the form T(n) = a T(n/b) + f(n) by comparing f(n) to n^{log_b a}, classifying many divide-and-conquer algorithms.",
+      "tags": [
+        "algorithms",
+        "analysis",
+        "master-theorem"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-055",
+      "text": "Amortized analysis bounds the average cost of a sequence of operations; the dynamic array (vector) doubling strategy yields O(1) amortized push back.",
+      "tags": [
+        "algorithms",
+        "analysis",
+        "amortized"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-056",
+      "text": "Randomized quicksort chooses a random pivot, achieving expected O(n log n) time regardless of input and avoiding adversarial worst cases.",
+      "tags": [
+        "algorithms",
+        "randomized",
+        "quicksort"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-057",
+      "text": "The Miller-Rabin primality test is a probabilistic test that runs in O(k log^3 n) time and provides strong guarantees of primality after k rounds.",
+      "tags": [
+        "algorithms",
+        "number-theory",
+        "primality"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-058",
+      "text": "The AKS primality test is a deterministic polynomial-time algorithm for primality testing, with running time O~(log^6 n).",
+      "tags": [
+        "algorithms",
+        "number-theory",
+        "primality"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-059",
+      "text": "The Euclidean algorithm computes gcd(a, b) in O(log min(a, b)) time using repeated remainders, and the extended version finds Bezout coefficients.",
+      "tags": [
+        "algorithms",
+        "number-theory",
+        "gcd"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-060",
+      "text": "Modular exponentiation computes a^b mod m in O(log b) multiplications via repeated squaring, used in RSA, Diffie-Hellman, and primality tests.",
+      "tags": [
+        "algorithms",
+        "number-theory",
+        "modular"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-061",
+      "text": "Pollard's rho algorithm factors integers in expected O(n^{1/4}) time, making it useful for moderately sized composites.",
+      "tags": [
+        "algorithms",
+        "number-theory",
+        "factoring"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-062",
+      "text": "The general number field sieve (GNFS) is the fastest known classical algorithm for factoring large integers, with sub-exponential running time exp((c + o(1)) (ln n)^{1/3} (ln ln n)^{2/3}).",
+      "tags": [
+        "algorithms",
+        "number-theory",
+        "factoring"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-063",
+      "text": "LP (linear programming) relaxation can produce approximation algorithms for NP-hard problems via rounding, yielding constant-factor guarantees for set cover, vertex cover, and others.",
+      "tags": [
+        "algorithms",
+        "approximation",
+        "linear-programming"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-064",
+      "text": "The simplex algorithm solves linear programs by traversing vertices of the feasible polytope; it is exponential worst-case but extremely fast in practice.",
+      "tags": [
+        "algorithms",
+        "linear-programming",
+        "simplex"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-065",
+      "text": "Karmarkar's algorithm and other interior-point methods solve linear programs in polynomial time, with practical implementations competitive with simplex on large LPs.",
+      "tags": [
+        "algorithms",
+        "linear-programming",
+        "interior-point"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-066",
+      "text": "Reservoir sampling selects k random items from a stream of unknown length in O(n) time and O(k) space, with each item retained with probability k/n.",
+      "tags": [
+        "algorithms",
+        "streaming",
+        "sampling"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-067",
+      "text": "The Boyer-Moore majority vote algorithm finds the majority element of an array in O(n) time and O(1) space if one exists.",
+      "tags": [
+        "algorithms",
+        "streaming",
+        "majority"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-068",
+      "text": "HyperLogLog estimates the cardinality of a multiset in O(n) time using only ~1.5 KB of memory, with relative error around 1.04 / sqrt(m).",
+      "tags": [
+        "algorithms",
+        "streaming",
+        "hyperloglog"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-069",
+      "text": "Count-Min Sketch estimates element frequencies in a stream using O(epsilon^{-1} log delta^{-1}) space with overestimation bounded with probability 1 - delta.",
+      "tags": [
+        "algorithms",
+        "streaming",
+        "sketching"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-070",
+      "text": "Knapsack has a fully polynomial-time approximation scheme (FPTAS) that gives (1 - epsilon) approximation in O(n^2 / epsilon) time.",
+      "tags": [
+        "algorithms",
+        "approximation",
+        "knapsack"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-071",
+      "text": "The vertex cover problem admits a simple 2-approximation by repeatedly picking both endpoints of any uncovered edge until no edge remains.",
+      "tags": [
+        "algorithms",
+        "approximation",
+        "vertex-cover"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-072",
+      "text": "Set cover is approximable to within a factor of ln n by a greedy algorithm, and this bound is essentially tight unless P = NP.",
+      "tags": [
+        "algorithms",
+        "approximation",
+        "set-cover"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-073",
+      "text": "The Cook-Levin theorem (1971) shows that SAT (Boolean satisfiability) is NP-complete, providing the first explicit NP-complete problem.",
+      "tags": [
+        "algorithms",
+        "complexity",
+        "np-complete"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-074",
+      "text": "DPLL (Davis-Putnam-Logemann-Loveland) is a backtracking algorithm for SAT enhanced with unit propagation and pure-literal elimination; modern CDCL SAT solvers extend it with conflict-driven clause learning.",
+      "tags": [
+        "algorithms",
+        "sat",
+        "dpll"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-075",
+      "text": "Convex hull algorithms include Graham scan O(n log n), Andrew's monotone chain O(n log n), and Chan's algorithm O(n log h) where h is the hull size.",
+      "tags": [
+        "algorithms",
+        "computational-geometry",
+        "convex-hull"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-076",
+      "text": "Voronoi diagrams partition the plane into regions closest to each of n input sites, computable in O(n log n) time via Fortune's sweepline algorithm.",
+      "tags": [
+        "algorithms",
+        "computational-geometry",
+        "voronoi"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-077",
+      "text": "The Bentley-Ottmann sweepline algorithm reports all k intersections of n line segments in O((n + k) log n) time.",
+      "tags": [
+        "algorithms",
+        "computational-geometry",
+        "sweepline"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-078",
+      "text": "PageRank ranks web pages by simulating a random walker on the web graph; it converges to the principal eigenvector of the transition matrix and can be computed via power iteration.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "pagerank"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-079",
+      "text": "HITS (Hyperlink-Induced Topic Search) computes hub and authority scores for web pages using mutually reinforcing iterations on a bipartite graph derived from a query.",
+      "tags": [
+        "algorithms",
+        "graph",
+        "hits"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-080",
+      "text": "Knuth's dancing links (Algorithm X) efficiently solves exact cover problems via depth-first search on a doubly linked toroidal sparse matrix.",
+      "tags": [
+        "algorithms",
+        "backtracking",
+        "exact-cover"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-081",
+      "text": "An array provides O(1) random access by index but O(n) insertion and deletion in the middle; static arrays have fixed size and dynamic arrays grow geometrically.",
+      "tags": [
+        "data-structures",
+        "array",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-082",
+      "text": "A dynamic array (vector, ArrayList) provides amortized O(1) push back by doubling capacity when full, leading to O(1) amortized append and O(n) insertion in the middle.",
+      "tags": [
+        "data-structures",
+        "dynamic-array",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-083",
+      "text": "A singly linked list supports O(1) insertion and deletion at the head but O(n) random access; doubly linked lists add backward pointers for O(1) deletion given a node reference.",
+      "tags": [
+        "data-structures",
+        "linked-list",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-084",
+      "text": "A stack is a LIFO structure with O(1) push and pop; it underlies function call frames, expression evaluation, and DFS.",
+      "tags": [
+        "data-structures",
+        "stack",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-085",
+      "text": "A queue is a FIFO structure with O(1) enqueue and dequeue, often implemented with a circular array or a pair of stacks; it underlies BFS and task scheduling.",
+      "tags": [
+        "data-structures",
+        "queue",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-086",
+      "text": "A deque (double-ended queue) supports O(1) insertion and removal at both ends; ring buffers and intrusive linked lists are common implementations.",
+      "tags": [
+        "data-structures",
+        "deque",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-087",
+      "text": "A priority queue returns the element with highest priority; binary heaps give O(log n) insert and extract-max with O(1) peek.",
+      "tags": [
+        "data-structures",
+        "priority-queue",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-088",
+      "text": "A binary heap is an array-backed nearly complete binary tree satisfying the heap property; build-heap takes O(n) time using bottom-up sift-down.",
+      "tags": [
+        "data-structures",
+        "heap",
+        "binary-heap"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-089",
+      "text": "A Fibonacci heap supports decrease-key in O(1) amortized and extract-min in O(log n) amortized time, improving Dijkstra and Prim asymptotics.",
+      "tags": [
+        "data-structures",
+        "heap",
+        "fibonacci"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-090",
+      "text": "A pairing heap is a simpler alternative to Fibonacci heaps that performs well in practice with proven O(log n) amortized extract-min.",
+      "tags": [
+        "data-structures",
+        "heap",
+        "pairing"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-091",
+      "text": "A binary search tree (BST) supports search, insert, and delete in O(h) time where h is height; without balancing, h can be O(n) in the worst case.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "bst"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-092",
+      "text": "AVL trees are self-balancing BSTs that maintain heights of left and right subtrees within 1, guaranteeing O(log n) operations.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "avl"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-093",
+      "text": "Red-black trees are self-balancing BSTs that guarantee O(log n) operations using color invariants; they back std::map in C++ and TreeMap in Java.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "red-black"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-094",
+      "text": "A B-tree is a balanced multi-way search tree designed for block-oriented storage; B+ trees, where data lives only in leaves, are widely used in databases and filesystems.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "b-tree"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-095",
+      "text": "Splay trees are self-adjusting BSTs that move accessed nodes to the root via splaying, achieving O(log n) amortized operations and good locality.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "splay"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-096",
+      "text": "Treaps combine BST ordering on keys with heap ordering on random priorities, giving expected O(log n) operations without explicit balancing rules.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "treap"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-097",
+      "text": "A segment tree supports range queries and point updates in O(log n) time using O(n) space, useful for sums, minima, and other associative operations.",
+      "tags": [
+        "data-structures",
+        "segment-tree",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-098",
+      "text": "A Fenwick (binary indexed) tree supports prefix-sum queries and point updates in O(log n) time using O(n) space, with simpler code than a segment tree.",
+      "tags": [
+        "data-structures",
+        "fenwick-tree",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-099",
+      "text": "A trie (prefix tree) stores strings with O(m) lookup, insertion, and deletion in the length of the key, supporting prefix queries and autocomplete.",
+      "tags": [
+        "data-structures",
+        "trie",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-100",
+      "text": "Patricia tries (radix trees) compress chains of single-child nodes, reducing memory and accelerating lookup in trie-based dictionaries and IP routing tables.",
+      "tags": [
+        "data-structures",
+        "trie",
+        "patricia"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-101",
+      "text": "A hash table supports expected O(1) insert, delete, and lookup using a hash function and collision resolution by chaining or open addressing.",
+      "tags": [
+        "data-structures",
+        "hash-table",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-102",
+      "text": "Linear probing, quadratic probing, and double hashing are open-addressing collision resolution strategies, each with different cache and clustering trade-offs.",
+      "tags": [
+        "data-structures",
+        "hash-table",
+        "open-addressing"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-103",
+      "text": "Cuckoo hashing supports worst-case O(1) lookup by using two hash functions and forcing displacement when both candidate slots are occupied.",
+      "tags": [
+        "data-structures",
+        "hash-table",
+        "cuckoo"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-104",
+      "text": "Robin Hood hashing reduces variance in probe lengths by swapping elements during insertion when the new element has traveled farther from its home slot.",
+      "tags": [
+        "data-structures",
+        "hash-table",
+        "robin-hood"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-105",
+      "text": "Consistent hashing maps both keys and servers to a hash ring so that adding or removing a server only relocates a small fraction of keys, used in DHTs and CDNs.",
+      "tags": [
+        "data-structures",
+        "hash-table",
+        "consistent-hashing"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-106",
+      "text": "A skip list is a randomized data structure with O(log n) expected search, insert, and delete; it stacks linked lists with exponentially decreasing density.",
+      "tags": [
+        "data-structures",
+        "skip-list",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-107",
+      "text": "A Bloom filter is a probabilistic set with O(k) insert and query but with false positives and no false negatives; it uses k hash functions over a bit array.",
+      "tags": [
+        "data-structures",
+        "bloom-filter",
+        "probabilistic"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-108",
+      "text": "Counting Bloom filters extend standard Bloom filters with small counters per slot to support deletion at the cost of more memory.",
+      "tags": [
+        "data-structures",
+        "bloom-filter",
+        "counting"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-109",
+      "text": "Cuckoo filters approximate set membership with deletion support and often better space efficiency than Bloom filters at low false-positive rates.",
+      "tags": [
+        "data-structures",
+        "filter",
+        "cuckoo"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-110",
+      "text": "A graph can be represented by an adjacency matrix using O(V^2) space with O(1) edge queries, or by adjacency lists using O(V + E) space.",
+      "tags": [
+        "data-structures",
+        "graph",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-111",
+      "text": "An interval tree stores a set of intervals and supports queries for all intervals overlapping a point or interval in O(log n + k) time.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "interval-tree"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-112",
+      "text": "A k-d tree organizes points in k-dimensional space using axis-aligned splits, supporting average O(log n) nearest-neighbor queries in low dimensions.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "kd-tree"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-113",
+      "text": "Quadtrees and octrees recursively partition 2D and 3D space into four or eight quadrants, used in collision detection, image compression, and spatial indexing.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "spatial"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-114",
+      "text": "R-trees group nearby objects into bounding rectangles for efficient spatial indexing, widely used in GIS and databases like PostGIS.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "r-tree"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-115",
+      "text": "A LRU (least recently used) cache can be implemented in O(1) per operation using a doubly linked list combined with a hash map.",
+      "tags": [
+        "data-structures",
+        "cache",
+        "lru"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-116",
+      "text": "An LFU (least frequently used) cache evicts the item with the smallest access frequency, supporting O(1) operations using two-level linked lists.",
+      "tags": [
+        "data-structures",
+        "cache",
+        "lfu"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-117",
+      "text": "A disjoint-set (union-find) data structure with union by rank and path compression supports m operations in O(m * alpha(n)) amortized time.",
+      "tags": [
+        "data-structures",
+        "union-find",
+        "computer-science"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-118",
+      "text": "A persistent data structure preserves previous versions when modified; functional languages use persistent lists, maps, and trees for safe sharing.",
+      "tags": [
+        "data-structures",
+        "persistent",
+        "computer-science"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-119",
+      "text": "Hash array mapped tries (HAMT) underlie persistent maps in Clojure and Scala, offering near-O(log32 n) operations with structural sharing.",
+      "tags": [
+        "data-structures",
+        "hamt",
+        "persistent"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-120",
+      "text": "A rope is a balanced tree of small string fragments, supporting fast concatenation and substring operations on very large strings.",
+      "tags": [
+        "data-structures",
+        "rope",
+        "strings"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-121",
+      "text": "A gap buffer stores text with a movable gap so that insertions and deletions near the cursor are O(1), used in editors like Emacs.",
+      "tags": [
+        "data-structures",
+        "gap-buffer",
+        "editor"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-122",
+      "text": "A piece table represents text as an immutable original buffer plus an append-only add buffer with a sequence of pieces, used in editors like VS Code.",
+      "tags": [
+        "data-structures",
+        "piece-table",
+        "editor"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-123",
+      "text": "A merkle tree hashes leaves and combines them pairwise so that any leaf can be authenticated against the root with O(log n) sibling hashes; used in Git, Bitcoin, and Certificate Transparency.",
+      "tags": [
+        "data-structures",
+        "merkle-tree",
+        "hash"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-124",
+      "text": "A Bloom-filter-augmented LSM tree (log-structured merge tree) underlies many modern key-value stores like RocksDB and Cassandra, optimizing write throughput.",
+      "tags": [
+        "data-structures",
+        "lsm-tree",
+        "storage"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-125",
+      "text": "A B-link tree extends B+ trees with right-link pointers to support concurrent operations without long latch chains, used in PostgreSQL indexes.",
+      "tags": [
+        "data-structures",
+        "tree",
+        "b-link"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-126",
+      "text": "A Van Emde Boas tree supports successor and predecessor queries on integers in [0, U) in O(log log U) time using O(U) space.",
+      "tags": [
+        "data-structures",
+        "veb-tree",
+        "computer-science"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-127",
+      "text": "A y-fast trie supports predecessor and successor queries in O(log log U) expected time with O(n) space, improving on Van Emde Boas trees.",
+      "tags": [
+        "data-structures",
+        "y-fast-trie",
+        "computer-science"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-128",
+      "text": "A Bx-tree, GiST, and SP-GiST are generalized search trees in PostgreSQL that allow custom index implementations for non-relational data types.",
+      "tags": [
+        "data-structures",
+        "index",
+        "postgres"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-129",
+      "text": "A linked hash map preserves insertion or access order alongside hash-based lookup, used in LRU caches and JSON object preservation.",
+      "tags": [
+        "data-structures",
+        "hash-table",
+        "linked-hash-map"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-130",
+      "text": "A min-max heap supports both find-min and find-max in O(1), with insert and delete in O(log n), useful for double-ended priority queues.",
+      "tags": [
+        "data-structures",
+        "heap",
+        "min-max"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-131",
+      "text": "A Cartesian tree built on an array allows O(1) range minimum queries (RMQ) after O(n) preprocessing using LCA-to-RMQ reductions.",
+      "tags": [
+        "data-structures",
+        "rmq",
+        "cartesian-tree"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-132",
+      "text": "Sparse tables answer range minimum or other idempotent range queries in O(1) after O(n log n) preprocessing using dynamic programming over power-of-two intervals.",
+      "tags": [
+        "data-structures",
+        "sparse-table",
+        "rmq"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-133",
+      "text": "A wavelet tree supports rank, select, and quantile queries on sequences over an alphabet of size sigma in O(log sigma) per query.",
+      "tags": [
+        "data-structures",
+        "wavelet-tree",
+        "computer-science"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-134",
+      "text": "A succinct data structure uses space close to the information-theoretic minimum while still supporting fast queries; examples include succinct trees and bitvectors with rank/select.",
+      "tags": [
+        "data-structures",
+        "succinct",
+        "computer-science"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-135",
+      "text": "FM-index is a compressed full-text index based on the Burrows-Wheeler transform, used in bioinformatics tools such as BWA and Bowtie.",
+      "tags": [
+        "data-structures",
+        "fm-index",
+        "bioinformatics"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-136",
+      "text": "A circular buffer (ring buffer) uses a fixed-size array with head and tail indices wrapping modulo capacity, ideal for streaming and lock-free producer-consumer queues.",
+      "tags": [
+        "data-structures",
+        "ring-buffer",
+        "computer-science"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-137",
+      "text": "A double-buffered structure maintains two copies, one being read and one being written, to allow concurrent readers and a single writer without locks.",
+      "tags": [
+        "data-structures",
+        "double-buffer",
+        "concurrency"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-138",
+      "text": "Lock-free queues such as Michael-Scott queue use compare-and-swap to provide concurrent enqueue and dequeue without mutual exclusion.",
+      "tags": [
+        "data-structures",
+        "lock-free",
+        "queue"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-139",
+      "text": "A copy-on-write data structure shares state between versions until a write occurs, enabling cheap snapshots; used in Linux fork(), ZFS, and Btrfs.",
+      "tags": [
+        "data-structures",
+        "cow",
+        "snapshot"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-140",
+      "text": "A linked list is the canonical example of a recursive data type, often defined as either empty or a head paired with a tail list.",
+      "tags": [
+        "data-structures",
+        "linked-list",
+        "recursion"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-141",
+      "text": "Dynamic graphs maintain connectivity, MST, or shortest paths under edge insertions and deletions using sophisticated structures like link-cut trees and Euler-tour trees.",
+      "tags": [
+        "data-structures",
+        "graph",
+        "dynamic"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-142",
+      "text": "Big-O notation gives an asymptotic upper bound: f(n) = O(g(n)) means there exist c, n0 such that |f(n)| <= c * g(n) for all n >= n0.",
+      "tags": [
+        "complexity",
+        "asymptotic",
+        "big-o"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-143",
+      "text": "Big-Theta notation gives a tight asymptotic bound: f(n) = Theta(g(n)) means f is both O(g) and Omega(g).",
+      "tags": [
+        "complexity",
+        "asymptotic",
+        "theta"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-144",
+      "text": "Big-Omega notation gives an asymptotic lower bound: f(n) = Omega(g(n)) means there exist c, n0 such that |f(n)| >= c * g(n) for all n >= n0.",
+      "tags": [
+        "complexity",
+        "asymptotic",
+        "omega"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-145",
+      "text": "Little-o notation means f grows strictly slower than g: lim_{n -> inf} f(n)/g(n) = 0.",
+      "tags": [
+        "complexity",
+        "asymptotic",
+        "little-o"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-146",
+      "text": "The class P contains decision problems solvable in deterministic polynomial time on a Turing machine.",
+      "tags": [
+        "complexity",
+        "p",
+        "polynomial"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-147",
+      "text": "The class NP contains decision problems whose 'yes' instances have polynomial-size certificates verifiable in deterministic polynomial time.",
+      "tags": [
+        "complexity",
+        "np",
+        "polynomial"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-148",
+      "text": "The P versus NP question asks whether every problem with polynomial-time verifiable solutions can also be solved in polynomial time; it is one of the seven Millennium Prize Problems.",
+      "tags": [
+        "complexity",
+        "p-vs-np",
+        "millennium"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-149",
+      "text": "A problem is NP-complete if it is in NP and every problem in NP polynomial-time reduces to it; SAT was the first proved NP-complete (Cook, 1971; Levin, 1973).",
+      "tags": [
+        "complexity",
+        "np-complete",
+        "cook-levin"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-150",
+      "text": "A problem is NP-hard if every NP problem reduces to it in polynomial time; NP-hard problems need not themselves be in NP, e.g., the halting problem.",
+      "tags": [
+        "complexity",
+        "np-hard",
+        "theory"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-151",
+      "text": "co-NP contains decision problems whose complements are in NP; whether NP = co-NP is open and would imply P = NP only under additional assumptions.",
+      "tags": [
+        "complexity",
+        "conp",
+        "theory"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-152",
+      "text": "The class PSPACE contains problems solvable using polynomial space; PSPACE = NPSPACE by Savitch's theorem.",
+      "tags": [
+        "complexity",
+        "pspace",
+        "savitch"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-153",
+      "text": "EXPTIME contains problems solvable in time 2^{poly(n)}; EXPTIME strictly contains P by the time hierarchy theorem.",
+      "tags": [
+        "complexity",
+        "exptime",
+        "theory"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-154",
+      "text": "The time hierarchy theorem proves that more time strictly increases computational power: for time-constructible f, DTIME(f(n)) is strictly contained in DTIME(f(n)^2 log f(n)).",
+      "tags": [
+        "complexity",
+        "hierarchy",
+        "theory"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-155",
+      "text": "The space hierarchy theorem proves that more space strictly increases power: for space-constructible f, DSPACE(o(g(n))) is strictly contained in DSPACE(g(n)).",
+      "tags": [
+        "complexity",
+        "hierarchy",
+        "space"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-156",
+      "text": "BPP contains problems solvable in polynomial time by a probabilistic Turing machine with two-sided error bounded below 1/2; BPP is conjectured equal to P.",
+      "tags": [
+        "complexity",
+        "bpp",
+        "randomized"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-157",
+      "text": "RP contains problems with a polynomial-time randomized algorithm with one-sided error: 'no' answers are always correct, 'yes' answers are correct with probability >= 1/2.",
+      "tags": [
+        "complexity",
+        "rp",
+        "randomized"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-158",
+      "text": "ZPP contains problems solvable by polynomial-time randomized algorithms with no error and expected polynomial running time; ZPP = RP intersect co-RP.",
+      "tags": [
+        "complexity",
+        "zpp",
+        "randomized"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-159",
+      "text": "The class BQP contains problems solvable in polynomial time by a quantum Turing machine with bounded error; Shor's algorithm places integer factoring in BQP.",
+      "tags": [
+        "complexity",
+        "bqp",
+        "quantum"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-160",
+      "text": "The polynomial hierarchy PH generalizes NP and co-NP via alternating quantifiers; PH collapses if any of its levels equals the next.",
+      "tags": [
+        "complexity",
+        "polynomial-hierarchy",
+        "theory"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-161",
+      "text": "L (LOGSPACE) contains problems solvable using O(log n) space on a deterministic Turing machine; NL is the nondeterministic analog.",
+      "tags": [
+        "complexity",
+        "logspace",
+        "l",
+        "nl"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-162",
+      "text": "By the Immerman-Szelepcsenyi theorem, NL = co-NL, so nondeterministic logspace is closed under complement.",
+      "tags": [
+        "complexity",
+        "nl",
+        "immerman"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-163",
+      "text": "Undecidability means no algorithm can solve all instances of a problem; the halting problem is the canonical undecidable problem (Turing, 1936).",
+      "tags": [
+        "complexity",
+        "undecidable",
+        "halting"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-164",
+      "text": "Rice's theorem says that any nontrivial semantic property of partial recursive functions is undecidable; for example, you cannot decide if a program computes a constant function.",
+      "tags": [
+        "complexity",
+        "undecidable",
+        "rice"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-165",
+      "text": "The Church-Turing thesis posits that every effectively computable function is computable by a Turing machine, making Turing computability the standard notion of algorithmic computation.",
+      "tags": [
+        "complexity",
+        "church-turing",
+        "theory"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-166",
+      "text": "A problem is decidable (recursive) if a Turing machine halts on every input with the correct yes/no answer.",
+      "tags": [
+        "complexity",
+        "decidable",
+        "theory"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-167",
+      "text": "A problem is recursively enumerable (semi-decidable) if a Turing machine accepts exactly its 'yes' instances; the halting problem is RE but not co-RE.",
+      "tags": [
+        "complexity",
+        "re",
+        "semi-decidable"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-168",
+      "text": "Reductions are the central tool of complexity theory: a polynomial-time many-one reduction from A to B shows A is no harder than B up to polynomial factors.",
+      "tags": [
+        "complexity",
+        "reduction",
+        "theory"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-169",
+      "text": "3-SAT, vertex cover, clique, independent set, Hamiltonian cycle, subset sum, and graph coloring are all NP-complete by Karp's 1972 list of 21 problems.",
+      "tags": [
+        "complexity",
+        "np-complete",
+        "karp"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-170",
+      "text": "The PCP theorem implies hardness of approximation: for example, no polynomial-time algorithm can approximate MAX-3SAT within a factor better than 7/8 unless P = NP.",
+      "tags": [
+        "complexity",
+        "pcp",
+        "approximation"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-171",
+      "text": "APX is the class of NP optimization problems with constant-factor polynomial-time approximation algorithms; APX-hardness rules out PTAS unless P = NP.",
+      "tags": [
+        "complexity",
+        "approximation",
+        "apx"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-172",
+      "text": "PTAS (polynomial-time approximation scheme) gives (1 + epsilon) approximations in polynomial time for each fixed epsilon; FPTAS additionally requires polynomial dependence on 1/epsilon.",
+      "tags": [
+        "complexity",
+        "approximation",
+        "ptas"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-173",
+      "text": "A problem is fixed-parameter tractable (FPT) if it can be solved in time f(k) * n^{O(1)} for parameter k, e.g., k-vertex cover.",
+      "tags": [
+        "complexity",
+        "fpt",
+        "parameterized"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-174",
+      "text": "W[1]-hardness in parameterized complexity provides evidence that a problem is not fixed-parameter tractable, analogous to NP-hardness in classical complexity.",
+      "tags": [
+        "complexity",
+        "fpt",
+        "w-hierarchy"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-175",
+      "text": "The Exponential Time Hypothesis (ETH) conjectures that 3-SAT cannot be solved in time 2^{o(n)}, providing strong lower bounds for many NP-hard problems.",
+      "tags": [
+        "complexity",
+        "eth",
+        "lower-bounds"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-176",
+      "text": "Strong ETH (SETH) refines ETH by conjecturing that k-SAT requires time 2^{(1 - epsilon_k) n} for some epsilon_k tending to 0, used in fine-grained complexity.",
+      "tags": [
+        "complexity",
+        "seth",
+        "fine-grained"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-177",
+      "text": "The Ladner theorem says that if P != NP, then there exist NP-intermediate problems in NP that are neither in P nor NP-complete.",
+      "tags": [
+        "complexity",
+        "ladner",
+        "intermediate"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-178",
+      "text": "Communication complexity studies the minimum bits two parties must exchange to compute a function; the disjointness function requires Theta(n) bits.",
+      "tags": [
+        "complexity",
+        "communication",
+        "theory"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-179",
+      "text": "Circuit complexity classifies functions by the size and depth of Boolean circuits computing them; AC0, NC, and TC0 are central low-depth classes.",
+      "tags": [
+        "complexity",
+        "circuit",
+        "theory"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-180",
+      "text": "The Razborov-Smolensky theorem shows that AC0 cannot compute parity, providing a strong unconditional circuit lower bound.",
+      "tags": [
+        "complexity",
+        "circuit",
+        "lower-bound"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-181",
+      "text": "NC contains problems solvable on parallel random-access machines (PRAMs) in polylogarithmic time using polynomially many processors.",
+      "tags": [
+        "complexity",
+        "parallel",
+        "nc"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-182",
+      "text": "Natural proofs (Razborov-Rudich, 1997) explain why many proof techniques cannot separate P from NP if strong pseudorandom functions exist.",
+      "tags": [
+        "complexity",
+        "barriers",
+        "natural-proofs"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "cs-183",
+      "text": "Relativization (Baker-Gill-Solovay, 1975) shows that there exist oracles A and B with P^A = NP^A and P^B != NP^B, so non-relativizing techniques are needed for P vs NP.",
+      "tags": [
+        "complexity",
+        "barriers",
+        "relativization"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-184",
+      "text": "The IP = PSPACE theorem (Shamir, 1992) shows that the class of languages with interactive proofs equals PSPACE.",
+      "tags": [
+        "complexity",
+        "ip",
+        "pspace"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-185",
+      "text": "Toda's theorem states that PH is contained in P^{#P}, linking the polynomial hierarchy with counting complexity.",
+      "tags": [
+        "complexity",
+        "toda",
+        "counting"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-186",
+      "text": "#P is the class of counting versions of NP problems; counting satisfying assignments of a Boolean formula is #P-complete.",
+      "tags": [
+        "complexity",
+        "sharp-p",
+        "counting"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-187",
+      "text": "Average-case complexity studies the difficulty of problems on random inputs; cryptographic hardness assumptions translate worst-case to average-case in many lattice problems.",
+      "tags": [
+        "complexity",
+        "average-case",
+        "theory"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-188",
+      "text": "Online algorithms make irrevocable decisions without knowledge of the future; competitive analysis compares them to an optimal offline adversary.",
+      "tags": [
+        "complexity",
+        "online",
+        "competitive"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-189",
+      "text": "The Cook reduction (Turing reduction) allows polynomial-time access to an oracle; many-one (Karp) reductions are stricter, mapping yes-instances to yes-instances.",
+      "tags": [
+        "complexity",
+        "reduction",
+        "cook-karp"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-190",
+      "text": "Kolmogorov complexity K(x) is the length of the shortest program (under a fixed universal Turing machine) that outputs x; K is uncomputable.",
+      "tags": [
+        "complexity",
+        "kolmogorov",
+        "theory"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-191",
+      "text": "Information-theoretic lower bounds derive from entropy: comparison-based sorting must perform Omega(n log n) comparisons because lg(n!) = Theta(n log n).",
+      "tags": [
+        "complexity",
+        "information-theory",
+        "lower-bounds"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-192",
+      "text": "A process is an instance of a running program with its own virtual address space, file descriptors, and process control block (PCB).",
+      "tags": [
+        "operating-systems",
+        "process",
+        "systems"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-193",
+      "text": "A thread is a unit of execution sharing memory and resources with other threads of the same process; threads have their own stack, registers, and program counter.",
+      "tags": [
+        "operating-systems",
+        "thread",
+        "systems"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-194",
+      "text": "Context switching saves the state of one thread or process and loads another's; it incurs overhead from register saves, TLB flushes, and cache pollution.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "context-switch"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-195",
+      "text": "Round-robin scheduling assigns each ready process a fixed time quantum and rotates through them; quantum size trades responsiveness for throughput.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "round-robin"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-196",
+      "text": "First-Come First-Served (FCFS) scheduling is non-preemptive and prone to convoy effects, where short jobs wait behind long ones.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "fcfs"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-197",
+      "text": "Shortest Job First (SJF) minimizes average waiting time but requires knowing or estimating job lengths and can starve long jobs.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "sjf"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-198",
+      "text": "Priority scheduling runs the ready process with the highest priority; aging gradually increases the priority of waiting jobs to prevent starvation.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "priority"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-199",
+      "text": "Multi-Level Feedback Queue (MLFQ) maintains multiple priority queues and demotes long-running jobs to lower-priority queues, approximating SJF without knowing job lengths.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "mlfq"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-200",
+      "text": "The Linux Completely Fair Scheduler (CFS) uses a red-black tree keyed by virtual runtime to pick the task that has run the least relative to its weight.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "cfs"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-201",
+      "text": "Real-time schedulers like Earliest Deadline First (EDF) and Rate Monotonic (RM) provide guarantees for periodic tasks; EDF is optimal for uniprocessors.",
+      "tags": [
+        "operating-systems",
+        "scheduling",
+        "real-time"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-202",
+      "text": "Virtual memory provides each process the illusion of a private linear address space, mapped to physical frames by the MMU using page tables.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "virtual-memory"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-203",
+      "text": "Paging divides memory into fixed-size pages (commonly 4 KiB) and frames; page tables map virtual page numbers to physical frame numbers with permission bits.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "paging"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-204",
+      "text": "Multi-level page tables (e.g., x86-64 4-level) reduce memory overhead by allocating only the page-table levels needed to cover used virtual address ranges.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "page-tables"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-205",
+      "text": "The Translation Lookaside Buffer (TLB) caches recent virtual-to-physical translations; TLB misses trigger a page-table walk that can take dozens of cycles.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "tlb"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-206",
+      "text": "Segmentation divides the address space into variable-sized segments with base and limit; modern x86-64 mostly flattens segmentation, retaining it for legacy and FS/GS bases.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "segmentation"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-207",
+      "text": "Demand paging loads pages from disk only when accessed, allowing programs larger than physical RAM at the cost of page faults.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "demand-paging"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-208",
+      "text": "Page replacement algorithms include FIFO, LRU, Clock (second-chance), and the optimal Belady algorithm (only useful as a benchmark).",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "page-replacement"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-209",
+      "text": "Belady's anomaly shows that increasing the number of page frames can sometimes increase page faults under FIFO replacement.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "belady"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-210",
+      "text": "Working set models capture the set of pages a process actively uses in a window; thrashing occurs when the sum of working sets exceeds physical memory.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "working-set"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-211",
+      "text": "Copy-on-write (COW) defers duplication of memory until one of the sharers writes, used by fork() to avoid copying the parent's address space upfront.",
+      "tags": [
+        "operating-systems",
+        "memory",
+        "cow"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-212",
+      "text": "Memory-mapped files (mmap) map file contents into a process's address space, allowing file I/O via load/store instructions and lazy paging.",
+      "tags": [
+        "operating-systems",
+        "io",
+        "mmap"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-213",
+      "text": "Deadlock requires four Coffman conditions to occur simultaneously: mutual exclusion, hold-and-wait, no preemption, and circular wait.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "deadlock"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-214",
+      "text": "Deadlock detection algorithms find cycles in the resource allocation graph; deadlock prevention removes one of the Coffman conditions a priori.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "deadlock"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-215",
+      "text": "The Banker's algorithm is a deadlock avoidance technique that grants a resource request only if the resulting state is safe (a feasible completion order exists).",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "banker"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-216",
+      "text": "A mutex provides mutual exclusion such that only one thread can be in the critical section at a time, typically implemented with atomic compare-and-swap.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "mutex"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-217",
+      "text": "A semaphore generalizes mutexes with a counter; binary semaphores act as mutexes, while counting semaphores limit access to a finite pool of resources.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "semaphore"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-218",
+      "text": "A condition variable allows threads to wait for a predicate to become true while holding a mutex, with signal/broadcast operations to wake waiters.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "condition-variable"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-219",
+      "text": "Monitors encapsulate mutual exclusion and condition variables in a single language construct, popularized by Hoare and used in Java's synchronized methods.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "monitor"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-220",
+      "text": "Read-write locks allow multiple concurrent readers but only one writer, improving throughput when reads dominate writes.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "rw-lock"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-221",
+      "text": "Spinlocks busy-wait until a lock becomes free; they are appropriate for very short critical sections on multiprocessors but waste CPU on uniprocessors.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "spinlock"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-222",
+      "text": "Lock-free programming uses atomic operations like compare-and-swap to make progress without mutual exclusion; wait-free algorithms additionally guarantee per-thread progress.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "lock-free"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-223",
+      "text": "Memory barriers (fences) prevent the CPU and compiler from reordering loads and stores across them; sequential consistency is the strongest commonly-implemented memory model.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "memory-model"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-224",
+      "text": "The producer-consumer problem can be solved with a bounded buffer guarded by a mutex and two condition variables (notFull and notEmpty), or with two semaphores.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "producer-consumer"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-225",
+      "text": "The dining philosophers problem illustrates deadlock and starvation; classic solutions include resource hierarchy and an arbitrator.",
+      "tags": [
+        "operating-systems",
+        "concurrency",
+        "dining-philosophers"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-226",
+      "text": "A monolithic kernel runs the entire OS in privileged mode, while a microkernel keeps only essential services (IPC, scheduling, basic memory management) in the kernel.",
+      "tags": [
+        "operating-systems",
+        "kernel",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-227",
+      "text": "Linux is a monolithic kernel with loadable modules; Mach, MINIX 3, and seL4 are microkernels; macOS XNU is a hybrid combining Mach and BSD.",
+      "tags": [
+        "operating-systems",
+        "kernel",
+        "examples"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-228",
+      "text": "System calls transition from user mode to kernel mode through a trap instruction (e.g., syscall on x86-64), with arguments passed in registers per the syscall ABI.",
+      "tags": [
+        "operating-systems",
+        "syscall",
+        "systems"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-229",
+      "text": "Interrupts allow asynchronous notification from devices, while exceptions are synchronous CPU events like page faults or divide-by-zero; both vector through the IDT on x86.",
+      "tags": [
+        "operating-systems",
+        "interrupt",
+        "exception"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-230",
+      "text": "DMA (Direct Memory Access) lets devices transfer data to/from memory without CPU involvement, increasing throughput and reducing CPU load.",
+      "tags": [
+        "operating-systems",
+        "io",
+        "dma"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-231",
+      "text": "A file system organizes data into files and directories on storage; common designs include FAT, NTFS, ext4, XFS, ZFS, Btrfs, and APFS.",
+      "tags": [
+        "operating-systems",
+        "filesystem",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-232",
+      "text": "An inode stores metadata for a file (size, permissions, timestamps, block pointers) but not the file name; directory entries map names to inode numbers in Unix file systems.",
+      "tags": [
+        "operating-systems",
+        "filesystem",
+        "inode"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-233",
+      "text": "FAT (File Allocation Table) tracks file storage with a linked list of clusters in a table; it is simple, lacks journaling, and is widely used on flash media.",
+      "tags": [
+        "operating-systems",
+        "filesystem",
+        "fat"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-234",
+      "text": "ext4 is a journaling file system used by default on many Linux distributions, supporting extents, delayed allocation, and online defragmentation.",
+      "tags": [
+        "operating-systems",
+        "filesystem",
+        "ext4"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-235",
+      "text": "Journaling file systems record pending changes in a write-ahead log to enable fast crash recovery without full fsck.",
+      "tags": [
+        "operating-systems",
+        "filesystem",
+        "journaling"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-236",
+      "text": "Copy-on-write file systems like ZFS and Btrfs never overwrite live data; they enable atomic snapshots, end-to-end checksums, and built-in volume management.",
+      "tags": [
+        "operating-systems",
+        "filesystem",
+        "cow"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-237",
+      "text": "RAID levels (0, 1, 5, 6, 10) provide combinations of striping, mirroring, and parity to balance performance, capacity, and fault tolerance.",
+      "tags": [
+        "operating-systems",
+        "storage",
+        "raid"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-238",
+      "text": "Disk scheduling algorithms (FCFS, SSTF, SCAN, C-SCAN, LOOK) order I/O to minimize seek time on rotating media; SSDs largely obviate these.",
+      "tags": [
+        "operating-systems",
+        "storage",
+        "disk-scheduling"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-239",
+      "text": "SSDs use flash translation layers (FTL) to map logical block addresses to physical pages, perform wear leveling, and manage garbage collection.",
+      "tags": [
+        "operating-systems",
+        "storage",
+        "ssd"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-240",
+      "text": "The buffer cache (page cache) stores recently accessed file blocks in memory to absorb reads and writes, with write-back or write-through policies.",
+      "tags": [
+        "operating-systems",
+        "io",
+        "page-cache"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-241",
+      "text": "epoll, kqueue, and IOCP are scalable I/O notification mechanisms used to multiplex many sockets in event-driven servers like Nginx and Node.js.",
+      "tags": [
+        "operating-systems",
+        "io",
+        "event-driven"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-242",
+      "text": "io_uring (Linux 5.1+) provides shared submission and completion ring buffers for batched, asynchronous I/O with reduced syscall overhead.",
+      "tags": [
+        "operating-systems",
+        "io",
+        "io-uring"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-243",
+      "text": "cgroups and namespaces are the Linux kernel features underlying containers, isolating CPU, memory, network, mount, PID, user, and IPC resources.",
+      "tags": [
+        "operating-systems",
+        "containers",
+        "linux"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-244",
+      "text": "Containers (Docker, Podman) share the host kernel using namespaces and cgroups, while VMs run a guest kernel atop a hypervisor for stronger isolation.",
+      "tags": [
+        "operating-systems",
+        "containers",
+        "vm"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-245",
+      "text": "Type-1 hypervisors (Xen, ESXi, Hyper-V) run directly on hardware, while type-2 hypervisors (VirtualBox, VMware Workstation) run as host OS processes.",
+      "tags": [
+        "operating-systems",
+        "vm",
+        "hypervisor"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-246",
+      "text": "Hardware-assisted virtualization (Intel VT-x, AMD-V) introduces a non-root mode for guest execution, eliminating the need for binary translation.",
+      "tags": [
+        "operating-systems",
+        "vm",
+        "hardware"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-247",
+      "text": "Privilege rings on x86 (0-3) separate kernel and user code; modern OSes use only ring 0 (kernel) and ring 3 (user), with ring -1 for hypervisors.",
+      "tags": [
+        "operating-systems",
+        "x86",
+        "privilege"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-248",
+      "text": "ASLR (Address Space Layout Randomization) randomizes base addresses of stack, heap, and libraries to defeat predictable-address exploits.",
+      "tags": [
+        "operating-systems",
+        "security",
+        "aslr"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-249",
+      "text": "DEP/NX marks data pages as non-executable, preventing classical buffer overflow shellcode execution; combined with stack canaries it raises exploit difficulty.",
+      "tags": [
+        "operating-systems",
+        "security",
+        "dep-nx"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-250",
+      "text": "seL4 is a formally verified microkernel with mathematically proven functional correctness, integrity, confidentiality, and worst-case execution time bounds.",
+      "tags": [
+        "operating-systems",
+        "microkernel",
+        "sel4"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-251",
+      "text": "eBPF (extended Berkeley Packet Filter) lets user programs safely run sandboxed bytecode in the kernel for tracing, networking, and security with verifier-checked safety.",
+      "tags": [
+        "operating-systems",
+        "linux",
+        "ebpf"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-252",
+      "text": "The relational model (Codd, 1970) represents data as relations (sets of tuples) with operations defined by relational algebra and relational calculus.",
+      "tags": [
+        "databases",
+        "relational",
+        "codd"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-253",
+      "text": "ACID stands for Atomicity, Consistency, Isolation, and Durability—the transactional guarantees provided by traditional RDBMSs.",
+      "tags": [
+        "databases",
+        "transactions",
+        "acid"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-254",
+      "text": "Atomicity ensures a transaction's operations all succeed or all fail; databases use undo logs and write-ahead logging (WAL) to enforce it.",
+      "tags": [
+        "databases",
+        "transactions",
+        "atomicity"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-255",
+      "text": "Isolation levels in SQL are Read Uncommitted, Read Committed, Repeatable Read, and Serializable, each preventing more concurrency anomalies.",
+      "tags": [
+        "databases",
+        "transactions",
+        "isolation"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-256",
+      "text": "Common concurrency anomalies include dirty reads, non-repeatable reads, phantom reads, and write skew, mitigated by stronger isolation levels.",
+      "tags": [
+        "databases",
+        "transactions",
+        "anomalies"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-257",
+      "text": "Two-phase locking (2PL) acquires all locks before releasing any; strict 2PL holds write locks until commit and is the standard for serializable transactions.",
+      "tags": [
+        "databases",
+        "concurrency",
+        "2pl"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-258",
+      "text": "MVCC (Multi-Version Concurrency Control) gives each transaction a consistent snapshot by keeping multiple versions of rows; readers don't block writers.",
+      "tags": [
+        "databases",
+        "concurrency",
+        "mvcc"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-259",
+      "text": "Snapshot isolation, common in PostgreSQL and Oracle, prevents dirty, non-repeatable, and phantom reads but is vulnerable to write skew unless serializable snapshot isolation (SSI) is used.",
+      "tags": [
+        "databases",
+        "concurrency",
+        "snapshot-isolation"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-260",
+      "text": "Write-ahead logging (WAL) records changes to a sequential log before applying them to data pages, enabling crash recovery via redo and undo passes (ARIES).",
+      "tags": [
+        "databases",
+        "storage",
+        "wal"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-261",
+      "text": "First normal form (1NF) requires atomic, single-valued attributes per row; eliminating repeating groups makes relational operations well-defined.",
+      "tags": [
+        "databases",
+        "normalization",
+        "1nf"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-262",
+      "text": "Second normal form (2NF) requires every non-key attribute to fully depend on the entire primary key, removing partial dependencies.",
+      "tags": [
+        "databases",
+        "normalization",
+        "2nf"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-263",
+      "text": "Third normal form (3NF) removes transitive dependencies on non-key attributes; Boyce-Codd normal form (BCNF) strengthens this for all functional dependencies.",
+      "tags": [
+        "databases",
+        "normalization",
+        "3nf"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-264",
+      "text": "Fourth normal form (4NF) eliminates non-trivial multi-valued dependencies, and fifth normal form (5NF) addresses join dependencies.",
+      "tags": [
+        "databases",
+        "normalization",
+        "4nf"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-265",
+      "text": "A primary key uniquely identifies each row in a table; foreign keys enforce referential integrity by referencing primary keys in other tables.",
+      "tags": [
+        "databases",
+        "schema",
+        "keys"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-266",
+      "text": "A B-tree index supports equality and range queries in O(log n) time; PostgreSQL, MySQL, SQL Server, and Oracle all default to B+ tree indexes.",
+      "tags": [
+        "databases",
+        "index",
+        "b-tree"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-267",
+      "text": "A hash index supports O(1) equality lookup but not range queries; PostgreSQL and MySQL InnoDB provide hash indexes for specialized workloads.",
+      "tags": [
+        "databases",
+        "index",
+        "hash"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-268",
+      "text": "Bitmap indexes store one bit per row per distinct value, supporting fast AND/OR queries on low-cardinality columns; common in data warehouses.",
+      "tags": [
+        "databases",
+        "index",
+        "bitmap"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-269",
+      "text": "GIN indexes (PostgreSQL) accelerate queries on composite values like JSONB and arrays by indexing each contained element.",
+      "tags": [
+        "databases",
+        "index",
+        "gin"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-270",
+      "text": "GiST and SP-GiST are PostgreSQL extensible index frameworks supporting custom data types like geometric, network, and full-text data.",
+      "tags": [
+        "databases",
+        "index",
+        "gist"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-271",
+      "text": "Covering indexes include all columns referenced by a query, allowing index-only scans without touching the heap.",
+      "tags": [
+        "databases",
+        "index",
+        "covering"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-272",
+      "text": "A clustered index physically orders the table by index key; InnoDB tables are clustered on the primary key, while heap tables are unordered.",
+      "tags": [
+        "databases",
+        "index",
+        "clustered"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-273",
+      "text": "Query optimizers use cost-based planning over statistics about column cardinality and selectivity to choose join orders, access methods, and join algorithms.",
+      "tags": [
+        "databases",
+        "optimizer",
+        "cost-based"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-274",
+      "text": "Common join algorithms are nested loop, sort-merge, and hash join; hash joins are typically fastest for large equi-joins on unsorted inputs.",
+      "tags": [
+        "databases",
+        "joins",
+        "data"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-275",
+      "text": "EXPLAIN reveals the query plan chosen by the optimizer, including access methods, join order, estimated rows, and actual runtime statistics under EXPLAIN ANALYZE.",
+      "tags": [
+        "databases",
+        "optimizer",
+        "explain"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-276",
+      "text": "The CAP theorem (Brewer, Gilbert-Lynch) states that a distributed data store cannot simultaneously provide Consistency, Availability, and Partition tolerance under network partitions.",
+      "tags": [
+        "databases",
+        "distributed",
+        "cap"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-277",
+      "text": "PACELC extends CAP by adding the latency vs consistency trade-off in normal (non-partitioned) operation: PA/EL or PC/EC for example.",
+      "tags": [
+        "databases",
+        "distributed",
+        "pacelc"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-278",
+      "text": "BASE (Basically Available, Soft state, Eventually consistent) describes the consistency model favored by many NoSQL systems, contrasting with ACID.",
+      "tags": [
+        "databases",
+        "distributed",
+        "base"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-279",
+      "text": "Document databases like MongoDB and Couchbase store semi-structured JSON-like documents per record, often with secondary indexes and aggregation pipelines.",
+      "tags": [
+        "databases",
+        "nosql",
+        "document"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-280",
+      "text": "Key-value stores like Redis, DynamoDB, and Riak provide simple put/get APIs with high throughput; Redis adds rich types like lists, sets, and sorted sets.",
+      "tags": [
+        "databases",
+        "nosql",
+        "key-value"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-281",
+      "text": "Wide-column stores like Cassandra and Bigtable model data as sparse, column-family rows partitioned across nodes by row key.",
+      "tags": [
+        "databases",
+        "nosql",
+        "wide-column"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-282",
+      "text": "Graph databases like Neo4j and JanusGraph model entities as nodes and relationships as edges with properties, with traversal-friendly query languages like Cypher and Gremlin.",
+      "tags": [
+        "databases",
+        "nosql",
+        "graph"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-283",
+      "text": "Sharding (horizontal partitioning) splits a dataset across nodes by a shard key; range, hash, and consistent hashing are common partitioning strategies.",
+      "tags": [
+        "databases",
+        "distributed",
+        "sharding"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-284",
+      "text": "Replication copies data to multiple nodes for fault tolerance and read scaling; common modes are leader-follower, multi-leader, and leaderless (Dynamo-style).",
+      "tags": [
+        "databases",
+        "distributed",
+        "replication"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-285",
+      "text": "Eventual consistency guarantees that replicas converge if updates stop; vector clocks and CRDTs help reconcile concurrent updates.",
+      "tags": [
+        "databases",
+        "distributed",
+        "eventual-consistency"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-286",
+      "text": "CRDTs (Conflict-free Replicated Data Types) are data structures whose concurrent updates can be merged deterministically, enabling strong eventual consistency.",
+      "tags": [
+        "databases",
+        "distributed",
+        "crdt"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-287",
+      "text": "OLTP workloads emphasize many short transactions, while OLAP workloads run complex analytical queries over large historical data; column stores like ClickHouse and Snowflake optimize OLAP.",
+      "tags": [
+        "databases",
+        "olap",
+        "oltp"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-288",
+      "text": "Columnar storage formats (Parquet, ORC) compress and scan only relevant columns, dramatically improving analytical query performance.",
+      "tags": [
+        "databases",
+        "storage",
+        "columnar"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-289",
+      "text": "Materialized views precompute and store query results that can be incrementally refreshed; they trade write cost for read latency.",
+      "tags": [
+        "databases",
+        "view",
+        "materialized"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-290",
+      "text": "Database normalization reduces redundancy at the cost of more joins; denormalization trades storage and update complexity for read performance.",
+      "tags": [
+        "databases",
+        "normalization",
+        "data"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-291",
+      "text": "Stored procedures execute application logic inside the database engine, reducing round trips but increasing coupling between application and database.",
+      "tags": [
+        "databases",
+        "stored-procedure",
+        "data"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-292",
+      "text": "Triggers automatically run procedural code in response to INSERT, UPDATE, or DELETE events on a table.",
+      "tags": [
+        "databases",
+        "trigger",
+        "data"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-293",
+      "text": "OLTP systems often use connection pooling (PgBouncer, HikariCP) to amortize connection setup cost and limit concurrent backend processes.",
+      "tags": [
+        "databases",
+        "connection-pool",
+        "data"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-294",
+      "text": "Optimistic concurrency control assumes conflicts are rare and validates them at commit time; pessimistic concurrency control acquires locks up front.",
+      "tags": [
+        "databases",
+        "concurrency",
+        "optimistic"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-295",
+      "text": "Two-phase commit (2PC) coordinates atomic transactions across nodes via prepare and commit phases, but blocks if the coordinator fails.",
+      "tags": [
+        "databases",
+        "distributed",
+        "2pc"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-296",
+      "text": "Three-phase commit adds a pre-commit phase to make 2PC non-blocking under coordinator failure, at the cost of additional latency.",
+      "tags": [
+        "databases",
+        "distributed",
+        "3pc"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-297",
+      "text": "Spanner uses TrueTime, an API exposing globally synchronized time intervals, to provide externally consistent transactions across data centers.",
+      "tags": [
+        "databases",
+        "distributed",
+        "spanner"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-298",
+      "text": "Time-series databases like InfluxDB, TimescaleDB, and Prometheus optimize storage and queries for append-heavy time-stamped data via downsampling and partitioning.",
+      "tags": [
+        "databases",
+        "time-series",
+        "data"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-299",
+      "text": "Vector databases like Pinecone, Milvus, and pgvector index high-dimensional embeddings for approximate nearest-neighbor search using HNSW, IVF, or PQ.",
+      "tags": [
+        "databases",
+        "vector",
+        "data"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-300",
+      "text": "Full-text search engines (Lucene, Elasticsearch, Solr) build inverted indexes mapping terms to postings lists, with scoring functions like BM25.",
+      "tags": [
+        "databases",
+        "search",
+        "lucene"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-301",
+      "text": "Change data capture (CDC) streams row-level changes from a database commit log to downstream systems; tools include Debezium, Maxwell, and built-in logical replication.",
+      "tags": [
+        "databases",
+        "cdc",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-302",
+      "text": "The OSI model defines seven layers: physical, data link, network, transport, session, presentation, and application; real-world stacks roughly map to TCP/IP's four-layer model.",
+      "tags": [
+        "networks",
+        "osi",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-303",
+      "text": "The TCP/IP model has four layers: link, internet, transport, and application, corresponding loosely to OSI layers 1-2, 3, 4, and 5-7.",
+      "tags": [
+        "networks",
+        "tcp-ip",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-304",
+      "text": "Ethernet (IEEE 802.3) is the dominant wired LAN technology, with frames containing a 6-byte source MAC, 6-byte destination MAC, EtherType, payload, and 32-bit CRC.",
+      "tags": [
+        "networks",
+        "link-layer",
+        "ethernet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-305",
+      "text": "Wi-Fi (IEEE 802.11) uses CSMA/CA on shared wireless channels; modern variants include 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6), and 802.11be (Wi-Fi 7).",
+      "tags": [
+        "networks",
+        "wifi",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-306",
+      "text": "ARP (Address Resolution Protocol, RFC 826) maps IPv4 addresses to MAC addresses on a LAN through broadcast requests and unicast replies.",
+      "tags": [
+        "networks",
+        "arp",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-307",
+      "text": "IPv4 addresses are 32 bits and written in dotted decimal; the address space is exhausted, leading to NAT and the transition to IPv6.",
+      "tags": [
+        "networks",
+        "ipv4",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-308",
+      "text": "IPv6 addresses are 128 bits, written in colon-separated hexadecimal groups; IPv6 reintroduces end-to-end addressing without NAT.",
+      "tags": [
+        "networks",
+        "ipv6",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-309",
+      "text": "CIDR (Classless Inter-Domain Routing, RFC 4632) replaces fixed Class A/B/C boundaries with variable-length prefixes denoted by a '/n' suffix.",
+      "tags": [
+        "networks",
+        "cidr",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-310",
+      "text": "Network Address Translation (NAT) rewrites source IPs and ports to share a public IP among many private hosts; it complicates inbound connections and end-to-end protocols.",
+      "tags": [
+        "networks",
+        "nat",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-311",
+      "text": "ICMP (RFC 792) carries network control and diagnostic messages such as Echo Request/Reply (ping) and Destination Unreachable.",
+      "tags": [
+        "networks",
+        "icmp",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-312",
+      "text": "UDP (RFC 768) is a connectionless transport that delivers datagrams with checksums but without ordering or reliability guarantees, used by DNS, DHCP, QUIC, and many real-time protocols.",
+      "tags": [
+        "networks",
+        "udp",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-313",
+      "text": "TCP (RFC 9293; originally RFC 793) provides reliable, ordered, byte-stream connections via three-way handshake, sequence numbers, ACKs, retransmission, and flow control.",
+      "tags": [
+        "networks",
+        "tcp",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-314",
+      "text": "The TCP three-way handshake (SYN, SYN-ACK, ACK) establishes connections; the four-way handshake (FIN, ACK, FIN, ACK) tears them down.",
+      "tags": [
+        "networks",
+        "tcp",
+        "handshake"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-315",
+      "text": "TCP flow control uses a sliding window advertised by the receiver, while congestion control uses algorithms like Reno, CUBIC (Linux default), and BBR.",
+      "tags": [
+        "networks",
+        "tcp",
+        "congestion-control"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-316",
+      "text": "TCP CUBIC scales window growth as a cubic function of time since the last loss event, suitable for high-bandwidth, long-distance ('long fat') networks.",
+      "tags": [
+        "networks",
+        "tcp",
+        "cubic"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-317",
+      "text": "TCP BBR (Bottleneck Bandwidth and RTT) measures bandwidth and RTT to operate near the bandwidth-delay product, often outperforming loss-based controllers on lossy links.",
+      "tags": [
+        "networks",
+        "tcp",
+        "bbr"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-318",
+      "text": "QUIC (RFC 9000) is a UDP-based transport with built-in TLS 1.3, stream multiplexing without head-of-line blocking, and 0-RTT/1-RTT connection setup; it underlies HTTP/3.",
+      "tags": [
+        "networks",
+        "quic",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-319",
+      "text": "HTTP/1.1 (RFC 9112) is text-based with persistent connections and pipelining (rarely used due to head-of-line blocking).",
+      "tags": [
+        "networks",
+        "http",
+        "http-1-1"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-320",
+      "text": "HTTP/2 (RFC 9113) is binary, multiplexed over a single TCP connection, with HPACK header compression and server push (now deprecated).",
+      "tags": [
+        "networks",
+        "http",
+        "http-2"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-321",
+      "text": "HTTP/3 runs HTTP semantics over QUIC, eliminating TCP head-of-line blocking and enabling 0-RTT resumption.",
+      "tags": [
+        "networks",
+        "http",
+        "http-3"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-322",
+      "text": "HTTPS is HTTP carried over TLS, providing confidentiality, integrity, and server authentication; clients verify certificates against trusted root CAs.",
+      "tags": [
+        "networks",
+        "https",
+        "tls"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-323",
+      "text": "DNS (RFC 1034/1035) translates domain names to IP addresses through a hierarchical, distributed system of root, TLD, and authoritative name servers.",
+      "tags": [
+        "networks",
+        "dns",
+        "internet"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-324",
+      "text": "DNS record types include A (IPv4), AAAA (IPv6), CNAME (alias), MX (mail), NS (name server), TXT, and SRV; TTLs control caching duration.",
+      "tags": [
+        "networks",
+        "dns",
+        "records"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-325",
+      "text": "DNSSEC (RFC 4033-4035) adds digital signatures to DNS records to provide origin authentication and integrity, but not confidentiality.",
+      "tags": [
+        "networks",
+        "dns",
+        "dnssec"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-326",
+      "text": "DNS over HTTPS (DoH, RFC 8484) and DNS over TLS (DoT, RFC 7858) encrypt DNS queries to protect against eavesdropping and tampering.",
+      "tags": [
+        "networks",
+        "dns",
+        "doh"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-327",
+      "text": "BGP (Border Gateway Protocol, RFC 4271) is the path-vector routing protocol that exchanges reachability information between autonomous systems on the Internet.",
+      "tags": [
+        "networks",
+        "routing",
+        "bgp"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-328",
+      "text": "OSPF (RFC 2328) is a link-state interior gateway protocol that floods LSAs and computes shortest paths via Dijkstra's algorithm.",
+      "tags": [
+        "networks",
+        "routing",
+        "ospf"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-329",
+      "text": "RIP (Routing Information Protocol) is a distance-vector IGP with a 15-hop limit; modern networks use OSPF, IS-IS, or EIGRP instead.",
+      "tags": [
+        "networks",
+        "routing",
+        "rip"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-330",
+      "text": "IS-IS is a link-state IGP standardized by ISO and widely used in service-provider backbones, similar in spirit to OSPF but more extensible.",
+      "tags": [
+        "networks",
+        "routing",
+        "is-is"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-331",
+      "text": "MPLS (Multiprotocol Label Switching) forwards packets based on short labels rather than IP lookups, enabling traffic engineering and L2/L3 VPNs.",
+      "tags": [
+        "networks",
+        "mpls",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-332",
+      "text": "DHCP (RFC 2131) automates IP configuration through DISCOVER, OFFER, REQUEST, ACKNOWLEDGE messages, leasing IP addresses to clients.",
+      "tags": [
+        "networks",
+        "dhcp",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-333",
+      "text": "Subnetting partitions a network address range into smaller subnets via masks; supernetting (CIDR aggregation) combines contiguous prefixes for compact routing tables.",
+      "tags": [
+        "networks",
+        "subnetting",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-334",
+      "text": "VLANs (IEEE 802.1Q) tag Ethernet frames with a 12-bit VLAN ID to logically segment a single physical LAN into broadcast domains.",
+      "tags": [
+        "networks",
+        "vlan",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-335",
+      "text": "VPNs tunnel traffic over an untrusted network with encryption; common protocols include IPsec, WireGuard, OpenVPN, and SSL/TLS-based VPNs.",
+      "tags": [
+        "networks",
+        "vpn",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-336",
+      "text": "WireGuard is a modern VPN that uses Curve25519, ChaCha20-Poly1305, and BLAKE2s with a small, audited codebase running in the Linux kernel.",
+      "tags": [
+        "networks",
+        "vpn",
+        "wireguard"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-337",
+      "text": "SMTP (RFC 5321) carries email between servers, while IMAP (RFC 3501) and POP3 (RFC 1939) let clients retrieve mail from servers.",
+      "tags": [
+        "networks",
+        "email",
+        "smtp"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-338",
+      "text": "FTP (RFC 959) uses separate control and data connections; SFTP runs file transfer over SSH, and FTPS adds TLS to classic FTP.",
+      "tags": [
+        "networks",
+        "file-transfer",
+        "ftp"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-339",
+      "text": "SSH (RFC 4251) provides authenticated, encrypted remote shell sessions and tunneled port forwarding using public-key and password-based auth.",
+      "tags": [
+        "networks",
+        "ssh",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-340",
+      "text": "Load balancers distribute traffic across servers; L4 balancers operate on IP/TCP, while L7 balancers like HAProxy and Envoy inspect HTTP, gRPC, and other application protocols.",
+      "tags": [
+        "networks",
+        "load-balancing",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-341",
+      "text": "Common load-balancing strategies include round-robin, least-connections, IP hash, and weighted variants; consistent hashing minimizes remapping when backends change.",
+      "tags": [
+        "networks",
+        "load-balancing",
+        "strategies"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-342",
+      "text": "Reverse proxies (Nginx, Envoy, HAProxy) terminate connections from clients, perform TLS, caching, and routing, then forward to backends.",
+      "tags": [
+        "networks",
+        "proxy",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-343",
+      "text": "Forward proxies sit in front of clients and forward requests to arbitrary servers, often used for filtering and access control inside enterprises.",
+      "tags": [
+        "networks",
+        "proxy",
+        "forward"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-344",
+      "text": "CDNs (Content Delivery Networks) cache content at edge POPs around the world to reduce latency and origin load; examples include Cloudflare, Akamai, and Fastly.",
+      "tags": [
+        "networks",
+        "cdn",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-345",
+      "text": "Anycast routes the same IP from many physical locations; BGP guides clients to the topologically nearest instance, used by DNS roots, CDNs, and DDoS mitigation.",
+      "tags": [
+        "networks",
+        "anycast",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-346",
+      "text": "WebSockets (RFC 6455) upgrade an HTTP connection to a full-duplex framed protocol, used for real-time bidirectional communication.",
+      "tags": [
+        "networks",
+        "websocket",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-347",
+      "text": "gRPC is an RPC framework over HTTP/2 with Protocol Buffers, supporting streaming, deadlines, cancellation, and pluggable authentication.",
+      "tags": [
+        "networks",
+        "grpc",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-348",
+      "text": "REST (Representational State Transfer) is an architectural style emphasizing stateless requests, uniform interfaces, and resource-oriented URLs over HTTP.",
+      "tags": [
+        "networks",
+        "rest",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-349",
+      "text": "GraphQL is a query language for APIs that lets clients request exactly the fields they need from a typed schema, reducing over- and under-fetching.",
+      "tags": [
+        "networks",
+        "graphql",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-350",
+      "text": "OAuth 2.0 (RFC 6749) is an authorization framework with grant types like authorization code, client credentials, and (deprecated) implicit; OAuth 2.1 consolidates best practices.",
+      "tags": [
+        "networks",
+        "oauth",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-351",
+      "text": "OpenID Connect (OIDC) layers identity assertions on top of OAuth 2.0 using JWT-based ID tokens.",
+      "tags": [
+        "networks",
+        "oauth",
+        "oidc"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-352",
+      "text": "SAML 2.0 is an XML-based protocol for federated identity, common in enterprise SSO between identity providers and service providers.",
+      "tags": [
+        "networks",
+        "saml",
+        "internet"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-353",
+      "text": "MIME types (RFC 2045-2049, 6838) categorize content by type/subtype like text/html or application/json, used in email, HTTP Content-Type, and elsewhere.",
+      "tags": [
+        "networks",
+        "mime",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-354",
+      "text": "CORS (Cross-Origin Resource Sharing) lets browsers safely make cross-origin XHR/fetch calls when the server returns appropriate Access-Control-* headers.",
+      "tags": [
+        "networks",
+        "cors",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-355",
+      "text": "HSTS (RFC 6797) instructs browsers to access a site only via HTTPS for a specified duration, defending against SSL-stripping attacks.",
+      "tags": [
+        "networks",
+        "hsts",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-356",
+      "text": "CSP (Content Security Policy) restricts the sources of scripts, styles, and other resources a page may load, mitigating XSS.",
+      "tags": [
+        "networks",
+        "csp",
+        "security"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-357",
+      "text": "ICMP-based traceroute exploits TTL expirations to discover the path packets take across the Internet hop by hop.",
+      "tags": [
+        "networks",
+        "traceroute",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-358",
+      "text": "DDoS mitigation combines anycast scrubbing, rate limiting, SYN cookies, and challenge-response (e.g., JavaScript challenges or proof-of-work).",
+      "tags": [
+        "networks",
+        "ddos",
+        "internet"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-359",
+      "text": "Rate limiting algorithms include token bucket, leaky bucket, fixed window, and sliding window log/counter; token bucket allows bursts up to bucket size.",
+      "tags": [
+        "networks",
+        "rate-limiting",
+        "internet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-360",
+      "text": "Service meshes (Istio, Linkerd, Consul) inject sidecar proxies (often Envoy) into microservices to manage traffic, security, and observability transparently.",
+      "tags": [
+        "networks",
+        "service-mesh",
+        "internet"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-361",
+      "text": "SDN (Software Defined Networking) decouples the control plane from the data plane, with controllers programming switches via OpenFlow or P4.",
+      "tags": [
+        "networks",
+        "sdn",
+        "hardware"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-362",
+      "text": "A CPU's main components are the control unit, ALU, registers, and interfaces to memory and I/O; modern cores add caches, branch predictors, and out-of-order execution.",
+      "tags": [
+        "architecture",
+        "cpu",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-363",
+      "text": "The ALU (Arithmetic Logic Unit) performs integer arithmetic and bitwise operations on register operands, while the FPU handles floating-point operations.",
+      "tags": [
+        "architecture",
+        "alu",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-364",
+      "text": "Registers are small, fast on-chip storage cells; x86-64 has 16 general-purpose 64-bit integer registers plus 16 SSE/AVX SIMD registers.",
+      "tags": [
+        "architecture",
+        "registers",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-365",
+      "text": "The von Neumann architecture stores program code and data in the same memory; the Harvard architecture separates them, common in microcontrollers and DSPs.",
+      "tags": [
+        "architecture",
+        "von-neumann",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-366",
+      "text": "The instruction cycle is fetch, decode, execute, memory access, write-back; pipelining overlaps these stages across consecutive instructions.",
+      "tags": [
+        "architecture",
+        "instruction-cycle",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-367",
+      "text": "Pipelining increases throughput by executing different stages of multiple instructions simultaneously; ideal speedup equals pipeline depth absent stalls.",
+      "tags": [
+        "architecture",
+        "pipelining",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-368",
+      "text": "Pipeline hazards include data hazards (RAW, WAR, WAW), control hazards from branches, and structural hazards from contention for shared resources.",
+      "tags": [
+        "architecture",
+        "pipelining",
+        "hazards"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-369",
+      "text": "Branch prediction uses history to guess the outcome of branches, with two-level adaptive predictors and TAGE predictors approaching very high accuracy.",
+      "tags": [
+        "architecture",
+        "branch-prediction",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-370",
+      "text": "Out-of-order execution dynamically schedules instructions whose operands are ready, with a reorder buffer (ROB) ensuring in-order commit for precise exceptions.",
+      "tags": [
+        "architecture",
+        "out-of-order",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-371",
+      "text": "Superscalar processors issue multiple instructions per cycle from a single thread; modern x86 and Arm cores issue 4-8 wide.",
+      "tags": [
+        "architecture",
+        "superscalar",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-372",
+      "text": "VLIW (Very Long Instruction Word) packs multiple operations into a single wide instruction, exposing parallelism at compile time; Itanium and many DSPs used this approach.",
+      "tags": [
+        "architecture",
+        "vliw",
+        "hardware"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-373",
+      "text": "SIMD (Single Instruction Multiple Data) extensions like SSE, AVX, AVX-512, and Arm NEON apply one operation to multiple data lanes in parallel.",
+      "tags": [
+        "architecture",
+        "simd",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-374",
+      "text": "Simultaneous multithreading (SMT, Intel's Hyper-Threading) shares a core's execution resources between two or more hardware threads to hide latency.",
+      "tags": [
+        "architecture",
+        "smt",
+        "hardware"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-375",
+      "text": "RISC architectures use fixed-length, simple instructions with load-store memory access; examples include MIPS, RISC-V, ARM, PowerPC, and SPARC.",
+      "tags": [
+        "architecture",
+        "risc",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-376",
+      "text": "CISC architectures provide variable-length, complex instructions including memory operands; x86 is the dominant CISC ISA, internally decoded to RISC-like micro-ops.",
+      "tags": [
+        "architecture",
+        "cisc",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-377",
+      "text": "RISC-V is an open ISA with a small base integer set and modular extensions (M, A, F, D, C, V), enabling royalty-free implementations.",
+      "tags": [
+        "architecture",
+        "risc-v",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-378",
+      "text": "Cache hierarchies typically include L1 (per core, ~32 KiB, ~1-4 cycles), L2 (per core, ~512 KiB-1 MiB), and L3 (shared, multi-MiB) levels.",
+      "tags": [
+        "architecture",
+        "cache",
+        "hierarchy"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-379",
+      "text": "Caches use blocks (lines, typically 64 bytes) and associativity (direct mapped, set associative, fully associative) to balance hit rate and lookup cost.",
+      "tags": [
+        "architecture",
+        "cache",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-380",
+      "text": "Cache replacement policies include LRU, pseudo-LRU, FIFO, and random; modern Intel CPUs use sophisticated variants for the L3.",
+      "tags": [
+        "architecture",
+        "cache",
+        "replacement"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-381",
+      "text": "Cache coherence protocols like MESI, MOESI, and MESIF keep per-core caches consistent in multiprocessors using snooping or directory schemes.",
+      "tags": [
+        "architecture",
+        "cache",
+        "coherence"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-382",
+      "text": "False sharing occurs when independent variables on the same cache line are written by different cores, causing unnecessary coherence traffic.",
+      "tags": [
+        "architecture",
+        "cache",
+        "false-sharing"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-383",
+      "text": "The memory hierarchy spans registers, L1/L2/L3 cache, DRAM, SSD, and HDD, with latency growing from ~1 ns to ~10 ms across the levels.",
+      "tags": [
+        "architecture",
+        "memory-hierarchy",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-384",
+      "text": "DRAM stores bits in capacitors that must be refreshed periodically; access involves row activation, column read, and precharge.",
+      "tags": [
+        "architecture",
+        "memory",
+        "dram"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-385",
+      "text": "DDR5 SDRAM doubles burst length compared to DDR4 and uses two independent 32-bit channels per DIMM for higher bandwidth and concurrency.",
+      "tags": [
+        "architecture",
+        "memory",
+        "ddr"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-386",
+      "text": "ECC (Error-Correcting Code) memory uses Hamming or BCH codes to detect and correct single-bit errors per word, important for servers and reliability.",
+      "tags": [
+        "architecture",
+        "memory",
+        "ecc"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-387",
+      "text": "The MMU translates virtual to physical addresses using page tables and the TLB, enforcing read/write/execute permissions and isolation between processes.",
+      "tags": [
+        "architecture",
+        "mmu",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-388",
+      "text": "Virtual memory enables process isolation, on-demand paging, memory mapping, and swap, decoupling address space size from physical RAM.",
+      "tags": [
+        "architecture",
+        "virtual-memory",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-389",
+      "text": "NUMA (Non-Uniform Memory Access) systems give each socket faster access to local DRAM and slower access to remote memory; OS schedulers and allocators must be NUMA-aware.",
+      "tags": [
+        "architecture",
+        "numa",
+        "hardware"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-390",
+      "text": "PCIe (Peripheral Component Interconnect Express) is a serial point-to-point bus with lanes; PCIe 5.0 delivers 32 GT/s per lane.",
+      "tags": [
+        "architecture",
+        "pcie",
+        "hardware"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-391",
+      "text": "USB (Universal Serial Bus) provides hot-pluggable host-to-device communication; USB 4 and USB-C reach 40 Gbps and tunnel DisplayPort and PCIe.",
+      "tags": [
+        "architecture",
+        "usb",
+        "hardware"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-392",
+      "text": "Endianness specifies byte order in memory: little-endian (x86, RISC-V) stores least significant byte first; big-endian (network byte order, classic Motorola) stores most significant first.",
+      "tags": [
+        "architecture",
+        "endianness",
+        "hardware"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-393",
+      "text": "Floating-point numbers follow IEEE 754; common formats are binary32 (single), binary64 (double), and binary16 (half), with bfloat16 popular in ML.",
+      "tags": [
+        "architecture",
+        "floating-point",
+        "ieee-754"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-394",
+      "text": "Denormal (subnormal) numbers fill the gap around zero in IEEE 754 but can cause significant slowdowns on CPUs that handle them in microcode.",
+      "tags": [
+        "architecture",
+        "floating-point",
+        "denormals"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-395",
+      "text": "GPUs employ thousands of simple cores grouped into SMs (NVIDIA) or CUs (AMD), executing in SIMT (Single Instruction Multiple Threads) fashion over warps/wavefronts.",
+      "tags": [
+        "architecture",
+        "gpu",
+        "simt"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-396",
+      "text": "CUDA and HIP are GPU programming models; NVIDIA's tensor cores accelerate matrix multiply-accumulate operations for ML workloads.",
+      "tags": [
+        "architecture",
+        "gpu",
+        "cuda"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-397",
+      "text": "Tensor Processing Units (TPUs) are Google's ASICs optimized for matrix multiplications and convolutions central to deep learning, using systolic arrays.",
+      "tags": [
+        "architecture",
+        "gpu",
+        "tpu"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-398",
+      "text": "FPGAs (Field-Programmable Gate Arrays) implement custom digital circuits via configurable logic blocks and routing, used in networking, signal processing, and ML inference.",
+      "tags": [
+        "architecture",
+        "fpga",
+        "hardware"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-399",
+      "text": "ASICs (Application-Specific Integrated Circuits) are custom-designed chips that maximize performance per watt for fixed workloads, e.g., Bitcoin miners and TPUs.",
+      "tags": [
+        "architecture",
+        "asic",
+        "hardware"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-400",
+      "text": "Speculative execution executes instructions ahead of confirmed control flow; vulnerabilities like Spectre exploited side channels left by speculation.",
+      "tags": [
+        "architecture",
+        "speculation",
+        "spectre"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-401",
+      "text": "Meltdown (CVE-2017-5754) exploited out-of-order execution to read kernel memory from user space, mitigated via KPTI (Kernel Page Table Isolation).",
+      "tags": [
+        "architecture",
+        "speculation",
+        "meltdown"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-402",
+      "text": "ARM TrustZone partitions the CPU into normal and secure worlds, enabling Trusted Execution Environments (TEEs) for sensitive workloads.",
+      "tags": [
+        "architecture",
+        "security",
+        "trustzone"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-403",
+      "text": "Intel SGX provides per-process enclaves with encrypted memory and attestation; deprecated on consumer CPUs but used in cloud confidential computing.",
+      "tags": [
+        "architecture",
+        "security",
+        "sgx"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-404",
+      "text": "AMD SEV (Secure Encrypted Virtualization) and Intel TDX encrypt VM memory for confidential computing in shared cloud environments.",
+      "tags": [
+        "architecture",
+        "security",
+        "sev-tdx"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-405",
+      "text": "Amdahl's law bounds speedup as 1 / ((1 - p) + p/n) where p is the parallelizable fraction and n is the processor count, capping speedup by serial portion.",
+      "tags": [
+        "architecture",
+        "parallel",
+        "amdahl"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-406",
+      "text": "Gustafson's law argues that with larger problem sizes, the parallel fraction grows, so speedup scales near-linearly with processors.",
+      "tags": [
+        "architecture",
+        "parallel",
+        "gustafson"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-407",
+      "text": "Roofline models bound performance by min(peak FLOPS, arithmetic intensity * memory bandwidth), guiding optimization between compute- and memory-bound regimes.",
+      "tags": [
+        "architecture",
+        "performance",
+        "roofline"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-408",
+      "text": "Interconnects like NVIDIA NVLink, AMD Infinity Fabric, and CXL extend coherent memory beyond a single socket for multi-GPU and accelerator workloads.",
+      "tags": [
+        "architecture",
+        "interconnect",
+        "hardware"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-409",
+      "text": "CXL (Compute Express Link) layers cache-coherent and memory-semantic protocols on top of PCIe, enabling memory pooling and accelerator coherency.",
+      "tags": [
+        "architecture",
+        "cxl",
+        "hardware"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-410",
+      "text": "Power consumption scales as P = C * V^2 * f, motivating dynamic voltage and frequency scaling (DVFS) for energy efficiency.",
+      "tags": [
+        "architecture",
+        "power",
+        "hardware"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-411",
+      "text": "Dennard scaling, the historical reduction in voltage with transistor shrinks, broke down around 2006, ending easy single-thread frequency improvements.",
+      "tags": [
+        "architecture",
+        "scaling",
+        "dennard"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-412",
+      "text": "A deterministic finite automaton (DFA) has a finite set of states, an alphabet, transition function, start state, and accept states; it recognizes regular languages.",
+      "tags": [
+        "theory",
+        "dfa",
+        "automata"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-413",
+      "text": "A nondeterministic finite automaton (NFA) allows multiple successor states for the same input, including epsilon transitions; NFAs and DFAs recognize the same class of regular languages.",
+      "tags": [
+        "theory",
+        "nfa",
+        "automata"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-414",
+      "text": "Every NFA can be converted to an equivalent DFA via the subset (powerset) construction, possibly with exponential blow-up in states.",
+      "tags": [
+        "theory",
+        "nfa-dfa",
+        "computability"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-415",
+      "text": "Regular expressions, NFAs, DFAs, and regular grammars all describe the regular languages, the lowest level of the Chomsky hierarchy (type 3).",
+      "tags": [
+        "theory",
+        "regular-languages",
+        "computability"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-416",
+      "text": "The pumping lemma for regular languages provides a necessary condition: in long enough strings, some substring can be 'pumped' arbitrarily often and remain in the language.",
+      "tags": [
+        "theory",
+        "pumping-lemma",
+        "regular"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-417",
+      "text": "The Myhill-Nerode theorem characterizes regular languages by the finiteness of the equivalence classes of the syntactic right-congruence.",
+      "tags": [
+        "theory",
+        "myhill-nerode",
+        "computability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-418",
+      "text": "DFA minimization (Hopcroft, Moore, or Brzozowski) produces the unique smallest DFA recognizing a regular language, in O(n log n) for Hopcroft.",
+      "tags": [
+        "theory",
+        "dfa",
+        "minimization"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-419",
+      "text": "Context-free grammars (CFGs) consist of variables, terminals, productions, and a start symbol; they generate context-free languages (Chomsky type 2).",
+      "tags": [
+        "theory",
+        "cfg",
+        "computability"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-420",
+      "text": "Pushdown automata (PDAs) augment finite automata with a stack and accept exactly the context-free languages.",
+      "tags": [
+        "theory",
+        "pda",
+        "context-free"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-421",
+      "text": "Deterministic context-free languages, recognized by deterministic PDAs, form a strict subset of CFLs and underlie LR-parser-friendly programming language grammars.",
+      "tags": [
+        "theory",
+        "dcfl",
+        "computability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-422",
+      "text": "The pumping lemma for context-free languages provides a necessary condition involving five-part decomposition uvwxy with |vwx| <= n and v, x not both empty.",
+      "tags": [
+        "theory",
+        "pumping-lemma",
+        "cfg"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-423",
+      "text": "CYK and Earley parsers parse arbitrary CFGs in O(n^3) time; LL and LR parsers handle restricted grammars in O(n) using lookahead.",
+      "tags": [
+        "theory",
+        "parsing",
+        "computability"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-424",
+      "text": "Chomsky normal form rewrites a CFG so every production is A -> BC or A -> a, simplifying proofs and the CYK parsing algorithm.",
+      "tags": [
+        "theory",
+        "cfg",
+        "chomsky-normal-form"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-425",
+      "text": "Greibach normal form requires every production to start with a terminal, useful in conversion from CFGs to PDAs.",
+      "tags": [
+        "theory",
+        "cfg",
+        "greibach"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-426",
+      "text": "Context-sensitive languages (Chomsky type 1) are recognized by linear-bounded automata (LBAs) and characterized by productions alpha A beta -> alpha gamma beta with |gamma| >= 1.",
+      "tags": [
+        "theory",
+        "context-sensitive",
+        "lba"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-427",
+      "text": "Recursively enumerable languages (Chomsky type 0) are recognized by Turing machines and described by unrestricted grammars.",
+      "tags": [
+        "theory",
+        "re-languages",
+        "turing"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-428",
+      "text": "A Turing machine has a finite control, infinite tape, and read/write head; it formalizes the notion of an algorithm and underlies computability theory.",
+      "tags": [
+        "theory",
+        "turing-machine",
+        "computability"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-429",
+      "text": "A multi-tape Turing machine is polynomially equivalent to a single-tape Turing machine, with at most quadratic slowdown in simulation.",
+      "tags": [
+        "theory",
+        "turing-machine",
+        "multi-tape"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-430",
+      "text": "A nondeterministic Turing machine accepts if some computation path accepts; it can be simulated by a deterministic TM with at most exponential slowdown.",
+      "tags": [
+        "theory",
+        "turing-machine",
+        "nondeterministic"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-431",
+      "text": "Linear-bounded automata (LBAs) are Turing machines whose tape is restricted to the length of the input, recognizing context-sensitive languages.",
+      "tags": [
+        "theory",
+        "lba",
+        "computability"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-432",
+      "text": "The lambda calculus (Church) is a Turing-complete formal system of variable binding and substitution; it underpins functional programming languages.",
+      "tags": [
+        "theory",
+        "lambda-calculus",
+        "computability"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-433",
+      "text": "Combinatory logic (Schönfinkel, Curry) achieves Turing completeness with combinators like S, K, I and no variable binding.",
+      "tags": [
+        "theory",
+        "combinatory-logic",
+        "computability"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-434",
+      "text": "Mu-recursive functions, defined via primitive recursion plus minimization, are equivalent in power to Turing machines (Kleene).",
+      "tags": [
+        "theory",
+        "recursive-functions",
+        "computability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-435",
+      "text": "Primitive recursive functions are total but strictly less powerful than mu-recursive functions; the Ackermann function is total but not primitive recursive.",
+      "tags": [
+        "theory",
+        "recursive-functions",
+        "ackermann"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-436",
+      "text": "The Chomsky hierarchy ranks formal languages: regular ⊂ context-free ⊂ context-sensitive ⊂ recursively enumerable.",
+      "tags": [
+        "theory",
+        "chomsky-hierarchy",
+        "computability"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-437",
+      "text": "The halting problem—deciding whether a given Turing machine halts on a given input—is undecidable (Turing, 1936).",
+      "tags": [
+        "theory",
+        "halting-problem",
+        "computability"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-438",
+      "text": "Recursion theorem (Kleene) shows that programs can obtain their own description, enabling self-referential programs and quines.",
+      "tags": [
+        "theory",
+        "recursion-theorem",
+        "computability"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-439",
+      "text": "Post's correspondence problem is undecidable: given a list of pairs of strings, decide whether some sequence of pairs makes the concatenations match.",
+      "tags": [
+        "theory",
+        "undecidable",
+        "post"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-440",
+      "text": "Wang tiles can simulate Turing machines, and the question of whether a given finite set tiles the plane is undecidable.",
+      "tags": [
+        "theory",
+        "wang-tiles",
+        "computability"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "cs-441",
+      "text": "Gödel's incompleteness theorems prove that any consistent, sufficiently expressive formal system contains true statements it cannot prove, and cannot prove its own consistency.",
+      "tags": [
+        "theory",
+        "godel",
+        "logic"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-442",
+      "text": "Symmetric cryptography uses the same key for encryption and decryption; it is fast and used for bulk data encryption with ciphers like AES and ChaCha20.",
+      "tags": [
+        "crypto",
+        "symmetric",
+        "security"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-443",
+      "text": "AES (FIPS 197) is a block cipher with a 128-bit block and key sizes of 128, 192, or 256 bits, structured as 10/12/14 rounds of SubBytes, ShiftRows, MixColumns, and AddRoundKey.",
+      "tags": [
+        "crypto",
+        "symmetric",
+        "aes"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-444",
+      "text": "ChaCha20 is a 256-bit-key stream cipher designed by Bernstein, often paired with the Poly1305 MAC as the AEAD construction ChaCha20-Poly1305 (RFC 8439).",
+      "tags": [
+        "crypto",
+        "symmetric",
+        "chacha20"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-445",
+      "text": "AES-GCM combines AES in counter mode with a GHASH-based authenticator to provide AEAD; nonce reuse with the same key is catastrophic.",
+      "tags": [
+        "crypto",
+        "aead",
+        "aes-gcm"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-446",
+      "text": "Block cipher modes include ECB (insecure for repeated blocks), CBC, CTR, CFB, OFB, and authenticated modes GCM, CCM, and OCB.",
+      "tags": [
+        "crypto",
+        "block-cipher",
+        "modes"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-447",
+      "text": "PBKDF2, bcrypt, scrypt, and Argon2 are password-based key derivation functions designed to be slow and memory-hard, defending against brute-force attacks; Argon2id won the 2015 Password Hashing Competition.",
+      "tags": [
+        "crypto",
+        "password-hashing",
+        "argon2"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-448",
+      "text": "Asymmetric (public-key) cryptography uses key pairs: a public key for encryption or signature verification and a private key for decryption or signing.",
+      "tags": [
+        "crypto",
+        "asymmetric",
+        "security"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-449",
+      "text": "RSA (1977) bases its security on the difficulty of factoring large semiprimes; key sizes of 3072 bits or more are recommended today.",
+      "tags": [
+        "crypto",
+        "asymmetric",
+        "rsa"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-450",
+      "text": "Diffie-Hellman key exchange (1976) lets two parties agree on a shared secret over an insecure channel using modular exponentiation in a finite cyclic group.",
+      "tags": [
+        "crypto",
+        "key-exchange",
+        "dh"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-451",
+      "text": "Elliptic curve cryptography (ECC) offers equivalent security to RSA at much smaller key sizes, e.g., 256-bit ECC ~ 3072-bit RSA; popular curves include P-256, Curve25519, and secp256k1.",
+      "tags": [
+        "crypto",
+        "asymmetric",
+        "ecc"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-452",
+      "text": "Curve25519 is a Montgomery curve designed by Bernstein for fast, secure ECDH at the 128-bit security level; it underlies X25519 (RFC 7748).",
+      "tags": [
+        "crypto",
+        "ecc",
+        "curve25519"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-453",
+      "text": "Ed25519 is an EdDSA signature scheme over Curve25519's twisted Edwards form, offering deterministic signatures and fast verification (RFC 8032).",
+      "tags": [
+        "crypto",
+        "signature",
+        "ed25519"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-454",
+      "text": "ECDSA (FIPS 186) is an elliptic-curve analog of DSA; nonce reuse leaks the private key, as famously seen in the Sony PS3 break.",
+      "tags": [
+        "crypto",
+        "signature",
+        "ecdsa"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-455",
+      "text": "Digital signatures provide authentication, integrity, and non-repudiation by signing a hash of the message with the signer's private key.",
+      "tags": [
+        "crypto",
+        "signature",
+        "security"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-456",
+      "text": "Cryptographic hash functions are deterministic, fast to compute, preimage- and collision-resistant; SHA-2 (224/256/384/512) and SHA-3 (Keccak) are NIST standards.",
+      "tags": [
+        "crypto",
+        "hash",
+        "security"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-457",
+      "text": "SHA-256 produces a 256-bit digest using 64 rounds of a Davies-Meyer-like compression function over 512-bit input blocks.",
+      "tags": [
+        "crypto",
+        "hash",
+        "sha-256"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-458",
+      "text": "SHA-3 (FIPS 202) is based on the Keccak sponge construction with capacity 2c bits providing c bits of security against collision attacks.",
+      "tags": [
+        "crypto",
+        "hash",
+        "sha-3"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-459",
+      "text": "BLAKE2 and BLAKE3 are fast hash functions; BLAKE3 is parallelizable, tree-structured, and faster than SHA-2/SHA-3 on modern CPUs.",
+      "tags": [
+        "crypto",
+        "hash",
+        "blake"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-460",
+      "text": "MD5 and SHA-1 are broken for collision resistance and must not be used for new digital signatures or certificates.",
+      "tags": [
+        "crypto",
+        "hash",
+        "deprecated"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-461",
+      "text": "HMAC (RFC 2104) constructs a message authentication code from a hash function H as HMAC(K, m) = H((K' ⊕ opad) || H((K' ⊕ ipad) || m)).",
+      "tags": [
+        "crypto",
+        "mac",
+        "hmac"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-462",
+      "text": "Authenticated Encryption with Associated Data (AEAD) provides confidentiality, integrity, and binding to associated context in one primitive; AES-GCM and ChaCha20-Poly1305 are standard.",
+      "tags": [
+        "crypto",
+        "aead",
+        "security"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-463",
+      "text": "TLS 1.3 (RFC 8446) reduces the handshake to one round trip (and supports 0-RTT resumption), removes legacy ciphers, and mandates AEAD with PFS-providing key exchanges.",
+      "tags": [
+        "crypto",
+        "tls",
+        "tls-1-3"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-464",
+      "text": "The TLS handshake establishes session keys via (EC)DHE, authenticates the server (and optionally client) via certificates, and negotiates algorithms and extensions.",
+      "tags": [
+        "crypto",
+        "tls",
+        "handshake"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-465",
+      "text": "Forward secrecy ensures that compromise of long-term keys does not reveal past session keys; ephemeral Diffie-Hellman variants like ECDHE provide it.",
+      "tags": [
+        "crypto",
+        "tls",
+        "forward-secrecy"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-466",
+      "text": "X.509 certificates bind a public key to an identity via a CA signature; certificate chains terminate at trusted root CAs in the relying party's trust store.",
+      "tags": [
+        "crypto",
+        "pki",
+        "x509"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-467",
+      "text": "Certificate Transparency (RFC 6962) requires CAs to log issued certificates in append-only Merkle-tree logs, enabling detection of misissuance.",
+      "tags": [
+        "crypto",
+        "pki",
+        "ct"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-468",
+      "text": "CRLs and OCSP convey certificate revocation status; OCSP stapling lets servers attach a recent OCSP response to avoid client-side OCSP fetches.",
+      "tags": [
+        "crypto",
+        "pki",
+        "revocation"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-469",
+      "text": "Zero-knowledge proofs let a prover convince a verifier of a statement without revealing why it is true; zk-SNARKs and zk-STARKs are used in privacy-preserving cryptocurrencies.",
+      "tags": [
+        "crypto",
+        "zero-knowledge",
+        "security"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-470",
+      "text": "Homomorphic encryption allows computation on ciphertexts; fully homomorphic encryption (Gentry, 2009) supports arbitrary computation but with significant performance overhead.",
+      "tags": [
+        "crypto",
+        "homomorphic",
+        "security"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-471",
+      "text": "Secure multi-party computation (MPC) lets parties jointly compute a function over their inputs without revealing them to each other, used in private auctions, voting, and ML.",
+      "tags": [
+        "crypto",
+        "mpc",
+        "security"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-472",
+      "text": "Threshold cryptography splits a key into shares so that any t of n parties can sign or decrypt, enhancing availability and reducing single points of compromise.",
+      "tags": [
+        "crypto",
+        "threshold",
+        "security"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-473",
+      "text": "Shamir's Secret Sharing splits a secret into n shares using polynomial interpolation over a finite field, recoverable from any t shares (1979).",
+      "tags": [
+        "crypto",
+        "secret-sharing",
+        "shamir"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-474",
+      "text": "Post-quantum cryptography aims to resist large-scale quantum computers; NIST PQC standards finalized include CRYSTALS-Kyber (KEM, FIPS 203), CRYSTALS-Dilithium (signatures, FIPS 204), and SPHINCS+ (FIPS 205).",
+      "tags": [
+        "crypto",
+        "post-quantum",
+        "security"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-475",
+      "text": "Shor's algorithm runs on a quantum computer in polynomial time and breaks RSA, DSA, and ECC by factoring integers and solving discrete logs.",
+      "tags": [
+        "crypto",
+        "quantum",
+        "shor"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-476",
+      "text": "Grover's algorithm provides a quadratic speedup for unstructured search, halving the effective security of symmetric keys; AES-256 retains 128-bit security against Grover.",
+      "tags": [
+        "crypto",
+        "quantum",
+        "grover"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-477",
+      "text": "Lattice-based cryptography (LWE, NTRU) underpins many post-quantum schemes including Kyber and Dilithium, basing security on the hardness of finding short vectors in lattices.",
+      "tags": [
+        "crypto",
+        "post-quantum",
+        "lattice"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-478",
+      "text": "Hash-based signatures (XMSS, LMS, SPHINCS+) derive security from hash function security alone, providing strong post-quantum guarantees with stateful or stateless variants.",
+      "tags": [
+        "crypto",
+        "post-quantum",
+        "hash-signature"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-479",
+      "text": "Side-channel attacks exploit timing, power, electromagnetic, or cache behavior to extract secrets; constant-time, constant-power implementations are critical defenses.",
+      "tags": [
+        "crypto",
+        "side-channel",
+        "security"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-480",
+      "text": "Differential cryptanalysis (Biham-Shamir) and linear cryptanalysis (Matsui) are foundational attacks against block ciphers; modern designs are evaluated against both.",
+      "tags": [
+        "crypto",
+        "cryptanalysis",
+        "security"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-481",
+      "text": "Cryptographically secure pseudorandom number generators (CSPRNGs) draw entropy from OS sources like /dev/urandom or getrandom() and resist next-bit prediction; never use Math.random for keys or nonces.",
+      "tags": [
+        "crypto",
+        "csprng",
+        "machine-learning"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-482",
+      "text": "Supervised learning trains a model to map inputs to labeled outputs by minimizing a loss over a labeled dataset; classification and regression are the two main tasks.",
+      "tags": [
+        "ai",
+        "ml",
+        "supervised"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-483",
+      "text": "Unsupervised learning discovers structure in unlabeled data via clustering, density estimation, dimensionality reduction, or self-supervised pretext tasks.",
+      "tags": [
+        "ai",
+        "ml",
+        "unsupervised"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-484",
+      "text": "Reinforcement learning trains an agent to maximize cumulative reward by interacting with an environment, balancing exploration and exploitation.",
+      "tags": [
+        "ai",
+        "rl",
+        "machine-learning"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-485",
+      "text": "Self-supervised learning generates labels from the data itself (e.g., next-token prediction or masked tokens), powering modern foundation models.",
+      "tags": [
+        "ai",
+        "ml",
+        "self-supervised"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-486",
+      "text": "Bias-variance tradeoff: simple models underfit (high bias), complex models overfit (high variance); regularization, early stopping, and ensembling balance the two.",
+      "tags": [
+        "ai",
+        "ml",
+        "bias-variance"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-487",
+      "text": "Cross-validation, especially k-fold, estimates generalization error by training on k-1 folds and validating on the held-out fold, averaged over folds.",
+      "tags": [
+        "ai",
+        "ml",
+        "cross-validation"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-488",
+      "text": "Gradient descent updates parameters as theta := theta - eta * grad L(theta); the learning rate eta controls step size.",
+      "tags": [
+        "ai",
+        "ml",
+        "gradient-descent"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-489",
+      "text": "Stochastic gradient descent (SGD) approximates the gradient using a single example or mini-batch, enabling large-scale training and adding helpful noise.",
+      "tags": [
+        "ai",
+        "ml",
+        "sgd"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-490",
+      "text": "Adam combines momentum and per-parameter adaptive learning rates via running averages of gradients and squared gradients; AdamW adds decoupled weight decay.",
+      "tags": [
+        "ai",
+        "ml",
+        "adam"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-491",
+      "text": "Backpropagation computes gradients of a loss with respect to network parameters via the chain rule, traversing the computational graph in reverse.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "backpropagation"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-492",
+      "text": "A multilayer perceptron (MLP) stacks affine transformations interleaved with nonlinear activations and is a universal function approximator (Cybenko, 1989).",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "mlp"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-493",
+      "text": "Activation functions like ReLU, GELU, and sigmoid introduce nonlinearity; ReLU avoids the vanishing-gradient problem common with sigmoid/tanh in deep networks.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "activations"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-494",
+      "text": "Convolutional neural networks (CNNs) use weight-sharing convolutions and pooling to model translation-invariant features in images, with LeNet, AlexNet, VGG, and ResNet as landmark architectures.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "cnn"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-495",
+      "text": "ResNet (He et al., 2015) introduced residual (skip) connections that enable very deep networks (50, 101, 152 layers) by alleviating vanishing gradients.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "resnet"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-496",
+      "text": "Recurrent neural networks (RNNs) process sequences with shared parameters across time steps; vanilla RNNs suffer from vanishing and exploding gradients.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "rnn"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-497",
+      "text": "LSTMs (Hochreiter & Schmidhuber, 1997) introduce input, forget, and output gates plus a cell state to model long-range dependencies in sequences.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "lstm"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-498",
+      "text": "GRUs simplify LSTMs into update and reset gates with comparable performance and fewer parameters.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "gru"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-499",
+      "text": "The Transformer architecture (Vaswani et al., 2017) replaces recurrence with self-attention plus feed-forward layers, enabling massively parallel sequence processing.",
+      "tags": [
+        "ai",
+        "neural-networks",
+        "transformer"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-500",
+      "text": "Self-attention computes weighted combinations of values via softmax-normalized scaled dot-product similarities of queries and keys: Attention(Q,K,V) = softmax(QK^T / sqrt(d_k)) V.",
+      "tags": [
+        "ai",
+        "transformer",
+        "attention"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-501",
+      "text": "Multi-head attention runs h independent attention heads in parallel and concatenates their outputs to capture different relational patterns.",
+      "tags": [
+        "ai",
+        "transformer",
+        "multi-head"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-502",
+      "text": "Positional encodings (sinusoidal, learned, RoPE, ALiBi) inject sequence order into Transformers, which are otherwise permutation-invariant.",
+      "tags": [
+        "ai",
+        "transformer",
+        "positional"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-503",
+      "text": "BERT (Devlin et al., 2018) is a bidirectional encoder pretrained with masked language modeling, fine-tuned for tasks like classification and NER.",
+      "tags": [
+        "ai",
+        "nlp",
+        "bert"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-504",
+      "text": "GPT-style decoder-only Transformers are trained autoregressively to predict the next token, enabling zero-shot and few-shot generative behavior at scale.",
+      "tags": [
+        "ai",
+        "nlp",
+        "gpt"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-505",
+      "text": "Mixture-of-Experts (MoE) layers route each token through a sparse subset of expert sub-networks, dramatically increasing parameter count without proportional compute.",
+      "tags": [
+        "ai",
+        "transformer",
+        "moe"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-506",
+      "text": "Diffusion models generate images and other data by learning to reverse a noise-adding process; DDPM and DDIM are foundational training and sampling formulations.",
+      "tags": [
+        "ai",
+        "generative",
+        "diffusion"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-507",
+      "text": "GANs (Goodfellow et al., 2014) train a generator and discriminator in a minimax game; instabilities led to variants like WGAN, StyleGAN, and BigGAN.",
+      "tags": [
+        "ai",
+        "generative",
+        "gan"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-508",
+      "text": "Variational autoencoders (VAEs) learn a probabilistic latent representation by maximizing the evidence lower bound (ELBO).",
+      "tags": [
+        "ai",
+        "generative",
+        "vae"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-509",
+      "text": "Word embeddings like Word2Vec (skip-gram, CBOW), GloVe, and FastText represent words as dense vectors capturing semantic similarity.",
+      "tags": [
+        "ai",
+        "nlp",
+        "embeddings"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-510",
+      "text": "Sequence-to-sequence models (Sutskever et al., 2014) couple an encoder and decoder, with attention (Bahdanau, 2014) addressing fixed-length bottlenecks.",
+      "tags": [
+        "ai",
+        "nlp",
+        "seq2seq"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-511",
+      "text": "Q-learning is a model-free off-policy RL algorithm that learns Q(s,a) via the update Q(s,a) := Q(s,a) + alpha (r + gamma max_a' Q(s',a') - Q(s,a)).",
+      "tags": [
+        "ai",
+        "rl",
+        "q-learning"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-512",
+      "text": "Deep Q-Networks (DQN, Mnih et al., 2015) approximate Q with a neural net plus experience replay and a target network, achieving human-level Atari play.",
+      "tags": [
+        "ai",
+        "rl",
+        "dqn"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-513",
+      "text": "Policy gradient methods directly optimize policy parameters using the REINFORCE estimator grad_theta J = E[grad log pi_theta(a|s) * R].",
+      "tags": [
+        "ai",
+        "rl",
+        "policy-gradient"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-514",
+      "text": "Actor-critic methods combine a parameterized policy (actor) with a learned value function (critic); A2C/A3C and PPO are widely used variants.",
+      "tags": [
+        "ai",
+        "rl",
+        "actor-critic"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-515",
+      "text": "Proximal Policy Optimization (PPO, Schulman et al., 2017) clips the policy ratio to stabilize updates, becoming a default RL algorithm in practice.",
+      "tags": [
+        "ai",
+        "rl",
+        "ppo"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-516",
+      "text": "Markov decision processes (MDPs) formalize RL with states, actions, transition probabilities, rewards, and discount factor gamma; the Bellman equations describe optimal value functions.",
+      "tags": [
+        "ai",
+        "rl",
+        "mdp"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-517",
+      "text": "Monte Carlo Tree Search (MCTS) interleaves selection, expansion, simulation, and backpropagation to plan in large game trees, used in AlphaGo and successors.",
+      "tags": [
+        "ai",
+        "rl",
+        "mcts"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-518",
+      "text": "Decision trees split data on feature thresholds to minimize impurity (Gini, entropy); CART produces binary trees, ID3 and C4.5 produce multi-way splits.",
+      "tags": [
+        "ai",
+        "ml",
+        "decision-tree"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-519",
+      "text": "Random forests aggregate many decorrelated decision trees trained on bootstrap samples and feature subsets, reducing variance via bagging.",
+      "tags": [
+        "ai",
+        "ml",
+        "random-forest"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-520",
+      "text": "Gradient-boosted trees (XGBoost, LightGBM, CatBoost) iteratively fit trees to the residuals of prior models, dominating many tabular benchmarks.",
+      "tags": [
+        "ai",
+        "ml",
+        "gbdt"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-521",
+      "text": "Support Vector Machines (SVMs) find a maximum-margin hyperplane in feature space, optionally lifted via kernels (RBF, polynomial) using the kernel trick.",
+      "tags": [
+        "ai",
+        "ml",
+        "svm"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-522",
+      "text": "k-means clustering partitions data into k clusters by minimizing within-cluster sum of squares via Lloyd's iterative algorithm; k-means++ improves initialization.",
+      "tags": [
+        "ai",
+        "ml",
+        "k-means"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-523",
+      "text": "Principal Component Analysis (PCA) projects data onto orthogonal axes of maximal variance, useful for compression, visualization, and decorrelation.",
+      "tags": [
+        "ai",
+        "ml",
+        "pca"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-524",
+      "text": "t-SNE and UMAP are nonlinear dimensionality reduction methods used for visualization, preserving local neighborhood structure in 2D or 3D embeddings.",
+      "tags": [
+        "ai",
+        "ml",
+        "tsne"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-525",
+      "text": "Naive Bayes classifiers apply Bayes' rule with a strong feature-independence assumption, performing surprisingly well on text classification.",
+      "tags": [
+        "ai",
+        "ml",
+        "naive-bayes"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-526",
+      "text": "Logistic regression models a Bernoulli outcome via the logistic (sigmoid) of a linear combination of features and is trained via maximum likelihood / cross-entropy.",
+      "tags": [
+        "ai",
+        "ml",
+        "logistic-regression"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-527",
+      "text": "Regularization techniques include L1 (lasso, sparsity-inducing), L2 (ridge, weight shrinkage), dropout, and batch normalization, mitigating overfitting.",
+      "tags": [
+        "ai",
+        "ml",
+        "regularization"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-528",
+      "text": "Common evaluation metrics include accuracy, precision, recall, F1, ROC-AUC, PR-AUC, log loss, MSE, MAE, and R^2; metric choice depends on task and class balance.",
+      "tags": [
+        "ai",
+        "ml",
+        "metrics"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-529",
+      "text": "Transfer learning leverages models pretrained on large datasets (ImageNet, large text corpora) and fine-tunes them on smaller, task-specific datasets.",
+      "tags": [
+        "ai",
+        "ml",
+        "transfer-learning"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-530",
+      "text": "Reinforcement Learning from Human Feedback (RLHF) fine-tunes language models with PPO using a learned reward model trained on human preferences.",
+      "tags": [
+        "ai",
+        "llm",
+        "rlhf"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-531",
+      "text": "Retrieval-Augmented Generation (RAG) augments LLMs with document retrieval at inference time, grounding responses in external knowledge and reducing hallucination.",
+      "tags": [
+        "ai",
+        "llm",
+        "rag"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-532",
+      "text": "A distributed system is a collection of independent computers that appears to its users as a single coherent system (Tanenbaum); failures, latency, and concurrency dominate its design.",
+      "tags": [
+        "distributed",
+        "definition",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-533",
+      "text": "The Fischer-Lynch-Paterson (FLP) impossibility shows that no deterministic protocol can solve consensus in an asynchronous system with even one crash failure.",
+      "tags": [
+        "distributed",
+        "consensus",
+        "flp"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-534",
+      "text": "Paxos (Lamport, 1998) reaches consensus among replicas through prepare/promise and accept/accepted phases, tolerating up to floor((n-1)/2) failures.",
+      "tags": [
+        "distributed",
+        "consensus",
+        "paxos"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-535",
+      "text": "Multi-Paxos amortizes leader election across many decisions, enabling efficient throughput in stable conditions; Google's Chubby and Spanner use Paxos variants.",
+      "tags": [
+        "distributed",
+        "consensus",
+        "multi-paxos"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-536",
+      "text": "Raft (Ongaro & Ousterhout, 2014) provides understandable consensus via leader election, log replication, and safety properties; etcd and Consul use Raft.",
+      "tags": [
+        "distributed",
+        "consensus",
+        "raft"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-537",
+      "text": "PBFT (Castro & Liskov, 1999) tolerates Byzantine (arbitrary) failures up to f among 3f+1 replicas via three phases: pre-prepare, prepare, commit.",
+      "tags": [
+        "distributed",
+        "consensus",
+        "pbft"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-538",
+      "text": "The CAP theorem says any distributed data store can provide at most two of Consistency, Availability, and Partition tolerance during a partition.",
+      "tags": [
+        "distributed",
+        "cap",
+        "systems"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "cs-539",
+      "text": "Linearizability is the strongest single-object consistency model: each operation appears to take effect atomically at some point between its invocation and response.",
+      "tags": [
+        "distributed",
+        "consistency",
+        "linearizability"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-540",
+      "text": "Sequential consistency requires all operations to appear in some global order consistent with each process's program order, but not necessarily real-time order.",
+      "tags": [
+        "distributed",
+        "consistency",
+        "sequential"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-541",
+      "text": "Causal consistency preserves cause-effect relationships across operations and is achievable in always-available, partition-tolerant systems unlike strong consistency.",
+      "tags": [
+        "distributed",
+        "consistency",
+        "causal"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-542",
+      "text": "Eventual consistency guarantees that, absent new updates, replicas eventually converge; conflict resolution typically uses last-write-wins, vector clocks, or CRDTs.",
+      "tags": [
+        "distributed",
+        "consistency",
+        "eventual"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-543",
+      "text": "Vector clocks attach a vector of per-process counters to events to detect causal ordering and concurrency in distributed systems (Lamport, Mattern, Fidge).",
+      "tags": [
+        "distributed",
+        "clocks",
+        "vector-clock"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-544",
+      "text": "Lamport timestamps provide a partial order via a single counter incremented on local events and updated on receive, useful for total event ordering when combined with process IDs.",
+      "tags": [
+        "distributed",
+        "clocks",
+        "lamport"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-545",
+      "text": "Hybrid logical clocks (HLC) combine physical and logical time to bound divergence from real time while preserving causality, used by CockroachDB.",
+      "tags": [
+        "distributed",
+        "clocks",
+        "hlc"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-546",
+      "text": "Replication strategies include leader-follower (e.g., Postgres streaming), multi-leader (e.g., active-active), and leaderless (Dynamo-style) with quorum reads/writes.",
+      "tags": [
+        "distributed",
+        "replication",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-547",
+      "text": "Quorum systems require R + W > N for strong consistency reads in Dynamo-style systems, where N is replica count, R reads, and W writes.",
+      "tags": [
+        "distributed",
+        "replication",
+        "quorum"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-548",
+      "text": "Sharding (data partitioning) distributes data across nodes by hash, range, or directory; rebalancing strategies include consistent hashing and lookup tables.",
+      "tags": [
+        "distributed",
+        "sharding",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-549",
+      "text": "MapReduce (Dean & Ghemawat, 2004) processes large data sets via independent map tasks emitting key-value pairs, a shuffle by key, and reduce tasks aggregating per key.",
+      "tags": [
+        "distributed",
+        "batch",
+        "mapreduce"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-550",
+      "text": "Apache Spark generalizes MapReduce with resilient distributed datasets (RDDs) and lazy DAG execution, enabling iterative algorithms in memory.",
+      "tags": [
+        "distributed",
+        "batch",
+        "spark"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-551",
+      "text": "Stream processing systems like Kafka Streams, Flink, and Spark Structured Streaming process unbounded data with windowing, watermarks, and exactly-once semantics.",
+      "tags": [
+        "distributed",
+        "streaming",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-552",
+      "text": "Apache Kafka is a distributed log that persists records in partitioned topics with offsets, supporting durable pub-sub at very high throughput.",
+      "tags": [
+        "distributed",
+        "streaming",
+        "kafka"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-553",
+      "text": "Microservices decompose a system into small, independently deployable services that communicate over the network, trading operational complexity for team autonomy and scalability.",
+      "tags": [
+        "distributed",
+        "microservices",
+        "systems"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-554",
+      "text": "Service discovery resolves logical service names to instance endpoints via DNS-based or registry-based mechanisms (Consul, etcd, ZooKeeper, Kubernetes Services).",
+      "tags": [
+        "distributed",
+        "microservices",
+        "discovery"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-555",
+      "text": "Circuit breakers (Hystrix, resilience4j) trip after observed failures, fast-failing subsequent requests to allow downstream recovery and prevent cascading failures.",
+      "tags": [
+        "distributed",
+        "resilience",
+        "circuit-breaker"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-556",
+      "text": "Bulkheads isolate resources (thread pools, connection pools) so that one failing dependency cannot exhaust shared capacity for unrelated requests.",
+      "tags": [
+        "distributed",
+        "resilience",
+        "bulkhead"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-557",
+      "text": "The saga pattern coordinates long-running distributed transactions as a sequence of local transactions with compensating actions on failure, in lieu of distributed 2PC.",
+      "tags": [
+        "distributed",
+        "saga",
+        "systems"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-558",
+      "text": "Event sourcing stores the full sequence of state-changing events; current state is derived by replay, enabling auditability and temporal queries.",
+      "tags": [
+        "distributed",
+        "event-sourcing",
+        "systems"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "cs-559",
+      "text": "CQRS (Command Query Responsibility Segregation) splits read and write models, often with separate stores optimized for queries vs commands.",
+      "tags": [
+        "distributed",
+        "cqrs",
+        "systems"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "cs-560",
+      "text": "Distributed tracing tools (Jaeger, Zipkin, OpenTelemetry) capture per-request spans across services with trace and span IDs to reconstruct end-to-end latency.",
+      "tags": [
+        "distributed",
+        "observability",
+        "tracing"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "cs-561",
+      "text": "Chaos engineering (Netflix Chaos Monkey, Gremlin) deliberately injects failures into production systems to validate resilience assumptions before real incidents occur.",
+      "tags": [
+        "distributed",
+        "resilience",
+        "chaos"
+      ],
+      "confidence": 0.95
+    }
+  ]
+}

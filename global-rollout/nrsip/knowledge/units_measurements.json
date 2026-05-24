@@ -1,0 +1,3500 @@
+{
+  "domain": "units_measurements",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "unit-001",
+      "text": "The metre (m) is the SI base unit of length, defined by fixing the speed of light at exactly 299,792,458 m/s.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "length"
+      ]
+    },
+    {
+      "id": "unit-002",
+      "text": "The kilogram (kg) is the SI base unit of mass, defined by fixing the Planck constant h = 6.62607015×10⁻³⁴ J·s.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "mass"
+      ]
+    },
+    {
+      "id": "unit-003",
+      "text": "The second (s) is the SI base unit of time, defined by 9,192,631,770 transitions of caesium-133.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "time"
+      ]
+    },
+    {
+      "id": "unit-004",
+      "text": "The ampere (A) is the SI base unit of electric current, defined by fixing the elementary charge e = 1.602176634×10⁻¹⁹ C.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "current"
+      ]
+    },
+    {
+      "id": "unit-005",
+      "text": "The kelvin (K) is the SI base unit of thermodynamic temperature, defined by fixing the Boltzmann constant k = 1.380649×10⁻²³ J/K.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "temperature"
+      ]
+    },
+    {
+      "id": "unit-006",
+      "text": "The mole (mol) is the SI base unit of amount of substance: exactly 6.02214076×10²³ entities (Avogadro number).",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "amount"
+      ]
+    },
+    {
+      "id": "unit-007",
+      "text": "The candela (cd) is the SI base unit of luminous intensity, defined by fixing K_cd = 683 lm/W for monochromatic 540 THz radiation.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "base-unit",
+        "luminosity"
+      ]
+    },
+    {
+      "id": "unit-008",
+      "text": "The radian (rad) is the SI derived unit of plane angle: 1 rad = 1 m/m (dimensionless).",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "angle"
+      ]
+    },
+    {
+      "id": "unit-009",
+      "text": "The steradian (sr) is the SI derived unit of solid angle: 1 sr = 1 m²/m².",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "angle"
+      ]
+    },
+    {
+      "id": "unit-010",
+      "text": "The hertz (Hz) is the SI derived unit of frequency: 1 Hz = 1 s⁻¹.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "frequency"
+      ]
+    },
+    {
+      "id": "unit-011",
+      "text": "The newton (N) is the SI derived unit of force: 1 N = 1 kg·m/s².",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "force"
+      ]
+    },
+    {
+      "id": "unit-012",
+      "text": "The pascal (Pa) is the SI derived unit of pressure: 1 Pa = 1 N/m² = 1 kg/(m·s²).",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "pressure"
+      ]
+    },
+    {
+      "id": "unit-013",
+      "text": "The joule (J) is the SI derived unit of energy: 1 J = 1 N·m = 1 kg·m²/s².",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "energy"
+      ]
+    },
+    {
+      "id": "unit-014",
+      "text": "The watt (W) is the SI derived unit of power: 1 W = 1 J/s.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "power"
+      ]
+    },
+    {
+      "id": "unit-015",
+      "text": "The coulomb (C) is the SI derived unit of electric charge: 1 C = 1 A·s.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "charge"
+      ]
+    },
+    {
+      "id": "unit-016",
+      "text": "The volt (V) is the SI derived unit of electric potential: 1 V = 1 W/A = 1 J/C.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "voltage"
+      ]
+    },
+    {
+      "id": "unit-017",
+      "text": "The farad (F) is the SI derived unit of capacitance: 1 F = 1 C/V.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "capacitance"
+      ]
+    },
+    {
+      "id": "unit-018",
+      "text": "The ohm (Ω) is the SI derived unit of electric resistance: 1 Ω = 1 V/A.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unit-019",
+      "text": "The siemens (S) is the SI derived unit of electric conductance: 1 S = 1/Ω.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "conductance"
+      ]
+    },
+    {
+      "id": "unit-020",
+      "text": "The weber (Wb) is the SI derived unit of magnetic flux: 1 Wb = 1 V·s.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "unit-021",
+      "text": "The tesla (T) is the SI derived unit of magnetic flux density: 1 T = 1 Wb/m² = 1 kg/(A·s²).",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "unit-022",
+      "text": "The henry (H) is the SI derived unit of inductance: 1 H = 1 Wb/A.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "inductance"
+      ]
+    },
+    {
+      "id": "unit-023",
+      "text": "Degree Celsius (°C) is an SI derived unit of temperature: 0 °C = 273.15 K.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "temperature"
+      ]
+    },
+    {
+      "id": "unit-024",
+      "text": "The lumen (lm) is the SI derived unit of luminous flux: 1 lm = 1 cd·sr.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "light"
+      ]
+    },
+    {
+      "id": "unit-025",
+      "text": "The lux (lx) is the SI derived unit of illuminance: 1 lx = 1 lm/m².",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "light"
+      ]
+    },
+    {
+      "id": "unit-026",
+      "text": "The becquerel (Bq) is the SI derived unit of radioactivity: 1 Bq = 1 disintegration/second.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unit-027",
+      "text": "The gray (Gy) is the SI derived unit of absorbed radiation dose: 1 Gy = 1 J/kg.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unit-028",
+      "text": "The sievert (Sv) is the SI derived unit of equivalent radiation dose: 1 Sv = 1 J/kg (weighted).",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unit-029",
+      "text": "The katal (kat) is the SI derived unit of catalytic activity: 1 kat = 1 mol/s.",
+      "confidence": 0.97,
+      "tags": [
+        "si",
+        "derived-unit",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "unit-030",
+      "text": "Quetta (Q) = 10³⁰ (added in 2022).",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-031",
+      "text": "Ronna (R) = 10²⁷ (added in 2022).",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-032",
+      "text": "Yotta (Y) = 10²⁴.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-033",
+      "text": "Zetta (Z) = 10²¹.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-034",
+      "text": "Exa (E) = 10¹⁸.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-035",
+      "text": "Peta (P) = 10¹⁵.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-036",
+      "text": "Tera (T) = 10¹².",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-037",
+      "text": "Giga (G) = 10⁹.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-038",
+      "text": "Mega (M) = 10⁶.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-039",
+      "text": "Kilo (k) = 10³.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-040",
+      "text": "Hecto (h) = 10².",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-041",
+      "text": "Deca (da) = 10¹.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-042",
+      "text": "Deci (d) = 10⁻¹.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-043",
+      "text": "Centi (c) = 10⁻².",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-044",
+      "text": "Milli (m) = 10⁻³.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-045",
+      "text": "Micro (μ) = 10⁻⁶.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-046",
+      "text": "Nano (n) = 10⁻⁹.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-047",
+      "text": "Pico (p) = 10⁻¹².",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-048",
+      "text": "Femto (f) = 10⁻¹⁵.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-049",
+      "text": "Atto (a) = 10⁻¹⁸.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-050",
+      "text": "Zepto (z) = 10⁻²¹.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-051",
+      "text": "Yocto (y) = 10⁻²⁴.",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-052",
+      "text": "Ronto (r) = 10⁻²⁷ (added in 2022).",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-053",
+      "text": "Quecto (q) = 10⁻³⁰ (added in 2022).",
+      "confidence": 0.97,
+      "tags": [
+        "si-prefix"
+      ]
+    },
+    {
+      "id": "unit-054",
+      "text": "1 inch (in) = 2.54 cm exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-055",
+      "text": "1 foot (ft) = 12 in = 0.3048 m exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-056",
+      "text": "1 yard (yd) = 3 ft = 0.9144 m exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-057",
+      "text": "1 mile (mi) = 5,280 ft = 1,609.344 m exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-058",
+      "text": "1 nautical mile = 1,852 m exactly = approximately 1.15078 statute miles.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-059",
+      "text": "1 fathom = 6 ft = 1.8288 m.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-060",
+      "text": "1 furlong = 220 yd = 201.168 m.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-061",
+      "text": "1 chain = 22 yd = 20.1168 m.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-062",
+      "text": "1 rod (perch) = 16.5 ft = 5.0292 m.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-063",
+      "text": "1 hand = 4 in = 10.16 cm.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-064",
+      "text": "1 mil (thou) = 0.001 in = 25.4 μm.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-065",
+      "text": "1 angstrom (Å) = 10⁻¹⁰ m = 0.1 nm.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-066",
+      "text": "1 light-year ≈ 9.4607×10¹⁵ m.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-067",
+      "text": "1 parsec ≈ 3.0857×10¹⁶ m ≈ 3.2616 light-years.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-068",
+      "text": "1 astronomical unit (AU) = 149,597,870,700 m exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-069",
+      "text": "1 square metre (m²) = 10⁴ cm² = 10.7639 sq ft.",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-070",
+      "text": "1 square foot (sq ft) = 144 sq in = 0.092903 m².",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-071",
+      "text": "1 acre = 43,560 sq ft = 4,046.8564 m² ≈ 0.4047 ha.",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-072",
+      "text": "1 hectare (ha) = 10,000 m² = 2.47105 acres.",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-073",
+      "text": "1 square mile = 640 acres = 2.589988 km².",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-074",
+      "text": "1 are (a) = 100 m².",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-075",
+      "text": "1 barn (b) = 10⁻²⁸ m² (used in nuclear physics).",
+      "confidence": 0.97,
+      "tags": [
+        "area",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-076",
+      "text": "1 litre (L) = 1 dm³ = 1,000 cm³.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-077",
+      "text": "1 millilitre (mL) = 1 cm³ = 1 cc.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-078",
+      "text": "1 cubic metre (m³) = 1,000 L = 35.3147 cu ft.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-079",
+      "text": "1 US gallon (gal) = 3.785411784 L exactly = 128 US fl oz.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion",
+        "us"
+      ]
+    },
+    {
+      "id": "unit-080",
+      "text": "1 imperial gallon (UK) = 4.54609 L exactly = 160 imperial fl oz.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion",
+        "uk"
+      ]
+    },
+    {
+      "id": "unit-081",
+      "text": "1 US quart = 0.946352946 L; 1 imperial quart = 1.1365225 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-082",
+      "text": "1 US pint = 0.473176473 L; 1 imperial pint = 0.56826125 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-083",
+      "text": "1 US cup = 236.5882365 mL (legal); 1 metric cup = 250 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-084",
+      "text": "1 US fluid ounce (fl oz) = 29.5735295625 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-085",
+      "text": "1 imperial fluid ounce = 28.4130625 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-086",
+      "text": "1 US tablespoon (tbsp) = 14.7867647813 mL = 3 US tsp = 0.5 US fl oz.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-087",
+      "text": "1 metric tablespoon = 15 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-088",
+      "text": "1 US teaspoon (tsp) = 4.92892159375 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-089",
+      "text": "1 metric teaspoon = 5 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-090",
+      "text": "1 cubic inch (cu in) = 16.387064 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-091",
+      "text": "1 cubic foot (cu ft) = 28.316846592 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-092",
+      "text": "1 cubic yard = 27 cu ft = 0.764554857984 m³.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-093",
+      "text": "1 US bushel = 35.23907016688 L; 1 imperial bushel = 36.36872 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-094",
+      "text": "1 barrel (oil) = 42 US gallons = 158.987294928 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-095",
+      "text": "1 gram (g) = 10⁻³ kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-096",
+      "text": "1 kilogram (kg) = 1,000 g = 2.2046226 lb.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-097",
+      "text": "1 metric tonne (t) = 1,000 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-098",
+      "text": "1 pound (lb avoirdupois) = 0.45359237 kg exactly = 16 oz.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-099",
+      "text": "1 ounce (oz avoirdupois) = 28.349523125 g.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-100",
+      "text": "1 stone (UK) = 14 lb = 6.35029318 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-101",
+      "text": "1 short ton (US) = 2,000 lb = 907.18474 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-102",
+      "text": "1 long ton (UK) = 2,240 lb = 1,016.0469088 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-103",
+      "text": "1 grain (gr) = 64.79891 mg exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-104",
+      "text": "1 carat (metric, ct) = 0.2 g exactly = 200 mg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-105",
+      "text": "1 troy ounce (used for precious metals) = 31.1034768 g.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-106",
+      "text": "1 atomic mass unit (u) = 1.66053906660×10⁻²⁷ kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-107",
+      "text": "1 slug = 14.59390 kg (mass that accelerates 1 ft/s² under 1 lbf force).",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-108",
+      "text": "1 minute = 60 seconds.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-109",
+      "text": "1 hour = 60 minutes = 3,600 seconds.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-110",
+      "text": "1 day = 24 hours = 86,400 seconds (mean solar day).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-111",
+      "text": "1 week = 7 days = 604,800 seconds.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-112",
+      "text": "1 fortnight = 14 days = 2 weeks.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-113",
+      "text": "1 month varies: 28–31 days; mean Gregorian month ≈ 30.4368 days.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-114",
+      "text": "1 year (Gregorian average) = 365.2425 days = 31,556,952 s.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-115",
+      "text": "1 Julian year = 365.25 days = 31,557,600 s exactly (used in astronomy).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-116",
+      "text": "1 sidereal year = 365.25636 days.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "astronomy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-117",
+      "text": "1 tropical year (vernal equinox) = 365.24219 days.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "astronomy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-118",
+      "text": "1 leap year = 366 days; February has 29 days.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "calendar"
+      ]
+    },
+    {
+      "id": "unit-119",
+      "text": "1 decade = 10 years; century = 100 years; millennium = 1,000 years.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-120",
+      "text": "1 ms = 10⁻³ s; 1 μs = 10⁻⁶ s; 1 ns = 10⁻⁹ s; 1 ps = 10⁻¹² s.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-121",
+      "text": "1 jiffy (electronics) ≈ 10 ms (1/60 s in NTSC, 1/50 s in PAL).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-122",
+      "text": "1 joule (J) = 1 N·m = 1 W·s.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-123",
+      "text": "1 kilojoule (kJ) = 1,000 J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-124",
+      "text": "1 calorie (cal, thermochemical) = 4.184 J exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-125",
+      "text": "1 dietary Calorie (kcal) = 1,000 small calories = 4,184 J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-126",
+      "text": "1 kilowatt-hour (kWh) = 3,600,000 J = 3.6 MJ.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-127",
+      "text": "1 BTU (International Table) = 1,055.05585 J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-128",
+      "text": "1 therm (US) = 100,000 BTU = 105,480,400 J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-129",
+      "text": "1 electron volt (eV) = 1.602176634×10⁻¹⁹ J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-130",
+      "text": "1 erg (CGS) = 10⁻⁷ J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-131",
+      "text": "1 foot-pound (ft·lbf) = 1.3558179483 J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-132",
+      "text": "1 ton TNT = 4.184×10⁹ J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-133",
+      "text": "1 kiloton TNT = 4.184×10¹² J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-134",
+      "text": "1 horsepower (mechanical) = 745.6998715823 W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-135",
+      "text": "1 metric horsepower (PS) = 735.49875 W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-136",
+      "text": "1 pascal (Pa) = 1 N/m².",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-137",
+      "text": "1 kilopascal (kPa) = 1,000 Pa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-138",
+      "text": "1 megapascal (MPa) = 10⁶ Pa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-139",
+      "text": "1 bar = 10⁵ Pa = 100 kPa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-140",
+      "text": "1 millibar (mbar) = 100 Pa = 1 hPa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-141",
+      "text": "1 standard atmosphere (atm) = 101,325 Pa exactly = 1.01325 bar.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-142",
+      "text": "1 torr = 1 mmHg ≈ 133.322 Pa = atm/760.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-143",
+      "text": "1 mmHg ≈ 133.322 Pa (precisely 133.322387415).",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-144",
+      "text": "1 psi (pound per square inch) ≈ 6,894.757 Pa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-145",
+      "text": "1 inch of mercury (inHg) ≈ 3,386.39 Pa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-146",
+      "text": "1 inch of water (inH2O, 4 °C) ≈ 249.0889 Pa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-147",
+      "text": "Standard sea-level atmospheric pressure ≈ 1013.25 hPa = 14.696 psi = 760 mmHg.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-148",
+      "text": "Kelvin (K) is the SI unit; 0 K is absolute zero ≈ −273.15 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature"
+      ]
+    },
+    {
+      "id": "unit-149",
+      "text": "Celsius to Kelvin: K = °C + 273.15.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-150",
+      "text": "Fahrenheit to Celsius: °C = (°F − 32) × 5/9.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-151",
+      "text": "Celsius to Fahrenheit: °F = °C × 9/5 + 32.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-152",
+      "text": "Kelvin to Fahrenheit: °F = (K − 273.15) × 9/5 + 32.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-153",
+      "text": "Rankine to Kelvin: K = °R × 5/9; °R = K × 9/5.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-154",
+      "text": "Rankine to Fahrenheit: °F = °R − 459.67.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-155",
+      "text": "Water freezes at 0 °C = 273.15 K = 32 °F at standard pressure.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-156",
+      "text": "Water boils at 100 °C = 373.15 K = 212 °F at standard pressure.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-157",
+      "text": "Body temperature norm ≈ 37 °C = 98.6 °F.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-158",
+      "text": "Celsius and Fahrenheit scales coincide at −40 (i.e., −40 °C = −40 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-159",
+      "text": "1 m/s = 3.6 km/h ≈ 2.23694 mph ≈ 1.94384 knots.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-160",
+      "text": "1 km/h ≈ 0.27778 m/s ≈ 0.62137 mph.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-161",
+      "text": "1 mph ≈ 1.609344 km/h ≈ 0.44704 m/s.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-162",
+      "text": "1 knot = 1 nautical mile per hour = 1.852 km/h ≈ 0.51444 m/s.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-163",
+      "text": "Mach 1 (speed of sound in air at 15 °C) ≈ 340.29 m/s ≈ 1,225 km/h ≈ 761 mph.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-164",
+      "text": "Speed of light c = 299,792,458 m/s exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "constant"
+      ]
+    },
+    {
+      "id": "unit-165",
+      "text": "1 dyne (CGS) = 10⁻⁵ N.",
+      "confidence": 0.97,
+      "tags": [
+        "force",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-166",
+      "text": "1 pound-force (lbf) = 4.4482216152605 N.",
+      "confidence": 0.97,
+      "tags": [
+        "force",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-167",
+      "text": "1 kilogram-force (kgf) = 9.80665 N.",
+      "confidence": 0.97,
+      "tags": [
+        "force",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-168",
+      "text": "1 poundal (pdl) = 0.138254954376 N.",
+      "confidence": 0.97,
+      "tags": [
+        "force",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-169",
+      "text": "1 bit is the smallest unit of information; 1 byte (B) = 8 bits.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-170",
+      "text": "1 nibble = 4 bits = half a byte.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-171",
+      "text": "Decimal (SI) prefixes: 1 KB = 10³ B, 1 MB = 10⁶ B, 1 GB = 10⁹ B, 1 TB = 10¹² B.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-172",
+      "text": "Binary (IEC) prefixes: 1 KiB = 1,024 B, 1 MiB = 2²⁰ B, 1 GiB = 2³⁰ B, 1 TiB = 2⁴⁰ B.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-173",
+      "text": "1 KiB (kibibyte) = 1,024 B; 1 KB (kilobyte) = 1,000 B.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-174",
+      "text": "1 MiB (mebibyte) = 1,048,576 B; 1 MB = 1,000,000 B.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-175",
+      "text": "1 GiB (gibibyte) = 1,073,741,824 B; 1 GB = 1,000,000,000 B.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-176",
+      "text": "1 TiB (tebibyte) = 1,099,511,627,776 B.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-177",
+      "text": "1 PiB (pebibyte) = 2⁵⁰ B; 1 EiB = 2⁶⁰; 1 ZiB = 2⁷⁰; 1 YiB = 2⁸⁰.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-178",
+      "text": "Hard drive manufacturers use decimal GB; OSes often use binary GiB, leading to apparent capacity discrepancies.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-179",
+      "text": "1 baud = 1 symbol per second; not the same as 1 bit/s when each symbol carries multiple bits.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-180",
+      "text": "1 Mbps = 10⁶ bits per second; 1 Gbps = 10⁹ bits per second.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-181",
+      "text": "1 byte/s = 8 bits/s; an 8 Mbps connection corresponds to 1 MB/s download.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-182",
+      "text": "Standard ASCII uses 7 bits per character; UTF-8 uses 1–4 bytes per character.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "data"
+      ]
+    },
+    {
+      "id": "unit-183",
+      "text": "Common screen resolutions: HD = 1280×720, FHD = 1920×1080, 4K UHD = 3840×2160, 8K = 7680×4320.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "display"
+      ]
+    },
+    {
+      "id": "unit-184",
+      "text": "Pixel density unit ppi (pixels per inch); print uses dpi (dots per inch).",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "display"
+      ]
+    },
+    {
+      "id": "unit-185",
+      "text": "1 degree = π/180 rad ≈ 0.017453293 rad.",
+      "confidence": 0.97,
+      "tags": [
+        "angle",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-186",
+      "text": "1 radian = 180/π degrees ≈ 57.2958°.",
+      "confidence": 0.97,
+      "tags": [
+        "angle",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-187",
+      "text": "1 arcminute (') = 1/60° = π/10,800 rad.",
+      "confidence": 0.97,
+      "tags": [
+        "angle",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-188",
+      "text": "1 arcsecond (\") = 1/3600° = π/648,000 rad.",
+      "confidence": 0.97,
+      "tags": [
+        "angle",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-189",
+      "text": "1 gradian (gon) = 1/400 of a circle = 0.9°.",
+      "confidence": 0.97,
+      "tags": [
+        "angle",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-190",
+      "text": "Full revolution = 360° = 2π rad = 400 gon = 6,400 NATO mils.",
+      "confidence": 0.97,
+      "tags": [
+        "angle",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-191",
+      "text": "1 watt-hour (Wh) = 3,600 J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-192",
+      "text": "1 megaton TNT = 4.184×10¹⁵ J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-193",
+      "text": "1 quad (quadrillion BTU) ≈ 1.055×10¹⁸ J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-194",
+      "text": "1 kilowatt (kW) = 1,000 W; 1 MW = 10⁶ W; 1 GW = 10⁹ W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-195",
+      "text": "Density unit kg/m³; water at 4 °C ≈ 1000 kg/m³ = 1 g/mL.",
+      "confidence": 0.97,
+      "tags": [
+        "density",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-196",
+      "text": "Specific gravity is density relative to water (dimensionless).",
+      "confidence": 0.97,
+      "tags": [
+        "density",
+        "definition"
+      ]
+    },
+    {
+      "id": "unit-197",
+      "text": "1 cubic foot of water at 4 °C ≈ 28.317 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "density",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-198",
+      "text": "Molar volume of an ideal gas at STP (0 °C, 100 kPa) ≈ 22.711 L/mol.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-199",
+      "text": "STP (IUPAC since 1982) = 0 °C, 100 kPa; older STP = 0 °C, 101.325 kPa.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-200",
+      "text": "NTP commonly = 20 °C, 101.325 kPa.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-201",
+      "text": "Wavelength λ × frequency f = wave speed c (in vacuum, c = 299,792,458 m/s).",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-202",
+      "text": "Visible light wavelength range ≈ 380–700 nm.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-203",
+      "text": "Audible sound frequency range ≈ 20 Hz–20 kHz for humans.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-204",
+      "text": "Radio AM band: ~535 kHz–1.7 MHz; FM band: 88–108 MHz.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-205",
+      "text": "Wi-Fi bands: 2.4 GHz, 5 GHz, and 6 GHz (Wi-Fi 6E).",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-206",
+      "text": "4G LTE typical bands span ~700 MHz–2.6 GHz; 5G adds sub-6 GHz and mmWave 24–47 GHz.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-207",
+      "text": "1 newton-metre (N·m) is the SI unit of torque.",
+      "confidence": 0.97,
+      "tags": [
+        "torque",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-208",
+      "text": "1 ft-lbf (foot-pound force) torque ≈ 1.3558 N·m.",
+      "confidence": 0.97,
+      "tags": [
+        "torque",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-209",
+      "text": "Decibel: dB = 10 log₁₀(P/P_ref) for power; dB = 20 log₁₀(A/A_ref) for amplitude.",
+      "confidence": 0.97,
+      "tags": [
+        "sound",
+        "definition"
+      ]
+    },
+    {
+      "id": "unit-210",
+      "text": "dBm = 10 log₁₀(P/1 mW); 0 dBm = 1 mW.",
+      "confidence": 0.97,
+      "tags": [
+        "sound",
+        "definition"
+      ]
+    },
+    {
+      "id": "unit-211",
+      "text": "Whisper ≈ 30 dB; conversation ≈ 60 dB; vacuum cleaner ≈ 70 dB; jet engine at 30 m ≈ 130 dB.",
+      "confidence": 0.97,
+      "tags": [
+        "sound",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-212",
+      "text": "Pain threshold for hearing ≈ 120–140 dB SPL.",
+      "confidence": 0.97,
+      "tags": [
+        "sound",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-213",
+      "text": "1 lumen (lm) = 1 cd·sr; 1 lux (lx) = 1 lm/m².",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "definition"
+      ]
+    },
+    {
+      "id": "unit-214",
+      "text": "Direct sunlight ≈ 100,000 lx; office lighting ≈ 300–500 lx; full moon ≈ 0.1 lx.",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-215",
+      "text": "Color temperature: warm white ~2700 K, daylight ~5500 K, cool white ~6500 K.",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-216",
+      "text": "Cooking conversion: 1 stick of US butter = 8 tbsp = 113 g = 1/2 cup.",
+      "confidence": 0.97,
+      "tags": [
+        "cooking",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-217",
+      "text": "Time zones span 24 hours but with offsets like UTC+5:30 (India), UTC+5:45 (Nepal), UTC+12:45 (Chatham).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "unit-218",
+      "text": "1 hectopascal (hPa) = 100 Pa = 1 mbar; weather reports use hPa for pressure.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-219",
+      "text": "1 megajoule (MJ) = 10⁶ J ≈ 0.2778 kWh.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-220",
+      "text": "1 calorie burns approximately requires ~1.16 W·h of energy expenditure.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-221",
+      "text": "1 nautical mile ≈ 1 minute of arc along a meridian on Earth.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "navigation"
+      ]
+    },
+    {
+      "id": "unit-222",
+      "text": "1 league (land, US) = 3 miles = 4.828 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-223",
+      "text": "1 cubit (ancient) ≈ 45–53 cm depending on culture.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "history"
+      ]
+    },
+    {
+      "id": "unit-224",
+      "text": "1 li (Chinese) = 500 m (modern standardized).",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-225",
+      "text": "1 ri (Japanese) ≈ 3.927 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-226",
+      "text": "1 verst (Russian) ≈ 1.0668 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-227",
+      "text": "1 league (nautical) = 3 nautical miles = 5.556 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-228",
+      "text": "1 gauss (G) = 10⁻⁴ T.",
+      "confidence": 0.97,
+      "tags": [
+        "magnetism",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-229",
+      "text": "Earth's surface magnetic field strength ≈ 25–65 μT (0.25–0.65 G).",
+      "confidence": 0.97,
+      "tags": [
+        "magnetism",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-230",
+      "text": "Refrigerator magnet ≈ 5 mT; MRI machines typically 1.5–3 T.",
+      "confidence": 0.97,
+      "tags": [
+        "magnetism",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-231",
+      "text": "1 oersted (Oe) ≈ 79.5775 A/m (CGS unit of magnetic field strength).",
+      "confidence": 0.97,
+      "tags": [
+        "magnetism",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-232",
+      "text": "1 rad (legacy) = 0.01 Gy = 10 mGy.",
+      "confidence": 0.97,
+      "tags": [
+        "radiation",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-233",
+      "text": "1 rem (legacy) = 0.01 Sv = 10 mSv.",
+      "confidence": 0.97,
+      "tags": [
+        "radiation",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-234",
+      "text": "1 curie (Ci) = 3.7×10¹⁰ Bq exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "radiation",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-235",
+      "text": "Average annual background radiation dose ≈ 2.4 mSv globally; US average ~3.1 mSv.",
+      "confidence": 0.97,
+      "tags": [
+        "radiation",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-236",
+      "text": "1 dram (US fluid) = 3.6967 mL; 1 dram (UK fluid) = 3.5516 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-237",
+      "text": "1 minim (US) ≈ 0.0616 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-238",
+      "text": "1 gill (US) = 4 fl oz = 118.29 mL; 1 gill (UK) = 5 imperial fl oz = 142.07 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-239",
+      "text": "1 hogshead (US, beer) ≈ 238.48 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-240",
+      "text": "Running pace: 5 min/km ≈ 12 km/h ≈ 7.46 mph.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-241",
+      "text": "Walking pace average ≈ 5 km/h ≈ 3.1 mph.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-242",
+      "text": "Common oven temperatures: 150 °C ≈ 300 °F, 175 °C ≈ 350 °F, 200 °C ≈ 400 °F, 230 °C ≈ 450 °F.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "cooking"
+      ]
+    },
+    {
+      "id": "unit-243",
+      "text": "1 troy pound = 12 troy oz = 373.2417 g (vs avoirdupois pound).",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-244",
+      "text": "1 pennyweight (dwt) = 1.55517384 g.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-245",
+      "text": "US Survey foot was 1200/3937 m ≈ 0.30480061 m; deprecated in favor of international foot from 2023.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion",
+        "history"
+      ]
+    },
+    {
+      "id": "unit-246",
+      "text": "Statute mile (international) = 1.609344 km exactly.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-247",
+      "text": "1 metric ton of water occupies 1 m³ at 4 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "density",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-248",
+      "text": "Air density at sea level ~1.225 kg/m³ at 15 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "density",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-249",
+      "text": "1 day mean solar = 86,400 s; sidereal day = 86,164.0905 s.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-250",
+      "text": "1 year light travel distance = 1 light-year ≈ 5.879 trillion miles.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-251",
+      "text": "1 fermi = 1 femtometre = 10⁻¹⁵ m, used in nuclear physics.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-252",
+      "text": "1 micron (μ) = 1 micrometre = 10⁻⁶ m.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-253",
+      "text": "1 BTU/hr ≈ 0.293071 W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-254",
+      "text": "Refrigeration ton = 12,000 BTU/hr ≈ 3.5168 kW.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-255",
+      "text": "Wind chill below −10 °C with 30 km/h wind feels like ~−20 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-256",
+      "text": "Heat index combines temperature and humidity; 32 °C at 70% RH feels like ~41 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-257",
+      "text": "Beaufort scale ranges 0 (calm <1 km/h) to 12 (hurricane ≥118 km/h).",
+      "confidence": 0.97,
+      "tags": [
+        "wind",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-258",
+      "text": "Saffir–Simpson hurricane scale: Cat 1 ≥119 km/h, Cat 5 ≥252 km/h.",
+      "confidence": 0.97,
+      "tags": [
+        "wind",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-259",
+      "text": "Enhanced Fujita tornado scale ranges EF0 (105–137 km/h) to EF5 (>322 km/h).",
+      "confidence": 0.97,
+      "tags": [
+        "wind",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-260",
+      "text": "Richter magnitude is logarithmic; each whole-number step ~31.6× energy.",
+      "confidence": 0.97,
+      "tags": [
+        "earthquake",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-261",
+      "text": "Moment magnitude scale (Mw) replaced Richter for large quakes; same logarithmic structure.",
+      "confidence": 0.97,
+      "tags": [
+        "earthquake",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-262",
+      "text": "Mohs hardness scale: talc=1, gypsum=2, calcite=3, fluorite=4, apatite=5, orthoclase=6, quartz=7, topaz=8, corundum=9, diamond=10.",
+      "confidence": 0.97,
+      "tags": [
+        "materials",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-263",
+      "text": "pH scale runs 0 (acidic) to 14 (basic); pure water ~7 at 25 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-264",
+      "text": "Decibel (sound pressure level) reference is 20 μPa in air.",
+      "confidence": 0.97,
+      "tags": [
+        "sound",
+        "definition"
+      ]
+    },
+    {
+      "id": "unit-265",
+      "text": "Octave is a doubling of frequency; semitone = 2^(1/12) frequency ratio.",
+      "confidence": 0.97,
+      "tags": [
+        "sound",
+        "music"
+      ]
+    },
+    {
+      "id": "unit-266",
+      "text": "Beaufort scale measures wind force; named for Francis Beaufort, 1805.",
+      "confidence": 0.97,
+      "tags": [
+        "wind",
+        "history"
+      ]
+    },
+    {
+      "id": "unit-267",
+      "text": "Roman numerals: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.",
+      "confidence": 0.97,
+      "tags": [
+        "numerals",
+        "history"
+      ]
+    },
+    {
+      "id": "unit-268",
+      "text": "Roman numerals MMXXVI = 2026; MCMXCIX = 1999.",
+      "confidence": 0.97,
+      "tags": [
+        "numerals",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-269",
+      "text": "Number prefixes (Greek/Latin): mono=1, di/bi=2, tri=3, tetra/quad=4, penta/quint=5, hexa/sext=6, hepta/sept=7, octa=8, nona=9, deca=10.",
+      "confidence": 0.97,
+      "tags": [
+        "numerals",
+        "language"
+      ]
+    },
+    {
+      "id": "unit-270",
+      "text": "1 micron = 1 micrometre = 10⁻⁶ m; common for cell diameters and PM particles.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-271",
+      "text": "1 nanometre (nm) = 10⁻⁹ m; common for wavelengths of light.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-272",
+      "text": "1 picometre (pm) = 10⁻¹² m; comparable to atomic radii.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-273",
+      "text": "1 megametre (Mm) = 10⁶ m; Earth diameter ~12.7 Mm.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-274",
+      "text": "Earth's mean equatorial radius = 6,378.137 km (WGS84).",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "earth"
+      ]
+    },
+    {
+      "id": "unit-275",
+      "text": "Earth's mean polar radius = 6,356.752 km (WGS84).",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "earth"
+      ]
+    },
+    {
+      "id": "unit-276",
+      "text": "Earth's circumference at equator ≈ 40,075 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "earth"
+      ]
+    },
+    {
+      "id": "unit-277",
+      "text": "1 light-second = 299,792.458 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-278",
+      "text": "1 light-minute ≈ 17,987,547 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-279",
+      "text": "Earth–Moon mean distance ≈ 384,400 km ≈ 1.282 light-seconds.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-280",
+      "text": "Earth–Sun mean distance ≈ 1 AU ≈ 8.317 light-minutes.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-281",
+      "text": "1 milligram (mg) = 10⁻³ g; standard pill dose unit.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-282",
+      "text": "1 microgram (μg or mcg) = 10⁻⁶ g; trace nutrient measures.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-283",
+      "text": "1 nanogram (ng) = 10⁻⁹ g; common for hormone assays.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-284",
+      "text": "1 dram (avoirdupois) = 1.7718 g; 16 dram = 1 oz.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-285",
+      "text": "1 hundredweight (cwt, US) = 100 lb = 45.359 kg; UK long cwt = 112 lb = 50.802 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-286",
+      "text": "1 quintal (metric) = 100 kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-287",
+      "text": "Earth mass ≈ 5.9722×10²⁴ kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-288",
+      "text": "Sun mass ≈ 1.989×10³⁰ kg ≈ 333,000 Earth masses.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-289",
+      "text": "Proton mass ≈ 1.67262192×10⁻²⁷ kg; electron mass ≈ 9.1093837×10⁻³¹ kg.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "particle"
+      ]
+    },
+    {
+      "id": "unit-290",
+      "text": "1 dalton (Da) = 1 atomic mass unit; carbon-12 atom is exactly 12 Da.",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "unit-291",
+      "text": "1 deciliter (dL) = 100 mL; common in European recipes.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-292",
+      "text": "1 centiliter (cL) = 10 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-293",
+      "text": "1 hectoliter (hL) = 100 L; barrels of wine often hL-based.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-294",
+      "text": "1 US peck = 8 US dry quarts = 8.81 L.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-295",
+      "text": "1 acre-foot = 1233.482 m³; common US water volume unit.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-296",
+      "text": "1 cord (firewood) = 128 cu ft = 3.625 m³.",
+      "confidence": 0.97,
+      "tags": [
+        "volume",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-297",
+      "text": "1 microsecond (μs) = 10⁻⁶ s; light travels ~300 m in 1 μs.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-298",
+      "text": "1 nanosecond (ns) = 10⁻⁹ s; light travels ~30 cm in 1 ns.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-299",
+      "text": "1 picosecond (ps) = 10⁻¹² s; common for chip transitions.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-300",
+      "text": "1 femtosecond (fs) = 10⁻¹⁵ s; ultrafast laser pulse durations.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-301",
+      "text": "1 attosecond (as) = 10⁻¹⁸ s; electron motion timescales.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-302",
+      "text": "Planck time ≈ 5.39×10⁻⁴⁴ s; smallest meaningful time interval in current physics.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "constants"
+      ]
+    },
+    {
+      "id": "unit-303",
+      "text": "1 calorie (small, IT) = 4.1868 J (international table).",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-304",
+      "text": "1 ton of refrigeration (TR) = 12,000 BTU/hr ≈ 3,517 W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-305",
+      "text": "Solar constant ≈ 1,361 W/m² at top of Earth's atmosphere.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "physics"
+      ]
+    },
+    {
+      "id": "unit-306",
+      "text": "Average human basal metabolic rate ≈ 80 W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "biology"
+      ]
+    },
+    {
+      "id": "unit-307",
+      "text": "Sustained human work power ≈ 75 W; sprint peak ≈ 1,000 W.",
+      "confidence": 0.97,
+      "tags": [
+        "power",
+        "biology"
+      ]
+    },
+    {
+      "id": "unit-308",
+      "text": "1 quad = 10¹⁵ BTU ≈ 1.055 EJ; US annual energy use ~100 quads.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-309",
+      "text": "Tesla Model S battery capacity ~100 kWh = 360 MJ.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-310",
+      "text": "Hiroshima bomb ≈ 15 kt TNT ≈ 6.3×10¹³ J.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-311",
+      "text": "1 millimetre water column (mmH2O, 4 °C) ≈ 9.8067 Pa.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-312",
+      "text": "Pressure at 10 m water depth ≈ 1 atm (additional).",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-313",
+      "text": "Tire pressure psi typical: car ~32 psi (220 kPa), bike road ~100 psi (690 kPa).",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-314",
+      "text": "Atmospheric pressure halves every ~5.5 km of altitude.",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-315",
+      "text": "Mariana Trench pressure ~108.6 MPa (~1,071 atm).",
+      "confidence": 0.97,
+      "tags": [
+        "pressure",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-316",
+      "text": "Earth orbital speed around Sun ≈ 29.78 km/s.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-317",
+      "text": "Earth equatorial rotational speed ≈ 0.4651 km/s ≈ 1,674 km/h.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-318",
+      "text": "Moon orbital speed around Earth ≈ 1.022 km/s.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-319",
+      "text": "ISS orbital speed ≈ 7.66 km/s = 27,576 km/h.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-320",
+      "text": "Voyager 1 speed relative to Sun ≈ 17 km/s.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-321",
+      "text": "Sound speed in pure water ≈ 1,482 m/s at 20 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "physics"
+      ]
+    },
+    {
+      "id": "unit-322",
+      "text": "Sound speed in steel ≈ 5,960 m/s; in air at 20 °C ≈ 343 m/s.",
+      "confidence": 0.97,
+      "tags": [
+        "speed",
+        "physics"
+      ]
+    },
+    {
+      "id": "unit-323",
+      "text": "ASCII table includes 128 characters (7-bit) + control codes; printable starts at 0x20 (space).",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "encoding"
+      ]
+    },
+    {
+      "id": "unit-324",
+      "text": "UTF-16 uses 2 or 4 bytes per code point; UTF-32 uses fixed 4 bytes.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "encoding"
+      ]
+    },
+    {
+      "id": "unit-325",
+      "text": "Unicode contains 154,998 characters as of version 16.0 (2024).",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "encoding"
+      ]
+    },
+    {
+      "id": "unit-326",
+      "text": "IPv4 address is 32 bits; IPv6 is 128 bits.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "network"
+      ]
+    },
+    {
+      "id": "unit-327",
+      "text": "Common ports: HTTP 80, HTTPS 443, SSH 22, FTP 21, DNS 53, SMTP 25, IMAPS 993.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "network"
+      ]
+    },
+    {
+      "id": "unit-328",
+      "text": "MAC address is 48 bits, written as 6 hex pairs.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "network"
+      ]
+    },
+    {
+      "id": "unit-329",
+      "text": "USB 2.0 max 480 Mbps; USB 3.0 5 Gbps; USB 3.2 Gen 2x2 20 Gbps; USB4 40 Gbps.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "interface"
+      ]
+    },
+    {
+      "id": "unit-330",
+      "text": "Thunderbolt 4 = 40 Gbps; supports DisplayPort and PCIe tunneling.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "interface"
+      ]
+    },
+    {
+      "id": "unit-331",
+      "text": "PCI Express 5.0 lane bandwidth = 32 GT/s ≈ 3.94 GB/s per lane.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "interface"
+      ]
+    },
+    {
+      "id": "unit-332",
+      "text": "SATA III max 6 Gbps; NVMe over PCIe far faster (3+ GB/s typical).",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "storage"
+      ]
+    },
+    {
+      "id": "unit-333",
+      "text": "DDR5 memory transfers at 4,800–8,400 MT/s.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "memory"
+      ]
+    },
+    {
+      "id": "unit-334",
+      "text": "CPU clock unit Hz; modern x86 typically 3–5 GHz base.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "cpu"
+      ]
+    },
+    {
+      "id": "unit-335",
+      "text": "Bluetooth operates 2.402–2.480 GHz (ISM band).",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "wireless"
+      ]
+    },
+    {
+      "id": "unit-336",
+      "text": "GPS L1 frequency = 1.57542 GHz; L2 = 1.2276 GHz.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "navigation"
+      ]
+    },
+    {
+      "id": "unit-337",
+      "text": "AC mains: 60 Hz (Americas, parts of Asia) or 50 Hz (most of world).",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "electricity"
+      ]
+    },
+    {
+      "id": "unit-338",
+      "text": "Visible light frequency range ≈ 430–770 THz.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "physics"
+      ]
+    },
+    {
+      "id": "unit-339",
+      "text": "Gamma rays start at frequencies above ~10²⁰ Hz; energies above ~100 keV.",
+      "confidence": 0.97,
+      "tags": [
+        "wave",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unit-340",
+      "text": "RGB color space uses 8-bit channels (0–255), totaling 16,777,216 colors per pixel.",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "color"
+      ]
+    },
+    {
+      "id": "unit-341",
+      "text": "CMYK is subtractive color used in printing (cyan, magenta, yellow, key/black).",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "color"
+      ]
+    },
+    {
+      "id": "unit-342",
+      "text": "Color temperature K: candle ~1900, incandescent ~2700, daylight ~5500, blue sky ~10000.",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "color"
+      ]
+    },
+    {
+      "id": "unit-343",
+      "text": "Lumens per watt efficacy: incandescent ~15, fluorescent ~60, LED ~100–150.",
+      "confidence": 0.97,
+      "tags": [
+        "light",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "unit-344",
+      "text": "1 jansky (Jy) = 10⁻²⁶ W/(m²·Hz); used in radio astronomy.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-345",
+      "text": "1 magnitude (apparent) corresponds to a brightness ratio of 100^(1/5) ≈ 2.512.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unit-346",
+      "text": "Sun apparent magnitude ≈ −26.74; full moon ≈ −12.7; Sirius ≈ −1.46.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unit-347",
+      "text": "Hubble constant H₀ ≈ 70 km/s/Mpc (range 67–73 depending on method).",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "constants"
+      ]
+    },
+    {
+      "id": "unit-348",
+      "text": "Mercalli scale rates earthquake intensity I (not felt) to XII (total destruction).",
+      "confidence": 0.97,
+      "tags": [
+        "earthquake",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-349",
+      "text": "Torino scale rates impact hazard 0 (negligible) to 10 (certain global catastrophe).",
+      "confidence": 0.97,
+      "tags": [
+        "scale",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "unit-350",
+      "text": "Glasgow Coma Scale ranges 3 (deep coma) to 15 (alert).",
+      "confidence": 0.97,
+      "tags": [
+        "scale",
+        "medicine"
+      ]
+    },
+    {
+      "id": "unit-351",
+      "text": "APGAR score for newborns: 0–10, evaluated at 1 and 5 minutes after birth.",
+      "confidence": 0.97,
+      "tags": [
+        "scale",
+        "medicine"
+      ]
+    },
+    {
+      "id": "unit-352",
+      "text": "RDA vitamin C (adult) = 75 mg (women), 90 mg (men); upper limit 2000 mg/day.",
+      "confidence": 0.97,
+      "tags": [
+        "nutrition",
+        "vitamins"
+      ]
+    },
+    {
+      "id": "unit-353",
+      "text": "RDA iron: men 8 mg/day, women 18 mg/day (premenopausal).",
+      "confidence": 0.97,
+      "tags": [
+        "nutrition",
+        "minerals"
+      ]
+    },
+    {
+      "id": "unit-354",
+      "text": "RDA calcium adult: 1000 mg/day (1200 mg for women >50 and men >70).",
+      "confidence": 0.97,
+      "tags": [
+        "nutrition",
+        "minerals"
+      ]
+    },
+    {
+      "id": "unit-355",
+      "text": "Latitude ranges −90° (South Pole) to +90° (North Pole); longitude ranges −180° to +180°.",
+      "confidence": 0.97,
+      "tags": [
+        "geography",
+        "coordinate"
+      ]
+    },
+    {
+      "id": "unit-356",
+      "text": "Equator latitude = 0°; Tropic of Cancer ≈ 23.4366° N; Tropic of Capricorn ≈ 23.4366° S.",
+      "confidence": 0.97,
+      "tags": [
+        "geography",
+        "coordinate"
+      ]
+    },
+    {
+      "id": "unit-357",
+      "text": "Arctic Circle ≈ 66.5634° N; Antarctic Circle ≈ 66.5634° S.",
+      "confidence": 0.97,
+      "tags": [
+        "geography",
+        "coordinate"
+      ]
+    },
+    {
+      "id": "unit-358",
+      "text": "1 degree of latitude ≈ 111.32 km; 1 degree longitude varies (cos φ × 111.32).",
+      "confidence": 0.97,
+      "tags": [
+        "geography",
+        "coordinate"
+      ]
+    },
+    {
+      "id": "unit-359",
+      "text": "Lithium-ion battery energy density ~250 Wh/kg (cell); ~150 Wh/kg (pack).",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "battery"
+      ]
+    },
+    {
+      "id": "unit-360",
+      "text": "Gasoline energy density ≈ 46 MJ/kg ≈ 12.8 kWh/kg.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fuel"
+      ]
+    },
+    {
+      "id": "unit-361",
+      "text": "Diesel energy density ≈ 45.6 MJ/kg.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fuel"
+      ]
+    },
+    {
+      "id": "unit-362",
+      "text": "Hydrogen energy density (mass) ≈ 142 MJ/kg; (volume, liquid) ≈ 8.5 MJ/L.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fuel"
+      ]
+    },
+    {
+      "id": "unit-363",
+      "text": "Wood pellets ≈ 17 MJ/kg.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fuel"
+      ]
+    },
+    {
+      "id": "unit-364",
+      "text": "Nuclear fission of U-235 yields ~80 TJ/kg.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fuel"
+      ]
+    },
+    {
+      "id": "unit-365",
+      "text": "Torque to angular acceleration: τ = I·α (rotational analog of F = m·a).",
+      "confidence": 0.97,
+      "tags": [
+        "force",
+        "physics"
+      ]
+    },
+    {
+      "id": "unit-366",
+      "text": "1 horsepower-hour ≈ 2.685 MJ.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-367",
+      "text": "1 troy pound = 12 troy oz = 373.2417 g (precious metals).",
+      "confidence": 0.97,
+      "tags": [
+        "mass",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-368",
+      "text": "Photographic stops are factors of 2 in light: f-stops, shutter speed doublings, ISO doublings.",
+      "confidence": 0.97,
+      "tags": [
+        "photography",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-369",
+      "text": "Common aperture series: f/1.4, f/2, f/2.8, f/4, f/5.6, f/8, f/11, f/16, f/22.",
+      "confidence": 0.97,
+      "tags": [
+        "photography",
+        "scale"
+      ]
+    },
+    {
+      "id": "unit-370",
+      "text": "1 nautical league = 3 nautical miles = 5.556 km.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-371",
+      "text": "1 chain = 66 ft (Gunter); used in US land surveying.",
+      "confidence": 0.97,
+      "tags": [
+        "length",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unit-372",
+      "text": "Average US household electricity ≈ 10,500 kWh/year (~29 kWh/day).",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-373",
+      "text": "LED bulb 10 W ≈ 60 W incandescent in light output.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-374",
+      "text": "1 transaction per second (TPS) = 1 Hz; high-throughput databases reach 10⁶+ TPS.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "performance"
+      ]
+    },
+    {
+      "id": "unit-375",
+      "text": "Latency vs throughput: latency = time per request; throughput = requests per unit time.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "performance"
+      ]
+    },
+    {
+      "id": "unit-376",
+      "text": "US shoe size to EU: roughly EU = US + 31 (men) or US + 30.5 (women).",
+      "confidence": 0.97,
+      "tags": [
+        "clothing",
+        "size"
+      ]
+    },
+    {
+      "id": "unit-377",
+      "text": "US to UK shoe size men: UK = US − 1; women: UK = US − 2.",
+      "confidence": 0.97,
+      "tags": [
+        "clothing",
+        "size"
+      ]
+    },
+    {
+      "id": "unit-378",
+      "text": "ISO A4 paper = 210 × 297 mm; A0 = 841 × 1189 mm; each An = An−1 / 2.",
+      "confidence": 0.97,
+      "tags": [
+        "paper",
+        "iso"
+      ]
+    },
+    {
+      "id": "unit-379",
+      "text": "US Letter = 8.5 × 11 in = 215.9 × 279.4 mm; US Legal = 8.5 × 14 in.",
+      "confidence": 0.97,
+      "tags": [
+        "paper",
+        "us"
+      ]
+    },
+    {
+      "id": "unit-380",
+      "text": "Tabloid / Ledger = 11 × 17 in.",
+      "confidence": 0.97,
+      "tags": [
+        "paper",
+        "us"
+      ]
+    },
+    {
+      "id": "unit-381",
+      "text": "Ethernet: 10/100/1000 Mbps and multi-gigabit (2.5/5/10 Gbps); 100 Gbps for data centers.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "network"
+      ]
+    },
+    {
+      "id": "unit-382",
+      "text": "Wi-Fi 6 (802.11ax) max ~9.6 Gbps theoretical; Wi-Fi 7 (802.11be) up to ~46 Gbps.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "wireless"
+      ]
+    },
+    {
+      "id": "unit-383",
+      "text": "5G NR sub-6 GHz typical 100–600 Mbps; mmWave can exceed 1 Gbps.",
+      "confidence": 0.97,
+      "tags": [
+        "computing",
+        "wireless"
+      ]
+    },
+    {
+      "id": "unit-384",
+      "text": "Typical nuclear plant: 1 GWe per reactor.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-385",
+      "text": "Onshore wind turbine: 2–5 MW per unit.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-386",
+      "text": "Utility solar PV: ~1 MW per ~5 acres.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "fact"
+      ]
+    },
+    {
+      "id": "unit-387",
+      "text": "Insulin dose unit (IU) = 0.0347 mg of pure crystalline insulin.",
+      "confidence": 0.97,
+      "tags": [
+        "medicine",
+        "dose"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3671 @@
+{
+  "domain": "devops_sre",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "dev-001",
+      "text": "DevOps is a cultural and technical movement combining software development and operations to ship software faster and more reliably.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "devops"
+      ]
+    },
+    {
+      "id": "dev-002",
+      "text": "Site Reliability Engineering (SRE) was formalized at Google and applies software engineering practices to operations problems.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "sre",
+        "google"
+      ]
+    },
+    {
+      "id": "dev-003",
+      "text": "The DORA metrics (deployment frequency, lead time for changes, change failure rate, mean time to restore) measure software delivery performance.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "dora"
+      ]
+    },
+    {
+      "id": "dev-004",
+      "text": "Accelerate (Forsgren, Humble, Kim) presents the research behind DORA metrics.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "dora",
+        "accelerate"
+      ]
+    },
+    {
+      "id": "dev-005",
+      "text": "CALMS (Culture, Automation, Lean, Measurement, Sharing) is a common DevOps framework.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "calms"
+      ]
+    },
+    {
+      "id": "dev-006",
+      "text": "'You build it, you run it' is a DevOps principle making development teams responsible for production operations.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "ownership"
+      ]
+    },
+    {
+      "id": "dev-007",
+      "text": "Blameless postmortems focus on systemic causes rather than individual blame.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "postmortem"
+      ]
+    },
+    {
+      "id": "dev-008",
+      "text": "Toil is manual, repetitive, automatable operational work that should be reduced over time.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "toil",
+        "sre"
+      ]
+    },
+    {
+      "id": "dev-009",
+      "text": "Error budgets quantify allowed unreliability and balance feature velocity with stability.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "error-budget",
+        "sre"
+      ]
+    },
+    {
+      "id": "dev-010",
+      "text": "The error budget is consumed when SLO performance falls below target; a frozen budget can pause feature work.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "error-budget"
+      ]
+    },
+    {
+      "id": "dev-011",
+      "text": "An SLI (Service Level Indicator) is a measurable quantitative metric of service behavior, e.g., latency or success rate.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "sli"
+      ]
+    },
+    {
+      "id": "dev-012",
+      "text": "An SLO (Service Level Objective) is a target value or range for an SLI over a window of time.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "slo"
+      ]
+    },
+    {
+      "id": "dev-013",
+      "text": "An SLA (Service Level Agreement) is a contract specifying SLO commitments and consequences for missing them.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "sla"
+      ]
+    },
+    {
+      "id": "dev-014",
+      "text": "Common SLIs include availability (success rate), latency percentiles (p50, p95, p99), throughput, and durability.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "sli"
+      ]
+    },
+    {
+      "id": "dev-015",
+      "text": "Burn-rate alerts fire based on how quickly an error budget is being consumed over short and long windows.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "burn-rate"
+      ]
+    },
+    {
+      "id": "dev-016",
+      "text": "Multi-window, multi-burn-rate SLO alerts (e.g., Google's recommended approach) reduce false positives and missed incidents.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "burn-rate"
+      ]
+    },
+    {
+      "id": "dev-017",
+      "text": "Availability SLOs are often expressed in 'nines': 99.9% (three nines) ≈ 8.76 hours downtime/year, 99.99% ≈ 52.6 minutes/year.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "availability"
+      ]
+    },
+    {
+      "id": "dev-018",
+      "text": "Latency SLOs typically target a percentile (e.g., 'p99 latency under 300 ms over 28 days').",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "latency"
+      ]
+    },
+    {
+      "id": "dev-019",
+      "text": "Composite availability of dependent services multiplies their availabilities, motivating careful dependency management.",
+      "confidence": 0.97,
+      "tags": [
+        "slo",
+        "composite"
+      ]
+    },
+    {
+      "id": "dev-020",
+      "text": "Continuous Integration (CI) merges and tests code changes frequently to catch problems early.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "ci"
+      ]
+    },
+    {
+      "id": "dev-021",
+      "text": "Continuous Delivery (CD) keeps code in a deployable state after every change, with deployment requiring a manual trigger.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "cd"
+      ]
+    },
+    {
+      "id": "dev-022",
+      "text": "Continuous Deployment automatically pushes every passing change to production.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "continuous-deployment"
+      ]
+    },
+    {
+      "id": "dev-023",
+      "text": "Trunk-based development integrates short-lived branches frequently into a single mainline.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "trunk-based"
+      ]
+    },
+    {
+      "id": "dev-024",
+      "text": "Feature flags decouple deployment from release, enabling progressive rollout and quick rollback.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "feature-flags"
+      ]
+    },
+    {
+      "id": "dev-025",
+      "text": "LaunchDarkly, Unleash, Flagsmith, Split, and ConfigCat are common feature-flag platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "feature-flags",
+        "tools"
+      ]
+    },
+    {
+      "id": "dev-026",
+      "text": "Blue-green deployments switch traffic between two identical environments to enable instant rollback.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "blue-green"
+      ]
+    },
+    {
+      "id": "dev-027",
+      "text": "Canary releases shift a small percentage of traffic to a new version and gradually increase if metrics stay healthy.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "canary"
+      ]
+    },
+    {
+      "id": "dev-028",
+      "text": "Rolling updates replace instances incrementally to maintain availability during deployment.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "rolling"
+      ]
+    },
+    {
+      "id": "dev-029",
+      "text": "Shadow / dark launches send mirrored production traffic to a new version without affecting user responses.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "shadow"
+      ]
+    },
+    {
+      "id": "dev-030",
+      "text": "Jenkins is a long-standing open-source automation server with a large plugin ecosystem.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "jenkins"
+      ]
+    },
+    {
+      "id": "dev-031",
+      "text": "GitHub Actions runs CI/CD workflows defined in YAML in .github/workflows.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "github-actions"
+      ]
+    },
+    {
+      "id": "dev-032",
+      "text": "GitLab CI/CD uses a .gitlab-ci.yml file and supports stages, jobs, and GitLab-managed runners.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "gitlab-ci"
+      ]
+    },
+    {
+      "id": "dev-033",
+      "text": "CircleCI, Buildkite, Drone, Travis CI, and TeamCity are additional CI platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "platforms"
+      ]
+    },
+    {
+      "id": "dev-034",
+      "text": "Argo Workflows is a Kubernetes-native workflow engine for parallel and DAG-based pipelines.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "argo-workflows"
+      ]
+    },
+    {
+      "id": "dev-035",
+      "text": "Tekton is a Kubernetes-native CI/CD framework defining tasks and pipelines as CRDs.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "tekton"
+      ]
+    },
+    {
+      "id": "dev-036",
+      "text": "Build caches (e.g., remote caches in Bazel, Gradle, Turborepo, Nx) speed up incremental builds.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "caching"
+      ]
+    },
+    {
+      "id": "dev-037",
+      "text": "Bazel is a hermetic, multi-language build system from Google with strong reproducibility guarantees.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "bazel"
+      ]
+    },
+    {
+      "id": "dev-038",
+      "text": "Nix and Guix offer reproducible builds via declarative package definitions and content-addressed store paths.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "nix"
+      ]
+    },
+    {
+      "id": "dev-039",
+      "text": "Pipelines should fail fast: cheap checks (lint, unit tests) run before expensive ones (integration, e2e).",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "best-practices"
+      ]
+    },
+    {
+      "id": "dev-040",
+      "text": "Artifact registries (e.g., GitHub Packages, Artifactory, Nexus, Harbor) store build outputs.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "artifacts"
+      ]
+    },
+    {
+      "id": "dev-041",
+      "text": "Build provenance attestations (SLSA) record how artifacts were built, supporting supply-chain security.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "slsa"
+      ]
+    },
+    {
+      "id": "dev-042",
+      "text": "Docker popularized OS-level containerization with a unified developer-friendly tooling stack.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "docker"
+      ]
+    },
+    {
+      "id": "dev-043",
+      "text": "OCI (Open Container Initiative) standardizes container image and runtime formats.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "oci"
+      ]
+    },
+    {
+      "id": "dev-044",
+      "text": "containerd is a CNCF graduated container runtime extracted from Docker, used by Kubernetes.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "containerd"
+      ]
+    },
+    {
+      "id": "dev-045",
+      "text": "CRI-O is a lightweight container runtime designed for Kubernetes.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "crio"
+      ]
+    },
+    {
+      "id": "dev-046",
+      "text": "runc is the OCI-compliant low-level runtime that creates and runs containers.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "runc"
+      ]
+    },
+    {
+      "id": "dev-047",
+      "text": "Podman is a daemonless, rootless container engine compatible with Docker CLI.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "podman"
+      ]
+    },
+    {
+      "id": "dev-048",
+      "text": "Buildah builds OCI images without requiring a daemon.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "buildah"
+      ]
+    },
+    {
+      "id": "dev-049",
+      "text": "Multi-stage Dockerfiles separate build and runtime stages to produce smaller final images.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "multi-stage"
+      ]
+    },
+    {
+      "id": "dev-050",
+      "text": "Distroless images contain only the application and its runtime dependencies, reducing attack surface.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "distroless"
+      ]
+    },
+    {
+      "id": "dev-051",
+      "text": "Alpine Linux is a small base image (~5 MB) using musl libc; some workloads need glibc-based images instead.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "alpine"
+      ]
+    },
+    {
+      "id": "dev-052",
+      "text": "Image layers in Docker are content-addressed and cached for efficient builds and distribution.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "layers"
+      ]
+    },
+    {
+      "id": "dev-053",
+      "text": "Container images should pin base image tags by digest to avoid unexpected upstream changes.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "image-pinning"
+      ]
+    },
+    {
+      "id": "dev-054",
+      "text": "Buildx and BuildKit add features like multi-platform builds, secrets, and improved caching.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "buildkit"
+      ]
+    },
+    {
+      "id": "dev-055",
+      "text": "Kubernetes is an open-source container orchestrator originally created at Google and now maintained by the CNCF.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "overview"
+      ]
+    },
+    {
+      "id": "dev-056",
+      "text": "A Kubernetes Pod is the smallest deployable unit and contains one or more co-located containers.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "pod"
+      ]
+    },
+    {
+      "id": "dev-057",
+      "text": "A Deployment manages a set of identical Pods and supports rolling updates and rollbacks.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "deployment"
+      ]
+    },
+    {
+      "id": "dev-058",
+      "text": "ReplicaSets ensure a specified number of Pod replicas are running at any time and are typically owned by Deployments.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "replicaset"
+      ]
+    },
+    {
+      "id": "dev-059",
+      "text": "StatefulSets manage Pods with stable identities and ordered, graceful deployment/scaling for stateful workloads.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "statefulset"
+      ]
+    },
+    {
+      "id": "dev-060",
+      "text": "DaemonSets run a Pod on every (matching) node in the cluster, useful for log collectors and node agents.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "daemonset"
+      ]
+    },
+    {
+      "id": "dev-061",
+      "text": "Jobs run Pods to completion; CronJobs schedule Jobs on a cron-like schedule.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "jobs"
+      ]
+    },
+    {
+      "id": "dev-062",
+      "text": "Services provide a stable virtual IP and DNS name for a set of Pods.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "service"
+      ]
+    },
+    {
+      "id": "dev-063",
+      "text": "ClusterIP, NodePort, LoadBalancer, and ExternalName are the standard Service types.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "service"
+      ]
+    },
+    {
+      "id": "dev-064",
+      "text": "Ingress exposes HTTP(S) routes from outside the cluster to Services, implemented by an Ingress controller.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "ingress"
+      ]
+    },
+    {
+      "id": "dev-065",
+      "text": "The Gateway API is the next-generation, more expressive replacement for Ingress.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "gateway-api"
+      ]
+    },
+    {
+      "id": "dev-066",
+      "text": "ConfigMaps store non-confidential configuration; Secrets store sensitive data (base64-encoded by default, encryption at rest is recommended).",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "configmap",
+        "secrets"
+      ]
+    },
+    {
+      "id": "dev-067",
+      "text": "Namespaces partition cluster resources for multi-tenancy and access control.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "namespaces"
+      ]
+    },
+    {
+      "id": "dev-068",
+      "text": "Labels are key/value pairs used to identify and select resources; annotations attach non-identifying metadata.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "labels"
+      ]
+    },
+    {
+      "id": "dev-069",
+      "text": "Selectors match resources by labels; equality- and set-based selectors are supported.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "selectors"
+      ]
+    },
+    {
+      "id": "dev-070",
+      "text": "Custom Resource Definitions (CRDs) extend the Kubernetes API with new resource types.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "crd"
+      ]
+    },
+    {
+      "id": "dev-071",
+      "text": "Operators (Operator pattern) encode domain-specific operational knowledge using CRDs and controllers.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "operator"
+      ]
+    },
+    {
+      "id": "dev-072",
+      "text": "kubectl is the CLI for interacting with Kubernetes clusters via the API server.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "kubectl"
+      ]
+    },
+    {
+      "id": "dev-073",
+      "text": "Helm is a Kubernetes package manager using templated YAML charts.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "helm"
+      ]
+    },
+    {
+      "id": "dev-074",
+      "text": "Kustomize provides template-free YAML overlays and is built into kubectl.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "kustomize"
+      ]
+    },
+    {
+      "id": "dev-075",
+      "text": "Horizontal Pod Autoscaler (HPA) scales Pod replicas based on CPU, memory, or custom metrics.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "hpa"
+      ]
+    },
+    {
+      "id": "dev-076",
+      "text": "Vertical Pod Autoscaler (VPA) recommends or applies resource request changes to Pods.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "vpa"
+      ]
+    },
+    {
+      "id": "dev-077",
+      "text": "Cluster Autoscaler adjusts the number of nodes based on pending Pod demand.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "cluster-autoscaler"
+      ]
+    },
+    {
+      "id": "dev-078",
+      "text": "Karpenter is an open-source AWS-developed node autoscaler with rapid provisioning and consolidation.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "karpenter"
+      ]
+    },
+    {
+      "id": "dev-079",
+      "text": "Pod Disruption Budgets (PDBs) limit voluntary disruptions to maintain availability during upgrades.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "pdb"
+      ]
+    },
+    {
+      "id": "dev-080",
+      "text": "Taints and tolerations control which Pods can be scheduled onto which nodes.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "taints"
+      ]
+    },
+    {
+      "id": "dev-081",
+      "text": "Node affinity and anti-affinity rules influence scheduling based on node labels and Pod relationships.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "affinity"
+      ]
+    },
+    {
+      "id": "dev-082",
+      "text": "Topology spread constraints distribute Pods evenly across failure domains (zones, nodes).",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "topology-spread"
+      ]
+    },
+    {
+      "id": "dev-083",
+      "text": "Resource requests are guaranteed allocations; limits are enforced maximums.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "resources"
+      ]
+    },
+    {
+      "id": "dev-084",
+      "text": "CPU limits enforced via cgroups can cause throttling; many production teams set requests but not CPU limits.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "cpu-throttling"
+      ]
+    },
+    {
+      "id": "dev-085",
+      "text": "OOMKilled Pods exceed their memory limit and are terminated by the kernel.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "oom"
+      ]
+    },
+    {
+      "id": "dev-086",
+      "text": "Liveness probes restart unhealthy containers; readiness probes remove Pods from Service endpoints; startup probes delay other probes for slow-starting apps.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "probes"
+      ]
+    },
+    {
+      "id": "dev-087",
+      "text": "RBAC in Kubernetes controls access to API resources via Roles, ClusterRoles, RoleBindings, and ClusterRoleBindings.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "rbac"
+      ]
+    },
+    {
+      "id": "dev-088",
+      "text": "ServiceAccounts identify Pods to the API server and are mounted as projected volumes.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "service-account"
+      ]
+    },
+    {
+      "id": "dev-089",
+      "text": "NetworkPolicies enforce L3/L4 traffic rules between Pods; CNI plugins like Calico and Cilium implement them.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "network-policy"
+      ]
+    },
+    {
+      "id": "dev-090",
+      "text": "etcd is the key-value store backing Kubernetes; it should be highly available and backed up regularly.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "etcd"
+      ]
+    },
+    {
+      "id": "dev-091",
+      "text": "kube-apiserver, kube-scheduler, kube-controller-manager, and cloud-controller-manager run on the control plane.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "control-plane"
+      ]
+    },
+    {
+      "id": "dev-092",
+      "text": "kubelet runs on every node and manages Pod lifecycle; kube-proxy programs networking rules.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "node"
+      ]
+    },
+    {
+      "id": "dev-093",
+      "text": "Container Network Interface (CNI) plugins implement Pod networking; popular ones include Calico, Cilium, Flannel, and Weave.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "cni"
+      ]
+    },
+    {
+      "id": "dev-094",
+      "text": "Container Storage Interface (CSI) plugins integrate Kubernetes with storage providers.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "csi"
+      ]
+    },
+    {
+      "id": "dev-095",
+      "text": "PersistentVolumes (PVs) and PersistentVolumeClaims (PVCs) abstract storage provisioning.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "pv-pvc"
+      ]
+    },
+    {
+      "id": "dev-096",
+      "text": "StorageClasses define dynamically provisioned storage tiers (e.g., gp3, ssd, standard).",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "storage-class"
+      ]
+    },
+    {
+      "id": "dev-097",
+      "text": "Volume snapshots support backup and restore of PV data via CSI snapshotter.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "snapshots"
+      ]
+    },
+    {
+      "id": "dev-098",
+      "text": "Pod Security Admission (PSA) enforces three profile levels: privileged, baseline, and restricted.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "psa"
+      ]
+    },
+    {
+      "id": "dev-099",
+      "text": "OPA Gatekeeper and Kyverno enforce custom admission policies on Kubernetes resources.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "policy"
+      ]
+    },
+    {
+      "id": "dev-100",
+      "text": "kubectl get, describe, logs, exec, and port-forward are everyday debugging commands.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "kubectl"
+      ]
+    },
+    {
+      "id": "dev-101",
+      "text": "EKS, GKE, and AKS are the managed Kubernetes services from AWS, Google, and Azure.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "managed"
+      ]
+    },
+    {
+      "id": "dev-102",
+      "text": "k3s, k0s, kind, and minikube are lightweight or local Kubernetes distributions.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "lightweight"
+      ]
+    },
+    {
+      "id": "dev-103",
+      "text": "A service mesh provides traffic management, security, and observability between services, typically via sidecar proxies.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "overview"
+      ]
+    },
+    {
+      "id": "dev-104",
+      "text": "Istio is a popular service mesh built on the Envoy proxy.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "istio"
+      ]
+    },
+    {
+      "id": "dev-105",
+      "text": "Linkerd is a lightweight Rust-based service mesh focused on simplicity and security.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "linkerd"
+      ]
+    },
+    {
+      "id": "dev-106",
+      "text": "Cilium uses eBPF to provide CNI networking, observability (Hubble), and a sidecarless mesh.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "cilium"
+      ]
+    },
+    {
+      "id": "dev-107",
+      "text": "Envoy is a high-performance C++ proxy widely used as a service-mesh and edge proxy.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "envoy"
+      ]
+    },
+    {
+      "id": "dev-108",
+      "text": "mTLS in service meshes provides authenticated, encrypted service-to-service traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "mtls"
+      ]
+    },
+    {
+      "id": "dev-109",
+      "text": "Traffic shaping (canary, mirroring, A/B) is commonly enabled by service mesh routing rules.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "traffic"
+      ]
+    },
+    {
+      "id": "dev-110",
+      "text": "Sidecar proxies add latency and resource overhead; sidecarless meshes (e.g., Istio Ambient, Cilium Mesh) aim to reduce it.",
+      "confidence": 0.97,
+      "tags": [
+        "mesh",
+        "sidecarless"
+      ]
+    },
+    {
+      "id": "dev-111",
+      "text": "Observability is the ability to understand a system's internal state from its external outputs (logs, metrics, traces).",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "overview"
+      ]
+    },
+    {
+      "id": "dev-112",
+      "text": "The 'three pillars' of observability are metrics, logs, and traces.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "pillars"
+      ]
+    },
+    {
+      "id": "dev-113",
+      "text": "Prometheus is a CNCF-graduated metrics monitoring system using a pull model and PromQL.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "prometheus"
+      ]
+    },
+    {
+      "id": "dev-114",
+      "text": "PromQL is Prometheus's query language for time-series data.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "promql"
+      ]
+    },
+    {
+      "id": "dev-115",
+      "text": "Grafana is an open-source visualization platform supporting many data sources.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "grafana"
+      ]
+    },
+    {
+      "id": "dev-116",
+      "text": "Loki is Grafana Labs' log aggregation system, designed to be cost-effective by indexing only metadata.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "loki"
+      ]
+    },
+    {
+      "id": "dev-117",
+      "text": "Tempo is Grafana Labs' distributed tracing backend.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "tempo"
+      ]
+    },
+    {
+      "id": "dev-118",
+      "text": "Mimir is Grafana Labs' horizontally scalable Prometheus-compatible storage.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "mimir"
+      ]
+    },
+    {
+      "id": "dev-119",
+      "text": "Jaeger is a CNCF-graduated distributed tracing system originally from Uber.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "jaeger"
+      ]
+    },
+    {
+      "id": "dev-120",
+      "text": "Zipkin is a Twitter-originated distributed tracing platform.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "zipkin"
+      ]
+    },
+    {
+      "id": "dev-121",
+      "text": "OpenTelemetry (OTel) is the CNCF standard for instrumentation, providing SDKs and a vendor-neutral protocol (OTLP).",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "opentelemetry"
+      ]
+    },
+    {
+      "id": "dev-122",
+      "text": "OpenTracing and OpenCensus merged into OpenTelemetry in 2019.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "opentelemetry",
+        "history"
+      ]
+    },
+    {
+      "id": "dev-123",
+      "text": "Datadog is a commercial observability platform offering metrics, logs, traces, and security in one product.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "datadog"
+      ]
+    },
+    {
+      "id": "dev-124",
+      "text": "New Relic, Dynatrace, Splunk Observability, Honeycomb, Lightstep, and Sentry are additional commercial observability platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "vendors"
+      ]
+    },
+    {
+      "id": "dev-125",
+      "text": "Honeycomb popularized high-cardinality, wide-event observability for debugging unknown unknowns.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "honeycomb"
+      ]
+    },
+    {
+      "id": "dev-126",
+      "text": "RED method tracks Rate, Errors, and Duration for request-driven services.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "red-method"
+      ]
+    },
+    {
+      "id": "dev-127",
+      "text": "USE method tracks Utilization, Saturation, and Errors for resources like CPU and disks (Brendan Gregg).",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "use-method"
+      ]
+    },
+    {
+      "id": "dev-128",
+      "text": "Four Golden Signals (Google SRE) are latency, traffic, errors, and saturation.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "golden-signals"
+      ]
+    },
+    {
+      "id": "dev-129",
+      "text": "Distributed traces span service boundaries via propagated trace and span IDs (e.g., W3C Trace Context).",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "tracing"
+      ]
+    },
+    {
+      "id": "dev-130",
+      "text": "Sampling controls trace volume; head-based and tail-based sampling have different trade-offs.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "sampling"
+      ]
+    },
+    {
+      "id": "dev-131",
+      "text": "Structured logs (JSON) are easier to index and query than free-form text.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "structured-logs"
+      ]
+    },
+    {
+      "id": "dev-132",
+      "text": "Log levels typically range from TRACE/DEBUG to INFO, WARN, ERROR, FATAL.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "log-levels"
+      ]
+    },
+    {
+      "id": "dev-133",
+      "text": "Logstash, Fluent Bit, Fluentd, and Vector are common log processing pipelines.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "log-pipeline"
+      ]
+    },
+    {
+      "id": "dev-134",
+      "text": "Elastic Stack (Elasticsearch, Logstash, Kibana, Beats) is a widely deployed observability stack.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "elastic"
+      ]
+    },
+    {
+      "id": "dev-135",
+      "text": "Cardinality explosion (too many unique label combinations) is a common cause of metrics-system pain.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "cardinality"
+      ]
+    },
+    {
+      "id": "dev-136",
+      "text": "Service-level objectives can be tracked over rolling windows using metric backends like Prometheus or commercial SLO products.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "slo"
+      ]
+    },
+    {
+      "id": "dev-137",
+      "text": "Incident severity levels (e.g., SEV1-SEV4) categorize urgency and required response.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "severity"
+      ]
+    },
+    {
+      "id": "dev-138",
+      "text": "On-call rotations distribute production responsibility across engineers, often weekly or daily.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "on-call"
+      ]
+    },
+    {
+      "id": "dev-139",
+      "text": "PagerDuty, Opsgenie, VictorOps (now Splunk On-Call), and incident.io are common incident response platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "tools"
+      ]
+    },
+    {
+      "id": "dev-140",
+      "text": "Incident commanders coordinate response; communications, scribe, and ops leads are common supporting roles.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "roles"
+      ]
+    },
+    {
+      "id": "dev-141",
+      "text": "Status pages (e.g., statuspage.io, instatus, atlassian status page) communicate incidents to customers.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "status-pages"
+      ]
+    },
+    {
+      "id": "dev-142",
+      "text": "Postmortems should include timeline, root cause analysis, action items, and lessons learned.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "postmortem"
+      ]
+    },
+    {
+      "id": "dev-143",
+      "text": "Action items from postmortems should have owners and due dates and be tracked to completion.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "action-items"
+      ]
+    },
+    {
+      "id": "dev-144",
+      "text": "Five Whys is a classic technique for iterative root cause analysis.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "five-whys"
+      ]
+    },
+    {
+      "id": "dev-145",
+      "text": "Incident reviews can use techniques like causal analysis based on system theory (CAST) for complex events.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "review-techniques"
+      ]
+    },
+    {
+      "id": "dev-146",
+      "text": "MTTR (Mean Time To Resolve) and MTTD (Mean Time To Detect) are common incident metrics.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "mttr"
+      ]
+    },
+    {
+      "id": "dev-147",
+      "text": "Infrastructure as Code (IaC) treats infrastructure definitions as version-controlled code.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "overview"
+      ]
+    },
+    {
+      "id": "dev-148",
+      "text": "Terraform (HashiCorp) declaratively manages infrastructure across many providers via HCL.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "terraform"
+      ]
+    },
+    {
+      "id": "dev-149",
+      "text": "OpenTofu is the open-source fork of Terraform created in 2023 after license changes.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "opentofu"
+      ]
+    },
+    {
+      "id": "dev-150",
+      "text": "Terraform state stores the mapping between configuration and real resources; remote state with locking is recommended.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "terraform",
+        "state"
+      ]
+    },
+    {
+      "id": "dev-151",
+      "text": "Pulumi defines infrastructure in general-purpose languages (TypeScript, Python, Go, etc.).",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "pulumi"
+      ]
+    },
+    {
+      "id": "dev-152",
+      "text": "AWS CloudFormation defines AWS infrastructure in JSON or YAML templates.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "cloudformation"
+      ]
+    },
+    {
+      "id": "dev-153",
+      "text": "AWS CDK defines CloudFormation stacks via familiar programming languages.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "cdk"
+      ]
+    },
+    {
+      "id": "dev-154",
+      "text": "Terraform CDK (CDKTF) lets developers use programming languages to generate Terraform configurations.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "cdktf"
+      ]
+    },
+    {
+      "id": "dev-155",
+      "text": "Crossplane defines cloud infrastructure as Kubernetes CRDs.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "crossplane"
+      ]
+    },
+    {
+      "id": "dev-156",
+      "text": "Ansible is an agentless configuration management tool using YAML playbooks and SSH.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "ansible"
+      ]
+    },
+    {
+      "id": "dev-157",
+      "text": "Chef and Puppet are older configuration-management tools using Ruby DSLs.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "chef",
+        "puppet"
+      ]
+    },
+    {
+      "id": "dev-158",
+      "text": "Salt (SaltStack) provides remote execution and configuration management with a master/minion model.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "salt"
+      ]
+    },
+    {
+      "id": "dev-159",
+      "text": "Packer builds machine images for multiple platforms from a single source configuration.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "packer"
+      ]
+    },
+    {
+      "id": "dev-160",
+      "text": "Idempotency means applying the same configuration multiple times produces the same result.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "dev-161",
+      "text": "Drift detection identifies differences between declared and actual infrastructure state.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "drift"
+      ]
+    },
+    {
+      "id": "dev-162",
+      "text": "IaC modules and components encourage reuse and consistency across environments.",
+      "confidence": 0.97,
+      "tags": [
+        "iac",
+        "modules"
+      ]
+    },
+    {
+      "id": "dev-163",
+      "text": "GitOps treats the desired state of infrastructure and applications as declarative configuration in Git.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "overview"
+      ]
+    },
+    {
+      "id": "dev-164",
+      "text": "ArgoCD continuously reconciles Kubernetes cluster state with desired state stored in Git.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "argocd"
+      ]
+    },
+    {
+      "id": "dev-165",
+      "text": "Flux CD is a CNCF-graduated GitOps controller for Kubernetes.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "flux"
+      ]
+    },
+    {
+      "id": "dev-166",
+      "text": "App-of-apps and ApplicationSets in ArgoCD enable scalable multi-app management.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "argocd",
+        "patterns"
+      ]
+    },
+    {
+      "id": "dev-167",
+      "text": "Pull-based deployment (controllers reconciling from Git) is the GitOps default; push-based pipelines are still common.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "pull"
+      ]
+    },
+    {
+      "id": "dev-168",
+      "text": "Sealed Secrets and SOPS allow encrypted secrets to live in Git for GitOps workflows.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "secrets"
+      ]
+    },
+    {
+      "id": "dev-169",
+      "text": "External Secrets Operator syncs cloud secret managers into Kubernetes Secrets.",
+      "confidence": 0.97,
+      "tags": [
+        "gitops",
+        "external-secrets"
+      ]
+    },
+    {
+      "id": "dev-170",
+      "text": "AWS EC2 provides resizable compute instances; EC2 instance types include general purpose (M, T), compute (C), memory (R, X), and accelerated (P, G).",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "ec2"
+      ]
+    },
+    {
+      "id": "dev-171",
+      "text": "AWS Lambda runs serverless functions billed per invocation and millisecond of runtime.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "lambda"
+      ]
+    },
+    {
+      "id": "dev-172",
+      "text": "AWS Fargate runs containers serverlessly on ECS or EKS without managing nodes.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "fargate"
+      ]
+    },
+    {
+      "id": "dev-173",
+      "text": "AWS S3 is a highly durable (11 nines) object store with multiple storage classes (Standard, Intelligent-Tiering, Glacier).",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "s3"
+      ]
+    },
+    {
+      "id": "dev-174",
+      "text": "AWS EBS provides block storage volumes attached to EC2 instances; gp3 is the modern general-purpose SSD.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "ebs"
+      ]
+    },
+    {
+      "id": "dev-175",
+      "text": "AWS EFS provides scalable NFS file storage; FSx provides Windows, Lustre, and other file systems.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "efs"
+      ]
+    },
+    {
+      "id": "dev-176",
+      "text": "AWS RDS manages relational databases (PostgreSQL, MySQL, MariaDB, Oracle, SQL Server) with backups and Multi-AZ failover.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "rds"
+      ]
+    },
+    {
+      "id": "dev-177",
+      "text": "Amazon Aurora is a cloud-native MySQL- and PostgreSQL-compatible database with separated storage and compute.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "aurora"
+      ]
+    },
+    {
+      "id": "dev-178",
+      "text": "Amazon DynamoDB is a managed NoSQL key-value/document database with single-digit ms latency.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "dynamodb"
+      ]
+    },
+    {
+      "id": "dev-179",
+      "text": "Amazon ElastiCache offers managed Redis and Memcached.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "elasticache"
+      ]
+    },
+    {
+      "id": "dev-180",
+      "text": "Amazon SQS provides distributed message queues; SNS provides pub/sub topics; EventBridge routes event-driven workflows.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "messaging"
+      ]
+    },
+    {
+      "id": "dev-181",
+      "text": "AWS VPC isolates resources in virtual networks; subnets, route tables, NAT gateways, and security groups configure traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "vpc"
+      ]
+    },
+    {
+      "id": "dev-182",
+      "text": "AWS Route 53 is a managed DNS service supporting health checks and geo-routing.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "route53"
+      ]
+    },
+    {
+      "id": "dev-183",
+      "text": "AWS CloudFront is a global CDN with edge caching, signed URLs, and Lambda@Edge / CloudFront Functions.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "cloudfront"
+      ]
+    },
+    {
+      "id": "dev-184",
+      "text": "AWS regions are independent geographic areas; each contains multiple Availability Zones (AZs) for fault isolation.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "regions"
+      ]
+    },
+    {
+      "id": "dev-185",
+      "text": "GCP Compute Engine provides VMs; instance types include E2, N2, C3, and TPU/GPU families.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "compute-engine"
+      ]
+    },
+    {
+      "id": "dev-186",
+      "text": "Google Cloud Run runs containers serverlessly with automatic scaling and HTTP frontends.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "cloud-run"
+      ]
+    },
+    {
+      "id": "dev-187",
+      "text": "Google Cloud Functions provides serverless functions integrated with GCP services.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "cloud-functions"
+      ]
+    },
+    {
+      "id": "dev-188",
+      "text": "Google Cloud Storage offers object storage with multiple storage classes and global-aware buckets.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "gcs"
+      ]
+    },
+    {
+      "id": "dev-189",
+      "text": "Cloud SQL (GCP) manages MySQL, PostgreSQL, and SQL Server.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "cloud-sql"
+      ]
+    },
+    {
+      "id": "dev-190",
+      "text": "Cloud Spanner is Google's globally distributed, strongly consistent relational database.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "spanner"
+      ]
+    },
+    {
+      "id": "dev-191",
+      "text": "BigQuery is GCP's serverless data warehouse with separation of storage and compute and SQL queries.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "bigquery"
+      ]
+    },
+    {
+      "id": "dev-192",
+      "text": "Cloud Pub/Sub is GCP's global, scalable messaging service.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "pubsub"
+      ]
+    },
+    {
+      "id": "dev-193",
+      "text": "Azure Virtual Machines, App Service, Container Apps, Functions, and AKS provide compute options.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "azure",
+        "compute"
+      ]
+    },
+    {
+      "id": "dev-194",
+      "text": "Azure Blob Storage provides object storage; Azure Files provides SMB/NFS file shares.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "azure",
+        "storage"
+      ]
+    },
+    {
+      "id": "dev-195",
+      "text": "Azure SQL Database, Cosmos DB, and PostgreSQL Flexible Server are popular managed databases.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "azure",
+        "databases"
+      ]
+    },
+    {
+      "id": "dev-196",
+      "text": "Azure Service Bus and Event Grid handle messaging and event routing.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "azure",
+        "messaging"
+      ]
+    },
+    {
+      "id": "dev-197",
+      "text": "Cloudflare Workers run JavaScript/TypeScript at edge locations with V8 isolate-based execution.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cloudflare",
+        "workers"
+      ]
+    },
+    {
+      "id": "dev-198",
+      "text": "Cloudflare R2 provides S3-compatible object storage with no egress fees.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cloudflare",
+        "r2"
+      ]
+    },
+    {
+      "id": "dev-199",
+      "text": "Cloudflare D1 is a serverless SQL database built on SQLite running at the edge.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cloudflare",
+        "d1"
+      ]
+    },
+    {
+      "id": "dev-200",
+      "text": "Cloudflare KV provides eventually consistent key-value storage at the edge; Durable Objects provide strongly consistent state.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cloudflare",
+        "kv"
+      ]
+    },
+    {
+      "id": "dev-201",
+      "text": "Fly.io and Vercel provide developer-friendly platforms for global app deployment.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "platforms"
+      ]
+    },
+    {
+      "id": "dev-202",
+      "text": "Circuit breakers stop calls to failing dependencies and allow them to recover.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "circuit-breaker"
+      ]
+    },
+    {
+      "id": "dev-203",
+      "text": "Retries with exponential backoff and jitter prevent thundering-herd failures.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "retries"
+      ]
+    },
+    {
+      "id": "dev-204",
+      "text": "Timeouts prevent slow dependencies from blocking the entire system.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "timeouts"
+      ]
+    },
+    {
+      "id": "dev-205",
+      "text": "Bulkheads isolate failures by partitioning resources, preventing one failing dependency from exhausting them all.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "bulkhead"
+      ]
+    },
+    {
+      "id": "dev-206",
+      "text": "Backpressure signals overload upstream so producers slow down (e.g., 429 responses).",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "backpressure"
+      ]
+    },
+    {
+      "id": "dev-207",
+      "text": "Rate limiting protects services from spikes and abuse via token-bucket or leaky-bucket algorithms.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "rate-limiting"
+      ]
+    },
+    {
+      "id": "dev-208",
+      "text": "Idempotent APIs allow safe retries without duplicating side effects.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "dev-209",
+      "text": "Graceful degradation reduces functionality under load while keeping core features available.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "degradation"
+      ]
+    },
+    {
+      "id": "dev-210",
+      "text": "Load shedding drops less important requests to preserve capacity for critical ones.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "load-shedding"
+      ]
+    },
+    {
+      "id": "dev-211",
+      "text": "Hedged requests issue duplicate calls to reduce tail latency at the cost of extra load.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "hedged-requests"
+      ]
+    },
+    {
+      "id": "dev-212",
+      "text": "Failover testing validates replica promotion and DNS/routing changes work as designed.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "failover"
+      ]
+    },
+    {
+      "id": "dev-213",
+      "text": "Chaos engineering deliberately injects failures to validate system resilience under adverse conditions.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "overview"
+      ]
+    },
+    {
+      "id": "dev-214",
+      "text": "Netflix's Chaos Monkey randomly terminates production instances to verify resilience.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "chaos-monkey"
+      ]
+    },
+    {
+      "id": "dev-215",
+      "text": "Simian Army (Netflix) extended Chaos Monkey with Latency Monkey, Conformity Monkey, and Chaos Gorilla (zone failures).",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "simian-army"
+      ]
+    },
+    {
+      "id": "dev-216",
+      "text": "Gremlin and Steadybit offer commercial chaos engineering platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "gremlin"
+      ]
+    },
+    {
+      "id": "dev-217",
+      "text": "LitmusChaos and Chaos Mesh are open-source CNCF chaos engineering tools for Kubernetes.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "litmus",
+        "chaos-mesh"
+      ]
+    },
+    {
+      "id": "dev-218",
+      "text": "Game days simulate failure scenarios to train teams and validate runbooks.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "game-days"
+      ]
+    },
+    {
+      "id": "dev-219",
+      "text": "Steady-state hypothesis defines what 'normal' looks like before injecting chaos.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "steady-state"
+      ]
+    },
+    {
+      "id": "dev-220",
+      "text": "Blast radius should be controlled when running chaos experiments in production.",
+      "confidence": 0.97,
+      "tags": [
+        "chaos",
+        "blast-radius"
+      ]
+    },
+    {
+      "id": "dev-221",
+      "text": "3-2-1 backup rule: keep 3 copies of data on 2 different media with 1 offsite.",
+      "confidence": 0.97,
+      "tags": [
+        "backups",
+        "rule"
+      ]
+    },
+    {
+      "id": "dev-222",
+      "text": "Backups must be tested via regular restore drills to be useful.",
+      "confidence": 0.97,
+      "tags": [
+        "backups",
+        "testing"
+      ]
+    },
+    {
+      "id": "dev-223",
+      "text": "Snapshots provide point-in-time copies that are typically incremental and storage-efficient.",
+      "confidence": 0.97,
+      "tags": [
+        "backups",
+        "snapshots"
+      ]
+    },
+    {
+      "id": "dev-224",
+      "text": "Object lock / WORM (write-once-read-many) storage protects backups from ransomware.",
+      "confidence": 0.97,
+      "tags": [
+        "backups",
+        "object-lock"
+      ]
+    },
+    {
+      "id": "dev-225",
+      "text": "Capacity planning forecasts resource needs from growth trends, peak load, and headroom.",
+      "confidence": 0.97,
+      "tags": [
+        "capacity",
+        "planning"
+      ]
+    },
+    {
+      "id": "dev-226",
+      "text": "Load testing validates performance under expected peak load; stress testing pushes systems past their limits.",
+      "confidence": 0.97,
+      "tags": [
+        "capacity",
+        "load-testing"
+      ]
+    },
+    {
+      "id": "dev-227",
+      "text": "k6, JMeter, Locust, Gatling, and wrk are common load-testing tools.",
+      "confidence": 0.97,
+      "tags": [
+        "capacity",
+        "tools"
+      ]
+    },
+    {
+      "id": "dev-228",
+      "text": "Stress testing should include memory, CPU, network, and disk dimensions.",
+      "confidence": 0.97,
+      "tags": [
+        "capacity",
+        "stress-testing"
+      ]
+    },
+    {
+      "id": "dev-229",
+      "text": "Performance regressions should be tracked over time as part of CI to catch slowdowns early.",
+      "confidence": 0.97,
+      "tags": [
+        "capacity",
+        "regression"
+      ]
+    },
+    {
+      "id": "dev-230",
+      "text": "CNCF (Cloud Native Computing Foundation) hosts Kubernetes, Prometheus, Envoy, Helm, and many other projects.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "cncf"
+      ]
+    },
+    {
+      "id": "dev-231",
+      "text": "CNCF graduated projects have demonstrated production maturity, broad adoption, and governance.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "cncf"
+      ]
+    },
+    {
+      "id": "dev-232",
+      "text": "Backstage is Spotify's open-source developer portal framework, now CNCF-incubated.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "backstage"
+      ]
+    },
+    {
+      "id": "dev-233",
+      "text": "Crossplane and KubeVela support platform engineering by exposing curated infrastructure abstractions.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "platform-engineering"
+      ]
+    },
+    {
+      "id": "dev-234",
+      "text": "Internal Developer Platforms (IDPs) provide self-service infrastructure to application teams.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "idp"
+      ]
+    },
+    {
+      "id": "dev-235",
+      "text": "DORA's State of DevOps report (annual) provides industry benchmarks for delivery and operational performance.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "dora-report"
+      ]
+    },
+    {
+      "id": "dev-236",
+      "text": "FinOps practices align cloud spending with engineering and finance via tagging, budgets, and showback/chargeback.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "finops"
+      ]
+    },
+    {
+      "id": "dev-237",
+      "text": "Common cloud cost-optimization techniques include rightsizing, reserved instances/savings plans, spot instances, and storage class tiering.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "cost-optimization"
+      ]
+    },
+    {
+      "id": "dev-238",
+      "text": "Spot/Preemptible/Spot VMs offer steep discounts for interruptible workloads.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "spot"
+      ]
+    },
+    {
+      "id": "dev-239",
+      "text": "Cloud Carbon Footprint and AWS Customer Carbon Footprint Tool report greenhouse-gas emissions of cloud usage.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "dev-240",
+      "text": "Pull request workflows typically combine reviewer approvals, status checks, and merge protections.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "pull-requests"
+      ]
+    },
+    {
+      "id": "dev-241",
+      "text": "Required status checks block merges until specific CI jobs pass.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "status-checks"
+      ]
+    },
+    {
+      "id": "dev-242",
+      "text": "Merge queues serialize and revalidate PRs to maintain a green main branch under high contributor volume.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "merge-queue"
+      ]
+    },
+    {
+      "id": "dev-243",
+      "text": "Monorepos hold many projects in a single repository; tools like Bazel, Pants, Nx, Turborepo, and Buck2 manage builds.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "monorepo"
+      ]
+    },
+    {
+      "id": "dev-244",
+      "text": "Polyrepos split projects across many repositories; trade-offs include autonomy vs. cross-cutting changes.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "polyrepo"
+      ]
+    },
+    {
+      "id": "dev-245",
+      "text": "Self-hosted runners give more control and resources than managed CI runners but require maintenance.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "self-hosted-runners"
+      ]
+    },
+    {
+      "id": "dev-246",
+      "text": "Artifact promotion moves a single tested artifact across environments rather than rebuilding for each.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "promotion"
+      ]
+    },
+    {
+      "id": "dev-247",
+      "text": "Semantic versioning (MAJOR.MINOR.PATCH) communicates compatibility intent for releases.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "semver"
+      ]
+    },
+    {
+      "id": "dev-248",
+      "text": "Conventional Commits standardize commit message formats, enabling automated changelogs and version bumps.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "conventional-commits"
+      ]
+    },
+    {
+      "id": "dev-249",
+      "text": "release-please, semantic-release, and changesets automate versioning and changelog generation.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "release-tools"
+      ]
+    },
+    {
+      "id": "dev-250",
+      "text": "Codeowners files in GitHub/GitLab automatically request reviews from the appropriate owners.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "codeowners"
+      ]
+    },
+    {
+      "id": "dev-251",
+      "text": "Branch by abstraction is a refactoring pattern enabling continuous delivery during large changes.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "branch-by-abstraction"
+      ]
+    },
+    {
+      "id": "dev-252",
+      "text": "The test pyramid favors many fast unit tests over fewer slower integration and end-to-end tests.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "pyramid"
+      ]
+    },
+    {
+      "id": "dev-253",
+      "text": "Contract tests verify provider-consumer compatibility, often with tools like Pact.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "contract"
+      ]
+    },
+    {
+      "id": "dev-254",
+      "text": "End-to-end tests validate full user flows across services; they are slow and brittle if overused.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "e2e"
+      ]
+    },
+    {
+      "id": "dev-255",
+      "text": "Smoke tests are quick checks that core functionality works after deployment.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "smoke"
+      ]
+    },
+    {
+      "id": "dev-256",
+      "text": "Property-based testing (e.g., Hypothesis, fast-check, QuickCheck) generates many cases from invariants.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "property"
+      ]
+    },
+    {
+      "id": "dev-257",
+      "text": "Mutation testing measures test suite quality by introducing bugs and checking that tests catch them.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "mutation"
+      ]
+    },
+    {
+      "id": "dev-258",
+      "text": "Snapshot tests capture expected output and detect unintended changes; they require disciplined updates.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "dev-259",
+      "text": "Test doubles include dummies, fakes, stubs, spies, and mocks; choose based on the verification needed.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "doubles"
+      ]
+    },
+    {
+      "id": "dev-260",
+      "text": "Flaky tests erode confidence; quarantine and root-cause flakiness rather than ignoring failures.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "flakiness"
+      ]
+    },
+    {
+      "id": "dev-261",
+      "text": "Synthetic monitoring runs scripted checks against production to catch outages before users do.",
+      "confidence": 0.97,
+      "tags": [
+        "testing",
+        "synthetic"
+      ]
+    },
+    {
+      "id": "dev-262",
+      "text": "OLTP workloads favor row-oriented storage; OLAP workloads favor columnar storage.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "oltp-olap"
+      ]
+    },
+    {
+      "id": "dev-263",
+      "text": "ACID guarantees Atomicity, Consistency, Isolation, and Durability of database transactions.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "acid"
+      ]
+    },
+    {
+      "id": "dev-264",
+      "text": "BASE (Basically Available, Soft state, Eventual consistency) describes many NoSQL data stores.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "base"
+      ]
+    },
+    {
+      "id": "dev-265",
+      "text": "Postgres MVCC (multi-version concurrency control) lets readers and writers proceed without blocking each other.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "postgres",
+        "mvcc"
+      ]
+    },
+    {
+      "id": "dev-266",
+      "text": "Postgres VACUUM reclaims space from dead tuples; autovacuum runs it automatically.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "postgres",
+        "vacuum"
+      ]
+    },
+    {
+      "id": "dev-267",
+      "text": "Read replicas scale read throughput at the cost of replication lag.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "replicas"
+      ]
+    },
+    {
+      "id": "dev-268",
+      "text": "Sharding partitions data across multiple nodes to scale writes.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "sharding"
+      ]
+    },
+    {
+      "id": "dev-269",
+      "text": "Connection pooling (e.g., PgBouncer, ProxySQL) reduces overhead from frequent client connections.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "pooling"
+      ]
+    },
+    {
+      "id": "dev-270",
+      "text": "Indexes speed up reads at the cost of write throughput and storage; balance is workload-specific.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "indexes"
+      ]
+    },
+    {
+      "id": "dev-271",
+      "text": "Common Postgres index types include B-tree, Hash, GIN, GiST, SP-GiST, and BRIN.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "postgres",
+        "indexes"
+      ]
+    },
+    {
+      "id": "dev-272",
+      "text": "Database migrations should be backward compatible and ideally rolled out in expand/contract phases.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "migrations"
+      ]
+    },
+    {
+      "id": "dev-273",
+      "text": "Online schema-change tools (e.g., gh-ost, pt-online-schema-change) avoid long table locks during migrations.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "online-schema-change"
+      ]
+    },
+    {
+      "id": "dev-274",
+      "text": "Backup strategies include logical (pg_dump, mysqldump) and physical (pg_basebackup, snapshots) approaches.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "backup"
+      ]
+    },
+    {
+      "id": "dev-275",
+      "text": "Point-in-time recovery (PITR) restores a database to any moment using base backups and WAL.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "pitr"
+      ]
+    },
+    {
+      "id": "dev-276",
+      "text": "CAP theorem says a partitioned distributed system must trade off Consistency or Availability.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "cap"
+      ]
+    },
+    {
+      "id": "dev-277",
+      "text": "PACELC extends CAP: even without partitions, systems trade Latency for Consistency.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "pacelc"
+      ]
+    },
+    {
+      "id": "dev-278",
+      "text": "Eventual consistency is sufficient for many web workloads but requires careful client design.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "eventual-consistency"
+      ]
+    },
+    {
+      "id": "dev-279",
+      "text": "Strong consistency is offered by systems like Spanner and CockroachDB via consensus protocols.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "strong-consistency"
+      ]
+    },
+    {
+      "id": "dev-280",
+      "text": "Raft and Paxos are consensus algorithms underlying many distributed systems (etcd, Consul, CockroachDB).",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "consensus"
+      ]
+    },
+    {
+      "id": "dev-281",
+      "text": "Apache Kafka is a distributed log-based streaming platform with topics, partitions, and consumer groups.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "kafka"
+      ]
+    },
+    {
+      "id": "dev-282",
+      "text": "Kafka offers at-least-once delivery by default; exactly-once requires transactional producers and idempotent consumers.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "kafka"
+      ]
+    },
+    {
+      "id": "dev-283",
+      "text": "RabbitMQ is a popular AMQP broker supporting various exchange/routing patterns.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "rabbitmq"
+      ]
+    },
+    {
+      "id": "dev-284",
+      "text": "NATS is a lightweight, high-performance messaging system with subjects and JetStream for persistence.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "nats"
+      ]
+    },
+    {
+      "id": "dev-285",
+      "text": "Apache Pulsar combines message queuing and event streaming with tiered storage.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "pulsar"
+      ]
+    },
+    {
+      "id": "dev-286",
+      "text": "Redis Streams provide a lightweight log-style data structure for messaging within Redis.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "redis-streams"
+      ]
+    },
+    {
+      "id": "dev-287",
+      "text": "Kinesis (AWS) and Pub/Sub (GCP) are managed equivalents of Kafka for streaming.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "managed"
+      ]
+    },
+    {
+      "id": "dev-288",
+      "text": "Backpressure handling in streaming pipelines is essential to avoid OOMs in slow consumers.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "backpressure"
+      ]
+    },
+    {
+      "id": "dev-289",
+      "text": "Outbox pattern reliably publishes events from transactional writes by using a database table as an outbox.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "outbox"
+      ]
+    },
+    {
+      "id": "dev-290",
+      "text": "Saga pattern coordinates long-running distributed transactions via compensating actions.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "saga"
+      ]
+    },
+    {
+      "id": "dev-291",
+      "text": "Pull-based metrics (Prometheus) require service discovery; push-based systems (StatsD, OpenTelemetry collectors) pre-aggregate.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "pull-vs-push"
+      ]
+    },
+    {
+      "id": "dev-292",
+      "text": "Histograms approximate distributions and are essential for latency SLOs.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "histograms"
+      ]
+    },
+    {
+      "id": "dev-293",
+      "text": "HDR histograms provide high-dynamic-range latency measurement with bounded memory.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "hdr"
+      ]
+    },
+    {
+      "id": "dev-294",
+      "text": "Service catalogs (e.g., Backstage, OpsLevel, Cortex) inventory services, owners, and SLOs.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "service-catalog"
+      ]
+    },
+    {
+      "id": "dev-295",
+      "text": "Runbooks document operational procedures; linking them from alerts shortens response time.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "runbooks"
+      ]
+    },
+    {
+      "id": "dev-296",
+      "text": "SLO dashboards should show current burn rate and projected error budget consumption.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "slo-dashboards"
+      ]
+    },
+    {
+      "id": "dev-297",
+      "text": "Alerting on symptoms (user-facing impact) is generally preferred to alerting on causes.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "alerting"
+      ]
+    },
+    {
+      "id": "dev-298",
+      "text": "Black-box monitoring observes a service from outside; white-box monitoring inspects internal state.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "black-vs-white"
+      ]
+    },
+    {
+      "id": "dev-299",
+      "text": "Real User Monitoring (RUM) collects performance data from actual user devices.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "rum"
+      ]
+    },
+    {
+      "id": "dev-300",
+      "text": "Profiling continuously samples CPU, allocations, and locks; tools include pprof, async-profiler, and Pyroscope.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "profiling"
+      ]
+    },
+    {
+      "id": "dev-301",
+      "text": "Continuous profiling is increasingly considered a fourth observability pillar.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "continuous-profiling"
+      ]
+    },
+    {
+      "id": "dev-302",
+      "text": "eBPF-based observability tools (Pixie, Coroot, Cilium Hubble) instrument workloads with low overhead.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "ebpf"
+      ]
+    },
+    {
+      "id": "dev-303",
+      "text": "OSI model layers are Physical, Data Link, Network, Transport, Session, Presentation, and Application.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "osi"
+      ]
+    },
+    {
+      "id": "dev-304",
+      "text": "TCP provides reliable, ordered delivery; UDP is connectionless and unreliable.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "tcp-udp"
+      ]
+    },
+    {
+      "id": "dev-305",
+      "text": "HTTP/1.1 supports persistent connections and pipelining; HTTP/2 adds multiplexing and header compression (HPACK).",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "http"
+      ]
+    },
+    {
+      "id": "dev-306",
+      "text": "HTTP/3 runs over QUIC (UDP) and improves head-of-line blocking and connection migration.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "http-3",
+        "quic"
+      ]
+    },
+    {
+      "id": "dev-307",
+      "text": "QUIC encrypts transport metadata and offers 0-RTT handshakes.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "quic"
+      ]
+    },
+    {
+      "id": "dev-308",
+      "text": "DNS uses UDP for most queries and falls back to TCP for large responses or zone transfers.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "dns"
+      ]
+    },
+    {
+      "id": "dev-309",
+      "text": "Anycast routing announces the same IP from multiple locations; routing protocols pick the nearest.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "anycast"
+      ]
+    },
+    {
+      "id": "dev-310",
+      "text": "BGP (Border Gateway Protocol) routes between autonomous systems on the Internet.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "bgp"
+      ]
+    },
+    {
+      "id": "dev-311",
+      "text": "Subnetting partitions IP address space; CIDR notation expresses prefix length.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "subnetting"
+      ]
+    },
+    {
+      "id": "dev-312",
+      "text": "IPv6 uses 128-bit addresses, eliminating address exhaustion of IPv4.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "ipv6"
+      ]
+    },
+    {
+      "id": "dev-313",
+      "text": "MTU (Maximum Transmission Unit) defaults to 1500 bytes on Ethernet; jumbo frames may be larger.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "mtu"
+      ]
+    },
+    {
+      "id": "dev-314",
+      "text": "CDNs (Content Delivery Networks) cache content closer to users to reduce latency and offload origins.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "cdn"
+      ]
+    },
+    {
+      "id": "dev-315",
+      "text": "Service discovery mechanisms include DNS, Consul, Eureka, and Kubernetes Services.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "service-discovery"
+      ]
+    },
+    {
+      "id": "dev-316",
+      "text": "L4 vs L7 load balancers operate at transport vs application layer; L7 enables routing on HTTP semantics.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "load-balancers"
+      ]
+    },
+    {
+      "id": "dev-317",
+      "text": "Sticky sessions / session affinity route a client consistently to the same backend.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "sticky-sessions"
+      ]
+    },
+    {
+      "id": "dev-318",
+      "text": "Health checks remove unhealthy backends from rotation; both passive (HTTP failures) and active probes are common.",
+      "confidence": 0.97,
+      "tags": [
+        "networking",
+        "health-checks"
+      ]
+    },
+    {
+      "id": "dev-319",
+      "text": "Init containers run to completion before app containers in the same Pod start.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "init-containers"
+      ]
+    },
+    {
+      "id": "dev-320",
+      "text": "Sidecars run alongside main containers; Kubernetes 1.29 stabilized native sidecar containers as a Pod feature.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "sidecars"
+      ]
+    },
+    {
+      "id": "dev-321",
+      "text": "Ephemeral debug containers (kubectl debug) attach into running Pods without modifying spec.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "debug-containers"
+      ]
+    },
+    {
+      "id": "dev-322",
+      "text": "Headless Services (clusterIP: None) return Pod IPs directly via DNS, useful for stateful clients.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "headless-service"
+      ]
+    },
+    {
+      "id": "dev-323",
+      "text": "EndpointSlices replaced Endpoints for scalable Service backend lookup.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "endpoint-slices"
+      ]
+    },
+    {
+      "id": "dev-324",
+      "text": "Kubernetes API objects have spec (desired state) and status (actual state) sections.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "spec-status"
+      ]
+    },
+    {
+      "id": "dev-325",
+      "text": "Controllers reconcile actual state with desired state via control loops.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "controllers"
+      ]
+    },
+    {
+      "id": "dev-326",
+      "text": "Finalizers prevent resource deletion until cleanup steps complete.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "finalizers"
+      ]
+    },
+    {
+      "id": "dev-327",
+      "text": "Owner references link child resources to parents for cascading deletion.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "owner-references"
+      ]
+    },
+    {
+      "id": "dev-328",
+      "text": "Validating and Mutating Admission Webhooks intercept API requests for policy enforcement and defaulting.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "admission-webhooks"
+      ]
+    },
+    {
+      "id": "dev-329",
+      "text": "kube-state-metrics exposes Kubernetes object state as Prometheus metrics.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "kube-state-metrics"
+      ]
+    },
+    {
+      "id": "dev-330",
+      "text": "Metrics Server provides resource usage data for HPA and kubectl top.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "metrics-server"
+      ]
+    },
+    {
+      "id": "dev-331",
+      "text": "Vertical scaling alone is limited by node size; horizontal scaling distributes load across replicas.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "scaling"
+      ]
+    },
+    {
+      "id": "dev-332",
+      "text": "Multi-cluster strategies include federation, fleet management (e.g., Rancher, Anthos), and active-active failover.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "multi-cluster"
+      ]
+    },
+    {
+      "id": "dev-333",
+      "text": "Cluster API (CAPI) provides Kubernetes-native lifecycle management for clusters across providers.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "cluster-api"
+      ]
+    },
+    {
+      "id": "dev-334",
+      "text": "kubeadm bootstraps clusters; managed offerings (EKS, GKE, AKS) abstract control-plane operation.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "kubeadm"
+      ]
+    },
+    {
+      "id": "dev-335",
+      "text": "Tail latency (p99, p99.9) often dominates user experience under high concurrency.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "tail-latency"
+      ]
+    },
+    {
+      "id": "dev-336",
+      "text": "Coordinated omission can cause tools to underestimate tail latency under load (Gil Tene).",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "coordinated-omission"
+      ]
+    },
+    {
+      "id": "dev-337",
+      "text": "Little's law: L = λ W relates concurrency, arrival rate, and average response time in queueing systems.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "littles-law"
+      ]
+    },
+    {
+      "id": "dev-338",
+      "text": "Amdahl's law bounds maximum speedup from parallelization based on the serial fraction of work.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "amdahls-law"
+      ]
+    },
+    {
+      "id": "dev-339",
+      "text": "USE method (Utilization, Saturation, Errors) is a systematic resource analysis approach.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "use"
+      ]
+    },
+    {
+      "id": "dev-340",
+      "text": "Cache hit ratio strongly influences read-heavy workload performance.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "caching"
+      ]
+    },
+    {
+      "id": "dev-341",
+      "text": "Cache invalidation strategies (TTL, write-through, write-back, write-around) trade consistency vs. throughput.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "cache-invalidation"
+      ]
+    },
+    {
+      "id": "dev-342",
+      "text": "CDN cache hierarchies (edge → regional → origin) reduce origin load.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "cdn"
+      ]
+    },
+    {
+      "id": "dev-343",
+      "text": "Auto scaling reacts to demand; predictive autoscaling uses forecasts to avoid cold-start lag.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "autoscaling"
+      ]
+    },
+    {
+      "id": "dev-344",
+      "text": "Serverless cold starts add latency on the first invocation per instance; provisioned concurrency mitigates them.",
+      "confidence": 0.97,
+      "tags": [
+        "performance",
+        "cold-start"
+      ]
+    },
+    {
+      "id": "dev-345",
+      "text": "Secrets in CI should be injected via vault integrations, not committed to code.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "secrets"
+      ]
+    },
+    {
+      "id": "dev-346",
+      "text": "OIDC-based federation lets CI providers (e.g., GitHub Actions) assume cloud roles without static credentials.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "oidc-federation"
+      ]
+    },
+    {
+      "id": "dev-347",
+      "text": "Audit logs from cloud control planes (CloudTrail, Cloud Audit Logs, Activity Log) should be centralized and retained.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "audit-logs"
+      ]
+    },
+    {
+      "id": "dev-348",
+      "text": "Just-in-time access workflows (e.g., AWS IAM Identity Center, Teleport) avoid long-lived elevated privileges.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "jit"
+      ]
+    },
+    {
+      "id": "dev-349",
+      "text": "Bastion hosts and jump boxes centralize SSH access to internal systems; modern alternatives include identity-aware tunnels.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "bastion"
+      ]
+    },
+    {
+      "id": "dev-350",
+      "text": "Image scanning, IaC scanning, and runtime scanning together provide layered container security.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "scanning"
+      ]
+    },
+    {
+      "id": "dev-351",
+      "text": "Drift detection identifies cloud resources changed outside IaC and helps remediate them.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "drift"
+      ]
+    },
+    {
+      "id": "dev-352",
+      "text": "Team Topologies (Skelton & Pais) defines stream-aligned, enabling, complicated-subsystem, and platform team types.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "team-topologies"
+      ]
+    },
+    {
+      "id": "dev-353",
+      "text": "Conway's Law states organizations design systems that mirror their communication structures.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "conways-law"
+      ]
+    },
+    {
+      "id": "dev-354",
+      "text": "Inverse Conway maneuver intentionally restructures teams to encourage desired system architectures.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "conways-law"
+      ]
+    },
+    {
+      "id": "dev-355",
+      "text": "Two-pizza teams (Amazon) keep team sizes small enough to be fed by two pizzas, improving autonomy.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "two-pizza-team"
+      ]
+    },
+    {
+      "id": "dev-356",
+      "text": "Working backwards (Amazon) starts product design from a future press release and FAQ.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "working-backwards"
+      ]
+    },
+    {
+      "id": "dev-357",
+      "text": "Engineering productivity teams build internal tools to multiply other engineers' impact.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "engineering-productivity"
+      ]
+    },
+    {
+      "id": "dev-358",
+      "text": "Platform engineering builds curated, self-service capabilities for application teams.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "platform-engineering"
+      ]
+    },
+    {
+      "id": "dev-359",
+      "text": "Developer experience (DX) is the productivity equivalent of UX for engineers.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "dx"
+      ]
+    },
+    {
+      "id": "dev-360",
+      "text": "Trunk-based development pairs well with feature flags and short-lived branches.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "trunk-based"
+      ]
+    },
+    {
+      "id": "dev-361",
+      "text": "Database backups in the cloud should be cross-region for disaster recovery.",
+      "confidence": 0.97,
+      "tags": [
+        "backups",
+        "dr"
+      ]
+    },
+    {
+      "id": "dev-362",
+      "text": "Multi-region active-active architectures reduce blast radius but add data consistency challenges.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "multi-region"
+      ]
+    },
+    {
+      "id": "dev-363",
+      "text": "Active-passive failover keeps a warm standby for fast recovery in case of region failure.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "active-passive"
+      ]
+    },
+    {
+      "id": "dev-364",
+      "text": "Quarterly DR exercises validate recovery procedures meet RTO/RPO commitments.",
+      "confidence": 0.97,
+      "tags": [
+        "reliability",
+        "dr-exercises"
+      ]
+    },
+    {
+      "id": "dev-365",
+      "text": "Dependency upgrades should be incremental; bots like Renovate batch and gate them via CI.",
+      "confidence": 0.97,
+      "tags": [
+        "maintenance",
+        "dependency-upgrades"
+      ]
+    },
+    {
+      "id": "dev-366",
+      "text": "Software bill of materials (SBOM) generation should be part of every CI build.",
+      "confidence": 0.97,
+      "tags": [
+        "maintenance",
+        "sbom"
+      ]
+    },
+    {
+      "id": "dev-367",
+      "text": "Trusted Publisher / OIDC publishing in registries (npm, PyPI) replaces long-lived API tokens.",
+      "confidence": 0.97,
+      "tags": [
+        "maintenance",
+        "trusted-publisher"
+      ]
+    },
+    {
+      "id": "dev-368",
+      "text": "Canary analysis tools (e.g., Argo Rollouts, Spinnaker Kayenta, Flagger) automate canary promotion based on metrics.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "canary-analysis"
+      ]
+    },
+    {
+      "id": "dev-369",
+      "text": "Spinnaker is a multi-cloud continuous delivery platform created at Netflix.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "spinnaker"
+      ]
+    },
+    {
+      "id": "dev-370",
+      "text": "Argo Rollouts adds blue-green and canary deployment strategies to Kubernetes.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "argo-rollouts"
+      ]
+    },
+    {
+      "id": "dev-371",
+      "text": "Service-level error budgets are a contract between product and platform teams; spending the budget pauses risky launches.",
+      "confidence": 0.97,
+      "tags": [
+        "sre",
+        "error-budget"
+      ]
+    },
+    {
+      "id": "dev-372",
+      "text": "Golden paths describe the recommended way to do things on a platform, reducing decision fatigue.",
+      "confidence": 0.97,
+      "tags": [
+        "platform",
+        "golden-paths"
+      ]
+    },
+    {
+      "id": "dev-373",
+      "text": "Common SRE 'workbook' practices include consulting engagements, embedded engineers, and production readiness reviews (PRRs).",
+      "confidence": 0.97,
+      "tags": [
+        "sre",
+        "practices"
+      ]
+    },
+    {
+      "id": "dev-374",
+      "text": "Production readiness reviews (PRRs) verify a service meets operational criteria before launch.",
+      "confidence": 0.97,
+      "tags": [
+        "sre",
+        "prr"
+      ]
+    },
+    {
+      "id": "dev-375",
+      "text": "ChatOps integrates operations with chat platforms (Slack, Teams) for visibility and shared context.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "chatops"
+      ]
+    },
+    {
+      "id": "dev-376",
+      "text": "Hubot, Lita, and Errbot are early ChatOps frameworks; modern teams often use Slack apps and bots directly.",
+      "confidence": 0.97,
+      "tags": [
+        "culture",
+        "chatops",
+        "tools"
+      ]
+    },
+    {
+      "id": "dev-377",
+      "text": "Runbook automation reduces mean time to mitigate by encoding response steps as code.",
+      "confidence": 0.97,
+      "tags": [
+        "sre",
+        "runbook-automation"
+      ]
+    },
+    {
+      "id": "dev-378",
+      "text": "Stack traces, structured logs, and distributed traces together aid root-cause analysis of distributed failures.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "debugging"
+      ]
+    },
+    {
+      "id": "dev-379",
+      "text": "On-call compensation and load balancing matter for sustainable rotations; secondary on-call provides backup.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "on-call"
+      ]
+    },
+    {
+      "id": "dev-380",
+      "text": "DevOps Research and Assessment (DORA) was acquired by Google in 2018.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "dora"
+      ]
+    },
+    {
+      "id": "dev-381",
+      "text": "Continuous profiling tools include Pyroscope (now part of Grafana), Parca, and Datadog Continuous Profiler.",
+      "confidence": 0.97,
+      "tags": [
+        "observability",
+        "continuous-profiling"
+      ]
+    },
+    {
+      "id": "dev-382",
+      "text": "Service-level enforcement at the edge (e.g., Cloudflare WAF, fastly) protects origins from abusive traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "edge"
+      ]
+    },
+    {
+      "id": "dev-383",
+      "text": "Hot configuration reloads minimize downtime when changing settings without restarts.",
+      "confidence": 0.97,
+      "tags": [
+        "operations",
+        "hot-reload"
+      ]
+    },
+    {
+      "id": "dev-384",
+      "text": "Rollback strategies should be tested as often as roll-forward strategies.",
+      "confidence": 0.97,
+      "tags": [
+        "cicd",
+        "rollback"
+      ]
+    },
+    {
+      "id": "dev-385",
+      "text": "Database changes that drop columns or change types should follow expand-migrate-contract phases over multiple releases.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "migrations"
+      ]
+    },
+    {
+      "id": "dev-386",
+      "text": "Cluster-wide cordoning and draining nodes (kubectl drain) prepare for maintenance with minimal disruption.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "drain"
+      ]
+    },
+    {
+      "id": "dev-387",
+      "text": "Pod priorities and PriorityClasses influence preemption decisions under scheduling pressure.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "priority"
+      ]
+    },
+    {
+      "id": "dev-388",
+      "text": "ResourceQuotas and LimitRanges constrain resource consumption per namespace.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "quota"
+      ]
+    },
+    {
+      "id": "dev-389",
+      "text": "Secrets rotation is critical; many cloud secret managers automate it for supported services.",
+      "confidence": 0.97,
+      "tags": [
+        "security-ops",
+        "secret-rotation"
+      ]
+    },
+    {
+      "id": "dev-390",
+      "text": "Immutable image tags (e.g., digests or build IDs) ensure deployments are reproducible.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "immutable-tags"
+      ]
+    },
+    {
+      "id": "dev-391",
+      "text": "Blue-green database migrations are challenging because both versions share the same data layer.",
+      "confidence": 0.97,
+      "tags": [
+        "databases",
+        "blue-green"
+      ]
+    },
+    {
+      "id": "dev-392",
+      "text": "Schema-on-read (data lakes) and schema-on-write (warehouses) describe two data engineering paradigms.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "schema"
+      ]
+    },
+    {
+      "id": "dev-393",
+      "text": "ETL (Extract-Transform-Load) and ELT (Extract-Load-Transform) describe two data pipeline ordering choices.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "etl-elt"
+      ]
+    },
+    {
+      "id": "dev-394",
+      "text": "dbt (data build tool) implements modular SQL transformations with tests and documentation in the warehouse.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "dbt"
+      ]
+    },
+    {
+      "id": "dev-395",
+      "text": "Apache Airflow, Dagster, and Prefect are popular Python-based workflow orchestration tools.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "dev-396",
+      "text": "Data lakehouses (Delta Lake, Iceberg, Hudi) bring transaction support and schema evolution to object storage.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "lakehouse"
+      ]
+    },
+    {
+      "id": "dev-397",
+      "text": "CDC (Change Data Capture) streams database changes for downstream consumers; Debezium is a popular open implementation.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "cdc"
+      ]
+    },
+    {
+      "id": "dev-398",
+      "text": "Snowflake, BigQuery, Redshift, and Databricks are the leading cloud data warehouse platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "warehouses"
+      ]
+    },
+    {
+      "id": "dev-399",
+      "text": "ClickHouse and Apache Druid are open-source columnar databases for analytical workloads.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "olap"
+      ]
+    },
+    {
+      "id": "dev-400",
+      "text": "Kafka Connect provides connectors for ingesting data into and out of Kafka without writing code.",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "kafka-connect"
+      ]
+    },
+    {
+      "id": "dev-401",
+      "text": "Schema registries (Confluent, Apicurio) enforce compatibility for evolving event schemas (Avro, Protobuf, JSON Schema).",
+      "confidence": 0.97,
+      "tags": [
+        "data-engineering",
+        "schema-registry"
+      ]
+    },
+    {
+      "id": "dev-402",
+      "text": "Idempotent consumers tolerate duplicate messages by using deduplication keys or upserts.",
+      "confidence": 0.97,
+      "tags": [
+        "messaging",
+        "idempotent-consumer"
+      ]
+    }
+  ]
+}

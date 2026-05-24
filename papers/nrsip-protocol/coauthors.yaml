@@ -1,0 +1,43 @@
+# Co-author registry for papers/nrsip-protocol/
+# Roles MUST be from CRediT (see references/credit-roles.md).
+# Every author must have signed_off: true with timestamp + commit SHA before submission.
+
+paper: "nrsip-protocol"
+version: 0.1.0
+
+authors:
+  - name: "Leighton Bingham <leighton@velariq.ai>"
+    email: "lead@example.org"
+    orcid: "0000-0000-0000-0000"
+    affiliation: "Atherion Group"
+    affiliation_country: "US"
+    is_lead: true
+    is_corresponding: true
+    is_senior: false
+    equal_contribution: null            # group id string if shared first-author
+    credit:
+      - "Conceptualization"
+      - "Methodology"
+      - "Software"
+      - "Investigation"
+      - "Writing - Original Draft"
+    coi:
+      employment: ["Atherion Group"]
+      equity: ["Atherion Group (founder)"]
+      grants: []
+      advisory: []
+      none_to_declare: false
+    signed_off: false
+    signed_off_at: null
+    signed_off_commit: null
+
+  # Add more authors via:
+  # python .cursor/skills/scientific-paper-authoring/scripts/add_coauthor.py \
+  #   --paper papers/nrsip-protocol --name "Dr. Jane Doe" --email jane@uni.edu \
+  #   --orcid 0000-0000-0000-0000 --affiliation "MIT CSAIL" \
+  #   --credit "Methodology,Writing - Review & Editing"
+
+acknowledgements:
+  # Non-authoring contributors. Name + one-line contribution.
+  - name: ""
+    contribution: ""

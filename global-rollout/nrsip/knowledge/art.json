@@ -1,0 +1,2006 @@
+{
+  "domain": "art",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "art-001",
+      "text": "Leonardo da Vinci stands among the central masters of the Italian Renaissance: His paintings such as the Mona Lisa and The Last Supper exemplify Renaissance interest in perspective, anatomy, and expressive gesture. Collectors and scholars still debate workshop participation, yet each name remains synonymous with the era's artistic ambitions.",
+      "confidence": 0.94,
+      "tags": [
+        "renaissance",
+        "italy",
+        "masters"
+      ]
+    },
+    {
+      "id": "art-002",
+      "text": "Michelangelo stands among the central masters of the Italian Renaissance: As a sculptor and painter, he created David and the Sistine Chapel ceiling, works that define the muscular dynamism of the High Renaissance. Collectors and scholars still debate workshop participation, yet each name remains synonymous with the era's artistic ambitions.",
+      "confidence": 0.85,
+      "tags": [
+        "renaissance",
+        "italy",
+        "masters"
+      ]
+    },
+    {
+      "id": "art-003",
+      "text": "Raphael stands among the central masters of the Italian Renaissance: His frescoes in the Vatican Stanze and paintings like The School of Athens celebrate classical balance, clarity, and harmonious composition. Collectors and scholars still debate workshop participation, yet each name remains synonymous with the era's artistic ambitions.",
+      "confidence": 0.89,
+      "tags": [
+        "renaissance",
+        "italy",
+        "masters"
+      ]
+    },
+    {
+      "id": "art-004",
+      "text": "Botticelli stands among the central masters of the Italian Renaissance: His mythological scenes, including The Birth of Venus, reflect Florentine humanism and a distinctive linear grace associated with the early Renaissance. Collectors and scholars still debate workshop participation, yet each name remains synonymous with the era's artistic ambitions.",
+      "confidence": 0.88,
+      "tags": [
+        "renaissance",
+        "italy",
+        "masters"
+      ]
+    },
+    {
+      "id": "art-005",
+      "text": "Donatello stands among the central masters of the Italian Renaissance: His bronze David helped revive classical sculpture in Florence and demonstrated new possibilities for lifelike posture and psychological presence. Collectors and scholars still debate workshop participation, yet each name remains synonymous with the era's artistic ambitions.",
+      "confidence": 0.95,
+      "tags": [
+        "renaissance",
+        "italy",
+        "masters"
+      ]
+    },
+    {
+      "id": "art-006",
+      "text": "Baroque art often emphasizes movement, deep contrasts of light, and emotional immediacy; Caravaggio is celebrated for dramatic chiaroscuro and everyday models, influencing later realist and academic traditions.",
+      "confidence": 0.94,
+      "tags": [
+        "baroque",
+        "europe",
+        "drama"
+      ]
+    },
+    {
+      "id": "art-007",
+      "text": "Baroque art often emphasizes movement, deep contrasts of light, and emotional immediacy; Rembrandt is celebrated for psychological portraiture and etching innovation, influencing later realist and academic traditions.",
+      "confidence": 0.97,
+      "tags": [
+        "baroque",
+        "europe",
+        "drama"
+      ]
+    },
+    {
+      "id": "art-008",
+      "text": "Baroque art often emphasizes movement, deep contrasts of light, and emotional immediacy; Artemisia Gentileschi is celebrated for powerful narratives and technical mastery in oil painting, influencing later realist and academic traditions.",
+      "confidence": 0.86,
+      "tags": [
+        "baroque",
+        "europe",
+        "drama"
+      ]
+    },
+    {
+      "id": "art-009",
+      "text": "Baroque art often emphasizes movement, deep contrasts of light, and emotional immediacy; Bernini is celebrated for theatrical marble sculpture and Roman Baroque spatial design, influencing later realist and academic traditions.",
+      "confidence": 0.91,
+      "tags": [
+        "baroque",
+        "europe",
+        "drama"
+      ]
+    },
+    {
+      "id": "art-010",
+      "text": "Baroque art often emphasizes movement, deep contrasts of light, and emotional immediacy; Velázquez is celebrated for court portraiture and complex mirror compositions in seventeenth-century Spain, influencing later realist and academic traditions.",
+      "confidence": 0.85,
+      "tags": [
+        "baroque",
+        "europe",
+        "drama"
+      ]
+    },
+    {
+      "id": "art-011",
+      "text": "Impressionism in nineteenth-century France challenged academic finish by prioritizing optical experience; Claude Monet is especially associated with serial studies of light on haystacks, Rouen Cathedral, and water lilies.",
+      "confidence": 0.88,
+      "tags": [
+        "impressionism",
+        "france",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-012",
+      "text": "Impressionism in nineteenth-century France challenged academic finish by prioritizing optical experience; Pierre-Auguste Renoir is especially associated with luminous scenes of leisure and social life with soft, flickering brushwork.",
+      "confidence": 0.92,
+      "tags": [
+        "impressionism",
+        "france",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-013",
+      "text": "Impressionism in nineteenth-century France challenged academic finish by prioritizing optical experience; Edgar Degas is especially associated with ballet dancers and Parisian life explored through unusual viewpoints and pastels.",
+      "confidence": 0.85,
+      "tags": [
+        "impressionism",
+        "france",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-014",
+      "text": "Impressionism in nineteenth-century France challenged academic finish by prioritizing optical experience; Camille Pissarro is especially associated with rural and urban landscapes painted with systematic, experimental color handling.",
+      "confidence": 0.88,
+      "tags": [
+        "impressionism",
+        "france",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-015",
+      "text": "Impressionism in nineteenth-century France challenged academic finish by prioritizing optical experience; Berthe Morisot is especially associated with intimate domestic scenes and plein-air work central to Impressionist circles.",
+      "confidence": 0.94,
+      "tags": [
+        "impressionism",
+        "france",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-016",
+      "text": "Post-Impressionism extends Impressionist color while stressing personal structure and meaning; Vincent van Gogh is known for bold impasto and rhythmic line conveying intense emotion in landscapes and portraits.",
+      "confidence": 0.93,
+      "tags": [
+        "post-impressionism",
+        "europe",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-017",
+      "text": "Post-Impressionism extends Impressionist color while stressing personal structure and meaning; Paul Cézanne is known for structured brushstrokes that bridge observation and abstraction in still lifes and Mont Sainte-Victoire views.",
+      "confidence": 0.88,
+      "tags": [
+        "post-impressionism",
+        "europe",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-018",
+      "text": "Post-Impressionism extends Impressionist color while stressing personal structure and meaning; Paul Gauguin is known for symbolic color and Oceanic themes explored through travel and primitivist aesthetics.",
+      "confidence": 0.93,
+      "tags": [
+        "post-impressionism",
+        "europe",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-019",
+      "text": "Post-Impressionism extends Impressionist color while stressing personal structure and meaning; Georges Seurat is known for pointillist division of color demonstrating scientific color theory on a monumental scale.",
+      "confidence": 0.96,
+      "tags": [
+        "post-impressionism",
+        "europe",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-020",
+      "text": "Post-Impressionism extends Impressionist color while stressing personal structure and meaning; Henri de Toulouse-Lautrec is known for lithographic posters and nightlife scenes documenting Parisian performers with graphic flair.",
+      "confidence": 0.85,
+      "tags": [
+        "post-impressionism",
+        "europe",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-021",
+      "text": "Modern movements multiplied styles after 1900; Pablo Picasso contributed Cubist fragmentation of form and collage experiments that reshaped twentieth-century pictorial space, shaping how museums narrate twentieth-century art.",
+      "confidence": 0.96,
+      "tags": [
+        "modernism",
+        "museum",
+        "style"
+      ]
+    },
+    {
+      "id": "art-022",
+      "text": "Modern movements multiplied styles after 1900; Georges Braque contributed analytic Cubist still lifes that refine faceted planes and muted palettes alongside Picasso, shaping how museums narrate twentieth-century art.",
+      "confidence": 0.95,
+      "tags": [
+        "modernism",
+        "museum",
+        "style"
+      ]
+    },
+    {
+      "id": "art-023",
+      "text": "Modern movements multiplied styles after 1900; Salvador Dalí contributed meticulous illusionism in service of dream imagery, exemplifying Surrealist fascination with the unconscious, shaping how museums narrate twentieth-century art.",
+      "confidence": 0.9,
+      "tags": [
+        "modernism",
+        "museum",
+        "style"
+      ]
+    },
+    {
+      "id": "art-024",
+      "text": "Modern movements multiplied styles after 1900; Jackson Pollock contributed drip painting and all-over composition associated with Abstract Expressionism in postwar New York, shaping how museums narrate twentieth-century art.",
+      "confidence": 0.87,
+      "tags": [
+        "modernism",
+        "museum",
+        "style"
+      ]
+    },
+    {
+      "id": "art-025",
+      "text": "Modern movements multiplied styles after 1900; Andy Warhol contributed screen-printed consumer icons that crystallize Pop Art's engagement with mass media and celebrity, shaping how museums narrate twentieth-century art.",
+      "confidence": 0.98,
+      "tags": [
+        "modernism",
+        "museum",
+        "style"
+      ]
+    },
+    {
+      "id": "art-026",
+      "text": "Ancient Greek sculptors pursued idealized human proportions and contrapposto, influencing Roman copies and later Renaissance revivals of classical form. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.9,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-027",
+      "text": "Auguste Rodin's expressive bronzes, including The Thinker, helped redefine public monuments by emphasizing texture, movement, and psychological weight. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-028",
+      "text": "Michelangelo's unfinished Slaves suggest figures emerging from stone, dramatizing the sculptor's conception of carving as liberation from raw material. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-029",
+      "text": "Donatello's bronze David presents a youthful, introspective hero distinct from later monumental interpretations of the biblical subject. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-030",
+      "text": "Bernini's Apollo and Daphne captures metamorphosis in marble through virtuoso carving of leaves, flesh, and wind-blown drapery in Roman Baroque style.",
+      "confidence": 0.93,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-031",
+      "text": "Constantin Brâncuși simplified bird and column forms toward essential silhouettes, influencing modernist abstraction in three dimensions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.96,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-032",
+      "text": "Louise Bourgeois explored memory and the body through large-scale spiders and fabric works bridging sculpture and installation in contemporary practice.",
+      "confidence": 0.95,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-033",
+      "text": "Public sculpture often negotiates civic identity, commemoration, and contested histories, prompting debates about removal, reinterpretation, and conservation. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-034",
+      "text": "Lost-wax bronze casting enables fine surface detail and editioning, a process central to Renaissance workshops and industrial-era foundries alike. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.99,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-035",
+      "text": "Stone carving traditions from ancient Egypt to Gothic cathedrals demonstrate durable techniques of quarrying, roughing out, and finishing monumental figures.",
+      "confidence": 0.9,
+      "tags": [
+        "sculpture",
+        "materials",
+        "form"
+      ]
+    },
+    {
+      "id": "art-036",
+      "text": "Louis Daguerre's daguerreotype process, announced in 1839, produced unique metal images with astonishing detail, launching photography's public era. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-037",
+      "text": "Henry Fox Talbot's calotype used paper negatives, enabling multiple prints and influencing pictorial composition debates in the nineteenth century. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-038",
+      "text": "Documentary photographers such as Lewis Hine used images to support labor reform, illustrating photography's social and political agency. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-039",
+      "text": "Street photography traditions, from Eugène Atget to mid-century humanists, framed urban life as a sustained artistic subject. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-040",
+      "text": "Digital sensors replaced film for most professionals, expanding low-light capability while raising questions about manipulation and archival longevity. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-041",
+      "text": "Ansel Adams refined the zone system to control tonal range in landscape photography, elevating the medium within American fine-art institutions.",
+      "confidence": 0.95,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-042",
+      "text": "Contemporary artists combine staged photography, installation, and performance, blurring boundaries between lens-based art and conceptual practice. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-043",
+      "text": "Photojournalism ethics emphasize accuracy, consent, and context, especially when images circulate rapidly through global news and social platforms. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-044",
+      "text": "Color photography became dominant in magazines and galleries after mid-century, shifting aesthetic norms away from black-and-white documentary primacy. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-045",
+      "text": "Archival storage of negatives and prints requires climate control because humidity and light can degrade gelatin emulsions and inkjet outputs over decades.",
+      "confidence": 0.86,
+      "tags": [
+        "photography",
+        "media",
+        "history"
+      ]
+    },
+    {
+      "id": "art-046",
+      "text": "Complementary colors sit opposite on a standard color wheel, creating strong contrast when juxtaposed and neutralizing one another when mixed as pigments.",
+      "confidence": 0.88,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-047",
+      "text": "Chiaroscuro describes modeling through light and shadow, a technique central to Renaissance and Baroque painting for volumetric illusion. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-048",
+      "text": "Linear perspective organizes parallel lines to a vanishing point, helping artists simulate coherent architectural space on a flat picture plane.",
+      "confidence": 0.89,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-049",
+      "text": "Golden ratio discussions link certain rectangles and spirals to pleasing proportion, though strict claims should be weighed against varied historical practice.",
+      "confidence": 0.94,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-050",
+      "text": "Simultaneous contrast means adjacent hues can appear to shift in brightness or hue, influencing Impressionist and Pointillist color experiments. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.9,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-051",
+      "text": "Warm and cool temperature relationships help painters push space forward or backward without always changing local color dramatically. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.9,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-052",
+      "text": "Picture-plane balance distributes visual weight across edges and focal points, guiding attention even when subjects are asymmetrical. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-053",
+      "text": "Negative space shapes silhouettes and rhythm; East Asian ink painting often exploits emptiness as an active compositional element. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-054",
+      "text": "Sfumato softens transitions between tones and contours, famously associated with Leonardo's portraits and atmospheric depth. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-055",
+      "text": "Implied lines and directional gaze create movement across compositions, linking figures and objects into narrative or symbolic unity. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "theory",
+        "composition",
+        "technique"
+      ]
+    },
+    {
+      "id": "art-056",
+      "text": "The Louvre in Paris holds vast collections spanning ancient civilizations to nineteenth-century painting, including the Mona Lisa, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.94,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-057",
+      "text": "The Metropolitan Museum of Art in New York presents encyclopedic galleries ranging from Egyptian temples to European paintings and global decorative arts, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.87,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-058",
+      "text": "The Uffizi Gallery in Florence houses foundational Italian Renaissance masterpieces in a historic palace setting overlooking the Arno River, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.95,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-059",
+      "text": "The British Museum in London assembles world cultures and has fueled debates about repatriation and colonial-era acquisitions, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.87,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-060",
+      "text": "The National Gallery of Art in Washington, D.C. collects European and American works with strong public programs and free admission to its main campus, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.9,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-061",
+      "text": "The Prado Museum in Madrid specializes in Spanish masters such as Velázquez and Goya alongside major Italian and Flemish holdings, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.99,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-062",
+      "text": "The State Hermitage Museum in Saint Petersburg occupies ornate palaces and displays enormous global collections developed over centuries, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.94,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-063",
+      "text": "The Rijksmuseum in Amsterdam centers Dutch Golden Age painting and decorative arts, including Rembrandt's The Night Watch, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.93,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-064",
+      "text": "The National Museum of China in Beijing showcases Chinese archaeology and art within a major national institution reflecting long cultural continuity, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.95,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-065",
+      "text": "The Museum of Modern Art (MoMA) in New York shaped the canon of modern art through acquisitions, exhibitions, and design collections, serving millions of visitors and shaping public understanding of art history through display and interpretation.",
+      "confidence": 0.97,
+      "tags": [
+        "museum",
+        "collection",
+        "public"
+      ]
+    },
+    {
+      "id": "art-066",
+      "text": "Egyptian art favored hierarchical scale, composite views of the body, and durable materials like limestone and granite for temple reliefs and statuary.",
+      "confidence": 0.96,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-067",
+      "text": "Greek vase painting traditions—black-figure and red-figure—narrate myths and daily life while documenting evolving draftsmanship across centuries. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-068",
+      "text": "Roman portraiture emphasized veristic likeness in republican elites, later shifting toward idealizing imperial images modeled on Hellenistic precedents. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.85,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-069",
+      "text": "Assyrian palace reliefs from Nineveh depict royal hunts and campaigns with narrative clarity carved in gypsum for interior propaganda programs.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-070",
+      "text": "Minoan frescoes from Crete show lively natural forms and marine motifs, contrasting with more rigid styles elsewhere in the Bronze Age Aegean.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-071",
+      "text": "Qin dynasty terracotta warriors near Xi'an reveal workshop organization and individualized modeling at enormous scale for tomb protection. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-072",
+      "text": "Parthenon sculpture programs integrated architecture and narrative friezes celebrating Athens within the classical Greek city-state context. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-073",
+      "text": "Roman mosaics across North Africa and Europe preserved domestic scenes and myth with tiny tesserae durable in villa floors. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-074",
+      "text": "Mesoamerican codices and monumental carving record calendars, deities, and rulership, though many works were lost to colonial-era destruction. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-075",
+      "text": "Nok culture terracotta heads from Nigeria demonstrate early sculptural sophistication in West Africa long before colonial museum categories solidified. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "ancient",
+        "world",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "art-076",
+      "text": "Chinese landscape painting often pairs calligraphy with ink wash, privileging brush rhythm and philosophical resonance over single-point perspective illusion. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-077",
+      "text": "Japanese ukiyo-e woodblock prints influenced Western artists with flat color areas, cropped compositions, and everyday subjects from the floating world.",
+      "confidence": 0.98,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-078",
+      "text": "Indian miniature painting traditions in Mughal and Rajput courts feature jewel-like color, pattern, and narrative cycles drawn from poetry and epic literature.",
+      "confidence": 0.91,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-079",
+      "text": "Korean Joseon ceramics prized celadon glazes and understated forms, reflecting Confucian aesthetics and technical refinement in kiln traditions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-080",
+      "text": "Southeast Asian temple complexes like Angkor integrate sculpture and architecture into expansive stone programs narrating cosmology and kingship. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-081",
+      "text": "Persian manuscript painting refined intricate pattern, portraiture, and garden imagery within courtly books prized across Islamic lands. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-082",
+      "text": "Chinese blue-and-white porcelain became a global trade good, influencing kilns from the Middle East to Europe and shaping decorative taste.",
+      "confidence": 0.89,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-083",
+      "text": "Zen ink painting in Japan favors spontaneous brushwork and empty space, training viewers to read subtle gesture as spiritual expression.",
+      "confidence": 0.93,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-084",
+      "text": "Thai and Khmer bronze Buddhas display distinct regional canons of proportion and gesture within broader Buddhist iconographic systems. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-085",
+      "text": "East Asian literati painting valued amateur scholar-artists' personal expression, distinguishing their work from professional workshop production in critical discourse. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "asia",
+        "tradition",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-086",
+      "text": "Islamic art often emphasizes geometric pattern, arabesque vegetal motifs, and calligraphy, adapting across regions from Spain to South Asia with local materials.",
+      "confidence": 0.88,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-087",
+      "text": "Mamluk metalwork and glass from Cairo demonstrate sophisticated inlaid brass objects prized in medieval diplomatic exchange. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.99,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-088",
+      "text": "Ottoman tile programs in İstanbul mosques integrate floral repeats and monumental inscriptions into architectural surfaces of dazzling complexity. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.92,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-089",
+      "text": "Safavid Persian carpets became luxury exports whose designs still inform global rug markets and museum textile departments. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-090",
+      "text": "West African masquerade arts combine carved masks, textiles, and performance within community rituals studied carefully to avoid flattening diverse meanings.",
+      "confidence": 0.86,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-091",
+      "text": "Benin brass plaques and royal works from Nigeria reflect court workshops and histories entangled with European trade and colonial seizure debates.",
+      "confidence": 0.87,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-092",
+      "text": "Akan goldweights from Ghana encode proverbs in miniature brass figures, linking metal arts to merchant practice and oral culture. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-093",
+      "text": "Ethiopian Christian manuscripts and crosses sustain distinctive iconographic traditions with vivid color and geometric interlace on parchment and metal. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.96,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-094",
+      "text": "North African and Andalusian stucco and tilework show hybrid craft lineages connecting Islamic pattern vocabularies with local building traditions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-095",
+      "text": "Contemporary African artists work globally in painting, photography, and installation, often engaging diaspora identity and postcolonial critique in biennials. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "islamic-art",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "art-096",
+      "text": "Digital art spans software-based painting, generative algorithms, and NFT-era debates about scarcity, ownership, and environmental cost of blockchain minting. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-097",
+      "text": "Video installation became a museum staple as artists explored duration, sound, and cinematic narrative within gallery architecture. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.99,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-098",
+      "text": "Biennial culture accelerates global exchange but also raises questions about curatorial framing, travel budgets, and local art economies. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.92,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-099",
+      "text": "Street art from graffiti roots influences blue-chip galleries while municipalities debate permits, preservation, and gentrification dynamics. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.99,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-100",
+      "text": "Conservation science now analyzes polymers and mixed media in contemporary works where traditional varnish recipes may not apply safely. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-101",
+      "text": "Art market analytics track auction prices, private sales rumors, and provenance research, affecting museum acquisitions and donor expectations. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.85,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-102",
+      "text": "Participatory and socially engaged art invites audiences into co-creation, complicating authorship and documentation for collectors and institutions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.95,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-103",
+      "text": "Virtual and augmented reality exhibitions experiment with immersion, though hardware limits and accessibility remain practical concerns for institutions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.95,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-104",
+      "text": "Online viewing rooms expanded during global health emergencies, altering how dealers preview works and how collectors judge color from screens.",
+      "confidence": 0.93,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-105",
+      "text": "Climate activism intersects with art through materials sourcing, shipping footprints, and exhibitions addressing ecological crisis through imagery and design. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "digital",
+        "practice"
+      ]
+    },
+    {
+      "id": "art-106",
+      "text": "Paintings conservators analyze stratigraphy of varnish, retouching, and ground layers before treatment, often using microscopy and nondestructive imaging. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-107",
+      "text": "Light exposure budgets help institutions rotate sensitive works because pigments and dyes can fade even under controlled museum lighting. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.87,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-108",
+      "text": "Art law addresses authenticity disputes, wartime looting restitution, and export restrictions that shape international loans between museums. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-109",
+      "text": "Auction houses publish catalogues raisonnés research and provenance trails, though gaps remain in archives for many twentieth-century objects. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-110",
+      "text": "Private dealers operate alongside public museums, sometimes enabling research access while also driving speculative price spikes in hot markets. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-111",
+      "text": "Insurance valuations for loans require condition reports and climate-controlled crates, raising costs that influence which masterpieces travel internationally. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-112",
+      "text": "Community stakeholders increasingly demand consultation when institutions display culturally sensitive materials acquired under unequal historical conditions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-113",
+      "text": "Digitization projects publish high-resolution images online, expanding access while prompting discussion about copyright and indigenous cultural rights. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.92,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-114",
+      "text": "Forgery scandals remind the market that technical analysis and archival documentation must complement connoisseurship in authentication workflows. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-115",
+      "text": "Public funding and philanthropy both sustain major museums, shaping programming choices and potential conflicts of interest with donor interests. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "conservation",
+        "market",
+        "institutions"
+      ]
+    },
+    {
+      "id": "art-116",
+      "text": "In broad chronological surveys, Late medieval altarpieces set the stage for Renaissance naturalism in panel painting across Northern and Southern Europe, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.97,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-117",
+      "text": "In broad chronological surveys, Quattrocento Florence saw banking wealth fund workshops competing for civic commissions and humanist learning, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.89,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-118",
+      "text": "In broad chronological surveys, High Renaissance Rome concentrated papal patronage on ambitious fresco and architecture programs, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.94,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-119",
+      "text": "In broad chronological surveys, Mannerism stretched proportions and poses as a self-conscious stylization after classical balance, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.94,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-120",
+      "text": "In broad chronological surveys, Dutch Golden Age matched merchant culture with genre scenes, still lifes, and landscape specialties, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.87,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-121",
+      "text": "In broad chronological surveys, Neoclassicism revived Greco-Roman clarity amid Enlightenment ideals and revolutionary politics, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.96,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-122",
+      "text": "In broad chronological surveys, Romanticism emphasized emotion, nature's sublime power, and nationalist myth in sweeping canvases, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.93,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-123",
+      "text": "In broad chronological surveys, Realism and Courbet challenged academic mythologies by depicting ordinary rural and urban life with blunt facture, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.96,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-124",
+      "text": "In broad chronological surveys, Impressionism's group shows from the 1870s onward marketed a collective break from Salon conventions, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.92,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-125",
+      "text": "In broad chronological surveys, Early abstraction from Kandinsky to Malevich tested nonrepresentational meaning after photography's rise, helping students compare stylistic priorities across eras without treating history as a single straight line.",
+      "confidence": 0.85,
+      "tags": [
+        "chronology",
+        "movements",
+        "survey"
+      ]
+    },
+    {
+      "id": "art-126",
+      "text": "Art Nouveau architects and designers such as Victor Horta integrated whiplash curves and ironwork into Brussels townhouses, merging structure with total interior design.",
+      "confidence": 0.9,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-127",
+      "text": "The Bauhaus school linked craft, typography, and industrial prototypes, influencing modern design education long after its political closure in Germany.",
+      "confidence": 0.85,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-128",
+      "text": "Mexican muralism under artists like Diego Rivera brought monumental public narrative to post-revolutionary education and labor themes. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-129",
+      "text": "Harlem Renaissance visual artists portrayed Black modernity and dignity, intersecting literature and music in a vibrant interwar cultural scene. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-130",
+      "text": "Suprematist geometric paintings by Kazimir Malevich reduced forms to squares and crosses, arguing for pure feeling freed from recognizable objects.",
+      "confidence": 0.97,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-131",
+      "text": "Dada events in Zurich and Berlin used chance, satire, and collage to protest rationalized violence during and after World War I.",
+      "confidence": 0.89,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-132",
+      "text": "De Stijl advocated orthogonal grids and primary colors in pursuit of universal visual harmony through strict reduction. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-133",
+      "text": "Regional Gothic cathedrals chart evolving rib vaults, flying buttresses, and stained glass programs across France and England. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-134",
+      "text": "Flemish Primitives such as Jan van Eyck refined oil glazing for luminous detail in religious panels and donor portraits. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-135",
+      "text": "American Regionalism in the 1930s depicted rural Midwest scenes with narrative clarity amid economic depression debates about national identity. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-136",
+      "text": "Abstract Expressionism clustered in New York with critics debating gesture versus color-field priorities within a Cold War cultural spotlight. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.92,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-137",
+      "text": "Minimal sculpture by artists like Donald Judd used industrial fabrication and serial units to foreground objecthood and viewer movement. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-138",
+      "text": "Conceptual art dematerialized the object in favor of instructions, language, and documentation, shifting what collectors and museums preserve. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.96,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-139",
+      "text": "Photorealist painting returned to razor detail after abstraction, often using photographs as sources for large canvases of urban scenes. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.96,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-140",
+      "text": "Neo-expressionism in the 1980s revived brash figuration and mythic themes in painting as a reaction to minimal and conceptual dominance.",
+      "confidence": 0.87,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-141",
+      "text": "Installation art transformed entire rooms with mixed media, demanding new curatorial strategies for time-based maintenance and safety. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.92,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-142",
+      "text": "Environmental art from earthworks to climate projects engages land use, permissions, and long-term ecological change beyond gallery walls. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-143",
+      "text": "Outsider art categories attempt to recognize self-taught makers while critics question labels that can exoticize or marginalize artists. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-144",
+      "text": "Performance documentation photographs and videos become collectible artifacts distinct from the ephemeral live event itself. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-145",
+      "text": "Public percent-for-art programs mandate commissions in new buildings, seeding integrated works but requiring community input processes. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "movements",
+        "global",
+        "history"
+      ]
+    },
+    {
+      "id": "art-146",
+      "text": "Titian's Venetian canvases advanced oil glazing and sensuous color, influencing later painters who sought atmospheric depth without rigid drawing alone.",
+      "confidence": 0.88,
+      "tags": [
+        "renaissance",
+        "venice",
+        "color"
+      ]
+    },
+    {
+      "id": "art-147",
+      "text": "Hans Holbein the Younger's portraits of Tudor courtiers combine meticulous detail with psychological reserve, anchoring Northern Renaissance likeness traditions. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "portrait",
+        "northern-renaissance",
+        "tudor"
+      ]
+    },
+    {
+      "id": "art-148",
+      "text": "El Greco's elongated figures and acidic palette convey spiritual intensity in Spanish Counter-Reformation contexts, distinct from Italian balanced classicism. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.95,
+      "tags": [
+        "mannerism",
+        "spain",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-149",
+      "text": "Johannes Vermeer's domestic interiors exploit camera obscura-like optics and pearl-like light, making quiet scenes central to Dutch Golden Age taste.",
+      "confidence": 0.88,
+      "tags": [
+        "dutch",
+        "interior",
+        "light"
+      ]
+    },
+    {
+      "id": "art-150",
+      "text": "Jean-Honoré Fragonard's Rococo scenes of leisure employ feathery brushwork and pastel palettes associated with aristocratic privacy before revolutionary critique. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "rococo",
+        "france",
+        "leisure"
+      ]
+    },
+    {
+      "id": "art-151",
+      "text": "Antoine Watteau's fêtes galantes invented a genre of dreamy park entertainment, linking theater costume to painted figures in silvery atmospheres.",
+      "confidence": 0.99,
+      "tags": [
+        "rococo",
+        "genre",
+        "france"
+      ]
+    },
+    {
+      "id": "art-152",
+      "text": "Jacques-Louis David's Neoclassical history paintings framed republican virtue through crisp outlines and moralizing narratives during revolutionary France. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "neoclassicism",
+        "france",
+        "history-painting"
+      ]
+    },
+    {
+      "id": "art-153",
+      "text": "Jean-Auguste-Dominique Ingres defended linear precision and idealized anatomy, debating Romantic colorists while teaching generations of academic students. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "neoclassicism",
+        "line",
+        "academic"
+      ]
+    },
+    {
+      "id": "art-154",
+      "text": "Eugène Delacroix championed Romantic color movement and exotic subjects, influencing later painters who prioritized sensation over strict classical contour. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.92,
+      "tags": [
+        "romanticism",
+        "france",
+        "color"
+      ]
+    },
+    {
+      "id": "art-155",
+      "text": "Gustave Courbet's Realism insisted on contemporary rural and urban subjects painted with blunt facture, challenging idealized Salon mythologies directly. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.87,
+      "tags": [
+        "realism",
+        "france",
+        "salon"
+      ]
+    },
+    {
+      "id": "art-156",
+      "text": "Édouard Manet's modern-life subjects and flat tonal planes provoked scandal while helping pivot Parisian painting toward Impressionism's optical concerns. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "modern-life",
+        "france",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-157",
+      "text": "James McNeill Whistler's nocturnes treat London fog as tonal music, arguing for art-for-art's-sake titles tied to musical forms rather than narrative illustration.",
+      "confidence": 0.9,
+      "tags": [
+        "tonalism",
+        "london",
+        "aestheticism"
+      ]
+    },
+    {
+      "id": "art-158",
+      "text": "John Singer Sargent's society portraits display virtuoso brush economy and psychological nuance, bridging Gilded Age patronage with painterly immediacy. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.93,
+      "tags": [
+        "portrait",
+        "american",
+        "brushwork"
+      ]
+    },
+    {
+      "id": "art-159",
+      "text": "Gustav Klimt's gold-leafed Vienna Secession portraits merge Byzantine pattern with erotic symbolism, situating fin-de-siècle Vienna at modernism's edge. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "symbolism",
+        "vienna",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-160",
+      "text": "Egon Schiele's angular nudes and self-scrutiny express psychological tension within early twentieth-century Viennese culture and censorship debates. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "expressionism",
+        "vienna",
+        "figure"
+      ]
+    },
+    {
+      "id": "art-161",
+      "text": "Amedeo Modigliani's elongated necks and mask-like faces synthesize African sculpture interests with Parisian bohemian portraiture between the wars. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "modernism",
+        "paris",
+        "portrait"
+      ]
+    },
+    {
+      "id": "art-162",
+      "text": "Marc Chagall's floating lovers and village memories blend Jewish folklore with Fauvist color, creating dreamlike narratives across painting and stained glass.",
+      "confidence": 0.94,
+      "tags": [
+        "modernism",
+        "symbolism",
+        "narrative"
+      ]
+    },
+    {
+      "id": "art-163",
+      "text": "Wassily Kandinsky's abstract compositions theorize spiritual correspondences of color and form, helping legitimize nonobjective painting in European modernism. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "abstraction",
+        "theory",
+        "modernism"
+      ]
+    },
+    {
+      "id": "art-164",
+      "text": "Franz Marc's Blue Rider landscapes anthropomorphize animals in prismatic hues, expressing utopian spirituality before World War I's industrial violence. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "expressionism",
+        "germany",
+        "landscape"
+      ]
+    },
+    {
+      "id": "art-165",
+      "text": "Paul Klee's pedagogical notebooks at the Bauhaus link children's drawing, music analogies, and delicate abstraction in small-scale modernist works. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "bauhaus",
+        "pedagogy",
+        "abstraction"
+      ]
+    },
+    {
+      "id": "art-166",
+      "text": "Piet Mondrian's grids and primaries pursue neo-plastic universals through strict vertical-horizontal rhythm, influencing design far beyond easel painting. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "de-stijl",
+        "abstraction",
+        "design"
+      ]
+    },
+    {
+      "id": "art-167",
+      "text": "Alexander Archipenko's faceted sculptures explore voids and convexities, expanding Cubist spatial ideas into three dimensions for modernist audiences. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "sculpture",
+        "cubism",
+        "modern"
+      ]
+    },
+    {
+      "id": "art-168",
+      "text": "Henri Matisse's late cut-outs combine simplified silhouettes and saturated color, turning studio practice toward large decorative rhythm in his final years.",
+      "confidence": 0.94,
+      "tags": [
+        "fauvism",
+        "color",
+        "late-work"
+      ]
+    },
+    {
+      "id": "art-169",
+      "text": "Pablo Picasso's Guernica remains a monumental antiwar grayscale mural, referencing fractured bodies and animals to protest aerial bombing in the Spanish Civil War.",
+      "confidence": 0.88,
+      "tags": [
+        "cubism",
+        "spain",
+        "political"
+      ]
+    },
+    {
+      "id": "art-170",
+      "text": "Georges Braque's still lifes embed letters and wood grain prints, demonstrating how Cubist collage fuses everyday materials with painterly illusion.",
+      "confidence": 0.87,
+      "tags": [
+        "cubism",
+        "collage",
+        "still-life"
+      ]
+    },
+    {
+      "id": "art-171",
+      "text": "René Magritte's treachery of images wittily undermines pictorial certainty, using precise realism to stage philosophical puzzles about representation. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "surrealism",
+        "belgium",
+        "concept"
+      ]
+    },
+    {
+      "id": "art-172",
+      "text": "Max Ernst's frottage and grattage techniques mine chance textures for forests and creatures, extending Surrealist automatic methods into painting process.",
+      "confidence": 0.93,
+      "tags": [
+        "surrealism",
+        "technique",
+        "automatism"
+      ]
+    },
+    {
+      "id": "art-173",
+      "text": "Joan Miró's biomorphic signs and starry fields distill Catalan identity into playful abstraction linked to Surrealist poetry and modern printmaking.",
+      "confidence": 0.92,
+      "tags": [
+        "surrealism",
+        "spain",
+        "symbols"
+      ]
+    },
+    {
+      "id": "art-174",
+      "text": "Frida Kahlo's self-portraits braid personal pain, Mexican symbolism, and political allegiance, influencing later discussions of identity in global contemporary art.",
+      "confidence": 0.96,
+      "tags": [
+        "mexico",
+        "identity",
+        "portrait"
+      ]
+    },
+    {
+      "id": "art-175",
+      "text": "Georgia O'Keeffe magnified flowers and Southwestern landscapes into near-abstraction, reshaping American modernism's relationship to scale and gendered reception. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.96,
+      "tags": [
+        "american",
+        "landscape",
+        "modernism"
+      ]
+    },
+    {
+      "id": "art-176",
+      "text": "Edward Hopper's cinematic emptiness in American scenes channels urban isolation through selective light, influencing later film noir visual moods. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "american",
+        "realism",
+        "urban"
+      ]
+    },
+    {
+      "id": "art-177",
+      "text": "Grant Wood's Regionalist Gothic couple became an ironic emblem of rural America, demonstrating how stylized detail can fix an era in popular memory.",
+      "confidence": 0.86,
+      "tags": [
+        "regionalism",
+        "american",
+        "icon"
+      ]
+    },
+    {
+      "id": "art-178",
+      "text": "Norman Rockwell's Saturday Evening Post covers translated narrative illustration into national sentiment, later reconsidered for whose stories they centered. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.91,
+      "tags": [
+        "illustration",
+        "american",
+        "narrative"
+      ]
+    },
+    {
+      "id": "art-179",
+      "text": "Mark Rothko's stacked color fields invite slow contemplation in dimmed rooms, with conservation debates focusing on fugitive reds and viewer experience design.",
+      "confidence": 0.91,
+      "tags": [
+        "abstract-expressionism",
+        "color-field",
+        "museum"
+      ]
+    },
+    {
+      "id": "art-180",
+      "text": "Barnett Newman's zip paintings use vertical bands to structure vast monochromes, arguing for sublime encounter through minimal means in postwar New York.",
+      "confidence": 0.92,
+      "tags": [
+        "abstract-expressionism",
+        "minimal",
+        "scale"
+      ]
+    },
+    {
+      "id": "art-181",
+      "text": "Helen Frankenthaler's soak-stain technique thinned paint into raw canvas, influencing Color Field painters who pursued openness rather than gestural attack.",
+      "confidence": 0.95,
+      "tags": [
+        "color-field",
+        "technique",
+        "american"
+      ]
+    },
+    {
+      "id": "art-182",
+      "text": "Robert Rauschenberg's combines fused paint with bedding and taxidermy, blurring painting and sculpture while questioning authorship and everyday debris. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.94,
+      "tags": [
+        "neo-dada",
+        "mixed-media",
+        "american"
+      ]
+    },
+    {
+      "id": "art-183",
+      "text": "Jasper Johns's flags and targets revisit familiar icons through encaustic texture, prompting viewers to notice how repetition changes symbolic meaning.",
+      "confidence": 0.99,
+      "tags": [
+        "neo-dada",
+        "icons",
+        "american"
+      ]
+    },
+    {
+      "id": "art-184",
+      "text": "Roy Lichtenstein enlarged comic benday dots and melodrama, critiquing and celebrating mass reproduction within Pop Art's bright graphic vocabulary. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.86,
+      "tags": [
+        "pop-art",
+        "comics",
+        "print"
+      ]
+    },
+    {
+      "id": "art-185",
+      "text": "Keith Haring's subway chalk figures spread activist messages about AIDS and apartheid, linking street graphics to gallery work with kinetic line.",
+      "confidence": 0.91,
+      "tags": [
+        "street-art",
+        "activism",
+        "new-york"
+      ]
+    },
+    {
+      "id": "art-186",
+      "text": "Jean-Michel Basquiat's neo-expressionist canvases layer graffiti glyphs, art history, and crown motifs to confront race and power in 1980s New York.",
+      "confidence": 0.9,
+      "tags": [
+        "neo-expressionism",
+        "american",
+        "identity"
+      ]
+    },
+    {
+      "id": "art-187",
+      "text": "Cindy Sherman's photographic series probe constructed femininity through staged personas, influencing later critiques of spectacle and self-presentation. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.97,
+      "tags": [
+        "photography",
+        "identity",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "art-188",
+      "text": "Anish Kapoor's mirrored public sculptures distort surroundings at monumental scale, inviting bodily participation while raising maintenance and safety considerations. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.88,
+      "tags": [
+        "sculpture",
+        "public",
+        "british"
+      ]
+    },
+    {
+      "id": "art-189",
+      "text": "Damien Hirst's spot paintings and preserved animals sparked debates about studio production, market hype, and mortality in 1990s British contemporary art.",
+      "confidence": 0.88,
+      "tags": [
+        "yba",
+        "conceptual",
+        "market"
+      ]
+    },
+    {
+      "id": "art-190",
+      "text": "Ai Weiwei's installations and documentary practice connect Chinese political history with global human rights discourse through readymades and architectural metaphor.",
+      "confidence": 0.91,
+      "tags": [
+        "contemporary",
+        "china",
+        "activism"
+      ]
+    },
+    {
+      "id": "art-191",
+      "text": "Anselm Kiefer's thick landscapes embed straw, lead, and history books to confront German memory and myth on overwhelming canvases and room-scale installations.",
+      "confidence": 0.91,
+      "tags": [
+        "germany",
+        "memory",
+        "installation"
+      ]
+    },
+    {
+      "id": "art-192",
+      "text": "Gerhard Richter's photo-paintings and squeegee abstractions oscillate between mechanical reproduction and chance gesture, questioning image truth across decades. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.89,
+      "tags": [
+        "germany",
+        "painting",
+        "photography"
+      ]
+    },
+    {
+      "id": "art-193",
+      "text": "Contemporary Chinese ink artists experiment with scale and abstraction while referencing literati tradition, complicating easy East-West stylistic binaries in biennials.",
+      "confidence": 0.88,
+      "tags": [
+        "asia",
+        "ink",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "art-194",
+      "text": "Korean Dansaekhwa monochrome painting emphasizes repetitive touch and absorbent support, linking postwar material experimentation to transnational minimal readings. This point is widely taught in introductory art history and supported by major museum scholarship.",
+      "confidence": 0.98,
+      "tags": [
+        "korea",
+        "monochrome",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "art-195",
+      "text": "Australian Aboriginal acrylic dot painting traditions connect desert Dreaming maps to gallery circuits, raising questions of attribution, community consent, and fair trade.",
+      "confidence": 0.91,
+      "tags": [
+        "indigenous",
+        "australia",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "art-196",
+      "text": "Inuit stone carving traditions translate Arctic animals and stories into compact sculptures sold through cooperatives that support northern economies and heritage.",
+      "confidence": 0.97,
+      "tags": [
+        "indigenous",
+        "arctic",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-197",
+      "text": "Pre-Columbian goldwork from Colombia and Peru demonstrates lost-wax casting of tunjos and regalia, now studied through archaeology and museum repatriation ethics.",
+      "confidence": 0.93,
+      "tags": [
+        "pre-columbian",
+        "metalwork",
+        "museum"
+      ]
+    },
+    {
+      "id": "art-198",
+      "text": "Pacific tapa cloth from bark beating features geometric and plant motifs for ceremony and exchange, with conservation focusing on humidity and handling limits.",
+      "confidence": 0.86,
+      "tags": [
+        "pacific",
+        "textile",
+        "tradition"
+      ]
+    },
+    {
+      "id": "art-199",
+      "text": "Feminist art histories recovered overlooked women artists and critiqued the male gaze, reshaping museum reinstallations and canon narratives since the 1970s.",
+      "confidence": 0.99,
+      "tags": [
+        "feminism",
+        "canon",
+        "museum"
+      ]
+    },
+    {
+      "id": "art-200",
+      "text": "Land art such as Spiral Jetty embeds sculpture in remote geology, trading white-cube neutrality for weathering, access ethics, and aerial documentation.",
+      "confidence": 0.97,
+      "tags": [
+        "land-art",
+        "earthworks",
+        "america"
+      ]
+    }
+  ]
+}

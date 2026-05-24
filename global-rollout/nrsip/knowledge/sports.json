@@ -1,0 +1,2006 @@
+{
+  "domain": "sports",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "sport-001",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; ancient Olympia connects to Zeus cult games, illustrating every four years in how hosts balance sport, politics, and finance.",
+      "confidence": 0.86,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-002",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; stadion race connects to sprint origins, illustrating Greek athletics in how hosts balance sport, politics, and finance.",
+      "confidence": 0.95,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-003",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; pentathlon connects to combined events, illustrating all-around ideal in how hosts balance sport, politics, and finance.",
+      "confidence": 0.92,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-004",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Olympic truce ideals connects to conflict pause, illustrating historical debate in how hosts balance sport, politics, and finance.",
+      "confidence": 0.96,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-005",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Pierre de Coubertin connects to revival advocacy, illustrating 1894 congress in how hosts balance sport, politics, and finance.",
+      "confidence": 0.95,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-006",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Athens 1896 connects to first modern Games, illustrating track revival in how hosts balance sport, politics, and finance.",
+      "confidence": 0.94,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-007",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Paris 1900 connects to women's participation begins, illustrating uneven inclusion in how hosts balance sport, politics, and finance.",
+      "confidence": 0.92,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-008",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; St. Louis 1904 connects to controversial marathon, illustrating colonial spectacle in how hosts balance sport, politics, and finance.",
+      "confidence": 0.96,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-009",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; London 1908 connects to standard marathon distance, illustrating rule codification in how hosts balance sport, politics, and finance.",
+      "confidence": 0.86,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-010",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Berlin 1936 connects to propaganda debates, illustrating Jesse Owens spotlight in how hosts balance sport, politics, and finance.",
+      "confidence": 0.88,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-011",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; London 1948 connects to postwar austerity Games, illustrating Austerity Olympics in how hosts balance sport, politics, and finance.",
+      "confidence": 0.95,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-012",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Melbourne 1956 connects to Southern Hemisphere hosting, illustrating quarantine issues in how hosts balance sport, politics, and finance.",
+      "confidence": 0.89,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-013",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Mexico City 1968 connects to altitude and protest, illustrating Black Power salute in how hosts balance sport, politics, and finance.",
+      "confidence": 0.93,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-014",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Munich 1972 connects to security tragedy, illustrating memorial legacies in how hosts balance sport, politics, and finance.",
+      "confidence": 0.92,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-015",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Montreal 1976 connects to cost overruns, illustrating stadium debt in how hosts balance sport, politics, and finance.",
+      "confidence": 0.92,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-016",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Moscow 1980 connects to Cold War boycott, illustrating politicized participation in how hosts balance sport, politics, and finance.",
+      "confidence": 0.91,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-017",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Los Angeles 1984 connects to commercial sponsorship model, illustrating private finance in how hosts balance sport, politics, and finance.",
+      "confidence": 0.95,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-018",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Seoul 1988 connects to democratization backdrop, illustrating drug testing intensifies in how hosts balance sport, politics, and finance.",
+      "confidence": 0.9,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-019",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Barcelona 1992 connects to urban renewal, illustrating Dream Team basketball in how hosts balance sport, politics, and finance.",
+      "confidence": 0.95,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-020",
+      "text": "The Olympic movement links ancient ideals with modern spectacle; Atlanta 1996 connects to Centennial Park bombing, illustrating security evolution in how hosts balance sport, politics, and finance.",
+      "confidence": 0.89,
+      "tags": [
+        "olympics",
+        "history",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-021",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1930 Uruguay highlights first tournament, shaping South American hosts in how federations schedule development and broadcast rights.",
+      "confidence": 0.89,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-022",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1950 Maracanã highlights Uruguay upset, shaping crowd trauma memory in how federations schedule development and broadcast rights.",
+      "confidence": 0.87,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-023",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1958 Pelé emergence highlights Brazil youth star, shaping global TV in how federations schedule development and broadcast rights.",
+      "confidence": 0.88,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-024",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1966 England highlights Wembley final, shaping goal-line folklore in how federations schedule development and broadcast rights.",
+      "confidence": 0.87,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-025",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1970 Mexico highlights attacking football, shaping color broadcasts in how federations schedule development and broadcast rights.",
+      "confidence": 0.93,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-026",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1986 Maradona highlights Hand of God, shaping individual brilliance in how federations schedule development and broadcast rights.",
+      "confidence": 0.96,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-027",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1994 USA highlights grassroots growth, shaping penalty shootouts drama in how federations schedule development and broadcast rights.",
+      "confidence": 0.88,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-028",
+      "text": "The men's FIFA World Cup concentrates global attention on football; 1998 France highlights Zidane final, shaping multicultural squad narrative in how federations schedule development and broadcast rights.",
+      "confidence": 0.88,
+      "tags": [
+        "football",
+        "world-cup",
+        "fifa"
+      ]
+    },
+    {
+      "id": "sport-029",
+      "text": "Association football's laws and economics evolve together; offside law evolution relates to defensive line timing, influencing tactical spacing for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.92,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-030",
+      "text": "Association football's laws and economics evolve together; VAR reviews relates to clear and obvious error, influencing pace debates for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.95,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-031",
+      "text": "Association football's laws and economics evolve together; UEFA Champions League relates to club concentration, influencing financial fair play for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.99,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-032",
+      "text": "Association football's laws and economics evolve together; promotion and relegation relates to pyramid mobility, influencing fan identity for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.92,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-033",
+      "text": "Association football's laws and economics evolve together; tiki-taka possession relates to Spain national template, influencing coaching diffusion for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.89,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-034",
+      "text": "Association football's laws and economics evolve together;  gegenpressing relates to high turnovers, influencing Klopp influence for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.86,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-035",
+      "text": "Association football's laws and economics evolve together; set-piece design relates to analytics corners, influencing marginal gains for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.88,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-036",
+      "text": "Association football's laws and economics evolve together; goalkeeper sweeper relates to modern distribution, influencing risk tradeoffs for coaches, referees, and medical staff at all levels.",
+      "confidence": 0.88,
+      "tags": [
+        "football",
+        "tactics",
+        "rules"
+      ]
+    },
+    {
+      "id": "sport-037",
+      "text": "Basketball blends continuous action with set plays; James Naismith ties to original thirteen rules, affecting Springfield invention as leagues expand globally and broadcast styles emphasize star creators.",
+      "confidence": 0.88,
+      "tags": [
+        "basketball",
+        "nba",
+        "strategy"
+      ]
+    },
+    {
+      "id": "sport-038",
+      "text": "Basketball blends continuous action with set plays; NBA salary cap ties to luxury tax, affecting competitive balance as leagues expand globally and broadcast styles emphasize star creators.",
+      "confidence": 0.85,
+      "tags": [
+        "basketball",
+        "nba",
+        "strategy"
+      ]
+    },
+    {
+      "id": "sport-039",
+      "text": "Basketball blends continuous action with set plays; three-point line ties to spacing revolution, affecting analytics as leagues expand globally and broadcast styles emphasize star creators.",
+      "confidence": 0.92,
+      "tags": [
+        "basketball",
+        "nba",
+        "strategy"
+      ]
+    },
+    {
+      "id": "sport-040",
+      "text": "Basketball blends continuous action with set plays; shot clock ties to pace enforcement, affecting 1950s innovation as leagues expand globally and broadcast styles emphasize star creators.",
+      "confidence": 0.89,
+      "tags": [
+        "basketball",
+        "nba",
+        "strategy"
+      ]
+    },
+    {
+      "id": "sport-041",
+      "text": "Basketball blends continuous action with set plays; pick-and-roll dominance ties to two-man game, affecting modern offense as leagues expand globally and broadcast styles emphasize star creators.",
+      "confidence": 0.99,
+      "tags": [
+        "basketball",
+        "nba",
+        "strategy"
+      ]
+    },
+    {
+      "id": "sport-042",
+      "text": "Basketball blends continuous action with set plays; zone defense rules ties to illegal defense history, affecting matchups as leagues expand globally and broadcast styles emphasize star creators.",
+      "confidence": 0.93,
+      "tags": [
+        "basketball",
+        "nba",
+        "strategy"
+      ]
+    },
+    {
+      "id": "sport-043",
+      "text": "Baseball's season length and statistics culture invite deep analysis; pitch clock connects with pace of game, shaping MLB rule changes for managers, players, and fantasy participants alike.",
+      "confidence": 0.95,
+      "tags": [
+        "baseball",
+        "mlb",
+        "analytics"
+      ]
+    },
+    {
+      "id": "sport-044",
+      "text": "Baseball's season length and statistics culture invite deep analysis; shift restrictions connects with defensive alignment, shaping batting averages for managers, players, and fantasy participants alike.",
+      "confidence": 0.87,
+      "tags": [
+        "baseball",
+        "mlb",
+        "analytics"
+      ]
+    },
+    {
+      "id": "sport-045",
+      "text": "Baseball's season length and statistics culture invite deep analysis; Moneyball analytics connects with on-base percentage, shaping small markets for managers, players, and fantasy participants alike.",
+      "confidence": 0.97,
+      "tags": [
+        "baseball",
+        "mlb",
+        "analytics"
+      ]
+    },
+    {
+      "id": "sport-046",
+      "text": "Baseball's season length and statistics culture invite deep analysis; pitching biomechanics connects with Tommy John surgery, shaping velocity culture for managers, players, and fantasy participants alike.",
+      "confidence": 0.92,
+      "tags": [
+        "baseball",
+        "mlb",
+        "analytics"
+      ]
+    },
+    {
+      "id": "sport-047",
+      "text": "Baseball's season length and statistics culture invite deep analysis; Negro Leagues connects with segregation history, shaping MLB recognition for managers, players, and fantasy participants alike.",
+      "confidence": 0.97,
+      "tags": [
+        "baseball",
+        "mlb",
+        "analytics"
+      ]
+    },
+    {
+      "id": "sport-048",
+      "text": "Baseball's season length and statistics culture invite deep analysis; World Baseball Classic connects with national teams, shaping spring timing for managers, players, and fantasy participants alike.",
+      "confidence": 0.93,
+      "tags": [
+        "baseball",
+        "mlb",
+        "analytics"
+      ]
+    },
+    {
+      "id": "sport-049",
+      "text": "Tennis individualizes pressure within global tours; Grand Slams maps to best-of-five men, influencing calendar peaks as athletes manage surfaces, travel, and commercial endorsements.",
+      "confidence": 0.92,
+      "tags": [
+        "tennis",
+        "tour",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-050",
+      "text": "Tennis individualizes pressure within global tours; Court surfaces maps to clay versus grass, influencing playing styles as athletes manage surfaces, travel, and commercial endorsements.",
+      "confidence": 0.91,
+      "tags": [
+        "tennis",
+        "tour",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-051",
+      "text": "Tennis individualizes pressure within global tours; ATP and WTA tours maps to ranking points, influencing scheduling load as athletes manage surfaces, travel, and commercial endorsements.",
+      "confidence": 0.88,
+      "tags": [
+        "tennis",
+        "tour",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-052",
+      "text": "Tennis individualizes pressure within global tours; tiebreak adoption maps to set resolution, influencing pace as athletes manage surfaces, travel, and commercial endorsements.",
+      "confidence": 0.86,
+      "tags": [
+        "tennis",
+        "tour",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-053",
+      "text": "Tennis individualizes pressure within global tours; Hawk-Eye reviews maps to line challenges, influencing technology trust as athletes manage surfaces, travel, and commercial endorsements.",
+      "confidence": 0.98,
+      "tags": [
+        "tennis",
+        "tour",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-054",
+      "text": "Tennis individualizes pressure within global tours; serve-and-volley decline maps to baseline dominance, influencing racket power as athletes manage surfaces, travel, and commercial endorsements.",
+      "confidence": 0.92,
+      "tags": [
+        "tennis",
+        "tour",
+        "individual"
+      ]
+    },
+    {
+      "id": "sport-055",
+      "text": "Cricket formats balance tradition with commercial innovation; Test cricket relates to five-day narrative, affecting traditional prestige in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.97,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-056",
+      "text": "Cricket formats balance tradition with commercial innovation; ODI World Cup relates to 50-over format, affecting global finals in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.91,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-057",
+      "text": "Cricket formats balance tradition with commercial innovation; T20 leagues relates to franchise auctions, affecting IPL economics in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.86,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-058",
+      "text": "Cricket formats balance tradition with commercial innovation; DRS reviews relates to ball-tracking, affecting umpire calls in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.94,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-059",
+      "text": "Cricket formats balance tradition with commercial innovation; spin versus pace relates to pitch deterioration, affecting tactical choices in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.86,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-060",
+      "text": "Cricket formats balance tradition with commercial innovation; county and Sheffield Shield relates to domestic development, affecting pathways in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.87,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-061",
+      "text": "Cricket formats balance tradition with commercial innovation; women's cricket growth relates to broadcast deals, affecting World Cup expansion in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.93,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-062",
+      "text": "Cricket formats balance tradition with commercial innovation; MCC laws relates to code evolution, affecting spirit debates in nations where the sport anchors summer culture and diaspora communities.",
+      "confidence": 0.89,
+      "tags": [
+        "cricket",
+        "formats",
+        "international"
+      ]
+    },
+    {
+      "id": "sport-063",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; Rugby Union versus League connects with rules divergence, influencing professional paths as unions balance spectacle with player welfare research.",
+      "confidence": 0.99,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-064",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; Six Nations connects with European rivalry, influencing crowd atmosphere as unions balance spectacle with player welfare research.",
+      "confidence": 0.87,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-065",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; Rugby World Cup connects with knockout drama, influencing tier nations as unions balance spectacle with player welfare research.",
+      "confidence": 0.96,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-066",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; scrum safety connects with neck force research, influencing law trials as unions balance spectacle with player welfare research.",
+      "confidence": 0.93,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-067",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; Sevens Olympic connects with pace and space, influencing gender parity push as unions balance spectacle with player welfare research.",
+      "confidence": 0.96,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-068",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; Super Rugby connects with travel load, influencing franchise stability as unions balance spectacle with player welfare research.",
+      "confidence": 0.88,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-069",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; concussion protocols connects with HIA assessments, influencing player lawsuits as unions balance spectacle with player welfare research.",
+      "confidence": 0.92,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-070",
+      "text": "Rugby codes emphasize contact discipline and set-piece contests; women's rugby growth connects with World Cup finals, influencing investment as unions balance spectacle with player welfare research.",
+      "confidence": 0.91,
+      "tags": [
+        "rugby",
+        "contact",
+        "safety"
+      ]
+    },
+    {
+      "id": "sport-071",
+      "text": "Golf combines individual skill with course management; Masters traditions ties to Augusta National, shaping major mythology as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.91,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-072",
+      "text": "Golf combines individual skill with course management; Ryder Cup ties to match play pressure, shaping team chemistry as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.97,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-073",
+      "text": "Golf combines individual skill with course management; LIV versus PGA ties to tour politics, shaping money games as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.99,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-074",
+      "text": "Golf combines individual skill with course management; swing biomechanics ties to clubhead speed, shaping injury prevention as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.89,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-075",
+      "text": "Golf combines individual skill with course management; course architecture ties to risk-reward holes, shaping major setups as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.94,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-076",
+      "text": "Golf combines individual skill with course management; handicap systems ties to amateur participation, shaping access debates as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.94,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-077",
+      "text": "Golf combines individual skill with course management; Olympic golf return ties to Rio 2016, shaping scheduling as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.95,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-078",
+      "text": "Golf combines individual skill with course management; environmental water use ties to desert courses, shaping sustainability as tours navigate sponsorship, broadcast windows, and climate impacts.",
+      "confidence": 0.98,
+      "tags": [
+        "golf",
+        "majors",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-079",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; Olympic pool standards relates to 50 meters, influencing records as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.88,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-080",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; flip turns relates to underwater dolphin, influencing rule limits as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.88,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-081",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; high-tech suits era relates to 2008-2009 records, influencing regulation response as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.94,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-082",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; open water relates to 10K marathon, influencing navigation as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.87,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-083",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; collegiate NCAA relates to scholarship pathways, influencing Title IX balance as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.87,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-084",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; doping tests relates to blood passport, influencing accountability as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.86,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-085",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; paralympic classifications relates to S classes, influencing fairness science as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.85,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-086",
+      "text": "Swimming rewards hydrodynamics and pacing strategy; coastal pollution relates to open-water safety, influencing event logistics as federations refine rules on suits, starts, and underwater phases.",
+      "confidence": 0.91,
+      "tags": [
+        "swimming",
+        "aquatics",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sport-087",
+      "text": "Athletics quantifies human limits through standardized measurement; 100 meters connects with reaction time, shaping false start tech as anti-doping science and shoe technology reshape outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "athletics",
+        "track",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-088",
+      "text": "Athletics quantifies human limits through standardized measurement; marathon connects with road certification, shaping world majors as anti-doping science and shoe technology reshape outcomes.",
+      "confidence": 0.89,
+      "tags": [
+        "athletics",
+        "track",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-089",
+      "text": "Athletics quantifies human limits through standardized measurement; high jump connects with Fosbury Flop, shaping technique evolution as anti-doping science and shoe technology reshape outcomes.",
+      "confidence": 0.88,
+      "tags": [
+        "athletics",
+        "track",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-090",
+      "text": "Athletics quantifies human limits through standardized measurement; pole vault connects with fiberglass poles, shaping safety as anti-doping science and shoe technology reshape outcomes.",
+      "confidence": 0.95,
+      "tags": [
+        "athletics",
+        "track",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-091",
+      "text": "Athletics quantifies human limits through standardized measurement; shot put connects with rotational technique, shaping training loads as anti-doping science and shoe technology reshape outcomes.",
+      "confidence": 0.95,
+      "tags": [
+        "athletics",
+        "track",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-092",
+      "text": "Athletics quantifies human limits through standardized measurement; decathlon connects with ten events, shaping versatility as anti-doping science and shoe technology reshape outcomes.",
+      "confidence": 0.91,
+      "tags": [
+        "athletics",
+        "track",
+        "records"
+      ]
+    },
+    {
+      "id": "sport-093",
+      "text": "Formula One blends team engineering with driver skill; aerodynamic regulations maps to ground effect return, influencing cost cap as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.95,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-094",
+      "text": "Formula One blends team engineering with driver skill; DRS overtaking maps to straight-line aid, influencing strategy as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.98,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-095",
+      "text": "Formula One blends team engineering with driver skill; tire compounds maps to degradation racing, influencing pit strategy as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.96,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-096",
+      "text": "Formula One blends team engineering with driver skill; safety car periods maps to packing the field, influencing race control as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.94,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-097",
+      "text": "Formula One blends team engineering with driver skill; budget cap era maps to financial regulations, influencing competitive spread as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.94,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-098",
+      "text": "Formula One blends team engineering with driver skill; sprint weekends maps to format experiments, influencing fan engagement as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.98,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-099",
+      "text": "Formula One blends team engineering with driver skill; power unit hybrid maps to energy recovery, influencing engineering as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.91,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-100",
+      "text": "Formula One blends team engineering with driver skill; Monaco circuit maps to qualifying premium, influencing procession debates as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.93,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-101",
+      "text": "Formula One blends team engineering with driver skill; driver safety maps to halo device, influencing crash survival as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.94,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-102",
+      "text": "Formula One blends team engineering with driver skill; global calendar maps to new venues, influencing sustainability pledges as regulators balance speed, safety, and environmental optics.",
+      "confidence": 0.98,
+      "tags": [
+        "formula1",
+        "motorsport",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sport-103",
+      "text": "Boxing's governance fragmentation affects athlete careers; weight classes ties to safety matching, shaping sanctioning bodies as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.97,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-104",
+      "text": "Boxing's governance fragmentation affects athlete careers; unified belts ties to fragmented titles, shaping fan confusion as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.86,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-105",
+      "text": "Boxing's governance fragmentation affects athlete careers; judging controversies ties to 10-point must, shaping transparency calls as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.87,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-106",
+      "text": "Boxing's governance fragmentation affects athlete careers; Olympic amateur pathway ties to pro transition, shaping promotion deals as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.89,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-107",
+      "text": "Boxing's governance fragmentation affects athlete careers; CTE research ties to retirement age, shaping health monitoring as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.95,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-108",
+      "text": "Boxing's governance fragmentation affects athlete careers; women's boxing growth ties to Olympic inclusion, shaping media as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.93,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-109",
+      "text": "Boxing's governance fragmentation affects athlete careers; bare-knuckle revival ties to regulation debates, shaping regional laws as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.89,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-110",
+      "text": "Boxing's governance fragmentation affects athlete careers; pay-per-view economics ties to mega fights, shaping distribution as commissions negotiate safety rules and broadcast partnerships.",
+      "confidence": 0.87,
+      "tags": [
+        "boxing",
+        "combat",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-111",
+      "text": "Martial arts span sport, ritual, and self-defense histories; judo Olympic connects with ippon scoring, influencing global judoka as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.95,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-112",
+      "text": "Martial arts span sport, ritual, and self-defense histories; taekwondo kicking connects with electronic scoring, influencing Olympic format as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.95,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-113",
+      "text": "Martial arts span sport, ritual, and self-defense histories; wrestling survival connects with IOC reinstatement, influencing weight classes as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.98,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-114",
+      "text": "Martial arts span sport, ritual, and self-defense histories; MMA regulation connects with unified rules, influencing state commissions as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.92,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-115",
+      "text": "Martial arts span sport, ritual, and self-defense histories; Brazilian jiu-jitsu connects with grappling spread, influencing UFC synergy as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.92,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-116",
+      "text": "Martial arts span sport, ritual, and self-defense histories; karate debut connects with Tokyo 2020, influencing kata versus kumite as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.86,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-117",
+      "text": "Martial arts span sport, ritual, and self-defense histories; fencing disciplines connects with épée foil sabre, influencing college pathways as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.86,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-118",
+      "text": "Martial arts span sport, ritual, and self-defense histories; sumo tradition connects with stable life, influencing cultural tourism as Olympic inclusion and professional promotions reshape training economies.",
+      "confidence": 0.91,
+      "tags": [
+        "martial-arts",
+        "olympics",
+        "combat"
+      ]
+    },
+    {
+      "id": "sport-119",
+      "text": "Cycling merges endurance with aerodynamics and tactics; Tour de France relates to Grand Départ, shaping national spectacle as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.9,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-120",
+      "text": "Cycling merges endurance with aerodynamics and tactics; team time trials relates to aero equipment, shaping drafting rules as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.89,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-121",
+      "text": "Cycling merges endurance with aerodynamics and tactics; doping history relates to Lance Armstrong case, shaping biological passport as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.86,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-122",
+      "text": "Cycling merges endurance with aerodynamics and tactics; spring classics relates to cobbles and weather, shaping one-day drama as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.98,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-123",
+      "text": "Cycling merges endurance with aerodynamics and tactics; track velodrome relates to sprint tactics, shaping Olympic medals as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.97,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-124",
+      "text": "Cycling merges endurance with aerodynamics and tactics; mountain stages relates to altitude camps, shaping recovery science as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.93,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-125",
+      "text": "Cycling merges endurance with aerodynamics and tactics; women's Tour growth relates to media investment, shaping parity debates as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.98,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-126",
+      "text": "Cycling merges endurance with aerodynamics and tactics; urban cycling safety relates to infrastructure advocacy, shaping mass participation as teams optimize nutrition, equipment, and race radios within regulations.",
+      "confidence": 0.99,
+      "tags": [
+        "cycling",
+        "endurance",
+        "tour"
+      ]
+    },
+    {
+      "id": "sport-127",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; alpine skiing maps to FIS disciplines, influencing speed events as climate change pressures host selection and snow reliability.",
+      "confidence": 0.94,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-128",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; figure skating maps to judging components, influencing artistry versus tech as climate change pressures host selection and snow reliability.",
+      "confidence": 0.89,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-129",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; ice hockey maps to NHL versus Olympic, influencing rink size as climate change pressures host selection and snow reliability.",
+      "confidence": 0.86,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-130",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; bobsled maps to push athletes, influencing track ice as climate change pressures host selection and snow reliability.",
+      "confidence": 0.96,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-131",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; snowboard slopestyle maps to judged tricks, influencing youth appeal as climate change pressures host selection and snow reliability.",
+      "confidence": 0.92,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-132",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; Nordic combined maps to ski jumping plus cross-country, influencing endurance as climate change pressures host selection and snow reliability.",
+      "confidence": 0.94,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-133",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; curling strategy maps to stone sweeping, influencing Olympic popularity as climate change pressures host selection and snow reliability.",
+      "confidence": 0.98,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-134",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; Winter Olympic hosts maps to climate risk, influencing artificial snow as climate change pressures host selection and snow reliability.",
+      "confidence": 0.88,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-135",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; luge skeleton maps to ice lines, influencing speed margins as climate change pressures host selection and snow reliability.",
+      "confidence": 0.93,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-136",
+      "text": "Winter sports depend on ice quality, cold venues, and specialized gear; freestyle aerials maps to risk management, influencing training pools as climate change pressures host selection and snow reliability.",
+      "confidence": 0.94,
+      "tags": [
+        "winter-sports",
+        "olympics",
+        "snow"
+      ]
+    },
+    {
+      "id": "sport-137",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; classification systems connects with functional groups, shaping fairness science as federations refine evidence-based classification and media representation.",
+      "confidence": 0.92,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-138",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; blade runners connects with carbon prosthetics, shaping record debates as federations refine evidence-based classification and media representation.",
+      "confidence": 0.86,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-139",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; wheelchair rugby connects with contact intensity, shaping court strategies as federations refine evidence-based classification and media representation.",
+      "confidence": 0.9,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-140",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; goalball connects with audible ball, shaping sensory sport design as federations refine evidence-based classification and media representation.",
+      "confidence": 0.9,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-141",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; broadcast growth connects with storytelling, shaping sponsor interest as federations refine evidence-based classification and media representation.",
+      "confidence": 0.94,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-142",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; dual-career athletes connects with national funding, shaping pathways as federations refine evidence-based classification and media representation.",
+      "confidence": 0.97,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-143",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; Paris 2024 inclusion connects with venue access, shaping legacy as federations refine evidence-based classification and media representation.",
+      "confidence": 0.9,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-144",
+      "text": "The Paralympic movement advances elite sport for athletes with disabilities; school programs connects with grassroots visibility, shaping equipment cost as federations refine evidence-based classification and media representation.",
+      "confidence": 0.95,
+      "tags": [
+        "paralympics",
+        "inclusion",
+        "classification"
+      ]
+    },
+    {
+      "id": "sport-145",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; WADA code involves whereabouts filings, influencing athlete responsibilities as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.89,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-146",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; CAS appeals involves arbitration, influencing due process as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.98,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-147",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; blood passport involves biomarker tracking, influencing longitudinal data as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.96,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-148",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; therapeutic use exemptions involves medical privacy, influencing scrutiny as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.93,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-149",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; supplement contamination involves risk management, influencing education as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.91,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-150",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; state-sponsored programs involves Rodchenkov revelations, influencing reforms as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.89,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-151",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; gene doping fears involves future detection, influencing ethics as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.9,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-152",
+      "text": "Anti-doping systems aim to protect clean sport through testing and sanctions; recreational drug policies involves cannabis debates, influencing league differences as science, law, and athlete unions negotiate fairness.",
+      "confidence": 0.99,
+      "tags": [
+        "doping",
+        "ethics",
+        "governance"
+      ]
+    },
+    {
+      "id": "sport-153",
+      "text": "Sports science translates physiology into training decisions; VO2 max testing links to aerobic capacity, informing endurance planning for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.91,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-154",
+      "text": "Sports science translates physiology into training decisions; periodization links to training blocks, informing peak timing for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.92,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-155",
+      "text": "Sports science translates physiology into training decisions; wearable GPS links to load monitoring, informing injury risk models for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.99,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-156",
+      "text": "Sports science translates physiology into training decisions; sleep hygiene links to travel fatigue, informing eastward jet lag for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.94,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-157",
+      "text": "Sports science translates physiology into training decisions; hydration strategies links to sweat rate labs, informing heat acclimation for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.93,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-158",
+      "text": "Sports science translates physiology into training decisions; strength and conditioning links to force plates, informing return-to-play for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.91,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-159",
+      "text": "Sports science translates physiology into training decisions; nutrition periodization links to carb loading, informing weight-class cuts for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.88,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-160",
+      "text": "Sports science translates physiology into training decisions; mental skills training links to visualization, informing pressure routines for coaches who weigh evidence against competitive calendars and athlete autonomy.",
+      "confidence": 0.9,
+      "tags": [
+        "sports-science",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "id": "sport-161",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; broadcast rights connects with league revenue shares, shaping cord-cutting as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.96,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-162",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; salary caps connects with competitive balance, shaping union negotiations as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.94,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-163",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; stadium naming deals connects with corporate branding, shaping public subsidies as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.96,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-164",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; transfer fees connects with football markets, shaping FFP rules as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.88,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-165",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; NIL endorsements connects with college athletes, shaping brand risk as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.93,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-166",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; franchise valuations connects with owner profits, shaping expansion fees as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.98,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-167",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; matchday revenue connects with ticket pricing, shaping dynamic pricing as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.91,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-168",
+      "text": "Sports economics studies how leagues monetize attention and loyalty; esports sponsorship connects with non-endemic brands, shaping audience demographics as media rights cycles and labor disputes reset competitive balance.",
+      "confidence": 0.95,
+      "tags": [
+        "economics",
+        "business",
+        "leagues"
+      ]
+    },
+    {
+      "id": "sport-169",
+      "text": "Esports scales digital competition into arenas and broadcasts; MOBA titles maps to League of Legends worlds, influencing regional leagues as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.87,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-170",
+      "text": "Esports scales digital competition into arenas and broadcasts; FPS esports maps to tactical shooters, influencing anti-cheat tech as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.99,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-171",
+      "text": "Esports scales digital competition into arenas and broadcasts; fighting games maps to EVO tradition, influencing open brackets as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.94,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-172",
+      "text": "Esports scales digital competition into arenas and broadcasts; team houses maps to practice culture, influencing mental health as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.88,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-173",
+      "text": "Esports scales digital competition into arenas and broadcasts; streaming platforms maps to Twitch economics, influencing creator splits as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.87,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-174",
+      "text": "Esports scales digital competition into arenas and broadcasts; Olympic exploratory events maps to IOC interest, influencing game licensing as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.93,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-175",
+      "text": "Esports scales digital competition into arenas and broadcasts; college esports maps to scholarship programs, influencing Title IX questions as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.93,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-176",
+      "text": "Esports scales digital competition into arenas and broadcasts; visa issues maps to international rosters, influencing travel logistics as publishers, teams, and regulators align rules with patch cycles.",
+      "confidence": 0.86,
+      "tags": [
+        "esports",
+        "gaming",
+        "media"
+      ]
+    },
+    {
+      "id": "sport-177",
+      "text": "Athletes become symbols beyond results; Serena Williams is remembered for Grand Slam totals, illustrating tennis dominance in how media narratives link performance to identity and social change.",
+      "confidence": 0.99,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-178",
+      "text": "Athletes become symbols beyond results; Michael Phelps is remembered for Olympic medals, illustrating swimming longevity in how media narratives link performance to identity and social change.",
+      "confidence": 0.98,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-179",
+      "text": "Athletes become symbols beyond results; Usain Bolt is remembered for 100m world record era, illustrating sprint charisma in how media narratives link performance to identity and social change.",
+      "confidence": 0.91,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-180",
+      "text": "Athletes become symbols beyond results; Simone Biles is remembered for difficulty innovation, illustrating gymnastics safety advocacy in how media narratives link performance to identity and social change.",
+      "confidence": 0.87,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-181",
+      "text": "Athletes become symbols beyond results; Lionel Messi is remembered for Ballon d'Or debates, illustrating global icon in how media narratives link performance to identity and social change.",
+      "confidence": 0.97,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-182",
+      "text": "Athletes become symbols beyond results; Cristiano Ronaldo is remembered for fitness longevity, illustrating brand empire in how media narratives link performance to identity and social change.",
+      "confidence": 0.92,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-183",
+      "text": "Athletes become symbols beyond results; LeBron James is remembered for NBA longevity, illustrating business portfolio in how media narratives link performance to identity and social change.",
+      "confidence": 0.95,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-184",
+      "text": "Athletes become symbols beyond results; Tom Brady is remembered for NFL championships, illustrating preparation culture in how media narratives link performance to identity and social change.",
+      "confidence": 0.92,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-185",
+      "text": "Athletes become symbols beyond results; Jackie Robinson is remembered for barrier breaking, illustrating civil rights legacy in how media narratives link performance to identity and social change.",
+      "confidence": 0.89,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-186",
+      "text": "Athletes become symbols beyond results; Muhammad Ali is remembered for cultural impact, illustrating anti-war stance in how media narratives link performance to identity and social change.",
+      "confidence": 0.97,
+      "tags": [
+        "athletes",
+        "legacy",
+        "culture"
+      ]
+    },
+    {
+      "id": "sport-187",
+      "text": "Sports records encode rules, technology, and era context; marathon world bests interacts with course eligibility, affecting record ratification when fans compare athletes across generations with fairness debates.",
+      "confidence": 0.99,
+      "tags": [
+        "records",
+        "milestones",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-188",
+      "text": "Sports records encode rules, technology, and era context; swimming textile suits interacts with post-2009 rules, affecting record books when fans compare athletes across generations with fairness debates.",
+      "confidence": 0.88,
+      "tags": [
+        "records",
+        "milestones",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-189",
+      "text": "Sports records encode rules, technology, and era context; high jump world marks interacts with wind gauges, affecting validation when fans compare athletes across generations with fairness debates.",
+      "confidence": 0.93,
+      "tags": [
+        "records",
+        "milestones",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-190",
+      "text": "Sports records encode rules, technology, and era context; triple jump phases interacts with hop step jump, affecting measurement precision when fans compare athletes across generations with fairness debates.",
+      "confidence": 0.9,
+      "tags": [
+        "records",
+        "milestones",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-191",
+      "text": "Sports records encode rules, technology, and era context; weightlifting totals interacts with bodyweight classes, affecting anti-doping when fans compare athletes across generations with fairness debates.",
+      "confidence": 0.98,
+      "tags": [
+        "records",
+        "milestones",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-192",
+      "text": "Sports records encode rules, technology, and era context; pole vault heights interacts with material limits, affecting safety when fans compare athletes across generations with fairness debates.",
+      "confidence": 0.92,
+      "tags": [
+        "records",
+        "milestones",
+        "history"
+      ]
+    },
+    {
+      "id": "sport-193",
+      "text": "Sports governance balances commercial growth with athlete rights; IOC ethics faces host city votes, influencing reform after scandals as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-194",
+      "text": "Sports governance balances commercial growth with athlete rights; FIFA congress faces development funds, influencing audit pressures as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-195",
+      "text": "Sports governance balances commercial growth with athlete rights; NCAA governance faces amateurism model, influencing litigation as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.89,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-196",
+      "text": "Sports governance balances commercial growth with athlete rights; WADA independence faces funding mix, influencing credibility as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.96,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-197",
+      "text": "Sports governance balances commercial growth with athlete rights; national Olympic committees faces selection criteria, influencing appeals as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.91,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-198",
+      "text": "Sports governance balances commercial growth with athlete rights; professional unions faces CBAs, influencing strike leverage as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.98,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-199",
+      "text": "Sports governance balances commercial growth with athlete rights; referee unions faces assignment systems, influencing accountability as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.92,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sport-200",
+      "text": "Sports governance balances commercial growth with athlete rights; anti-harassment policies faces SafeSport, influencing youth protection as stakeholders demand transparency and independent oversight.",
+      "confidence": 0.96,
+      "tags": [
+        "governance",
+        "policy",
+        "ethics"
+      ]
+    }
+  ]
+}

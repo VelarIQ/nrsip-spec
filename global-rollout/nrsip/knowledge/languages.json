@@ -1,0 +1,2006 @@
+{
+  "domain": "languages",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "lang-001",
+      "text": "Indo-European comparative linguistics helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "indo-european"
+      ]
+    },
+    {
+      "id": "lang-002",
+      "text": "Indo-European comparative linguistics foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "indo-european"
+      ]
+    },
+    {
+      "id": "lang-003",
+      "text": "Indo-European comparative linguistics connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "indo-european"
+      ]
+    },
+    {
+      "id": "lang-004",
+      "text": "Indo-European comparative linguistics intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "indo-european"
+      ]
+    },
+    {
+      "id": "lang-005",
+      "text": "Indo-European comparative linguistics matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "indo-european"
+      ]
+    },
+    {
+      "id": "lang-006",
+      "text": "Germanic language history helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "germanic"
+      ]
+    },
+    {
+      "id": "lang-007",
+      "text": "Germanic language history foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "germanic"
+      ]
+    },
+    {
+      "id": "lang-008",
+      "text": "Germanic language history connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "germanic"
+      ]
+    },
+    {
+      "id": "lang-009",
+      "text": "Germanic language history intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "germanic"
+      ]
+    },
+    {
+      "id": "lang-010",
+      "text": "Germanic language history matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "germanic"
+      ]
+    },
+    {
+      "id": "lang-011",
+      "text": "Romance language diversification helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "romance"
+      ]
+    },
+    {
+      "id": "lang-012",
+      "text": "Romance language diversification foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "romance"
+      ]
+    },
+    {
+      "id": "lang-013",
+      "text": "Romance language diversification connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "romance"
+      ]
+    },
+    {
+      "id": "lang-014",
+      "text": "Romance language diversification intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "romance"
+      ]
+    },
+    {
+      "id": "lang-015",
+      "text": "Romance language diversification matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "romance"
+      ]
+    },
+    {
+      "id": "lang-016",
+      "text": "Indo-Aryan languages and registers help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "indo-aryan"
+      ]
+    },
+    {
+      "id": "lang-017",
+      "text": "Indo-Aryan languages and registers foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "indo-aryan"
+      ]
+    },
+    {
+      "id": "lang-018",
+      "text": "Indo-Aryan languages and registers connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "indo-aryan"
+      ]
+    },
+    {
+      "id": "lang-019",
+      "text": "Indo-Aryan languages and registers intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "indo-aryan"
+      ]
+    },
+    {
+      "id": "lang-020",
+      "text": "Indo-Aryan languages and registers matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "indo-aryan"
+      ]
+    },
+    {
+      "id": "lang-021",
+      "text": "Balto-Slavic phonology and accent help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "balto-slavic"
+      ]
+    },
+    {
+      "id": "lang-022",
+      "text": "Balto-Slavic phonology and accent foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "balto-slavic"
+      ]
+    },
+    {
+      "id": "lang-023",
+      "text": "Balto-Slavic phonology and accent connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "balto-slavic"
+      ]
+    },
+    {
+      "id": "lang-024",
+      "text": "Balto-Slavic phonology and accent intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "balto-slavic"
+      ]
+    },
+    {
+      "id": "lang-025",
+      "text": "Balto-Slavic phonology and accent matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "balto-slavic"
+      ]
+    },
+    {
+      "id": "lang-026",
+      "text": "Celtic survivals and revitalization help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "celtic"
+      ]
+    },
+    {
+      "id": "lang-027",
+      "text": "Celtic survivals and revitalization foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "celtic"
+      ]
+    },
+    {
+      "id": "lang-028",
+      "text": "Celtic survivals and revitalization connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "celtic"
+      ]
+    },
+    {
+      "id": "lang-029",
+      "text": "Celtic survivals and revitalization intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "celtic"
+      ]
+    },
+    {
+      "id": "lang-030",
+      "text": "Celtic survivals and revitalization matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "celtic"
+      ]
+    },
+    {
+      "id": "lang-031",
+      "text": "Ancient Greek and its continuous tradition help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "ancient"
+      ]
+    },
+    {
+      "id": "lang-032",
+      "text": "Ancient Greek and its continuous tradition foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "ancient"
+      ]
+    },
+    {
+      "id": "lang-033",
+      "text": "Ancient Greek and its continuous tradition connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "ancient"
+      ]
+    },
+    {
+      "id": "lang-034",
+      "text": "Ancient Greek and its continuous tradition intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "ancient"
+      ]
+    },
+    {
+      "id": "lang-035",
+      "text": "Ancient Greek and its continuous tradition matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "ancient"
+      ]
+    },
+    {
+      "id": "lang-036",
+      "text": "Persian and Iranian language varieties help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "persian"
+      ]
+    },
+    {
+      "id": "lang-037",
+      "text": "Persian and Iranian language varieties foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "persian"
+      ]
+    },
+    {
+      "id": "lang-038",
+      "text": "Persian and Iranian language varieties connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "persian"
+      ]
+    },
+    {
+      "id": "lang-039",
+      "text": "Persian and Iranian language varieties intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "persian"
+      ]
+    },
+    {
+      "id": "lang-040",
+      "text": "Persian and Iranian language varieties matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "persian"
+      ]
+    },
+    {
+      "id": "lang-041",
+      "text": "Sanskrit and classical South Asian philology help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "sanskrit"
+      ]
+    },
+    {
+      "id": "lang-042",
+      "text": "Sanskrit and classical South Asian philology foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "sanskrit"
+      ]
+    },
+    {
+      "id": "lang-043",
+      "text": "Sanskrit and classical South Asian philology connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "sanskrit"
+      ]
+    },
+    {
+      "id": "lang-044",
+      "text": "Sanskrit and classical South Asian philology intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "sanskrit"
+      ]
+    },
+    {
+      "id": "lang-045",
+      "text": "Sanskrit and classical South Asian philology matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "sanskrit"
+      ]
+    },
+    {
+      "id": "lang-046",
+      "text": "Sino-Tibetan typology beyond Mandarin helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "sino-tibetan"
+      ]
+    },
+    {
+      "id": "lang-047",
+      "text": "Sino-Tibetan typology beyond Mandarin foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "sino-tibetan"
+      ]
+    },
+    {
+      "id": "lang-048",
+      "text": "Sino-Tibetan typology beyond Mandarin connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "sino-tibetan"
+      ]
+    },
+    {
+      "id": "lang-049",
+      "text": "Sino-Tibetan typology beyond Mandarin intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "sino-tibetan"
+      ]
+    },
+    {
+      "id": "lang-050",
+      "text": "Sino-Tibetan typology beyond Mandarin matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "sino-tibetan"
+      ]
+    },
+    {
+      "id": "lang-051",
+      "text": "Mandarin tones and syllable structure help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "mandarin"
+      ]
+    },
+    {
+      "id": "lang-052",
+      "text": "Mandarin tones and syllable structure foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "mandarin"
+      ]
+    },
+    {
+      "id": "lang-053",
+      "text": "Mandarin tones and syllable structure connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "mandarin"
+      ]
+    },
+    {
+      "id": "lang-054",
+      "text": "Mandarin tones and syllable structure intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "mandarin"
+      ]
+    },
+    {
+      "id": "lang-055",
+      "text": "Mandarin tones and syllable structure matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "mandarin"
+      ]
+    },
+    {
+      "id": "lang-056",
+      "text": "Cantonese and Yue dialect complexes help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "cantonese"
+      ]
+    },
+    {
+      "id": "lang-057",
+      "text": "Cantonese and Yue dialect complexes foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "cantonese"
+      ]
+    },
+    {
+      "id": "lang-058",
+      "text": "Cantonese and Yue dialect complexes connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "cantonese"
+      ]
+    },
+    {
+      "id": "lang-059",
+      "text": "Cantonese and Yue dialect complexes intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "cantonese"
+      ]
+    },
+    {
+      "id": "lang-060",
+      "text": "Cantonese and Yue dialect complexes matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "cantonese"
+      ]
+    },
+    {
+      "id": "lang-061",
+      "text": "Tibetan literary and spoken forms help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "tibetan"
+      ]
+    },
+    {
+      "id": "lang-062",
+      "text": "Tibetan literary and spoken forms foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "tibetan"
+      ]
+    },
+    {
+      "id": "lang-063",
+      "text": "Tibetan literary and spoken forms connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "tibetan"
+      ]
+    },
+    {
+      "id": "lang-064",
+      "text": "Tibetan literary and spoken forms intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "tibetan"
+      ]
+    },
+    {
+      "id": "lang-065",
+      "text": "Tibetan literary and spoken forms matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "tibetan"
+      ]
+    },
+    {
+      "id": "lang-066",
+      "text": "Burmese and Lolo-Burmese comparisons help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "burmese"
+      ]
+    },
+    {
+      "id": "lang-067",
+      "text": "Burmese and Lolo-Burmese comparisons foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "burmese"
+      ]
+    },
+    {
+      "id": "lang-068",
+      "text": "Burmese and Lolo-Burmese comparisons connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "burmese"
+      ]
+    },
+    {
+      "id": "lang-069",
+      "text": "Burmese and Lolo-Burmese comparisons intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "burmese"
+      ]
+    },
+    {
+      "id": "lang-070",
+      "text": "Burmese and Lolo-Burmese comparisons matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "burmese"
+      ]
+    },
+    {
+      "id": "lang-071",
+      "text": "Afro-Asiatic morphological root patterns helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "afro-asiatic"
+      ]
+    },
+    {
+      "id": "lang-072",
+      "text": "Afro-Asiatic morphological root patterns foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "afro-asiatic"
+      ]
+    },
+    {
+      "id": "lang-073",
+      "text": "Afro-Asiatic morphological root patterns connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "afro-asiatic"
+      ]
+    },
+    {
+      "id": "lang-074",
+      "text": "Afro-Asiatic morphological root patterns intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "afro-asiatic"
+      ]
+    },
+    {
+      "id": "lang-075",
+      "text": "Afro-Asiatic morphological root patterns matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "afro-asiatic"
+      ]
+    },
+    {
+      "id": "lang-076",
+      "text": "Arabic diglossia and dialect geography help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "arabic"
+      ]
+    },
+    {
+      "id": "lang-077",
+      "text": "Arabic diglossia and dialect geography foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "arabic"
+      ]
+    },
+    {
+      "id": "lang-078",
+      "text": "Arabic diglossia and dialect geography connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "arabic"
+      ]
+    },
+    {
+      "id": "lang-079",
+      "text": "Arabic diglossia and dialect geography intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "arabic"
+      ]
+    },
+    {
+      "id": "lang-080",
+      "text": "Arabic diglossia and dialect geography matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "arabic"
+      ]
+    },
+    {
+      "id": "lang-081",
+      "text": "Modern Hebrew revival and standardization help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "modern"
+      ]
+    },
+    {
+      "id": "lang-082",
+      "text": "Modern Hebrew revival and standardization foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "modern"
+      ]
+    },
+    {
+      "id": "lang-083",
+      "text": "Modern Hebrew revival and standardization connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "modern"
+      ]
+    },
+    {
+      "id": "lang-084",
+      "text": "Modern Hebrew revival and standardization intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "modern"
+      ]
+    },
+    {
+      "id": "lang-085",
+      "text": "Modern Hebrew revival and standardization matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "modern"
+      ]
+    },
+    {
+      "id": "lang-086",
+      "text": "Amharic and Ethiopic script traditions help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "amharic"
+      ]
+    },
+    {
+      "id": "lang-087",
+      "text": "Amharic and Ethiopic script traditions foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "amharic"
+      ]
+    },
+    {
+      "id": "lang-088",
+      "text": "Amharic and Ethiopic script traditions connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "amharic"
+      ]
+    },
+    {
+      "id": "lang-089",
+      "text": "Amharic and Ethiopic script traditions intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "amharic"
+      ]
+    },
+    {
+      "id": "lang-090",
+      "text": "Amharic and Ethiopic script traditions matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "amharic"
+      ]
+    },
+    {
+      "id": "lang-091",
+      "text": "Berber languages in North Africa helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "berber"
+      ]
+    },
+    {
+      "id": "lang-092",
+      "text": "Berber languages in North Africa foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "berber"
+      ]
+    },
+    {
+      "id": "lang-093",
+      "text": "Berber languages in North Africa connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "berber"
+      ]
+    },
+    {
+      "id": "lang-094",
+      "text": "Berber languages in North Africa intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "berber"
+      ]
+    },
+    {
+      "id": "lang-095",
+      "text": "Berber languages in North Africa matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "berber"
+      ]
+    },
+    {
+      "id": "lang-096",
+      "text": "Niger-Congo noun class systems helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "niger-congo"
+      ]
+    },
+    {
+      "id": "lang-097",
+      "text": "Niger-Congo noun class systems foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "niger-congo"
+      ]
+    },
+    {
+      "id": "lang-098",
+      "text": "Niger-Congo noun class systems connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "niger-congo"
+      ]
+    },
+    {
+      "id": "lang-099",
+      "text": "Niger-Congo noun class systems intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "niger-congo"
+      ]
+    },
+    {
+      "id": "lang-100",
+      "text": "Niger-Congo noun class systems matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "niger-congo"
+      ]
+    },
+    {
+      "id": "lang-101",
+      "text": "Swahili as a regional lingua franca helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "swahili"
+      ]
+    },
+    {
+      "id": "lang-102",
+      "text": "Swahili as a regional lingua franca foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "swahili"
+      ]
+    },
+    {
+      "id": "lang-103",
+      "text": "Swahili as a regional lingua franca connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "swahili"
+      ]
+    },
+    {
+      "id": "lang-104",
+      "text": "Swahili as a regional lingua franca intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "swahili"
+      ]
+    },
+    {
+      "id": "lang-105",
+      "text": "Swahili as a regional lingua franca matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "swahili"
+      ]
+    },
+    {
+      "id": "lang-106",
+      "text": "Yoruba tone and oral literature help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "yoruba"
+      ]
+    },
+    {
+      "id": "lang-107",
+      "text": "Yoruba tone and oral literature foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "yoruba"
+      ]
+    },
+    {
+      "id": "lang-108",
+      "text": "Yoruba tone and oral literature connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "yoruba"
+      ]
+    },
+    {
+      "id": "lang-109",
+      "text": "Yoruba tone and oral literature intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "yoruba"
+      ]
+    },
+    {
+      "id": "lang-110",
+      "text": "Yoruba tone and oral literature matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "yoruba"
+      ]
+    },
+    {
+      "id": "lang-111",
+      "text": "Zulu and Nguni consonant patterns help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "zulu"
+      ]
+    },
+    {
+      "id": "lang-112",
+      "text": "Zulu and Nguni consonant patterns foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "zulu"
+      ]
+    },
+    {
+      "id": "lang-113",
+      "text": "Zulu and Nguni consonant patterns connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "zulu"
+      ]
+    },
+    {
+      "id": "lang-114",
+      "text": "Zulu and Nguni consonant patterns intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "zulu"
+      ]
+    },
+    {
+      "id": "lang-115",
+      "text": "Zulu and Nguni consonant patterns matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "zulu"
+      ]
+    },
+    {
+      "id": "lang-116",
+      "text": "Austronesian migration and lexical evidence help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "austronesian"
+      ]
+    },
+    {
+      "id": "lang-117",
+      "text": "Austronesian migration and lexical evidence foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "austronesian"
+      ]
+    },
+    {
+      "id": "lang-118",
+      "text": "Austronesian migration and lexical evidence connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "austronesian"
+      ]
+    },
+    {
+      "id": "lang-119",
+      "text": "Austronesian migration and lexical evidence intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "austronesian"
+      ]
+    },
+    {
+      "id": "lang-120",
+      "text": "Austronesian migration and lexical evidence matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "austronesian"
+      ]
+    },
+    {
+      "id": "lang-121",
+      "text": "Malay and Indonesian standardization help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "malay"
+      ]
+    },
+    {
+      "id": "lang-122",
+      "text": "Malay and Indonesian standardization foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "malay"
+      ]
+    },
+    {
+      "id": "lang-123",
+      "text": "Malay and Indonesian standardization connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "malay"
+      ]
+    },
+    {
+      "id": "lang-124",
+      "text": "Malay and Indonesian standardization intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "malay"
+      ]
+    },
+    {
+      "id": "lang-125",
+      "text": "Malay and Indonesian standardization matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "malay"
+      ]
+    },
+    {
+      "id": "lang-126",
+      "text": "Tagalog and Philippine language diversity help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "tagalog"
+      ]
+    },
+    {
+      "id": "lang-127",
+      "text": "Tagalog and Philippine language diversity foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "tagalog"
+      ]
+    },
+    {
+      "id": "lang-128",
+      "text": "Tagalog and Philippine language diversity connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "tagalog"
+      ]
+    },
+    {
+      "id": "lang-129",
+      "text": "Tagalog and Philippine language diversity intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "tagalog"
+      ]
+    },
+    {
+      "id": "lang-130",
+      "text": "Tagalog and Philippine language diversity matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "tagalog"
+      ]
+    },
+    {
+      "id": "lang-131",
+      "text": "Polynesian sound change and reconstruction help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "polynesian"
+      ]
+    },
+    {
+      "id": "lang-132",
+      "text": "Polynesian sound change and reconstruction foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "polynesian"
+      ]
+    },
+    {
+      "id": "lang-133",
+      "text": "Polynesian sound change and reconstruction connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "polynesian"
+      ]
+    },
+    {
+      "id": "lang-134",
+      "text": "Polynesian sound change and reconstruction intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "polynesian"
+      ]
+    },
+    {
+      "id": "lang-135",
+      "text": "Polynesian sound change and reconstruction matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "polynesian"
+      ]
+    },
+    {
+      "id": "lang-136",
+      "text": "Japanese honorifics and pitch accent help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "japanese"
+      ]
+    },
+    {
+      "id": "lang-137",
+      "text": "Japanese honorifics and pitch accent foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "japanese"
+      ]
+    },
+    {
+      "id": "lang-138",
+      "text": "Japanese honorifics and pitch accent connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "japanese"
+      ]
+    },
+    {
+      "id": "lang-139",
+      "text": "Japanese honorifics and pitch accent intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "japanese"
+      ]
+    },
+    {
+      "id": "lang-140",
+      "text": "Japanese honorifics and pitch accent matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "japanese"
+      ]
+    },
+    {
+      "id": "lang-141",
+      "text": "Korean morphosyntax and politeness levels help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "korean"
+      ]
+    },
+    {
+      "id": "lang-142",
+      "text": "Korean morphosyntax and politeness levels foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "korean"
+      ]
+    },
+    {
+      "id": "lang-143",
+      "text": "Korean morphosyntax and politeness levels connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "korean"
+      ]
+    },
+    {
+      "id": "lang-144",
+      "text": "Korean morphosyntax and politeness levels intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "korean"
+      ]
+    },
+    {
+      "id": "lang-145",
+      "text": "Korean morphosyntax and politeness levels matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "korean"
+      ]
+    },
+    {
+      "id": "lang-146",
+      "text": "Vietnamese tonogenesis and contact layers help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "lang-147",
+      "text": "Vietnamese tonogenesis and contact layers foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "lang-148",
+      "text": "Vietnamese tonogenesis and contact layers connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "lang-149",
+      "text": "Vietnamese tonogenesis and contact layers intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "lang-150",
+      "text": "Vietnamese tonogenesis and contact layers matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "lang-151",
+      "text": "Dravidian historical linguistics helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "dravidian"
+      ]
+    },
+    {
+      "id": "lang-152",
+      "text": "Dravidian historical linguistics foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "dravidian"
+      ]
+    },
+    {
+      "id": "lang-153",
+      "text": "Dravidian historical linguistics connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "dravidian"
+      ]
+    },
+    {
+      "id": "lang-154",
+      "text": "Dravidian historical linguistics intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "dravidian"
+      ]
+    },
+    {
+      "id": "lang-155",
+      "text": "Dravidian historical linguistics matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "dravidian"
+      ]
+    },
+    {
+      "id": "lang-156",
+      "text": "Turkic vowel harmony and agglutination help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "turkic"
+      ]
+    },
+    {
+      "id": "lang-157",
+      "text": "Turkic vowel harmony and agglutination foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "turkic"
+      ]
+    },
+    {
+      "id": "lang-158",
+      "text": "Turkic vowel harmony and agglutination connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "turkic"
+      ]
+    },
+    {
+      "id": "lang-159",
+      "text": "Turkic vowel harmony and agglutination intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "turkic"
+      ]
+    },
+    {
+      "id": "lang-160",
+      "text": "Turkic vowel harmony and agglutination matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "turkic"
+      ]
+    },
+    {
+      "id": "lang-161",
+      "text": "Finnish and Uralic comparative evidence help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "finnish"
+      ]
+    },
+    {
+      "id": "lang-162",
+      "text": "Finnish and Uralic comparative evidence foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "finnish"
+      ]
+    },
+    {
+      "id": "lang-163",
+      "text": "Finnish and Uralic comparative evidence connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "finnish"
+      ]
+    },
+    {
+      "id": "lang-164",
+      "text": "Finnish and Uralic comparative evidence intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "finnish"
+      ]
+    },
+    {
+      "id": "lang-165",
+      "text": "Finnish and Uralic comparative evidence matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "finnish"
+      ]
+    },
+    {
+      "id": "lang-166",
+      "text": "Hungarian within Uralic and areal contact help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "hungarian"
+      ]
+    },
+    {
+      "id": "lang-167",
+      "text": "Hungarian within Uralic and areal contact foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "hungarian"
+      ]
+    },
+    {
+      "id": "lang-168",
+      "text": "Hungarian within Uralic and areal contact connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "hungarian"
+      ]
+    },
+    {
+      "id": "lang-169",
+      "text": "Hungarian within Uralic and areal contact intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "hungarian"
+      ]
+    },
+    {
+      "id": "lang-170",
+      "text": "Hungarian within Uralic and areal contact matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "hungarian"
+      ]
+    },
+    {
+      "id": "lang-171",
+      "text": "Basque as a language isolate in Europe helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "basque"
+      ]
+    },
+    {
+      "id": "lang-172",
+      "text": "Basque as a language isolate in Europe foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "basque"
+      ]
+    },
+    {
+      "id": "lang-173",
+      "text": "Basque as a language isolate in Europe connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "basque"
+      ]
+    },
+    {
+      "id": "lang-174",
+      "text": "Basque as a language isolate in Europe intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "basque"
+      ]
+    },
+    {
+      "id": "lang-175",
+      "text": "Basque as a language isolate in Europe matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "basque"
+      ]
+    },
+    {
+      "id": "lang-176",
+      "text": "English globalization and World Englishes help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "english"
+      ]
+    },
+    {
+      "id": "lang-177",
+      "text": "English globalization and World Englishes foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "english"
+      ]
+    },
+    {
+      "id": "lang-178",
+      "text": "English globalization and World Englishes connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "english"
+      ]
+    },
+    {
+      "id": "lang-179",
+      "text": "English globalization and World Englishes intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "english"
+      ]
+    },
+    {
+      "id": "lang-180",
+      "text": "English globalization and World Englishes matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "english"
+      ]
+    },
+    {
+      "id": "lang-181",
+      "text": "Spanish in the Americas and contact varieties help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "spanish"
+      ]
+    },
+    {
+      "id": "lang-182",
+      "text": "Spanish in the Americas and contact varieties foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "spanish"
+      ]
+    },
+    {
+      "id": "lang-183",
+      "text": "Spanish in the Americas and contact varieties connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "spanish"
+      ]
+    },
+    {
+      "id": "lang-184",
+      "text": "Spanish in the Americas and contact varieties intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "spanish"
+      ]
+    },
+    {
+      "id": "lang-185",
+      "text": "Spanish in the Americas and contact varieties matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "spanish"
+      ]
+    },
+    {
+      "id": "lang-186",
+      "text": "French in Africa and language policy help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "french"
+      ]
+    },
+    {
+      "id": "lang-187",
+      "text": "French in Africa and language policy foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.92,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "french"
+      ]
+    },
+    {
+      "id": "lang-188",
+      "text": "French in Africa and language policy connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.99,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "french"
+      ]
+    },
+    {
+      "id": "lang-189",
+      "text": "French in Africa and language policy intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.91,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "french"
+      ]
+    },
+    {
+      "id": "lang-190",
+      "text": "French in Africa and language policy matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.98,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "french"
+      ]
+    },
+    {
+      "id": "lang-191",
+      "text": "Hindi–Urdu pluricentric standards helps linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "hindi–urdu"
+      ]
+    },
+    {
+      "id": "lang-192",
+      "text": "Hindi–Urdu pluricentric standards foregrounds morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.97,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "hindi–urdu"
+      ]
+    },
+    {
+      "id": "lang-193",
+      "text": "Hindi–Urdu pluricentric standards connects to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.89,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "hindi–urdu"
+      ]
+    },
+    {
+      "id": "lang-194",
+      "text": "Hindi–Urdu pluricentric standards intersects sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.96,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "hindi–urdu"
+      ]
+    },
+    {
+      "id": "lang-195",
+      "text": "Hindi–Urdu pluricentric standards matters for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.88,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "hindi–urdu"
+      ]
+    },
+    {
+      "id": "lang-196",
+      "text": "Portuguese across continents and creoles help linguists test hypotheses about sound change, relatedness, and borrowing, while descriptive grammars and corpora make patterns legible for education, speech technology, and community language planning worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "languages",
+        "phonology-writing",
+        "portuguese"
+      ]
+    },
+    {
+      "id": "lang-197",
+      "text": "Portuguese across continents and creoles foreground morphology, syntax, and agreement phenomena that psycholinguists probe in comprehension experiments, revealing how memory, prediction, and pragmatic inference interact during real-time sentence processing in diverse populations.",
+      "confidence": 0.87,
+      "tags": [
+        "languages",
+        "morphology-syntax",
+        "portuguese"
+      ]
+    },
+    {
+      "id": "lang-198",
+      "text": "Portuguese across continents and creoles connect to semantics and pragmatics through deixis, implicature, and information structure, clarifying how speakers negotiate meaning across contexts from courtroom testimony to casual conversation and online discourse.",
+      "confidence": 0.94,
+      "tags": [
+        "languages",
+        "semantics-pragmatics",
+        "portuguese"
+      ]
+    },
+    {
+      "id": "lang-199",
+      "text": "Portuguese across continents and creoles intersect sociolinguistic questions about dialect, identity, and inequality, motivating surveys of variation, language attitudes, and policies affecting schooling, hiring, and media representation in multilingual societies.",
+      "confidence": 0.86,
+      "tags": [
+        "languages",
+        "sociolinguistics",
+        "portuguese"
+      ]
+    },
+    {
+      "id": "lang-200",
+      "text": "Portuguese across continents and creoles matter for writing systems, literacy, and computational linguistics, informing font design, OCR, tokenization choices, and machine translation architectures that must respect morphology, segmentation, and script-specific ambiguities.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "computation-nlp",
+        "portuguese"
+      ]
+    }
+  ]
+}

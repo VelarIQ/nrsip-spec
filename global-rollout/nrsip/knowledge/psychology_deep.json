@@ -1,0 +1,4861 @@
+{
+  "domain": "psychology_deep",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "psyd-001",
+      "text": "This pack extends general psychology knowledge with deeper coverage of cognition, development, social processes, personality, motivation, emotion, learning, schools of thought, classic experiments, and therapy modalities; it is informational and not a substitute for clinical care.",
+      "confidence": 0.92,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "psyd-002",
+      "text": "Psychology integrates biological, cognitive, behavioral, social, developmental, and cultural perspectives in studying human and nonhuman behavior and mental processes.",
+      "confidence": 0.92,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "psyd-003",
+      "text": "Most psychological findings are probabilistic generalizations across populations and may not predict any particular individual; replication and effect size estimation are central to interpreting evidence.",
+      "confidence": 0.92,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "psyd-004",
+      "text": "Cognitive psychology studies internal mental processes including perception, attention, memory, language, problem-solving, reasoning, and decision-making.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-005",
+      "text": "Bottom-up processing builds perception from sensory input, while top-down processing uses prior knowledge and expectations to interpret incoming data.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-006",
+      "text": "Information processing models conceptualize cognition as input, encoding, storage, retrieval, and output through limited-capacity systems.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-007",
+      "text": "Selective attention filters environmental input; Broadbent's filter model and Treisman's attenuation model offer different accounts of how unattended information is processed.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-008",
+      "text": "Cocktail party effect shows the auditory system can monitor unattended channels for personally relevant information such as one's own name.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-009",
+      "text": "Divided attention performance declines when tasks compete for the same modality or processing resources, predicted by multiple resource theory.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-010",
+      "text": "Attentional blink describes the brief period after detecting one target during which a second target is missed in rapid serial visual presentation.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-011",
+      "text": "Inattentional blindness occurs when attention is captured by one task and an obvious unexpected stimulus (e.g., gorilla in the basketball video) is not perceived.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-012",
+      "text": "Change blindness is the failure to detect substantial changes in a visual scene across saccades, blinks, or interruptions.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-013",
+      "text": "Stroop effect demonstrates interference between automatic word-reading and controlled color-naming and is widely used to index executive control.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-014",
+      "text": "Posner cueing paradigm shows attention can be oriented covertly without eye movement, indexed by faster responses at validly cued locations.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-015",
+      "text": "Working memory (Baddeley & Hitch) consists of central executive, phonological loop, visuospatial sketchpad, and episodic buffer.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-016",
+      "text": "Phonological loop holds verbal information through subvocal rehearsal; word length effect and articulatory suppression support this component.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-017",
+      "text": "Visuospatial sketchpad maintains visual and spatial information for manipulation in tasks like mental rotation.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-018",
+      "text": "Central executive coordinates attention, switches tasks, and integrates information across the slave systems.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-019",
+      "text": "Episodic buffer integrates information from working memory components and long-term memory into coherent representations.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-020",
+      "text": "Sensory memory holds incoming sensory information very briefly; iconic memory (visual) lasts about 250 ms (Sperling), echoic memory (auditory) lasts 2-4 seconds.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-021",
+      "text": "Short-term memory holds approximately 4 items in modern estimates rather than the older 7±2 figure when chunking is controlled.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-022",
+      "text": "Chunking groups items into meaningful units to expand effective short-term memory capacity (Miller, 1956; Ericsson on expert memory).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-023",
+      "text": "Long-term memory is divided into declarative (explicit: episodic and semantic) and non-declarative (implicit: procedural, priming, conditioning).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-024",
+      "text": "Episodic memory (Tulving) stores autobiographical events tied to time and place; semantic memory stores general knowledge independent of personal context.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-025",
+      "text": "Procedural memory underlies skills and habits and is preserved in many amnesic syndromes that disrupt declarative memory.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-026",
+      "text": "Priming is a change in response to a stimulus due to prior exposure to a related stimulus, often without conscious awareness.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-027",
+      "text": "Levels of processing framework (Craik & Lockhart) holds that deeper semantic encoding produces more durable memories than shallow perceptual encoding.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-028",
+      "text": "Encoding specificity principle states that retrieval is best when conditions at retrieval match those at encoding (context, mood, state).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-029",
+      "text": "Spacing effect shows distributed practice produces better long-term retention than massed practice of equal duration.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-030",
+      "text": "Testing effect (retrieval practice) shows that actively retrieving information enhances retention more than re-reading it.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-031",
+      "text": "Generation effect shows information generated by the learner is remembered better than passively read information.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-032",
+      "text": "Serial position effect produces primacy and recency components in free recall; recency is sensitive to immediate distraction while primacy reflects rehearsal.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-033",
+      "text": "Forgetting curve (Ebbinghaus) shows rapid initial loss followed by slower decline; spaced reactivation flattens the curve.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-034",
+      "text": "Interference theory of forgetting includes proactive interference (old learning impedes new) and retroactive interference (new learning impedes old).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-035",
+      "text": "Retrograde amnesia is loss of memories formed before injury; anterograde amnesia is failure to form new memories after injury.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-036",
+      "text": "Patient H.M. (Henry Molaison) following bilateral medial temporal lobe resection demonstrated severe anterograde amnesia with preserved STM and procedural learning.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-037",
+      "text": "Reconsolidation is the post-retrieval restabilization of a memory trace and provides a window during which memories may be modified.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-038",
+      "text": "Source monitoring errors occur when the origin of remembered information is misattributed (e.g., misremembering a suggestion as a personal experience).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-039",
+      "text": "Misinformation effect (Loftus) shows that post-event information can alter eyewitness memory, with leading questions producing systematic distortions.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-040",
+      "text": "False memories can be experimentally induced (e.g., DRM paradigm) showing memory reconstructive processes that produce errors with high confidence.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-041",
+      "text": "Flashbulb memories for emotionally significant events feel vivid and confident but are not necessarily more accurate over time than ordinary memories.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-042",
+      "text": "Mood-congruent recall biases retrieval toward memories matching current emotional state, contributing to depressive cognition.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-043",
+      "text": "Method of loci (memory palace) leverages spatial memory to enhance recall of arbitrary lists and is used by memory athletes.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-044",
+      "text": "Visual perception involves sensation through the retina, transmission via lateral geniculate nucleus to V1, with parallel ventral (what) and dorsal (where/how) processing streams.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-045",
+      "text": "Gestalt principles of perceptual organization include proximity, similarity, continuity, closure, common fate, and figure-ground.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-046",
+      "text": "Depth cues include monocular cues (linear perspective, texture gradient, interposition, relative size, motion parallax) and binocular cues (retinal disparity, convergence).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-047",
+      "text": "Perceptual constancies maintain stable perception of size, shape, color, and brightness despite changes in retinal image.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-048",
+      "text": "Müller-Lyer, Ponzo, Ames room, and Necker cube illusions illustrate constructive and inferential aspects of perception.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-049",
+      "text": "McGurk effect demonstrates audiovisual integration in speech perception, where seen mouth movements can alter heard phonemes.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-050",
+      "text": "Phantom limb sensations following amputation reflect cortical reorganization and ongoing somatosensory representation of the missing limb.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-051",
+      "text": "Language comprises phonology, morphology, syntax, semantics, and pragmatics studied in psycholinguistics.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-052",
+      "text": "Critical period hypothesis (Lenneberg) proposes a window for language acquisition; cases like Genie suggest substantial impairment when first-language exposure is delayed.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-053",
+      "text": "Universal Grammar (Chomsky) posits innate grammatical principles; statistical learning and usage-based theories propose powerful general learning mechanisms instead.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-054",
+      "text": "Bilingualism is associated with executive function advantages in some studies; effects are smaller and more nuanced in newer meta-analyses.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-055",
+      "text": "Linguistic relativity (Sapir-Whorf) holds that language influences thought; modern weak versions are supported (e.g., color and spatial categories) while strong versions are not.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-056",
+      "text": "Aphasia includes Broca's (nonfluent, agrammatic, with comprehension relatively spared) and Wernicke's (fluent but meaningless, with poor comprehension), among many other patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-057",
+      "text": "Concepts can be represented as prototypes (best examples), exemplars (specific instances), or theory-based knowledge structures.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-058",
+      "text": "Categorization research distinguishes basic level (most informative, e.g., chair) from superordinate (furniture) and subordinate (recliner) levels.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-059",
+      "text": "Problem-solving phases include problem identification, representation, strategy selection, execution, and evaluation.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-060",
+      "text": "Functional fixedness (Duncker's candle problem) is the tendency to use objects only in their familiar functions, blocking creative problem-solving.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-061",
+      "text": "Mental set is the tendency to apply previously successful strategies to new problems even when better solutions exist.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-062",
+      "text": "Insight problems are solved by sudden restructuring rather than incremental search and are associated with right anterior temporal activation in fMRI studies.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-063",
+      "text": "Algorithms guarantee solutions if they exist but may be slow; heuristics are faster shortcuts that work well on average but can systematically err.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-064",
+      "text": "Means-end analysis (Newell & Simon) reduces difference between current state and goal state through subgoals.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-065",
+      "text": "Decision-making research distinguishes normative models (expected utility) from descriptive models (e.g., Prospect Theory).",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-066",
+      "text": "Prospect Theory (Kahneman & Tversky) describes loss aversion (losses loom larger than gains), framing effects, and probability weighting.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-067",
+      "text": "Dual-process theories (System 1: fast, automatic, intuitive; System 2: slow, deliberate, analytic) integrate findings across heuristics, biases, and reasoning research.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-068",
+      "text": "Bounded rationality (Simon) holds that people satisfice given cognitive and informational constraints rather than optimize globally.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-069",
+      "text": "Ecological rationality views simple heuristics as adapted to environmental structures, performing well in their target ecologies.",
+      "confidence": 0.92,
+      "tags": [
+        "cognitive"
+      ]
+    },
+    {
+      "id": "psyd-070",
+      "text": "Anchoring bias is over-reliance on the first piece of information encountered when making subsequent judgments, even if the anchor is arbitrary.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-071",
+      "text": "Availability heuristic estimates frequency or probability based on how easily examples come to mind, biasing toward vivid or recent events.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-072",
+      "text": "Representativeness heuristic judges probability by similarity to a prototype, ignoring base rates and producing conjunction fallacies.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-073",
+      "text": "Conjunction fallacy is judging a conjunction (A and B) as more probable than one of its constituents, illustrated by the Linda problem.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-074",
+      "text": "Base rate neglect is failing to incorporate prior probabilities (base rates) when individuating information is salient.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-075",
+      "text": "Confirmation bias is the tendency to seek, interpret, and remember information that confirms preexisting beliefs.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-076",
+      "text": "Hindsight bias (\"I knew it all along\") is the inclination to see past events as having been predictable after they occur.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-077",
+      "text": "Outcome bias judges decisions by their outcomes rather than the quality of the decision process given information available at the time.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-078",
+      "text": "Self-serving bias attributes successes to internal causes and failures to external causes to protect self-esteem.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-079",
+      "text": "Fundamental attribution error overweights dispositional explanations and underweights situational explanations for others' behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-080",
+      "text": "Actor-observer bias attributes one's own behavior to situations while attributing others' behavior to dispositions.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-081",
+      "text": "Just-world bias is the belief that people get what they deserve, leading to victim-blaming attributions.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-082",
+      "text": "Halo effect generalizes a positive (or negative) impression in one area to other unrelated areas of judgment.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-083",
+      "text": "Horns effect is the negative counterpart of the halo effect, generalizing a single negative trait to unrelated domains.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-084",
+      "text": "Dunning-Kruger effect is the tendency for those with low ability to overestimate their competence and for high performers to underestimate themselves.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-085",
+      "text": "Sunk cost fallacy is continuing to invest in a decision because of cumulative prior investment rather than expected future value.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-086",
+      "text": "Status quo bias prefers current state of affairs over change even when change would be beneficial.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-087",
+      "text": "Endowment effect places higher value on items one already owns than equivalent items one does not own.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-088",
+      "text": "Loss aversion weighs potential losses about twice as heavily as equivalent potential gains.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-089",
+      "text": "Framing effect changes preferences based on how information is presented (e.g., 90% survival vs. 10% mortality) despite equivalent content.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-090",
+      "text": "Bandwagon effect adopts beliefs or behaviors because many others have adopted them.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-091",
+      "text": "Authority bias attributes greater accuracy to the opinion of an authority figure regardless of content or expertise relevance.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-092",
+      "text": "Halo of expertise transfers credibility from a domain of expertise to unrelated domains.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-093",
+      "text": "Optimism bias underestimates one's own probability of negative events and overestimates probability of positive events.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-094",
+      "text": "Negativity bias gives greater weight to negative events, information, or feedback than equivalent positive ones.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-095",
+      "text": "Recency bias overweights recent information relative to earlier information of equal relevance.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-096",
+      "text": "Primacy effect privileges first-presented information; can interact with recency to produce serial position effects.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-097",
+      "text": "Mere exposure effect increases liking for stimuli simply through repeated exposure without explicit reinforcement.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-098",
+      "text": "Anchoring-and-adjustment is the process by which initial estimates are insufficiently adjusted toward correct values.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-099",
+      "text": "Planning fallacy systematically underestimates time, cost, and risk of future actions while overestimating benefits.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-100",
+      "text": "Illusory correlation perceives a relationship between variables when none exists or when the actual relationship is weaker.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-101",
+      "text": "Gambler's fallacy expects past random events to influence future independent events (e.g., believing red is \"due\" after a streak of black).",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-102",
+      "text": "Hot-hand fallacy expects streaks in independent events to continue (e.g., believing a basketball shooter is \"hot\").",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-103",
+      "text": "Survivorship bias focuses on entities that passed a selection process while ignoring those that did not, distorting inferences.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-104",
+      "text": "Selection bias arises when the sample studied differs systematically from the population about which conclusions are drawn.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-105",
+      "text": "Publication bias favors publication of studies with statistically significant or novel findings, distorting meta-analytic estimates.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-106",
+      "text": "Belief perseverance maintains beliefs even when their original evidentiary basis is discredited.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-107",
+      "text": "Backfire effect (debated empirically) suggests counter-evidence can sometimes strengthen rather than weaken misperceptions.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-108",
+      "text": "Curse of knowledge is the difficulty in adopting the perspective of someone with less knowledge than oneself.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-109",
+      "text": "Spotlight effect overestimates how much others notice one's appearance or behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-110",
+      "text": "Illusion of transparency overestimates the extent to which others can perceive one's internal states.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-111",
+      "text": "False consensus effect overestimates the extent to which others share one's beliefs or behaviors.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-112",
+      "text": "False uniqueness effect underestimates the prevalence of one's own desirable traits or behaviors.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-113",
+      "text": "Bias blind spot is recognizing biases in others while failing to see them in oneself.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-114",
+      "text": "Naive realism is the belief that one perceives reality objectively and that disagreement reflects others' biases or lack of information.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-115",
+      "text": "Illusion of control overestimates one's ability to control events that are largely or wholly determined by chance.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-116",
+      "text": "Choice-supportive bias remembers chosen options as better and rejected options as worse than they actually were.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-117",
+      "text": "Decoy effect introduces a clearly inferior option to make another option appear more attractive (asymmetric dominance).",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-118",
+      "text": "Reactance is the motivational arousal to restore freedom when one perceives it threatened, often producing rebound preference for restricted options.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-119",
+      "text": "Pluralistic ignorance is the situation where individuals privately reject a norm but assume incorrectly that most others accept it, producing collective conformity.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-120",
+      "text": "Illusory truth effect rates statements as more true after repeated exposure even when their factual basis is unchanged.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-121",
+      "text": "Attentional bias preferentially processes information related to current concerns, threats, or emotional states.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-122",
+      "text": "Memory bias systematically distorts recall in service of current goals or beliefs (e.g., consistency bias, rosy retrospection).",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-123",
+      "text": "In-group bias favors members of one's own group in evaluation, allocation, and behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-124",
+      "text": "Out-group homogeneity bias perceives out-group members as more similar to each other than in-group members.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-125",
+      "text": "Stereotype threat reduces performance when individuals fear confirming a negative stereotype about a group to which they belong.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-126",
+      "text": "Self-fulfilling prophecy occurs when expectations about another lead to behavior that confirms those expectations.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-127",
+      "text": "Pygmalion effect is the positive form of self-fulfilling prophecy in which higher expectations produce improved performance.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-128",
+      "text": "Halo of attractiveness biases evaluations toward more positive judgments of physically attractive individuals across unrelated dimensions.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-129",
+      "text": "Ostrich effect describes avoidance of negative information (e.g., not opening bills or checking financial accounts during downturns).",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-130",
+      "text": "Affect heuristic uses current emotional state to guide judgments and decisions, often producing systematic distortions in risk perception.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-131",
+      "text": "Egocentric bias overweights one's own perspective in social judgments and recall of joint events.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-132",
+      "text": "Trait ascription bias is the tendency to view oneself as variable and complex while viewing others as having fixed traits.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-133",
+      "text": "IKEA effect places higher value on objects one has partially constructed oneself.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-134",
+      "text": "Less-is-better effect prefers a smaller better option in isolation but reverses when options are evaluated jointly.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-135",
+      "text": "Framing in narrow vs. broad contexts produces different choices (mental accounting, Thaler).",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-136",
+      "text": "Forer (Barnum) effect accepts vague, general personality descriptions as personally accurate.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-137",
+      "text": "Cheerleader effect rates individuals as more attractive when seen in a group than alone.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-138",
+      "text": "Cryptomnesia is unconscious plagiarism produced by mistaking remembered material for original creation.",
+      "confidence": 0.92,
+      "tags": [
+        "biases"
+      ]
+    },
+    {
+      "id": "psyd-139",
+      "text": "Developmental psychology studies systematic changes and stability across the lifespan including physical, cognitive, social, and emotional domains.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-140",
+      "text": "Piaget's theory describes four stages of cognitive development: sensorimotor (0-2), preoperational (2-7), concrete operational (7-11), and formal operational (11+).",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-141",
+      "text": "Sensorimotor stage features object permanence, primary/secondary/tertiary circular reactions, and goal-directed behavior development.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-142",
+      "text": "Object permanence is the understanding that objects continue to exist when out of sight, attaining stable form by about 8-12 months.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-143",
+      "text": "Preoperational stage features symbolic thought, egocentrism, animism, centration, and lack of conservation.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-144",
+      "text": "Conservation tasks (number, mass, volume, length) demonstrate the inability of preoperational children to recognize quantity remains constant despite perceptual changes.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-145",
+      "text": "Concrete operational stage features mastery of conservation, classification, seriation, and reversibility for tangible problems.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-146",
+      "text": "Formal operational stage features abstract, hypothetical-deductive reasoning and systematic experimental thinking.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-147",
+      "text": "Critiques of Piaget include underestimating infant cognition (e.g., violation-of-expectation studies), cultural variability, and domain-specific rather than uniform stage transitions.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-148",
+      "text": "Vygotsky's sociocultural theory emphasizes development through social interaction and cultural tools, including language as a primary cognitive tool.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-149",
+      "text": "Zone of proximal development (ZPD) is the gap between what a learner can do alone and what they can do with guidance from a more capable peer or adult.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-150",
+      "text": "Scaffolding (Wood, Bruner, Ross) is the temporary support provided to help a learner achieve tasks within the ZPD, gradually withdrawn as competence grows.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-151",
+      "text": "Private speech in young children supports self-regulation and gradually internalizes into inner speech with development.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-152",
+      "text": "Erikson's eight psychosocial stages span infancy to old age, each posing a developmental crisis: trust vs. mistrust, autonomy vs. shame/doubt, initiative vs. guilt, industry vs. inferiority, identity vs. role confusion, intimacy vs. isolation, generativity vs. stagnation, and integrity vs. despair.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-153",
+      "text": "Identity vs. role confusion (adolescence) involves exploration and commitment in ideological, occupational, and interpersonal domains, expanded by Marcia into four identity statuses.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-154",
+      "text": "Marcia's identity statuses are diffusion (no exploration or commitment), foreclosure (commitment without exploration), moratorium (active exploration without commitment), and achievement (commitment after exploration).",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-155",
+      "text": "Generativity vs. stagnation (middle adulthood) centers on contributing to the next generation through parenting, mentorship, creative work, or community engagement.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-156",
+      "text": "Bowlby's attachment theory proposes a behavioral system that promotes proximity to caregivers as a survival strategy in human infants.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-157",
+      "text": "Internal working models in attachment theory are mental representations of self and others that develop in early relationships and shape later relationships.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-158",
+      "text": "Mary Ainsworth's Strange Situation procedure observes infant responses to brief separations and reunions to classify attachment patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-159",
+      "text": "Strange Situation classifications include secure, insecure-avoidant, insecure-resistant/ambivalent, and (later added) disorganized attachment.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-160",
+      "text": "Secure attachment infants explore freely, show distress at separation, and are easily comforted on reunion; about 60-65% of infants in low-risk samples.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-161",
+      "text": "Disorganized attachment is associated with caregiver behavior that is frightening or dissociative and predicts later psychopathology risk.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-162",
+      "text": "Adult attachment styles include secure, dismissing-avoidant, preoccupied (anxious), and fearful-avoidant; assessed via measures like the Adult Attachment Interview.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-163",
+      "text": "Harlow's surrogate mother studies with rhesus monkeys showed contact comfort was more important than feeding for attachment formation.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-164",
+      "text": "Visual cliff studies (Gibson and Walk) demonstrated that crawling infants and many young animals avoid an apparent drop, indicating early depth perception.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-165",
+      "text": "Marshmallow test (Mischel) studied delay of gratification in young children and was originally interpreted as predicting later outcomes; recent replications find smaller effects after controlling for socioeconomic factors.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-166",
+      "text": "Theory of mind develops in early childhood, with classic false-belief tasks (Sally-Anne) typically passed around age 4 in neurotypical development.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-167",
+      "text": "Developmental milestones include social smiling by 2-3 months, sitting unsupported by 6-7 months, first words by 12 months, two-word phrases by 24 months.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-168",
+      "text": "Brain pruning of unused synaptic connections is most pronounced in early childhood and adolescence, refining neural networks based on experience.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-169",
+      "text": "Adolescence is a period of marked brain remodeling with relatively earlier limbic maturation and later prefrontal maturation, contributing to risk-taking patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-170",
+      "text": "Kohlberg's stages of moral development progress from preconventional (punishment/reward) to conventional (social order) to postconventional (universal ethical principles).",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-171",
+      "text": "Heinz dilemma is a classic moral reasoning vignette used to assess Kohlberg's stages by examining justifications rather than answers.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-172",
+      "text": "Carol Gilligan critiqued Kohlberg's framework as overemphasizing justice reasoning and underrepresenting ethics of care more common in studies of women.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-173",
+      "text": "Bronfenbrenner's bioecological model nests development within microsystem, mesosystem, exosystem, macrosystem, and chronosystem influences over time.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-174",
+      "text": "Lifespan developmental psychology (Baltes) treats development as multidirectional, multidimensional, plastic, and embedded in historical context.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-175",
+      "text": "Selective optimization with compensation (SOC) describes adaptive aging through selecting goals, optimizing resources, and compensating for losses.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-176",
+      "text": "Crystallized intelligence (accumulated knowledge) is relatively stable or grows into late adulthood, while fluid intelligence (novel reasoning) declines from young adulthood.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-177",
+      "text": "Socioemotional selectivity theory (Carstensen) proposes that as future time horizons shrink, motivation shifts toward emotionally meaningful relationships and goals.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-178",
+      "text": "Temperament dimensions described by Thomas and Chess include activity level, regularity, approach/withdrawal, adaptability, intensity, mood, persistence, distractibility, and sensory threshold.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-179",
+      "text": "Easy, difficult, and slow-to-warm-up are classic temperamental clusters with implications for parent-child fit and developmental risk.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-180",
+      "text": "Goodness-of-fit between child temperament and parenting context predicts adjustment more than temperament alone.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-181",
+      "text": "Authoritative parenting (high warmth, high structure) is associated with the best psychosocial outcomes across studies.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-182",
+      "text": "Authoritarian (low warmth, high control), permissive (high warmth, low structure), and uninvolved (low warmth, low control) parenting are associated with poorer outcomes on average.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-183",
+      "text": "Cultural variation in parenting practices means classifications validated in one cultural context may not generalize directly elsewhere.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-184",
+      "text": "Resilience research highlights individual, family, and community factors that support adaptive outcomes in the context of adversity.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-185",
+      "text": "Adverse childhood experiences (ACEs) studies show graded relationships between childhood adversity and adult mental and physical health outcomes.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-186",
+      "text": "Sensitive periods are windows of heightened plasticity during which specific experiences have especially strong influence (e.g., early language exposure).",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-187",
+      "text": "Continuity and discontinuity debates in development concern whether change is gradual and quantitative or stage-like and qualitative.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-188",
+      "text": "Nature-nurture interactions are reframed in epigenetics as gene-environment interplay, with environmental factors influencing gene expression.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-189",
+      "text": "Habituation and dishabituation paradigms allow studying infant cognition by measuring looking time as a function of stimulus novelty.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-190",
+      "text": "Joint attention—sharing focus on an object with another person—emerges in the first year and is foundational for language and social development.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-191",
+      "text": "Pretend play, peaking in early childhood, supports symbolic thought, theory of mind, and emotion regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-192",
+      "text": "Play stages (Parten) include unoccupied, solitary, onlooker, parallel, associative, and cooperative play.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-193",
+      "text": "Adolescent egocentrism (Elkind) features the imaginary audience and personal fable beliefs.",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-194",
+      "text": "Identity development extends well beyond adolescence in modern industrialized societies, leading to descriptions of emerging adulthood (Arnett).",
+      "confidence": 0.92,
+      "tags": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "psyd-195",
+      "text": "Social psychology studies how individuals' thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of others.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-196",
+      "text": "Asch conformity experiments showed substantial conformity to clearly incorrect group judgments about line lengths under unanimous group pressure.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-197",
+      "text": "Asch found conformity dropped sharply with even one ally giving the correct answer, highlighting normative social influence.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-198",
+      "text": "Sherif's autokinetic effect experiments demonstrated formation of group norms in ambiguous perceptual tasks (informational influence).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-199",
+      "text": "Milgram obedience experiments showed about 65% of participants administered the maximum shock to a confederate when instructed by a perceived authority.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-200",
+      "text": "Milgram's findings have been re-examined for ethical and methodological issues; partial replications find similar but somewhat reduced obedience rates.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-201",
+      "text": "Stanford Prison Experiment (Zimbardo) reported rapid emergence of brutal prison-like behavior; modern reanalyses emphasize selection effects, demand characteristics, and experimenter influence.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-202",
+      "text": "Bystander effect (Darley & Latané) describes reduced helping with greater number of witnesses, often through diffusion of responsibility and pluralistic ignorance.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-203",
+      "text": "Five steps to bystander intervention include noticing the event, interpreting as emergency, assuming responsibility, knowing how to help, and deciding to help.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-204",
+      "text": "Cognitive dissonance theory (Festinger) proposes psychological discomfort when holding inconsistent cognitions, motivating attitude or behavior change to restore consistency.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-205",
+      "text": "Festinger and Carlsmith's $1/$20 study showed greater attitude change in those paid less for counter-attitudinal behavior, supporting dissonance over reinforcement accounts.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-206",
+      "text": "Self-perception theory (Bem) proposes that people infer attitudes from observing their own behavior, particularly when internal cues are weak or ambiguous.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-207",
+      "text": "Foot-in-the-door technique secures a small initial commitment to increase compliance with later larger requests.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-208",
+      "text": "Door-in-the-face technique starts with a large request likely to be refused before requesting the smaller target request.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-209",
+      "text": "Lowball technique gains agreement to a deal then changes the terms, exploiting commitment to increase final compliance.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-210",
+      "text": "Reciprocity norm motivates returning favors and has been used persuasively (Cialdini's principles of influence).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-211",
+      "text": "Cialdini's six principles of influence are reciprocity, commitment/consistency, social proof, authority, liking, and scarcity (with later addition of unity).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-212",
+      "text": "Heider's balance theory holds that people prefer cognitively balanced relationships among themselves, others, and attitude objects.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-213",
+      "text": "Attribution theory (Heider, Kelley) examines how people explain behavior with internal vs. external causes; Kelley's covariation model uses consensus, distinctiveness, and consistency information.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-214",
+      "text": "Elaboration Likelihood Model (Petty & Cacioppo) distinguishes central (deep cognitive engagement) and peripheral (cues like attractiveness) routes to persuasion.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-215",
+      "text": "Heuristic-Systematic Model similarly contrasts heuristic processing (using cognitive shortcuts) with systematic processing (effortful evaluation).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-216",
+      "text": "Social comparison theory (Festinger) holds that people evaluate themselves by comparing with others, with upward comparisons producing aspirations or threats and downward comparisons enhancing well-being.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-217",
+      "text": "Self-enhancement motive seeks positive self-views, while self-verification motive seeks confirmation of existing self-views even when negative.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-218",
+      "text": "Self-discrepancy theory (Higgins) describes emotional consequences of mismatches between actual, ideal, and ought selves.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-219",
+      "text": "Allport's contact hypothesis proposes that intergroup contact under conditions of equal status, common goals, cooperation, and institutional support reduces prejudice.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-220",
+      "text": "Robbers Cave experiment (Sherif) showed how superordinate goals reduced intergroup hostility between two boys' camp groups.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-221",
+      "text": "Tajfel's minimal group studies showed that even arbitrary group categorization produces in-group favoritism in resource allocation.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-222",
+      "text": "Social identity theory (Tajfel & Turner) proposes that part of self-concept derives from group membership, motivating in-group enhancement.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-223",
+      "text": "Self-categorization theory extends social identity theory by examining shifting levels of self-categorization (personal, social, human).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-224",
+      "text": "System justification theory (Jost) proposes a motive to defend and rationalize the status quo, contributing to outgroup-favoring biases among disadvantaged groups.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-225",
+      "text": "Realistic conflict theory attributes intergroup hostility to competition over scarce resources.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-226",
+      "text": "Stereotype content model maps stereotypes along warmth and competence dimensions, predicting distinct emotional responses (admiration, envy, pity, contempt).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-227",
+      "text": "Implicit Association Test (IAT) measures associative strength between concepts, with debate about its psychometric reliability and predictive validity for individual behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-228",
+      "text": "Stereotype threat (Steele & Aronson) reduces performance when individuals fear confirming negative group stereotypes; effect sizes vary across replications.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-229",
+      "text": "Aggression theories include frustration-aggression hypothesis, social learning theory (Bandura), general aggression model, and the I3 model of intimate partner violence.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-230",
+      "text": "Weapons effect suggests presence of weapons can prime aggressive behavior, with mixed replication evidence.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-231",
+      "text": "Pro-social behavior is influenced by mood, personality, situational factors (urban/rural, time pressure), and relationship to recipient.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-232",
+      "text": "Empathy-altruism hypothesis (Batson) proposes that empathic concern motivates altruistic behavior independent of self-benefit.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-233",
+      "text": "Negative-state relief model proposes helping is motivated to reduce negative affect produced by witnessing distress.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-234",
+      "text": "Group polarization is the tendency for group discussion to amplify members' initial inclinations, producing more extreme group decisions.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-235",
+      "text": "Groupthink (Janis) describes flawed decision-making in highly cohesive groups featuring illusion of invulnerability, self-censorship, and pressure toward unanimity.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-236",
+      "text": "Social facilitation improves performance on simple/well-learned tasks and impairs performance on complex/novel tasks in the presence of others (Zajonc).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-237",
+      "text": "Social loafing reduces individual effort in group tasks where individual contributions are not identifiable, particularly in larger groups.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-238",
+      "text": "Deindividuation reduces self-awareness and accountability in group contexts, sometimes leading to behavior that violates personal norms.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-239",
+      "text": "Bystander apathy and the case of Kitty Genovese motivated the original bystander effect research, though later analyses revised the original story significantly.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-240",
+      "text": "Robbers Cave, Stanford Prison, Milgram, and Asch are foundational social psychology studies with ongoing reanalysis informing modern interpretations.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-241",
+      "text": "Power and status influence social cognition, with high-power individuals showing more abstract thinking and greater approach orientation in some studies.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-242",
+      "text": "Stereotype suppression can produce rebound effects with stronger subsequent stereotype activation (Wegner).",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-243",
+      "text": "Sociometer theory proposes self-esteem reflects perceived relational value to others, motivating behaviors that maintain belongingness.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-244",
+      "text": "Need to belong (Baumeister & Leary) is a fundamental human motivation with strong implications for emotion regulation, cognition, and health.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-245",
+      "text": "Ostracism experimental paradigms (Cyberball) show even brief social exclusion produces distress and recruits brain regions associated with physical pain.",
+      "confidence": 0.92,
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "psyd-246",
+      "text": "Personality is an individual's characteristic pattern of thinking, feeling, and behaving that is relatively stable across time and situations.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-247",
+      "text": "Big Five (OCEAN) personality dimensions are Openness to experience, Conscientiousness, Extraversion, Agreeableness, and Neuroticism.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-248",
+      "text": "Openness is associated with curiosity, aesthetic sensitivity, and willingness to consider new ideas.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-249",
+      "text": "Conscientiousness is associated with self-discipline, organization, achievement striving, and predicts longevity, academic performance, and job performance broadly.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-250",
+      "text": "Extraversion is associated with sociability, positive emotionality, and energy; introversion does not equate to social anxiety.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-251",
+      "text": "Agreeableness is associated with cooperation, trust, and altruism; lower agreeableness predicts antisocial behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-252",
+      "text": "Neuroticism is associated with proneness to negative emotion, anxiety, and stress reactivity; predicts mental and physical health risks.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-253",
+      "text": "Big Five facets (NEO-PI-R) include 6 facets per dimension (e.g., Conscientiousness: competence, order, dutifulness, achievement striving, self-discipline, deliberation).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-254",
+      "text": "HEXACO model adds an Honesty-Humility dimension to the Big Five framework, showing predictive utility in ethical and antisocial domains.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-255",
+      "text": "Cattell's 16 Personality Factors (16PF) was derived through factor analysis of trait terms and remains used in research and selection.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-256",
+      "text": "Eysenck's PEN model proposed Psychoticism, Extraversion, and Neuroticism as superfactors with biological underpinnings (e.g., cortical arousal in extraversion).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-257",
+      "text": "Five-Factor Model is supported across cultures and languages but cultural and lexical variants exist (e.g., interpersonal-relatedness in Chinese contexts).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-258",
+      "text": "Trait stability increases across the lifespan with rank-order stability rising from adolescence to about age 50 (Roberts & DelVecchio).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-259",
+      "text": "Mean-level personality changes (maturity principle) include increases in conscientiousness, agreeableness, and emotional stability across adulthood.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-260",
+      "text": "Person-situation debate (Mischel) highlighted weak correlations between traits and specific behaviors; modern resolution emphasizes traits predict aggregated behavior across situations and time.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-261",
+      "text": "Cognitive-affective personality system (CAPS, Mischel & Shoda) views personality as a stable set of if-then behavioral signatures across situations.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-262",
+      "text": "Five-Factor Theory (McCrae & Costa) views the Big Five as biologically based basic tendencies that shape characteristic adaptations and life narrative.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-263",
+      "text": "Behavioral genetics estimates heritability of personality traits at approximately 40-60%, with environmental influences largely non-shared.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-264",
+      "text": "Jung's analytical psychology proposed introversion/extraversion plus four functions (thinking, feeling, sensing, intuiting) and the collective unconscious with archetypes.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-265",
+      "text": "Myers-Briggs Type Indicator (MBTI) is a popular instrument based loosely on Jungian theory; psychometric critiques include low test-retest reliability and dichotomous scoring of continuous variables.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-266",
+      "text": "Enneagram is a popular personality typology of nine interconnected types lacking strong empirical validation comparable to the Big Five.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-267",
+      "text": "Psychodynamic theories of personality emphasize unconscious processes, early experience, and intrapsychic conflict (Freud, Jung, Adler, Horney, Klein).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-268",
+      "text": "Freud's structural model includes id (primary process, pleasure principle), ego (secondary process, reality principle), and superego (internalized morality).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-269",
+      "text": "Freud's psychosexual stages (oral, anal, phallic, latency, genital) are not empirically supported as universal developmental sequences.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-270",
+      "text": "Object relations theory (Klein, Fairbairn, Winnicott) emphasizes early caregiver internalizations as templates for later relationships.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-271",
+      "text": "Self psychology (Kohut) emphasizes mirroring, idealizing, and twinship needs in healthy self development and narcissistic pathology.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-272",
+      "text": "Attachment-based personality theorizing links early attachment experiences to adult personality patterns and interpersonal functioning.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-273",
+      "text": "Humanistic theories (Rogers, Maslow) emphasize subjective experience, self-actualization, and conditions for psychological growth.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-274",
+      "text": "Carl Rogers' person-centered theory holds that congruence between self and experience, supported by unconditional positive regard, fosters self-actualization.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-275",
+      "text": "Maslow's hierarchy of needs (physiological, safety, love/belonging, esteem, self-actualization) is influential but lacks strong empirical support as a strict hierarchy.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-276",
+      "text": "Maslow later added cognitive, aesthetic, and self-transcendence needs to his hierarchy, with self-transcendence elevated above self-actualization.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-277",
+      "text": "Allport distinguished cardinal, central, and secondary traits and emphasized idiographic study of individuals.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-278",
+      "text": "Murray's needs theory and Thematic Apperception Test (TAT) influenced motivational and personality research, particularly need for achievement (McClelland).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-279",
+      "text": "Reinforcement Sensitivity Theory (Gray) proposes Behavioral Activation System (BAS), Behavioral Inhibition System (BIS), and Fight-Flight-Freeze System with neurobiological underpinnings.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-280",
+      "text": "Dark Triad consists of Machiavellianism, narcissism (subclinical), and psychopathy; Dark Tetrad adds everyday sadism.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-281",
+      "text": "Light Triad (Kaufman) consists of Kantianism, humanism, and faith in humanity, contrasting with the Dark Triad.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-282",
+      "text": "Personality assessment includes self-report inventories (NEO-PI-R, MMPI, PAI), informant reports, behavioral observation, and projective measures (with caution about projective psychometrics).",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-283",
+      "text": "MMPI-3 is a multi-scale clinical personality inventory with empirically derived scales updated for contemporary norms and validity scales.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-284",
+      "text": "Personality coherence varies across cultures, with greater situational variability in some collectivist contexts than in individualist samples.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-285",
+      "text": "Big Five and similar trait taxonomies are derived through lexical hypothesis (important traits become encoded in language) and factor analysis.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-286",
+      "text": "Personality traits predict broad outcomes including relationships, career success, health behaviors, and longevity, often with effect sizes comparable to traditional predictors.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-287",
+      "text": "Person-environment fit influences satisfaction and performance across work, education, and relationship contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-288",
+      "text": "Self-esteem is widely studied but its causal role in outcomes is more limited than once believed; high self-esteem can be defensive or genuine.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-289",
+      "text": "Narcissism in non-clinical research is studied as a continuum with grandiose and vulnerable forms showing different correlates.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-290",
+      "text": "Identity continuity, narrative self, and life story (McAdams) integrate personality across cognitive, motivational, and narrative levels.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-291",
+      "text": "Implicit personality theories are lay assumptions about which traits cluster together and influence person perception.",
+      "confidence": 0.92,
+      "tags": [
+        "personality"
+      ]
+    },
+    {
+      "id": "psyd-292",
+      "text": "Motivation refers to processes that initiate, direct, and sustain goal-directed behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-293",
+      "text": "Maslow's hierarchy of needs proposes that lower-level needs (physiological, safety) must be reasonably satisfied before higher-level needs (belonging, esteem, self-actualization) become motivating.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-294",
+      "text": "Self-Determination Theory (Deci & Ryan) posits three fundamental psychological needs: autonomy, competence, and relatedness.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-295",
+      "text": "Intrinsic motivation arises from inherent satisfaction in an activity; extrinsic motivation arises from outcomes separable from the activity.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-296",
+      "text": "Overjustification effect: extrinsic rewards for an already intrinsically motivated behavior can undermine intrinsic motivation under some conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-297",
+      "text": "Self-Determination Theory describes a continuum from amotivation to external regulation, introjected, identified, integrated, and intrinsic motivation.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-298",
+      "text": "Achievement Goal Theory distinguishes mastery goals (developing competence) from performance goals (demonstrating competence relative to others), each with approach and avoidance forms.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-299",
+      "text": "Expectancy-value theory (Atkinson, Eccles) holds that motivation = expectation of success × subjective value of the outcome.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-300",
+      "text": "McClelland's three needs theory emphasizes need for achievement, affiliation, and power, assessed via TAT.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-301",
+      "text": "Need for achievement (nAch) predicts persistence on moderately challenging tasks and entrepreneurial behavior in some studies.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-302",
+      "text": "Approach-avoidance motivation distinguishes orientations toward positive incentives (approach) from those toward negative outcomes (avoidance).",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-303",
+      "text": "Promotion vs. prevention focus (Higgins' regulatory focus theory) distinguishes pursuit of growth and aspiration from pursuit of safety and obligation.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-304",
+      "text": "Goal-setting theory (Locke & Latham) shows specific, challenging, accepted goals with feedback produce better performance than vague or easy goals.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-305",
+      "text": "Implementation intentions (Gollwitzer) link specific situations to planned behaviors (\"if X, then Y\"), improving goal pursuit in many domains.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-306",
+      "text": "Self-efficacy (Bandura) is the belief in one's capability to perform actions required to manage prospective situations and predicts effort and persistence.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-307",
+      "text": "Locus of control (Rotter) distinguishes internal (outcomes contingent on one's actions) from external (outcomes due to luck or powerful others).",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-308",
+      "text": "Learned helplessness (Seligman) develops when uncontrollable aversive events produce passivity and is reformulated as related to attributional style.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-309",
+      "text": "Hope theory (Snyder) describes pathways thinking and agency thinking as components of goal-directed motivation.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-310",
+      "text": "Drive reduction theory (Hull) proposed motivation arises from biological deficits creating drives that energize behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-311",
+      "text": "Optimal arousal theory (Yerkes-Dodson) holds that performance is best at moderate arousal, with simple tasks tolerating higher arousal than complex tasks.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-312",
+      "text": "Flow (Csikszentmihalyi) is an absorbed state of optimal experience occurring at the boundary of skill and challenge.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-313",
+      "text": "Grit (Duckworth) is sustained passion and perseverance for long-term goals; predictive validity beyond conscientiousness is debated.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-314",
+      "text": "Self-regulation involves monitoring, evaluating, and adjusting behavior toward goals, depleted in some accounts (ego depletion) though replication has been mixed.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-315",
+      "text": "Delay discounting describes the reduction in the subjective value of rewards as a function of delay; steeper discounting predicts addiction risk and impulsivity.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-316",
+      "text": "Approach gradient (Hull, Miller) is steeper for proximate goals; conflict between approach and avoidance can produce stable ambivalence.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-317",
+      "text": "Mindset theory (Dweck) distinguishes fixed (abilities are static) from growth (abilities can develop) mindsets, with growth mindset interventions showing modest, debated effects.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-318",
+      "text": "Motivational interviewing (Miller & Rollnick) is a clinical method evoking change talk by exploring ambivalence within a person-centered relational stance.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-319",
+      "text": "Reactance (Brehm) is the motivational state aroused when freedom is threatened, often producing rebound preference for restricted options.",
+      "confidence": 0.92,
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "id": "psyd-320",
+      "text": "Emotions are complex states involving subjective experience, physiological arousal, expressive behavior, and action tendencies organized to address adaptive challenges.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-321",
+      "text": "James-Lange theory proposes that emotions arise from awareness of physiological arousal (we feel afraid because we tremble).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-322",
+      "text": "Cannon-Bard theory proposes that physiological arousal and emotional experience occur simultaneously and independently.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-323",
+      "text": "Schachter-Singer two-factor theory proposes emotion arises from physiological arousal labeled by cognitive appraisal of context.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-324",
+      "text": "Schachter & Singer's adrenaline experiment showed misattribution of arousal varied with social context (euphoric vs. angry confederate).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-325",
+      "text": "Lazarus' cognitive appraisal theory holds that primary appraisal (relevance and stake) and secondary appraisal (coping resources) determine emotional response.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-326",
+      "text": "Dimensional models (e.g., Russell's circumplex) describe emotion along valence and arousal axes.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-327",
+      "text": "Discrete emotion theories (Ekman, Izard) propose a small set of basic emotions with distinct neural circuits and universal expressions.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-328",
+      "text": "Ekman's basic emotions are happiness, sadness, fear, anger, disgust, and surprise; contempt is sometimes added as a seventh.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-329",
+      "text": "Cross-cultural recognition studies provide partial support for universal facial expressions; modern critiques (Barrett) emphasize substantial cultural variation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-330",
+      "text": "Constructed emotion theory (Barrett) proposes emotions are constructed from interoceptive cues, affective concepts, and contextual knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-331",
+      "text": "Plutchik's wheel of emotions arranges 8 primary emotions (joy, trust, fear, surprise, sadness, disgust, anger, anticipation) with intensity gradations and dyadic combinations.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-332",
+      "text": "Plutchik primary dyads include love (joy + trust), submission (trust + fear), awe (fear + surprise), disapproval (surprise + sadness), remorse (sadness + disgust), contempt (disgust + anger), aggressiveness (anger + anticipation), and optimism (anticipation + joy).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-333",
+      "text": "Facial Action Coding System (FACS, Ekman & Friesen) decomposes facial expressions into action units (AUs) corresponding to specific muscle movements.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-334",
+      "text": "Microexpressions are brief involuntary facial expressions lasting fractions of a second that may reveal concealed emotion.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-335",
+      "text": "Emotion regulation strategies (Gross) span situation selection, situation modification, attentional deployment, cognitive change (reappraisal), and response modulation (suppression).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-336",
+      "text": "Cognitive reappraisal is generally associated with better psychological outcomes than expressive suppression in laboratory and naturalistic studies.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-337",
+      "text": "Display rules are culturally learned norms about which emotions to express, intensify, mask, or suppress in given contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-338",
+      "text": "Emotion contagion is the largely automatic mimicry and synchronization of emotional expressions and feelings between people.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-339",
+      "text": "Affective forecasting research shows people often overestimate the duration and intensity of future emotional reactions (impact bias).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-340",
+      "text": "Hedonic adaptation is the return to a relatively stable level of subjective well-being after positive or negative events.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-341",
+      "text": "Set-point theory of well-being is now revised: major life events can produce lasting changes in subjective well-being beyond temporary fluctuations.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-342",
+      "text": "Broaden-and-build theory (Fredrickson) proposes that positive emotions broaden cognitive scope and build psychological resources over time.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-343",
+      "text": "Polyvagal theory (Porges) proposes branches of the vagus nerve underlie social engagement, mobilization, and immobilization responses, though some claims are debated in basic neuroscience.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-344",
+      "text": "Somatic marker hypothesis (Damasio) proposes bodily affective signals influence decision-making, especially under uncertainty.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-345",
+      "text": "Emotional intelligence (Salovey & Mayer; popularized by Goleman) involves perceiving, using, understanding, and regulating emotions.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-346",
+      "text": "Alexithymia is difficulty identifying and describing emotions and is associated with diverse psychopathology including somatic symptom disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-347",
+      "text": "Limbic system structures including the amygdala, hippocampus, and insula are central to emotion processing alongside prefrontal regions involved in regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-348",
+      "text": "Amygdala damage impairs fear conditioning and recognition of fearful expressions in classic studies (e.g., patient SM).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-349",
+      "text": "Prefrontal cortex contributes to emotion regulation, with ventromedial PFC implicated in valuation and dorsolateral PFC in cognitive control.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-350",
+      "text": "Mirror neuron systems may contribute to affective empathy, though strong claims about human mirror neuron function require careful interpretation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-351",
+      "text": "Emotion-focused therapy (Greenberg) targets primary maladaptive emotional schemes through experiential techniques to transform emotional responses.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "psyd-352",
+      "text": "Learning is a relatively permanent change in behavior or knowledge resulting from experience.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-353",
+      "text": "Classical conditioning (Pavlov) pairs a neutral stimulus with an unconditioned stimulus until the neutral stimulus alone elicits a conditioned response.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-354",
+      "text": "Pavlov's dogs learned to salivate to a bell paired with food, demonstrating fundamental associative learning.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-355",
+      "text": "Acquisition is the initial stage of conditioning; extinction is the gradual weakening of the conditioned response when the CS is repeatedly presented without the US.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-356",
+      "text": "Spontaneous recovery is the reappearance of an extinguished conditioned response after a delay, indicating extinction does not erase the original association.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-357",
+      "text": "Generalization extends a conditioned response to similar stimuli; discrimination is learning to respond differently to different cues.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-358",
+      "text": "Higher-order conditioning chains a previously conditioned stimulus to a new neutral stimulus to produce a conditioned response.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-359",
+      "text": "Watson's Little Albert study demonstrated classical conditioning of fear in an infant and is a landmark with serious ethical concerns.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-360",
+      "text": "Garcia effect (taste aversion) shows rapid one-trial learning between novel tastes and subsequent illness over long delays, demonstrating biological preparedness.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-361",
+      "text": "Operant conditioning (Skinner) shapes behavior via consequences: reinforcement increases behavior, punishment decreases behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-362",
+      "text": "Positive reinforcement adds a desirable consequence; negative reinforcement removes an aversive consequence.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-363",
+      "text": "Positive punishment adds an aversive consequence; negative punishment removes a desirable consequence.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-364",
+      "text": "Schedules of reinforcement include fixed ratio, variable ratio, fixed interval, and variable interval, each producing characteristic response patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-365",
+      "text": "Variable ratio schedules produce high steady response rates and are highly resistant to extinction (e.g., gambling, social media).",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-366",
+      "text": "Shaping reinforces successive approximations to a target behavior, allowing acquisition of complex behaviors not in the initial repertoire.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-367",
+      "text": "Premack principle uses high-probability behavior to reinforce low-probability behavior (e.g., \"first eat dinner, then dessert\").",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-368",
+      "text": "Token economies use generalized conditioned reinforcers (tokens) exchangeable for backup reinforcers and are used in schools, hospitals, and corrections.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-369",
+      "text": "Punishment side effects include avoidance, suppression rather than elimination of behavior, modeling of aggression, and damage to relationship—reinforcement-based approaches are generally preferred when possible.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-370",
+      "text": "Latent learning (Tolman) is learning that occurs without immediate reinforcement and is demonstrated when the opportunity to perform arises.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-371",
+      "text": "Cognitive maps (Tolman) are mental representations of spatial environments that guide navigation beyond simple stimulus-response chains.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-372",
+      "text": "Insight learning (Köhler with chimpanzees) involves sudden restructuring of a problem rather than gradual trial-and-error.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-373",
+      "text": "Observational learning (Bandura) involves learning by observing others' behavior and consequences (modeling, vicarious reinforcement).",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-374",
+      "text": "Bandura's Bobo doll experiments showed children imitated novel aggressive behavior after observing adult models, with consequences to the model influencing imitation.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-375",
+      "text": "Social cognitive theory expands learning models with reciprocal determinism among person, behavior, and environment, plus self-efficacy and self-regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-376",
+      "text": "Habituation is decreased responding to repeated, inconsequential stimuli; sensitization is increased responding after intense or aversive stimuli.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-377",
+      "text": "Implicit learning acquires statistical regularities and motor sequences without conscious awareness, demonstrated in artificial grammar and serial reaction time tasks.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-378",
+      "text": "Long-term potentiation (LTP) and long-term depression (LTD) at synapses are key cellular substrates of learning and memory.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-379",
+      "text": "Critical and sensitive periods influence the ease of certain learning (e.g., language, perceptual development).",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-380",
+      "text": "Errorless learning teaches new skills with prompts that prevent mistakes and is helpful in some neurorehabilitation contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-381",
+      "text": "Massed practice can produce faster initial learning than spaced practice but spaced practice yields better long-term retention.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-382",
+      "text": "Interleaved practice (mixing topics) often produces better long-term learning than blocked practice on each topic separately.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-383",
+      "text": "Self-explanation, retrieval practice, dual coding (verbal + visual), and concrete examples are evidence-based learning strategies.",
+      "confidence": 0.92,
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "psyd-384",
+      "text": "Structuralism (Wundt, Titchener) sought to identify basic elements of conscious experience through introspection.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-385",
+      "text": "Functionalism (James) emphasized the adaptive purpose of mental processes and behaviors influenced by Darwinian evolution.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-386",
+      "text": "Psychoanalytic school (Freud) emphasized unconscious processes, defense mechanisms, and early childhood experience.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-387",
+      "text": "Behaviorism (Watson, Skinner) restricted psychology to observable behavior and learning principles, rejecting introspection.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-388",
+      "text": "Gestalt psychology (Wertheimer, Köhler, Koffka) emphasized perceptual organization and \"the whole is different from the sum of its parts.\"",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-389",
+      "text": "Cognitive psychology emerged in the 1950s-60s as a response to behaviorism, drawing on information processing and computational metaphors.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-390",
+      "text": "Humanistic psychology (Rogers, Maslow) reacted against behaviorism and psychoanalysis with emphasis on subjective experience, agency, and growth.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-391",
+      "text": "Evolutionary psychology applies adaptationist reasoning to explain widespread human cognitive and behavioral tendencies.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-392",
+      "text": "Biological psychology examines neural, hormonal, and genetic substrates of behavior and experience.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-393",
+      "text": "Sociocultural psychology emphasizes how culture, social context, and historical period shape psychological processes.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-394",
+      "text": "Positive psychology (Seligman, Csikszentmihalyi) studies well-being, strengths, and conditions that enable individuals and communities to thrive.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-395",
+      "text": "Cognitive-behavioral integration combines cognitive and behavioral principles in research and clinical applications.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-396",
+      "text": "Neuroscience and computational approaches increasingly integrate with traditional psychology in cognitive and affective neuroscience.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-397",
+      "text": "Psychophysics (Fechner, Weber) studies relations between physical stimuli and psychological perception and is foundational to perception research.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-398",
+      "text": "Comparative psychology studies similarities and differences across species in cognition and behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-399",
+      "text": "Developmental cognitive neuroscience integrates developmental and brain perspectives to study changes across the lifespan.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-400",
+      "text": "Clinical psychology applies research to assessment and treatment of psychological disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-401",
+      "text": "Counseling psychology focuses on growth, coping, and adjustment across less severe psychological challenges.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-402",
+      "text": "Industrial-organizational (I-O) psychology applies psychology to workplace selection, performance, motivation, and design.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-403",
+      "text": "Forensic psychology applies psychology to legal contexts including evaluation, expert testimony, and treatment of offenders.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-404",
+      "text": "Health psychology applies psychology to physical health behaviors, stress and coping, and chronic illness management.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-405",
+      "text": "School psychology supports learning and well-being in K-12 settings through assessment, intervention, and consultation.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-406",
+      "text": "Cross-cultural psychology examines similarities and differences across cultural contexts and challenges WEIRD-sample (Western, educated, industrialized, rich, democratic) overgeneralization.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-407",
+      "text": "Indigenous psychologies seek to develop concepts and methods grounded in particular cultural worldviews rather than imported frameworks.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-408",
+      "text": "Feminist psychology critiques androcentric assumptions and integrates gender as a central category of analysis.",
+      "confidence": 0.92,
+      "tags": [
+        "schools-of-thought"
+      ]
+    },
+    {
+      "id": "psyd-409",
+      "text": "Stanford Prison Experiment (1971) by Zimbardo studied college students assigned to prisoner or guard roles in a simulated prison; modern reanalyses challenge the original conclusions.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-410",
+      "text": "Milgram's obedience studies (1961-63) showed substantial obedience to authority figures instructing administration of electric shocks.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-411",
+      "text": "Asch conformity studies showed conformity to incorrect majority judgments about line lengths in unanimous-confederate conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-412",
+      "text": "Bystander effect studies (Darley & Latané, 1968) examined helping behavior as a function of perceived number of witnesses.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-413",
+      "text": "Bandura's Bobo doll studies (1961-63) demonstrated observational learning of novel aggressive behavior in children.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-414",
+      "text": "Harlow's surrogate mother experiments with rhesus monkeys (1958-59) showed contact comfort outweighed feeding in attachment formation.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-415",
+      "text": "Ainsworth's Strange Situation (1969) classified infant attachment patterns based on responses to caregiver separations.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-416",
+      "text": "Visual cliff (Gibson & Walk, 1960) demonstrated depth perception in crawling infants and animals.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-417",
+      "text": "Marshmallow test (Mischel, 1972) studied children's delay of gratification using a single marshmallow now or two later.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-418",
+      "text": "Robbers Cave (Sherif, 1954) studied intergroup conflict and cooperation in a boys' summer camp.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-419",
+      "text": "Festinger & Carlsmith (1959) cognitive dissonance study showed greater attitude change in those paid $1 vs. $20 for counter-attitudinal behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-420",
+      "text": "Pavlov's salivation experiments (early 1900s) established classical conditioning principles using dogs and bell-food pairings.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-421",
+      "text": "Skinner box experiments shaped animal behavior using schedules of reinforcement to study operant conditioning.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-422",
+      "text": "Tolman's rats demonstrated cognitive maps and latent learning, challenging strict S-R behaviorism.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-423",
+      "text": "Köhler's chimpanzee studies demonstrated insight learning in problem-solving (e.g., stacking boxes to reach bananas).",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-424",
+      "text": "Patient H.M. (Henry Molaison) advanced understanding of memory systems following bilateral medial temporal lobe surgery.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-425",
+      "text": "Phineas Gage's frontal lobe injury (1848) influenced understanding of personality and frontal lobe function.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-426",
+      "text": "Loftus & Palmer (1974) car crash studies showed wording of questions altered eyewitness memory of speed and broken glass.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-427",
+      "text": "Sperling's iconic memory experiments (1960) used partial-report procedures to estimate sensory memory capacity.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-428",
+      "text": "Stroop (1935) demonstrated interference between word reading and color naming in a now-classic measure of executive control.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-429",
+      "text": "Festinger's (1957) cognitive dissonance theory was tested across many paradigms including induced compliance and effort justification.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-430",
+      "text": "Schachter & Singer (1962) adrenaline study showed misattribution of arousal to social context in induced euphoria or anger.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-431",
+      "text": "Allport's (1954) contact hypothesis was developed in the context of post-WWII intergroup research and refined through subsequent decades.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-432",
+      "text": "Triplett's (1898) cycling pacemaker observations are often cited as the first social psychology experiment showing social facilitation.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-433",
+      "text": "Rosenhan's (1973) \"On being sane in insane places\" challenged psychiatric diagnostic reliability; the original study has subsequently been criticized for accuracy.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-434",
+      "text": "Watson and Rayner's (1920) Little Albert study demonstrated classical conditioning of fear in an infant and is widely cited as foundational and ethically problematic.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-435",
+      "text": "Festinger's When Prophecy Fails (1956) field study of a doomsday cult illustrated dissonance reduction in belief disconfirmation.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-436",
+      "text": "Tversky and Kahneman's heuristics-and-biases program (1970s) launched modern behavioral economics, including framing and prospect theory.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-437",
+      "text": "Ekman's cross-cultural facial expression studies (1960s-70s) supported recognition of basic emotions across cultures, with later work refining the claims.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-438",
+      "text": "Wundt's Leipzig laboratory (1879) is widely cited as the founding institution of experimental psychology.",
+      "confidence": 0.92,
+      "tags": [
+        "classic-experiments"
+      ]
+    },
+    {
+      "id": "psyd-439",
+      "text": "Cognitive Behavioral Therapy (CBT) is a structured short-term therapy targeting maladaptive cognitions and behaviors with extensive evidence across disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-440",
+      "text": "Cognitive restructuring identifies, examines, and modifies maladaptive automatic thoughts and underlying core beliefs (Beck).",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-441",
+      "text": "Behavioral activation increases engagement with valued and rewarding activities to disrupt depression's withdrawal-mood cycle.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-442",
+      "text": "Exposure therapy gradually engages feared stimuli or memories to extinguish anxiety responses; foundational to anxiety and PTSD treatment.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-443",
+      "text": "Exposure with response prevention (ERP) is the first-line behavioral treatment for OCD, exposing to triggers while preventing compulsive responses.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-444",
+      "text": "Inhibitory learning model of exposure (Craske) emphasizes new safety learning rather than habituation as the active mechanism.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-445",
+      "text": "Dialectical Behavior Therapy (DBT, Linehan) integrates CBT with mindfulness and dialectics for borderline personality disorder and emotion dysregulation.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-446",
+      "text": "DBT skills modules include mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-447",
+      "text": "Acceptance and Commitment Therapy (ACT, Hayes) targets psychological flexibility through acceptance, defusion, present-moment awareness, self-as-context, values, and committed action.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-448",
+      "text": "Mindfulness-Based Stress Reduction (MBSR, Kabat-Zinn) is an 8-week structured program teaching mindfulness meditation for stress and chronic conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-449",
+      "text": "Mindfulness-Based Cognitive Therapy (MBCT) combines MBSR with cognitive therapy elements for relapse prevention in recurrent depression.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-450",
+      "text": "Psychodynamic therapy explores unconscious patterns, defense mechanisms, transference, and developmental themes shaping current functioning.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-451",
+      "text": "Short-term dynamic psychotherapy (STDP, Davanloo, Malan, McCullough) is time-limited and focuses on emotional processing and defense work.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-452",
+      "text": "Mentalization-Based Treatment (MBT, Bateman & Fonagy) develops capacity to consider mental states underlying behavior; effective for borderline personality disorder.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-453",
+      "text": "Transference-Focused Psychotherapy (TFP, Kernberg) uses interpretation of object relations enacted in the therapy relationship for severe personality disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-454",
+      "text": "Person-Centered Therapy (Rogers) offers unconditional positive regard, empathic understanding, and congruence to facilitate self-actualization.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-455",
+      "text": "Motivational Interviewing (Miller & Rollnick) is a client-centered, directive method for evoking behavior change by exploring ambivalence.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-456",
+      "text": "MI core skills: open questions, affirmations, reflective listening, summaries (OARS), with attention to change talk and sustain talk.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-457",
+      "text": "EMDR (Shapiro) uses bilateral stimulation while processing distressing memories; meta-analyses support efficacy for PTSD with debate over the active components.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-458",
+      "text": "Internal Family Systems (IFS, Schwartz) conceptualizes the psyche as composed of parts (managers, firefighters, exiles) led by the Self, with growing trial evidence.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-459",
+      "text": "Schema Therapy (Young) integrates cognitive, behavioral, attachment, and gestalt elements targeting early maladaptive schemas in personality disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-460",
+      "text": "Gestalt therapy (Perls) emphasizes present awareness, two-chair work, and integration of disowned parts of experience.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-461",
+      "text": "Existential therapy (Yalom, May) addresses ultimate concerns of death, freedom, isolation, and meaning.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-462",
+      "text": "Family systems therapy (Bowen, Minuchin, Haley) addresses family-level dynamics including triangulation, enmeshment, and structural patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-463",
+      "text": "Structural Family Therapy (Minuchin) maps and intervenes in family hierarchy, boundaries, and subsystems.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-464",
+      "text": "Strategic Family Therapy (Haley) uses brief, focused interventions with paradoxical and directive techniques.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-465",
+      "text": "Bowen Family Systems addresses differentiation of self, multigenerational transmission, triangulation, and emotional cutoff.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-466",
+      "text": "Emotionally Focused Therapy (EFT, Greenberg, Johnson) is an experiential and attachment-based therapy for individuals and couples with strong evidence in couple distress.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-467",
+      "text": "Imago Relationship Therapy (Hendrix) frames couple conflict in terms of childhood wounds reactivated in adult intimate relationships.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-468",
+      "text": "Cognitive Processing Therapy (CPT) is a manualized CBT for PTSD focusing on identifying and modifying trauma-related stuck points.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-469",
+      "text": "Prolonged Exposure (PE, Foa) is an evidence-based PTSD treatment combining imaginal and in vivo exposure to trauma cues.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-470",
+      "text": "Trauma-Focused CBT (TF-CBT) is the most evidence-based treatment for childhood PTSD and incorporates caregivers in treatment.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-471",
+      "text": "Stress Inoculation Training (Meichenbaum) teaches skills to handle anticipated stressors through education, skill rehearsal, and application.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-472",
+      "text": "Behavioral Couples Therapy (BCT) and Integrative Behavioral Couples Therapy (IBCT) target both behavior change and emotional acceptance in couples.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-473",
+      "text": "Gottman Method Couples Therapy uses research-based interventions to enhance friendship, manage conflict, and create shared meaning.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-474",
+      "text": "Solution-Focused Brief Therapy (de Shazer) emphasizes existing strengths, exceptions to problems, and small steps toward preferred futures.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-475",
+      "text": "Narrative Therapy (White & Epston) externalizes problems and re-authors identity narratives through unique outcomes and re-membering.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-476",
+      "text": "Interpersonal Psychotherapy (IPT, Klerman & Weissman) targets four problem areas: grief, role transitions, role disputes, and interpersonal deficits.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-477",
+      "text": "Interpersonal and Social Rhythm Therapy (IPSRT) extends IPT for bipolar disorder by stabilizing daily routines and sleep-wake patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-478",
+      "text": "Functional Analytic Psychotherapy (FAP) applies behavioral principles in the therapy relationship to shape interpersonal change.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-479",
+      "text": "Behavioral Parent Training (BPT) and Parent-Child Interaction Therapy (PCIT) are evidence-based for child disruptive behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-480",
+      "text": "Multisystemic Therapy (MST) is an intensive home- and community-based intervention for adolescent antisocial behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-481",
+      "text": "Functional Family Therapy (FFT) is a brief evidence-based family intervention for adolescent behavior problems.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-482",
+      "text": "Habit Reversal Training (HRT) is the first-line behavioral intervention for tic disorders, trichotillomania, and excoriation disorder.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-483",
+      "text": "Cognitive Bias Modification (CBM) trains attention or interpretation away from threat and has shown small effects across anxiety conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-484",
+      "text": "Dialectical Behavior Therapy radical acceptance is the practice of accepting reality as it is without endorsing it, reducing suffering tied to nonacceptance.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-485",
+      "text": "Common factors research (Wampold) shows alliance, expectancy, and therapist effects account for substantial outcome variance across modalities.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-486",
+      "text": "Therapeutic alliance (Bordin) consists of agreement on goals, agreement on tasks, and emotional bond between therapist and client.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-487",
+      "text": "Stages of change (Prochaska & DiClemente) help match interventions to readiness: precontemplation, contemplation, preparation, action, maintenance, and relapse.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-488",
+      "text": "Group psychotherapy provides therapeutic factors including universality, instillation of hope, altruism, interpersonal learning, and corrective recapitulation of family-of-origin patterns (Yalom).",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-489",
+      "text": "Telehealth-delivered psychotherapy is broadly equivalent to in-person care for most conditions and improves access.",
+      "confidence": 0.92,
+      "tags": [
+        "therapy"
+      ]
+    },
+    {
+      "id": "psyd-490",
+      "text": "Self-concept includes self-image, ideal self, and self-esteem and is shaped by experience, feedback, and social comparison.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-491",
+      "text": "Self-discrepancy theory (Higgins) links discrepancies between actual self and ideal self with dejection, and between actual and ought self with agitation.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-492",
+      "text": "Mind-body research links chronic stress to inflammation, accelerated cellular aging (telomere shortening), cardiovascular disease, and mental disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-493",
+      "text": "Stress is conceptualized in transactional models (Lazarus & Folkman) as a relationship between person and environment appraised as taxing or exceeding resources.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-494",
+      "text": "Coping strategies are classified as problem-focused, emotion-focused, meaning-focused, and social support-seeking, with effectiveness depending on context.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-495",
+      "text": "Resilience is the capacity to maintain or recover well-being in the face of adversity and is supported by individual, family, and community factors.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-496",
+      "text": "Posttraumatic growth describes positive psychological change following highly challenging life circumstances (Tedeschi & Calhoun).",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-497",
+      "text": "Subjective well-being includes life satisfaction, positive affect, and (low) negative affect (Diener).",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-498",
+      "text": "Eudaimonic well-being emphasizes meaning, growth, autonomy, and engagement (Ryff, Ryan & Deci) as distinct from hedonic well-being.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-499",
+      "text": "Happiness research suggests sustainable well-being depends more on social relationships, engagement, and meaning than on income above middle-class thresholds.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-500",
+      "text": "Mindfulness practice is associated with reduced rumination, improved attention, and modest improvements in mood and stress.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-501",
+      "text": "Self-compassion (Neff) consists of self-kindness, common humanity, and mindfulness and is associated with better mental health than self-esteem in many measures.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-502",
+      "text": "Wisdom research (Baltes) emphasizes integration of knowledge, judgment, and value across life domains under uncertainty.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-503",
+      "text": "Creativity research distinguishes divergent thinking (generating possibilities) from convergent thinking (selecting solutions).",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-504",
+      "text": "Componential model of creativity (Amabile) emphasizes domain skills, creativity-relevant processes, and intrinsic task motivation.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-505",
+      "text": "Intelligence research has historically converged on a general factor (g) extracted from positive correlations among diverse cognitive tasks.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-506",
+      "text": "Cattell-Horn-Carroll (CHC) theory organizes intelligence into broad and narrow abilities within a hierarchical model.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-507",
+      "text": "Gardner's multiple intelligences theory proposes distinct domains (linguistic, logical-mathematical, spatial, etc.) but lacks strong empirical support as separate intelligences.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-508",
+      "text": "Flynn effect describes substantial generational gains in IQ scores, partially reversed in some recent cohorts.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-509",
+      "text": "Stereotype threat can reduce performance on cognitive tests under conditions emphasizing negative stereotypes about one's group.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-510",
+      "text": "Heritability of intelligence increases with age in twin studies, paradoxically because environmental selection by the individual amplifies genetic predispositions.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-511",
+      "text": "Predictive validity of g for life outcomes is modest to moderate across education, occupation, and health indicators.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-512",
+      "text": "Sleep is essential for memory consolidation, with slow-wave sleep supporting declarative memory and REM sleep supporting procedural and emotional memory.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-513",
+      "text": "Dream content research challenges single-function theories; multiple processes including emotional regulation and memory consolidation likely contribute.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-514",
+      "text": "Lucid dreaming is dreaming with awareness that one is dreaming and is studied via verified eye-signal techniques in sleep labs.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-515",
+      "text": "Hypnosis produces measurable changes in attention and suggestibility but is not a unique altered state in many modern accounts.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-516",
+      "text": "Placebo effects are real and substantial in many conditions including pain and depression and reflect expectancy, conditioning, and contextual factors.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-517",
+      "text": "Nocebo effects are negative outcomes produced by negative expectations and complicate informed consent communication.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-518",
+      "text": "Replication crisis in psychology since 2010s revealed many landmark findings replicate at lower effect sizes or fail to replicate, motivating preregistration, larger samples, and open data practices.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-519",
+      "text": "WEIRD-sample critique (Henrich) highlighted that much of psychology is based on Western, educated, industrialized, rich, democratic samples that are unrepresentative.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-520",
+      "text": "Open Science Framework, preregistration, and registered reports are responses to replication concerns.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-521",
+      "text": "Effect size estimation (Cohen's d, r, odds ratios) and confidence intervals are emphasized over null hypothesis significance testing alone.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-522",
+      "text": "Bayesian analyses provide alternative frameworks for evaluating evidence with explicit priors and posterior probabilities.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-523",
+      "text": "Network analysis reconceptualizes mental disorders as networks of interacting symptoms rather than reflective indicators of latent constructs.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-524",
+      "text": "Hierarchical Taxonomy of Psychopathology (HiTOP) organizes psychopathology dimensionally into spectra and higher-order factors based on empirical covariation.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-525",
+      "text": "Big data and digital phenotyping use passive smartphone and wearable data to characterize behavior at high resolution with implications for ethics and consent.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-526",
+      "text": "Brain imaging methods include fMRI, EEG, MEG, PET, near-infrared spectroscopy, and structural MRI, each with characteristic temporal and spatial resolution trade-offs.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-527",
+      "text": "Default mode network is active during rest and self-referential thought and shows altered connectivity in many psychiatric conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-528",
+      "text": "Mirror neurons, originally described in macaques, have been proposed in humans for action understanding and imitation, with debate over scope and specificity.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-529",
+      "text": "Predictive coding frameworks describe brain function as hierarchical prediction with error-driven updating, applied to perception, cognition, and psychiatric disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-530",
+      "text": "Embodied cognition emphasizes the role of bodily states and sensorimotor experience in shaping cognitive processes.",
+      "confidence": 0.92,
+      "tags": [
+        "misc"
+      ]
+    },
+    {
+      "id": "psyd-531",
+      "text": "Belief bias accepts conclusions that match prior beliefs even when the supporting argument is logically flawed.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "belief-bias"
+      ]
+    },
+    {
+      "id": "psyd-532",
+      "text": "Conservatism bias underweights new evidence relative to prior beliefs in updating judgments.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "conservatism"
+      ]
+    },
+    {
+      "id": "psyd-533",
+      "text": "Restraint bias overestimates one's ability to control impulses (e.g., \"just one drink\").",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "restraint"
+      ]
+    },
+    {
+      "id": "psyd-534",
+      "text": "Empathy gap underestimates how visceral states (hunger, lust, fear) will influence one's own future behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "empathy-gap"
+      ]
+    },
+    {
+      "id": "psyd-535",
+      "text": "Projection bias overestimates how much one's current preferences and feelings will persist into the future.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "projection"
+      ]
+    },
+    {
+      "id": "psyd-536",
+      "text": "End-of-history illusion underestimates how much one will change in the future relative to the change one has experienced in the past.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "end-of-history"
+      ]
+    },
+    {
+      "id": "psyd-537",
+      "text": "Peak-end rule judges past experiences predominantly by their peak (most intense) and end moments rather than the average.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "peak-end"
+      ]
+    },
+    {
+      "id": "psyd-538",
+      "text": "Duration neglect underweights the duration of an experience in retrospective evaluation.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "duration-neglect"
+      ]
+    },
+    {
+      "id": "psyd-539",
+      "text": "Focusing illusion overestimates the impact of any one factor (e.g., income, weather) on overall well-being when it is the focus of attention.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "focusing-illusion"
+      ]
+    },
+    {
+      "id": "psyd-540",
+      "text": "Diversification bias chooses more variety when items are selected together than when selected sequentially.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "diversification"
+      ]
+    },
+    {
+      "id": "psyd-541",
+      "text": "Default effect favors a pre-selected option in choice contexts (e.g., organ donation opt-in vs. opt-out).",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "default-effect"
+      ]
+    },
+    {
+      "id": "psyd-542",
+      "text": "Zero-risk bias prefers eliminating a small risk completely over reducing a larger risk by a greater absolute amount.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "zero-risk"
+      ]
+    },
+    {
+      "id": "psyd-543",
+      "text": "Ambiguity aversion prefers known risks over unknown risks even when expected value favors the unknown (Ellsberg paradox).",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "ambiguity-aversion"
+      ]
+    },
+    {
+      "id": "psyd-544",
+      "text": "Identifiable victim effect produces stronger emotional response and helping toward identified individuals than statistical victims.",
+      "confidence": 0.93,
+      "tags": [
+        "biases",
+        "identifiable-victim"
+      ]
+    },
+    {
+      "id": "psyd-545",
+      "text": "Misinformation effect (Loftus) shows that post-event suggestions can alter eyewitness memory with high confidence.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "misinformation"
+      ]
+    },
+    {
+      "id": "psyd-546",
+      "text": "Reminiscence bump describes enhanced recall of autobiographical memories from late adolescence and early adulthood (ages ~10-30).",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "reminiscence-bump"
+      ]
+    },
+    {
+      "id": "psyd-547",
+      "text": "Childhood amnesia is the inability to recall episodic memories from before age ~3-4, related to hippocampal and self-concept development.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "childhood-amnesia"
+      ]
+    },
+    {
+      "id": "psyd-548",
+      "text": "Tip-of-the-tongue phenomenon represents partial activation of a memory trace with retrieval failure for the full target.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "tot"
+      ]
+    },
+    {
+      "id": "psyd-549",
+      "text": "Source amnesia is impaired memory for the source of information while retaining the content; common in normal aging and exacerbated in some pathologies.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "source-amnesia"
+      ]
+    },
+    {
+      "id": "psyd-550",
+      "text": "State-dependent memory shows retrieval advantages when internal state at encoding (mood, drug state) matches retrieval state.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "state-dependent"
+      ]
+    },
+    {
+      "id": "psyd-551",
+      "text": "Mood-congruent memory biases retrieval toward content matching current mood, contributing to depressive cognition cycles.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "mood-congruent"
+      ]
+    },
+    {
+      "id": "psyd-552",
+      "text": "Method of loci uses spatial memory to encode arbitrary lists into a familiar mental environment for enhanced recall.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "mnemonics"
+      ]
+    },
+    {
+      "id": "psyd-553",
+      "text": "Spaced retrieval practice improves long-term retention more than equivalent re-reading or massed practice.",
+      "confidence": 0.93,
+      "tags": [
+        "cognition",
+        "spaced-practice"
+      ]
+    },
+    {
+      "id": "psyd-554",
+      "text": "Theory of mind develops over the preschool years with classic false-belief tasks (Sally-Anne) typically passed by age 4 in neurotypical development.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "theory-of-mind"
+      ]
+    },
+    {
+      "id": "psyd-555",
+      "text": "Joint attention—coordinating focus on objects with another person—emerges in the first year and predicts language development.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "joint-attention"
+      ]
+    },
+    {
+      "id": "psyd-556",
+      "text": "Object permanence develops between 4 and 8 months in stable form, replacing the A-not-B error in older infants.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "object-permanence"
+      ]
+    },
+    {
+      "id": "psyd-557",
+      "text": "Adolescent identity formation in modern industrialized societies often extends into the mid-20s in a phase Arnett labels emerging adulthood.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "emerging-adulthood"
+      ]
+    },
+    {
+      "id": "psyd-558",
+      "text": "Synaptic pruning in adolescence is most pronounced in prefrontal cortex, refining neural networks based on use.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "pruning"
+      ]
+    },
+    {
+      "id": "psyd-559",
+      "text": "Gray matter volume peaks in late childhood for many cortical regions and declines through adolescence with continued white matter increases.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "brain"
+      ]
+    },
+    {
+      "id": "psyd-560",
+      "text": "Hand preference is largely established by age 4 and is approximately 90% right-handed across cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "developmental",
+        "handedness"
+      ]
+    },
+    {
+      "id": "psyd-561",
+      "text": "Reciprocal altruism (Trivers) explains evolution of helping among non-kin through expected future return benefits.",
+      "confidence": 0.93,
+      "tags": [
+        "social",
+        "reciprocal-altruism"
+      ]
+    },
+    {
+      "id": "psyd-562",
+      "text": "Kin selection (Hamilton's rule) explains helping toward genetic relatives based on coefficient of relatedness and benefit-cost ratio.",
+      "confidence": 0.93,
+      "tags": [
+        "social",
+        "kin-selection"
+      ]
+    },
+    {
+      "id": "psyd-563",
+      "text": "Costly signaling theory explains otherwise-puzzling displays as honest signals of underlying quality due to their cost.",
+      "confidence": 0.93,
+      "tags": [
+        "social",
+        "costly-signaling"
+      ]
+    },
+    {
+      "id": "psyd-564",
+      "text": "Tit-for-tat strategy in iterated prisoner's dilemma performs robustly across opponent strategies (Axelrod).",
+      "confidence": 0.93,
+      "tags": [
+        "social",
+        "tit-for-tat"
+      ]
+    },
+    {
+      "id": "psyd-565",
+      "text": "Public goods games study cooperation in groups facing free-rider incentives; punishment of defectors stabilizes cooperation in many cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "social",
+        "public-goods"
+      ]
+    },
+    {
+      "id": "psyd-566",
+      "text": "Trust games measure willingness to risk on others' reciprocity and predict real-world economic and social behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "social",
+        "trust-games"
+      ]
+    },
+    {
+      "id": "psyd-567",
+      "text": "Implicit motives (assessed via TAT or PSE) often diverge from explicit self-reported motives and predict different outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "personality",
+        "implicit-motives"
+      ]
+    },
+    {
+      "id": "psyd-568",
+      "text": "Self-concordance of goals—alignment with intrinsic interests and core values—predicts goal pursuit, attainment, and well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "personality",
+        "self-concordance"
+      ]
+    },
+    {
+      "id": "psyd-569",
+      "text": "Conscientiousness predicts longevity and many health behaviors with effect sizes comparable to traditional medical risk factors.",
+      "confidence": 0.93,
+      "tags": [
+        "personality",
+        "conscientiousness-outcomes"
+      ]
+    },
+    {
+      "id": "psyd-570",
+      "text": "Neuroticism predicts mental and physical health risks across longitudinal studies, partly through stress reactivity and coping.",
+      "confidence": 0.93,
+      "tags": [
+        "personality",
+        "neuroticism-outcomes"
+      ]
+    },
+    {
+      "id": "psyd-571",
+      "text": "Personality change interventions (Roberts et al.) demonstrate that traits can be modified by sustained behavioral practice and therapy.",
+      "confidence": 0.93,
+      "tags": [
+        "personality",
+        "change"
+      ]
+    },
+    {
+      "id": "psyd-572",
+      "text": "Mixed emotions are common in everyday life and are particularly increased during transitions (graduation, moving, retirement).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "mixed"
+      ]
+    },
+    {
+      "id": "psyd-573",
+      "text": "Cultural differences in valuing of high-arousal positive states (excitement, exhilaration) vs. low-arousal positive states (calm, contentment) influence emotion goals.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "culture"
+      ]
+    },
+    {
+      "id": "psyd-574",
+      "text": "Ideal affect (Tsai) describes culturally shaped preferences for particular emotional states that influence behavior and choices.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "ideal-affect"
+      ]
+    },
+    {
+      "id": "psyd-575",
+      "text": "Emotion goals research shows people sometimes deliberately seek negative emotions when they support instrumental goals (e.g., anger before confrontation).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "instrumental"
+      ]
+    },
+    {
+      "id": "psyd-576",
+      "text": "Latent inhibition refers to slower acquisition of conditioned responses to previously experienced neutral stimuli; reduced latent inhibition is associated with creativity and some psychopathology.",
+      "confidence": 0.93,
+      "tags": [
+        "learning",
+        "latent-inhibition"
+      ]
+    },
+    {
+      "id": "psyd-577",
+      "text": "Blocking (Kamin) prevents learning about a new stimulus when paired with an already conditioned predictor.",
+      "confidence": 0.93,
+      "tags": [
+        "learning",
+        "blocking"
+      ]
+    },
+    {
+      "id": "psyd-578",
+      "text": "Rescorla-Wagner model formalizes classical conditioning as prediction error driven learning.",
+      "confidence": 0.93,
+      "tags": [
+        "learning",
+        "rescorla-wagner"
+      ]
+    },
+    {
+      "id": "psyd-579",
+      "text": "Behavioral momentum theory predicts resistance to disruption based on rate of reinforcement in a context.",
+      "confidence": 0.93,
+      "tags": [
+        "learning",
+        "momentum"
+      ]
+    },
+    {
+      "id": "psyd-580",
+      "text": "Single-subject designs (ABAB, multiple baseline) are widely used in applied behavior analysis to demonstrate functional relations.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "single-subject"
+      ]
+    },
+    {
+      "id": "psyd-581",
+      "text": "Quasi-experimental designs lack random assignment and require additional controls (matched groups, regression discontinuity) to support causal inferences.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "quasi-experimental"
+      ]
+    },
+    {
+      "id": "psyd-582",
+      "text": "Effect sizes (Cohen's d ≈ 0.2 small, 0.5 medium, 0.8 large) provide context for practical significance beyond p-values.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "effect-size"
+      ]
+    },
+    {
+      "id": "psyd-583",
+      "text": "Meta-analysis aggregates evidence across studies and quantifies heterogeneity; risk of bias and publication bias must be assessed.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "meta-analysis"
+      ]
+    },
+    {
+      "id": "psyd-584",
+      "text": "Preregistration commits a study's hypotheses, methods, and analyses in advance, distinguishing confirmatory from exploratory work.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "preregistration"
+      ]
+    },
+    {
+      "id": "psyd-585",
+      "text": "Open Science Framework hosts preregistrations, materials, and data and supports transparent research practices.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "osf"
+      ]
+    },
+    {
+      "id": "psyd-586",
+      "text": "Network meta-analysis compares multiple treatments simultaneously across direct and indirect evidence.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "network-meta"
+      ]
+    },
+    {
+      "id": "psyd-587",
+      "text": "Imagery rescripting modifies distressing memories and images through therapeutic re-imagining and is used in PTSD, social anxiety, and BPD treatment.",
+      "confidence": 0.93,
+      "tags": [
+        "therapy",
+        "imagery-rescripting"
+      ]
+    },
+    {
+      "id": "psyd-588",
+      "text": "Compassion-Focused Therapy (Gilbert) targets shame and self-criticism through compassionate mind training and three-systems model.",
+      "confidence": 0.93,
+      "tags": [
+        "therapy",
+        "cft"
+      ]
+    },
+    {
+      "id": "psyd-589",
+      "text": "Behavioral parent training programs (Triple P, Incredible Years, PMTO, PCIT) reduce child disruptive behavior with strong evidence.",
+      "confidence": 0.93,
+      "tags": [
+        "therapy",
+        "parent-training"
+      ]
+    },
+    {
+      "id": "psyd-590",
+      "text": "Cognitive remediation therapy targets cognitive deficits in schizophrenia and other conditions with evidence for improvements in functioning.",
+      "confidence": 0.93,
+      "tags": [
+        "therapy",
+        "cognitive-remediation"
+      ]
+    },
+    {
+      "id": "psyd-591",
+      "text": "Psychoeducation alone produces measurable improvements in many conditions and is a foundational element of evidence-based interventions.",
+      "confidence": 0.93,
+      "tags": [
+        "therapy",
+        "psychoeducation"
+      ]
+    },
+    {
+      "id": "psyd-592",
+      "text": "Hedonic adaptation drives return toward baseline well-being after positive and negative events; intentional activities help sustain happiness gains.",
+      "confidence": 0.93,
+      "tags": [
+        "wellbeing",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "psyd-593",
+      "text": "PERMA model of well-being (Seligman): positive emotion, engagement, relationships, meaning, accomplishment.",
+      "confidence": 0.93,
+      "tags": [
+        "wellbeing",
+        "perma"
+      ]
+    },
+    {
+      "id": "psyd-594",
+      "text": "Positive psychotherapy (Rashid) integrates positive interventions (gratitude letter, three good things, savoring) into clinical practice.",
+      "confidence": 0.93,
+      "tags": [
+        "therapy",
+        "positive-psychotherapy"
+      ]
+    },
+    {
+      "id": "psyd-595",
+      "text": "Self-determination needs (autonomy, competence, relatedness) are robust predictors of intrinsic motivation and well-being across cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "motivation",
+        "sdt"
+      ]
+    },
+    {
+      "id": "psyd-596",
+      "text": "Replication studies in psychology since 2010s show many landmark effects replicate at smaller magnitudes; transparent practices have improved reproducibility.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "replication"
+      ]
+    },
+    {
+      "id": "psyd-597",
+      "text": "WEIRD samples (Western, educated, industrialized, rich, democratic) limit generalizability; expanding sampling improves external validity.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "weird"
+      ]
+    },
+    {
+      "id": "psyd-598",
+      "text": "Bayesian inference incorporates prior information explicitly and yields probabilities of hypotheses given data, complementing frequentist null hypothesis testing.",
+      "confidence": 0.93,
+      "tags": [
+        "methods",
+        "bayesian"
+      ]
+    }
+  ]
+}

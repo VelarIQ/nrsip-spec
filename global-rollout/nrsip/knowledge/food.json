@@ -1,0 +1,2006 @@
+{
+  "domain": "food",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "food-001",
+      "text": "French classical technique and mother sauces illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "french"
+      ]
+    },
+    {
+      "id": "food-002",
+      "text": "French classical technique and mother sauces connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "french"
+      ]
+    },
+    {
+      "id": "food-003",
+      "text": "French classical technique and mother sauces matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "french"
+      ]
+    },
+    {
+      "id": "food-004",
+      "text": "French classical technique and mother sauces raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "french"
+      ]
+    },
+    {
+      "id": "food-005",
+      "text": "French classical technique and mother sauces inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "french"
+      ]
+    },
+    {
+      "id": "food-006",
+      "text": "Italian regional pasta, risotto, and olive oil culture illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "italian"
+      ]
+    },
+    {
+      "id": "food-007",
+      "text": "Italian regional pasta, risotto, and olive oil culture connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "italian"
+      ]
+    },
+    {
+      "id": "food-008",
+      "text": "Italian regional pasta, risotto, and olive oil culture matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "italian"
+      ]
+    },
+    {
+      "id": "food-009",
+      "text": "Italian regional pasta, risotto, and olive oil culture raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "italian"
+      ]
+    },
+    {
+      "id": "food-010",
+      "text": "Italian regional pasta, risotto, and olive oil culture inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "italian"
+      ]
+    },
+    {
+      "id": "food-011",
+      "text": "Chinese regional cuisines and wok heat management illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "chinese"
+      ]
+    },
+    {
+      "id": "food-012",
+      "text": "Chinese regional cuisines and wok heat management connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "chinese"
+      ]
+    },
+    {
+      "id": "food-013",
+      "text": "Chinese regional cuisines and wok heat management matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "chinese"
+      ]
+    },
+    {
+      "id": "food-014",
+      "text": "Chinese regional cuisines and wok heat management raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "chinese"
+      ]
+    },
+    {
+      "id": "food-015",
+      "text": "Chinese regional cuisines and wok heat management inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "chinese"
+      ]
+    },
+    {
+      "id": "food-016",
+      "text": "Japanese kaiseki aesthetics and umami balance illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "japanese"
+      ]
+    },
+    {
+      "id": "food-017",
+      "text": "Japanese kaiseki aesthetics and umami balance connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "japanese"
+      ]
+    },
+    {
+      "id": "food-018",
+      "text": "Japanese kaiseki aesthetics and umami balance matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "japanese"
+      ]
+    },
+    {
+      "id": "food-019",
+      "text": "Japanese kaiseki aesthetics and umami balance raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "japanese"
+      ]
+    },
+    {
+      "id": "food-020",
+      "text": "Japanese kaiseki aesthetics and umami balance inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "japanese"
+      ]
+    },
+    {
+      "id": "food-021",
+      "text": "Indian spice layering, dal varieties, and breads illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "indian"
+      ]
+    },
+    {
+      "id": "food-022",
+      "text": "Indian spice layering, dal varieties, and breads connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "indian"
+      ]
+    },
+    {
+      "id": "food-023",
+      "text": "Indian spice layering, dal varieties, and breads matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "indian"
+      ]
+    },
+    {
+      "id": "food-024",
+      "text": "Indian spice layering, dal varieties, and breads raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "indian"
+      ]
+    },
+    {
+      "id": "food-025",
+      "text": "Indian spice layering, dal varieties, and breads inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "indian"
+      ]
+    },
+    {
+      "id": "food-026",
+      "text": "Mexican masa, moles, and regional chili diversity illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "mexican"
+      ]
+    },
+    {
+      "id": "food-027",
+      "text": "Mexican masa, moles, and regional chili diversity connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "mexican"
+      ]
+    },
+    {
+      "id": "food-028",
+      "text": "Mexican masa, moles, and regional chili diversity matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "mexican"
+      ]
+    },
+    {
+      "id": "food-029",
+      "text": "Mexican masa, moles, and regional chili diversity raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "mexican"
+      ]
+    },
+    {
+      "id": "food-030",
+      "text": "Mexican masa, moles, and regional chili diversity inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "mexican"
+      ]
+    },
+    {
+      "id": "food-031",
+      "text": "Thai balancing of sweet, sour, salty, spicy, and aromatic illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "thai"
+      ]
+    },
+    {
+      "id": "food-032",
+      "text": "Thai balancing of sweet, sour, salty, spicy, and aromatic connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "thai"
+      ]
+    },
+    {
+      "id": "food-033",
+      "text": "Thai balancing of sweet, sour, salty, spicy, and aromatic matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "thai"
+      ]
+    },
+    {
+      "id": "food-034",
+      "text": "Thai balancing of sweet, sour, salty, spicy, and aromatic raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "thai"
+      ]
+    },
+    {
+      "id": "food-035",
+      "text": "Thai balancing of sweet, sour, salty, spicy, and aromatic inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "thai"
+      ]
+    },
+    {
+      "id": "food-036",
+      "text": "Ethiopian injera, wat stews, and communal dining illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "ethiopian"
+      ]
+    },
+    {
+      "id": "food-037",
+      "text": "Ethiopian injera, wat stews, and communal dining connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "ethiopian"
+      ]
+    },
+    {
+      "id": "food-038",
+      "text": "Ethiopian injera, wat stews, and communal dining matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "ethiopian"
+      ]
+    },
+    {
+      "id": "food-039",
+      "text": "Ethiopian injera, wat stews, and communal dining raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "ethiopian"
+      ]
+    },
+    {
+      "id": "food-040",
+      "text": "Ethiopian injera, wat stews, and communal dining inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "ethiopian"
+      ]
+    },
+    {
+      "id": "food-041",
+      "text": "Korean fermentation, banchan, and grill culture illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "korean"
+      ]
+    },
+    {
+      "id": "food-042",
+      "text": "Korean fermentation, banchan, and grill culture connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "korean"
+      ]
+    },
+    {
+      "id": "food-043",
+      "text": "Korean fermentation, banchan, and grill culture matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "korean"
+      ]
+    },
+    {
+      "id": "food-044",
+      "text": "Korean fermentation, banchan, and grill culture raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "korean"
+      ]
+    },
+    {
+      "id": "food-045",
+      "text": "Korean fermentation, banchan, and grill culture inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "korean"
+      ]
+    },
+    {
+      "id": "food-046",
+      "text": "Middle Eastern mezze, grains, and herb usage illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "middle"
+      ]
+    },
+    {
+      "id": "food-047",
+      "text": "Middle Eastern mezze, grains, and herb usage connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "middle"
+      ]
+    },
+    {
+      "id": "food-048",
+      "text": "Middle Eastern mezze, grains, and herb usage matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "middle"
+      ]
+    },
+    {
+      "id": "food-049",
+      "text": "Middle Eastern mezze, grains, and herb usage raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "middle"
+      ]
+    },
+    {
+      "id": "food-050",
+      "text": "Middle Eastern mezze, grains, and herb usage inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "middle"
+      ]
+    },
+    {
+      "id": "food-051",
+      "text": "Brazilian churrasco, feijoada, and Amazonian ingredients illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "food-052",
+      "text": "Brazilian churrasco, feijoada, and Amazonian ingredients connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "food-053",
+      "text": "Brazilian churrasco, feijoada, and Amazonian ingredients matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "food-054",
+      "text": "Brazilian churrasco, feijoada, and Amazonian ingredients raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "food-055",
+      "text": "Brazilian churrasco, feijoada, and Amazonian ingredients inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "food-056",
+      "text": "Sautéing and pan sauces in restaurant line cooking illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "sautéing"
+      ]
+    },
+    {
+      "id": "food-057",
+      "text": "Sautéing and pan sauces in restaurant line cooking connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "sautéing"
+      ]
+    },
+    {
+      "id": "food-058",
+      "text": "Sautéing and pan sauces in restaurant line cooking matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "sautéing"
+      ]
+    },
+    {
+      "id": "food-059",
+      "text": "Sautéing and pan sauces in restaurant line cooking raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "sautéing"
+      ]
+    },
+    {
+      "id": "food-060",
+      "text": "Sautéing and pan sauces in restaurant line cooking inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "sautéing"
+      ]
+    },
+    {
+      "id": "food-061",
+      "text": "Braising collagen-rich cuts for tenderness and flavor illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "braising"
+      ]
+    },
+    {
+      "id": "food-062",
+      "text": "Braising collagen-rich cuts for tenderness and flavor connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "braising"
+      ]
+    },
+    {
+      "id": "food-063",
+      "text": "Braising collagen-rich cuts for tenderness and flavor matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "braising"
+      ]
+    },
+    {
+      "id": "food-064",
+      "text": "Braising collagen-rich cuts for tenderness and flavor raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "braising"
+      ]
+    },
+    {
+      "id": "food-065",
+      "text": "Braising collagen-rich cuts for tenderness and flavor inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "braising"
+      ]
+    },
+    {
+      "id": "food-066",
+      "text": "Fermentation from kimchi to sourdough microbiomes illustrates how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "food-067",
+      "text": "Fermentation from kimchi to sourdough microbiomes connects to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "food-068",
+      "text": "Fermentation from kimchi to sourdough microbiomes matters for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "food-069",
+      "text": "Fermentation from kimchi to sourdough microbiomes raises nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "food-070",
+      "text": "Fermentation from kimchi to sourdough microbiomes informs food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "food-071",
+      "text": "Baking heat transfer, hydration, and gluten development illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "baking"
+      ]
+    },
+    {
+      "id": "food-072",
+      "text": "Baking heat transfer, hydration, and gluten development connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "baking"
+      ]
+    },
+    {
+      "id": "food-073",
+      "text": "Baking heat transfer, hydration, and gluten development matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "baking"
+      ]
+    },
+    {
+      "id": "food-074",
+      "text": "Baking heat transfer, hydration, and gluten development raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "baking"
+      ]
+    },
+    {
+      "id": "food-075",
+      "text": "Baking heat transfer, hydration, and gluten development inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "baking"
+      ]
+    },
+    {
+      "id": "food-076",
+      "text": "Grilling Maillard reactions and smoke flavor chemistry illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "grilling"
+      ]
+    },
+    {
+      "id": "food-077",
+      "text": "Grilling Maillard reactions and smoke flavor chemistry connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "grilling"
+      ]
+    },
+    {
+      "id": "food-078",
+      "text": "Grilling Maillard reactions and smoke flavor chemistry matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "grilling"
+      ]
+    },
+    {
+      "id": "food-079",
+      "text": "Grilling Maillard reactions and smoke flavor chemistry raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "grilling"
+      ]
+    },
+    {
+      "id": "food-080",
+      "text": "Grilling Maillard reactions and smoke flavor chemistry inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "grilling"
+      ]
+    },
+    {
+      "id": "food-081",
+      "text": "Sous vide precision temperature and pasteurization concepts illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "sous"
+      ]
+    },
+    {
+      "id": "food-082",
+      "text": "Sous vide precision temperature and pasteurization concepts connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "sous"
+      ]
+    },
+    {
+      "id": "food-083",
+      "text": "Sous vide precision temperature and pasteurization concepts matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "sous"
+      ]
+    },
+    {
+      "id": "food-084",
+      "text": "Sous vide precision temperature and pasteurization concepts raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "sous"
+      ]
+    },
+    {
+      "id": "food-085",
+      "text": "Sous vide precision temperature and pasteurization concepts inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "sous"
+      ]
+    },
+    {
+      "id": "food-086",
+      "text": "Emulsification stability in sauces and dressings illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "emulsification"
+      ]
+    },
+    {
+      "id": "food-087",
+      "text": "Emulsification stability in sauces and dressings connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "emulsification"
+      ]
+    },
+    {
+      "id": "food-088",
+      "text": "Emulsification stability in sauces and dressings matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "emulsification"
+      ]
+    },
+    {
+      "id": "food-089",
+      "text": "Emulsification stability in sauces and dressings raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "emulsification"
+      ]
+    },
+    {
+      "id": "food-090",
+      "text": "Emulsification stability in sauces and dressings inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "emulsification"
+      ]
+    },
+    {
+      "id": "food-091",
+      "text": "Gluten structure and alternative flour functionality illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "gluten"
+      ]
+    },
+    {
+      "id": "food-092",
+      "text": "Gluten structure and alternative flour functionality connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "gluten"
+      ]
+    },
+    {
+      "id": "food-093",
+      "text": "Gluten structure and alternative flour functionality matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "gluten"
+      ]
+    },
+    {
+      "id": "food-094",
+      "text": "Gluten structure and alternative flour functionality raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "gluten"
+      ]
+    },
+    {
+      "id": "food-095",
+      "text": "Gluten structure and alternative flour functionality inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "gluten"
+      ]
+    },
+    {
+      "id": "food-096",
+      "text": "Food preservation through salting, drying, and acidification illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "food"
+      ]
+    },
+    {
+      "id": "food-097",
+      "text": "Food preservation through salting, drying, and acidification connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "food"
+      ]
+    },
+    {
+      "id": "food-098",
+      "text": "Food preservation through salting, drying, and acidification matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "food"
+      ]
+    },
+    {
+      "id": "food-099",
+      "text": "Food preservation through salting, drying, and acidification raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "food"
+      ]
+    },
+    {
+      "id": "food-100",
+      "text": "Food preservation through salting, drying, and acidification inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "food"
+      ]
+    },
+    {
+      "id": "food-101",
+      "text": "Macronutrients and energy balance in dietary guidance illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "macronutrients"
+      ]
+    },
+    {
+      "id": "food-102",
+      "text": "Macronutrients and energy balance in dietary guidance connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "macronutrients"
+      ]
+    },
+    {
+      "id": "food-103",
+      "text": "Macronutrients and energy balance in dietary guidance matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "macronutrients"
+      ]
+    },
+    {
+      "id": "food-104",
+      "text": "Macronutrients and energy balance in dietary guidance raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "macronutrients"
+      ]
+    },
+    {
+      "id": "food-105",
+      "text": "Macronutrients and energy balance in dietary guidance inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "macronutrients"
+      ]
+    },
+    {
+      "id": "food-106",
+      "text": "Micronutrients, bioavailability, and fortification policy illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "micronutrients"
+      ]
+    },
+    {
+      "id": "food-107",
+      "text": "Micronutrients, bioavailability, and fortification policy connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "micronutrients"
+      ]
+    },
+    {
+      "id": "food-108",
+      "text": "Micronutrients, bioavailability, and fortification policy matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "micronutrients"
+      ]
+    },
+    {
+      "id": "food-109",
+      "text": "Micronutrients, bioavailability, and fortification policy raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "micronutrients"
+      ]
+    },
+    {
+      "id": "food-110",
+      "text": "Micronutrients, bioavailability, and fortification policy inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "micronutrients"
+      ]
+    },
+    {
+      "id": "food-111",
+      "text": "Dietary guidelines and plate models across countries illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "dietary"
+      ]
+    },
+    {
+      "id": "food-112",
+      "text": "Dietary guidelines and plate models across countries connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "dietary"
+      ]
+    },
+    {
+      "id": "food-113",
+      "text": "Dietary guidelines and plate models across countries matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "dietary"
+      ]
+    },
+    {
+      "id": "food-114",
+      "text": "Dietary guidelines and plate models across countries raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "dietary"
+      ]
+    },
+    {
+      "id": "food-115",
+      "text": "Dietary guidelines and plate models across countries inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "dietary"
+      ]
+    },
+    {
+      "id": "food-116",
+      "text": "Staple crops, rotations, and global calorie supply illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "staple"
+      ]
+    },
+    {
+      "id": "food-117",
+      "text": "Staple crops, rotations, and global calorie supply connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "staple"
+      ]
+    },
+    {
+      "id": "food-118",
+      "text": "Staple crops, rotations, and global calorie supply matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "staple"
+      ]
+    },
+    {
+      "id": "food-119",
+      "text": "Staple crops, rotations, and global calorie supply raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "staple"
+      ]
+    },
+    {
+      "id": "food-120",
+      "text": "Staple crops, rotations, and global calorie supply inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "staple"
+      ]
+    },
+    {
+      "id": "food-121",
+      "text": "Irrigation efficiency and salinization risks illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "irrigation"
+      ]
+    },
+    {
+      "id": "food-122",
+      "text": "Irrigation efficiency and salinization risks connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "irrigation"
+      ]
+    },
+    {
+      "id": "food-123",
+      "text": "Irrigation efficiency and salinization risks matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "irrigation"
+      ]
+    },
+    {
+      "id": "food-124",
+      "text": "Irrigation efficiency and salinization risks raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "irrigation"
+      ]
+    },
+    {
+      "id": "food-125",
+      "text": "Irrigation efficiency and salinization risks inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "irrigation"
+      ]
+    },
+    {
+      "id": "food-126",
+      "text": "GMO regulation, trait objectives, and public perception illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "gmo"
+      ]
+    },
+    {
+      "id": "food-127",
+      "text": "GMO regulation, trait objectives, and public perception connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "gmo"
+      ]
+    },
+    {
+      "id": "food-128",
+      "text": "GMO regulation, trait objectives, and public perception matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "gmo"
+      ]
+    },
+    {
+      "id": "food-129",
+      "text": "GMO regulation, trait objectives, and public perception raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "gmo"
+      ]
+    },
+    {
+      "id": "food-130",
+      "text": "GMO regulation, trait objectives, and public perception inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "gmo"
+      ]
+    },
+    {
+      "id": "food-131",
+      "text": "Organic farming standards, yields, and environmental tradeoffs illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "organic"
+      ]
+    },
+    {
+      "id": "food-132",
+      "text": "Organic farming standards, yields, and environmental tradeoffs connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "organic"
+      ]
+    },
+    {
+      "id": "food-133",
+      "text": "Organic farming standards, yields, and environmental tradeoffs matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "organic"
+      ]
+    },
+    {
+      "id": "food-134",
+      "text": "Organic farming standards, yields, and environmental tradeoffs raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "organic"
+      ]
+    },
+    {
+      "id": "food-135",
+      "text": "Organic farming standards, yields, and environmental tradeoffs inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "organic"
+      ]
+    },
+    {
+      "id": "food-136",
+      "text": "Permaculture design for soil health and water retention illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "permaculture"
+      ]
+    },
+    {
+      "id": "food-137",
+      "text": "Permaculture design for soil health and water retention connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "permaculture"
+      ]
+    },
+    {
+      "id": "food-138",
+      "text": "Permaculture design for soil health and water retention matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "permaculture"
+      ]
+    },
+    {
+      "id": "food-139",
+      "text": "Permaculture design for soil health and water retention raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "permaculture"
+      ]
+    },
+    {
+      "id": "food-140",
+      "text": "Permaculture design for soil health and water retention inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "permaculture"
+      ]
+    },
+    {
+      "id": "food-141",
+      "text": "Pasteurization logs and cold-chain integrity illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "pasteurization"
+      ]
+    },
+    {
+      "id": "food-142",
+      "text": "Pasteurization logs and cold-chain integrity connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "pasteurization"
+      ]
+    },
+    {
+      "id": "food-143",
+      "text": "Pasteurization logs and cold-chain integrity matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "pasteurization"
+      ]
+    },
+    {
+      "id": "food-144",
+      "text": "Pasteurization logs and cold-chain integrity raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "pasteurization"
+      ]
+    },
+    {
+      "id": "food-145",
+      "text": "Pasteurization logs and cold-chain integrity inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "pasteurization"
+      ]
+    },
+    {
+      "id": "food-146",
+      "text": "HACCP principles in commercial food safety systems illustrates how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "haccp"
+      ]
+    },
+    {
+      "id": "food-147",
+      "text": "HACCP principles in commercial food safety systems connects to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "haccp"
+      ]
+    },
+    {
+      "id": "food-148",
+      "text": "HACCP principles in commercial food safety systems matters for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "haccp"
+      ]
+    },
+    {
+      "id": "food-149",
+      "text": "HACCP principles in commercial food safety systems raises nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "haccp"
+      ]
+    },
+    {
+      "id": "food-150",
+      "text": "HACCP principles in commercial food safety systems informs food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "haccp"
+      ]
+    },
+    {
+      "id": "food-151",
+      "text": "Foodborne pathogens and outbreak investigation methods illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "foodborne"
+      ]
+    },
+    {
+      "id": "food-152",
+      "text": "Foodborne pathogens and outbreak investigation methods connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "foodborne"
+      ]
+    },
+    {
+      "id": "food-153",
+      "text": "Foodborne pathogens and outbreak investigation methods matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "foodborne"
+      ]
+    },
+    {
+      "id": "food-154",
+      "text": "Foodborne pathogens and outbreak investigation methods raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "foodborne"
+      ]
+    },
+    {
+      "id": "food-155",
+      "text": "Foodborne pathogens and outbreak investigation methods inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "foodborne"
+      ]
+    },
+    {
+      "id": "food-156",
+      "text": "Columbian Exchange crops reshaping world agriculture illustrates how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "columbian"
+      ]
+    },
+    {
+      "id": "food-157",
+      "text": "Columbian Exchange crops reshaping world agriculture connects to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "columbian"
+      ]
+    },
+    {
+      "id": "food-158",
+      "text": "Columbian Exchange crops reshaping world agriculture matters for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "columbian"
+      ]
+    },
+    {
+      "id": "food-159",
+      "text": "Columbian Exchange crops reshaping world agriculture raises nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "columbian"
+      ]
+    },
+    {
+      "id": "food-160",
+      "text": "Columbian Exchange crops reshaping world agriculture informs food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "columbian"
+      ]
+    },
+    {
+      "id": "food-161",
+      "text": "Coffee cultivation, processing, and sensory evaluation illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "coffee"
+      ]
+    },
+    {
+      "id": "food-162",
+      "text": "Coffee cultivation, processing, and sensory evaluation connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "coffee"
+      ]
+    },
+    {
+      "id": "food-163",
+      "text": "Coffee cultivation, processing, and sensory evaluation matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "coffee"
+      ]
+    },
+    {
+      "id": "food-164",
+      "text": "Coffee cultivation, processing, and sensory evaluation raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "coffee"
+      ]
+    },
+    {
+      "id": "food-165",
+      "text": "Coffee cultivation, processing, and sensory evaluation inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "coffee"
+      ]
+    },
+    {
+      "id": "food-166",
+      "text": "Tea terroir, oxidation classes, and brewing parameters illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "tea"
+      ]
+    },
+    {
+      "id": "food-167",
+      "text": "Tea terroir, oxidation classes, and brewing parameters connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "tea"
+      ]
+    },
+    {
+      "id": "food-168",
+      "text": "Tea terroir, oxidation classes, and brewing parameters matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "tea"
+      ]
+    },
+    {
+      "id": "food-169",
+      "text": "Tea terroir, oxidation classes, and brewing parameters raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "tea"
+      ]
+    },
+    {
+      "id": "food-170",
+      "text": "Tea terroir, oxidation classes, and brewing parameters inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "tea"
+      ]
+    },
+    {
+      "id": "food-171",
+      "text": "Wine fermentation, tannins, and regional appellations illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "wine"
+      ]
+    },
+    {
+      "id": "food-172",
+      "text": "Wine fermentation, tannins, and regional appellations connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "wine"
+      ]
+    },
+    {
+      "id": "food-173",
+      "text": "Wine fermentation, tannins, and regional appellations matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "wine"
+      ]
+    },
+    {
+      "id": "food-174",
+      "text": "Wine fermentation, tannins, and regional appellations raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "wine"
+      ]
+    },
+    {
+      "id": "food-175",
+      "text": "Wine fermentation, tannins, and regional appellations inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "wine"
+      ]
+    },
+    {
+      "id": "food-176",
+      "text": "Beer brewing ingredients, yeast strains, and styles illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "beer"
+      ]
+    },
+    {
+      "id": "food-177",
+      "text": "Beer brewing ingredients, yeast strains, and styles connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "beer"
+      ]
+    },
+    {
+      "id": "food-178",
+      "text": "Beer brewing ingredients, yeast strains, and styles matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "beer"
+      ]
+    },
+    {
+      "id": "food-179",
+      "text": "Beer brewing ingredients, yeast strains, and styles raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "beer"
+      ]
+    },
+    {
+      "id": "food-180",
+      "text": "Beer brewing ingredients, yeast strains, and styles inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "beer"
+      ]
+    },
+    {
+      "id": "food-181",
+      "text": "Distilled spirits, congeners, and responsible service norms illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "distilled"
+      ]
+    },
+    {
+      "id": "food-182",
+      "text": "Distilled spirits, congeners, and responsible service norms connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "distilled"
+      ]
+    },
+    {
+      "id": "food-183",
+      "text": "Distilled spirits, congeners, and responsible service norms matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "distilled"
+      ]
+    },
+    {
+      "id": "food-184",
+      "text": "Distilled spirits, congeners, and responsible service norms raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "distilled"
+      ]
+    },
+    {
+      "id": "food-185",
+      "text": "Distilled spirits, congeners, and responsible service norms inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "distilled"
+      ]
+    },
+    {
+      "id": "food-186",
+      "text": "Supply chain traceability from farm to retail shelves illustrates how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "supply"
+      ]
+    },
+    {
+      "id": "food-187",
+      "text": "Supply chain traceability from farm to retail shelves connects to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "supply"
+      ]
+    },
+    {
+      "id": "food-188",
+      "text": "Supply chain traceability from farm to retail shelves matters for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "supply"
+      ]
+    },
+    {
+      "id": "food-189",
+      "text": "Supply chain traceability from farm to retail shelves raises nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "supply"
+      ]
+    },
+    {
+      "id": "food-190",
+      "text": "Supply chain traceability from farm to retail shelves informs food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "food-safety",
+        "supply"
+      ]
+    },
+    {
+      "id": "food-191",
+      "text": "Food waste measurement, recovery, and policy levers illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "food"
+      ]
+    },
+    {
+      "id": "food-192",
+      "text": "Food waste measurement, recovery, and policy levers connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "food"
+      ]
+    },
+    {
+      "id": "food-193",
+      "text": "Food waste measurement, recovery, and policy levers matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "food"
+      ]
+    },
+    {
+      "id": "food-194",
+      "text": "Food waste measurement, recovery, and policy levers raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "food"
+      ]
+    },
+    {
+      "id": "food-195",
+      "text": "Food waste measurement, recovery, and policy levers inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "food-safety",
+        "food"
+      ]
+    },
+    {
+      "id": "food-196",
+      "text": "Sustainable seafood certifications and bycatch challenges illustrate how culinary craft, chemistry, and culture intersect, shaping what home cooks and professionals prioritize when balancing flavor development, food safety, nutrition, and affordability in everyday meals and celebrations.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "culture-chemistry",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "food-197",
+      "text": "Sustainable seafood certifications and bycatch challenges connect to agricultural systems and climate impacts because ingredient availability, price volatility, and land-use choices ripple through recipes, restaurant menus, and public health messaging about what diets are realistic at scale.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "agriculture-systems",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "food-198",
+      "text": "Sustainable seafood certifications and bycatch challenges matter for sensory science and quality control, where trained panels, instrumental measurements, and standardized procedures help producers maintain consistency while innovating with new ingredients and processing technologies responsibly.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sensory-quality",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "food-199",
+      "text": "Sustainable seafood certifications and bycatch challenges raise nutrition and equity questions when access to fresh foods varies by neighborhood, income, and time, influencing policy debates about subsidies, school meals, labeling, and the marketing of ultra-processed products to children.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "nutrition-equity",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "food-200",
+      "text": "Sustainable seafood certifications and bycatch challenges inform food safety culture from farm to fork, emphasizing hazard analysis, temperature monitoring, allergen controls, and traceability so outbreaks can be contained quickly and consumer trust can be preserved across supply chains.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "food-safety",
+        "sustainable"
+      ]
+    }
+  ]
+}

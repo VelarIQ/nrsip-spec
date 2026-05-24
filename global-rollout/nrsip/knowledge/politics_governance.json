@@ -1,0 +1,2351 @@
+{
+  "domain": "politics_governance",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "pol-001",
+      "text": "A republic is a form of government in which the head of state is an elected or appointed official rather than a hereditary monarch.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "republic"
+      ]
+    },
+    {
+      "id": "pol-002",
+      "text": "A constitutional republic combines representative democracy with constitutional limits on government power.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "constitutional-republic"
+      ]
+    },
+    {
+      "id": "pol-003",
+      "text": "A federal republic divides power between a central government and constituent regional governments; examples include the United States, Germany, Brazil, and India.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "federal-republic"
+      ]
+    },
+    {
+      "id": "pol-004",
+      "text": "A presidential republic features a head of state who is also head of government and is elected separately from the legislature; examples include the United States, Brazil, and Mexico.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "presidential"
+      ]
+    },
+    {
+      "id": "pol-005",
+      "text": "A parliamentary republic features a ceremonial head of state and a head of government chosen from the legislature; examples include Germany, India, and Italy.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "parliamentary-republic"
+      ]
+    },
+    {
+      "id": "pol-006",
+      "text": "A semi-presidential republic features both a directly elected president and a prime minister responsible to the legislature; examples include France, Russia, and Portugal.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "semi-presidential"
+      ]
+    },
+    {
+      "id": "pol-007",
+      "text": "A constitutional monarchy is a form of government in which a monarch's powers are limited by a constitution; examples include the United Kingdom, Japan, Spain, and Sweden.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "constitutional-monarchy"
+      ]
+    },
+    {
+      "id": "pol-008",
+      "text": "An absolute monarchy concentrates virtually all governmental authority in a hereditary ruler; modern examples include Saudi Arabia, Brunei, and Eswatini.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "absolute-monarchy"
+      ]
+    },
+    {
+      "id": "pol-009",
+      "text": "A theocracy is a system in which religious leaders or doctrine direct the state; the Vatican City and Iran are leading examples.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "theocracy"
+      ]
+    },
+    {
+      "id": "pol-010",
+      "text": "A military dictatorship places effective power in the hands of armed forces; recent examples include Myanmar, Sudan, and Niger.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "military-dictatorship"
+      ]
+    },
+    {
+      "id": "pol-011",
+      "text": "A one-party state is governed by a single political party with no legal opposition; examples include China, Cuba, North Korea, Vietnam, Laos, and Eritrea.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "one-party-state"
+      ]
+    },
+    {
+      "id": "pol-012",
+      "text": "An authoritarian government concentrates power in a leader or small elite and limits political pluralism, civil liberties, and competitive elections.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "authoritarian"
+      ]
+    },
+    {
+      "id": "pol-013",
+      "text": "A totalitarian regime seeks total control over public and private life through ideology, propaganda, and coercion; Nazi Germany and Stalinist USSR are paradigm cases.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "totalitarian"
+      ]
+    },
+    {
+      "id": "pol-014",
+      "text": "Anarchy is the absence of organized government; it is rare as a stable system but has appeared in revolutionary or post-conflict transitional periods.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "anarchy"
+      ]
+    },
+    {
+      "id": "pol-015",
+      "text": "A direct democracy lets citizens vote on policies themselves; Switzerland makes extensive use of citizen initiatives and referendums.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "direct-democracy"
+      ]
+    },
+    {
+      "id": "pol-016",
+      "text": "A representative democracy has citizens elect officials to legislate on their behalf; most modern democracies are of this kind.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "representative-democracy"
+      ]
+    },
+    {
+      "id": "pol-017",
+      "text": "A unitary state concentrates governmental power at the national level; France, Japan, and the United Kingdom are major examples.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "unitary-state"
+      ]
+    },
+    {
+      "id": "pol-018",
+      "text": "A confederation is a loose union of sovereign states delegating limited powers to a central body; the UN is a global confederation in some respects.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "confederation"
+      ]
+    },
+    {
+      "id": "pol-019",
+      "text": "A federation divides sovereignty between a central government and constituent units; examples include the United States, Canada, Germany, India, Australia, and Brazil.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "federation"
+      ]
+    },
+    {
+      "id": "pol-020",
+      "text": "A failed state cannot reliably exercise governmental functions; recent examples include Somalia and parts of Libya.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "failed-state"
+      ]
+    },
+    {
+      "id": "pol-021",
+      "text": "Stratocracy is government by military officers as a constitutional formality; Myanmar's recent military rule has elements of this system.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "stratocracy"
+      ]
+    },
+    {
+      "id": "pol-022",
+      "text": "Plutocracy refers to rule by the wealthy; the term is used analytically rather than as a constitutional designation.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "plutocracy"
+      ]
+    },
+    {
+      "id": "pol-023",
+      "text": "Technocracy is governance by technical experts rather than elected politicians; modern instances are rare and limited.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "technocracy"
+      ]
+    },
+    {
+      "id": "pol-024",
+      "text": "Oligarchy refers to rule by a small group, often defined by wealth, family, or military power.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "oligarchy"
+      ]
+    },
+    {
+      "id": "pol-025",
+      "text": "A puppet state is nominally independent but effectively controlled by another country; Manchukuo under Japan is a historical example.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "puppet-state"
+      ]
+    },
+    {
+      "id": "pol-026",
+      "text": "A protectorate is a state controlled and protected by another state under treaty; examples include British protectorates in Africa during the colonial era.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "protectorate"
+      ]
+    },
+    {
+      "id": "pol-027",
+      "text": "A city-state is a sovereign state composed of a city and its dependent territories; modern examples include Singapore, Monaco, and Vatican City.",
+      "confidence": 0.93,
+      "tags": [
+        "form-of-government",
+        "city-state"
+      ]
+    },
+    {
+      "id": "pol-028",
+      "text": "Liberalism emphasizes individual rights, civil liberties, the rule of law, and limited government.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "liberalism"
+      ]
+    },
+    {
+      "id": "pol-029",
+      "text": "Classical liberalism prioritizes free markets and limited state intervention; modern liberalism (US sense) supports a more active welfare state.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "liberalism"
+      ]
+    },
+    {
+      "id": "pol-030",
+      "text": "Conservatism emphasizes tradition, social order, gradual change, and established institutions.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "conservatism"
+      ]
+    },
+    {
+      "id": "pol-031",
+      "text": "Socialism advocates social ownership and democratic control of the means of production.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "socialism"
+      ]
+    },
+    {
+      "id": "pol-032",
+      "text": "Democratic socialism combines socialist economic ideas with parliamentary democracy.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "democratic-socialism"
+      ]
+    },
+    {
+      "id": "pol-033",
+      "text": "Communism, in Marxist theory, is a stateless and classless society built on common ownership.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "communism"
+      ]
+    },
+    {
+      "id": "pol-034",
+      "text": "Marxism-Leninism is the official ideology of communist parties such as those in China, Cuba, Vietnam, Laos, and historically the USSR.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "marxism-leninism"
+      ]
+    },
+    {
+      "id": "pol-035",
+      "text": "Maoism is a variant of Marxism-Leninism developed by Mao Zedong emphasizing peasant revolution.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "maoism"
+      ]
+    },
+    {
+      "id": "pol-036",
+      "text": "Social democracy supports a regulated capitalist economy with strong welfare state and labor rights.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "social-democracy"
+      ]
+    },
+    {
+      "id": "pol-037",
+      "text": "Christian democracy is a centrist ideology rooted in Catholic social teaching and Protestant ethics; influential in Western Europe and Latin America.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "christian-democracy"
+      ]
+    },
+    {
+      "id": "pol-038",
+      "text": "Fascism is a far-right authoritarian ideology characterized by ultranationalism and suppression of dissent; historically associated with Mussolini's Italy and Nazi Germany.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "fascism"
+      ]
+    },
+    {
+      "id": "pol-039",
+      "text": "Anarchism opposes hierarchical authority and advocates voluntary, decentralized organization.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "anarchism"
+      ]
+    },
+    {
+      "id": "pol-040",
+      "text": "Libertarianism prioritizes individual liberty and minimal state intervention in personal and economic life.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "libertarianism"
+      ]
+    },
+    {
+      "id": "pol-041",
+      "text": "Progressivism advocates social reform, expansion of civil rights, and intervention in markets to address inequality.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "progressivism"
+      ]
+    },
+    {
+      "id": "pol-042",
+      "text": "Populism appeals to ordinary people against established elites; it can take left-wing or right-wing forms.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "populism"
+      ]
+    },
+    {
+      "id": "pol-043",
+      "text": "Nationalism prioritizes the interests, culture, and self-determination of a particular nation.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "nationalism"
+      ]
+    },
+    {
+      "id": "pol-044",
+      "text": "Civic nationalism defines the nation by shared citizenship and values rather than ethnicity.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "civic-nationalism"
+      ]
+    },
+    {
+      "id": "pol-045",
+      "text": "Ethnic nationalism defines the nation by shared ancestry, language, and culture.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "ethnic-nationalism"
+      ]
+    },
+    {
+      "id": "pol-046",
+      "text": "Environmentalism prioritizes ecological sustainability and is the basis of Green parties worldwide.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "environmentalism"
+      ]
+    },
+    {
+      "id": "pol-047",
+      "text": "Feminism advocates equal political, economic, and social rights for women.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "feminism"
+      ]
+    },
+    {
+      "id": "pol-048",
+      "text": "Pan-Africanism promotes solidarity and political unity among people of African descent.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "pan-africanism"
+      ]
+    },
+    {
+      "id": "pol-049",
+      "text": "Pan-Arabism advocates political unification of Arab countries; influential in mid-20th century under leaders like Nasser.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "pan-arabism"
+      ]
+    },
+    {
+      "id": "pol-050",
+      "text": "Zionism is the movement supporting the establishment and development of a Jewish state in the historic land of Israel.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "zionism"
+      ]
+    },
+    {
+      "id": "pol-051",
+      "text": "Neoliberalism advocates market-oriented reform including deregulation, privatization, and free trade.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "neoliberalism"
+      ]
+    },
+    {
+      "id": "pol-052",
+      "text": "Theocratic ideologies include various forms of Islamism, Christian dominionism, and Hindu nationalism.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "theocracy"
+      ]
+    },
+    {
+      "id": "pol-053",
+      "text": "Communitarianism emphasizes the importance of community and shared values over individual autonomy.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "communitarianism"
+      ]
+    },
+    {
+      "id": "pol-054",
+      "text": "Distributism advocates widespread ownership of productive property; rooted in Catholic social teaching.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "distributism"
+      ]
+    },
+    {
+      "id": "pol-055",
+      "text": "Eco-socialism combines socialist and ecological critiques of capitalism.",
+      "confidence": 0.93,
+      "tags": [
+        "ideology",
+        "eco-socialism"
+      ]
+    },
+    {
+      "id": "pol-056",
+      "text": "The U.S. federal government has three branches: legislative (Congress), executive (President), and judicial (Supreme Court and lower federal courts).",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "branches"
+      ]
+    },
+    {
+      "id": "pol-057",
+      "text": "The U.S. Congress consists of the Senate (100 members, two per state) and the House of Representatives (435 voting members).",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "congress"
+      ]
+    },
+    {
+      "id": "pol-058",
+      "text": "U.S. Senators serve six-year terms with one-third of seats up for election every two years.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "senate"
+      ]
+    },
+    {
+      "id": "pol-059",
+      "text": "U.S. Representatives serve two-year terms with all seats up for election every two years.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "house"
+      ]
+    },
+    {
+      "id": "pol-060",
+      "text": "The U.S. President serves a four-year term and is limited to two terms by the 22nd Amendment.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "president"
+      ]
+    },
+    {
+      "id": "pol-061",
+      "text": "The U.S. Vice President serves as President of the Senate and casts tie-breaking votes.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "vice-president"
+      ]
+    },
+    {
+      "id": "pol-062",
+      "text": "U.S. Supreme Court justices are appointed by the President with Senate confirmation and serve for life unless they retire or are impeached.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "supreme-court"
+      ]
+    },
+    {
+      "id": "pol-063",
+      "text": "The U.S. Supreme Court has nine justices, a number set by the Judiciary Act of 1869.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "supreme-court"
+      ]
+    },
+    {
+      "id": "pol-064",
+      "text": "The U.S. President is elected indirectly by the Electoral College of 538 electors; 270 are needed to win.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "electoral-college"
+      ]
+    },
+    {
+      "id": "pol-065",
+      "text": "Each U.S. state's electoral votes equal its number of senators plus its number of representatives.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "electoral-college"
+      ]
+    },
+    {
+      "id": "pol-066",
+      "text": "The U.S. Constitution can be amended by two-thirds of both houses of Congress and ratification by three-fourths of state legislatures.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "constitution"
+      ]
+    },
+    {
+      "id": "pol-067",
+      "text": "Bills become U.S. federal law when passed by both houses of Congress and signed by the President or after a two-thirds override of a presidential veto.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "lawmaking"
+      ]
+    },
+    {
+      "id": "pol-068",
+      "text": "The U.S. cabinet currently consists of the Vice President and the heads of the 15 executive departments.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "cabinet"
+      ]
+    },
+    {
+      "id": "pol-069",
+      "text": "The Speaker of the House is second in the U.S. presidential line of succession after the Vice President.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "speaker"
+      ]
+    },
+    {
+      "id": "pol-070",
+      "text": "Federal judges in the United States are nominated by the President and confirmed by the Senate.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "judiciary"
+      ]
+    },
+    {
+      "id": "pol-071",
+      "text": "U.S. impeachment requires a House majority to charge and a two-thirds Senate vote to convict and remove from office.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "impeachment"
+      ]
+    },
+    {
+      "id": "pol-072",
+      "text": "Three U.S. presidents have been impeached: Andrew Johnson (1868), Bill Clinton (1998), and Donald Trump (2019 and 2021); none were removed by the Senate.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "impeachment"
+      ]
+    },
+    {
+      "id": "pol-073",
+      "text": "Federalism in the United States divides authority between the federal government and 50 state governments.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "federalism"
+      ]
+    },
+    {
+      "id": "pol-074",
+      "text": "The 10th Amendment reserves powers not delegated to the federal government to the states or the people.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "10th-amendment"
+      ]
+    },
+    {
+      "id": "pol-075",
+      "text": "U.S. presidential elections occur every four years on the Tuesday after the first Monday of November.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "elections"
+      ]
+    },
+    {
+      "id": "pol-076",
+      "text": "The U.S. midterm elections occur halfway through a presidential term and elect all House seats and one-third of Senate seats.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "midterms"
+      ]
+    },
+    {
+      "id": "pol-077",
+      "text": "The United Kingdom is a constitutional monarchy with a parliamentary system of government.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "westminster"
+      ]
+    },
+    {
+      "id": "pol-078",
+      "text": "The UK Parliament consists of the House of Commons (650 members), the House of Lords, and the Crown.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "parliament"
+      ]
+    },
+    {
+      "id": "pol-079",
+      "text": "UK Members of Parliament are elected from single-member constituencies using first-past-the-post voting.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "fptp"
+      ]
+    },
+    {
+      "id": "pol-080",
+      "text": "The UK Prime Minister is the leader of the political party able to command a majority in the House of Commons.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "pm"
+      ]
+    },
+    {
+      "id": "pol-081",
+      "text": "The UK has no single codified constitution; constitutional rules derive from statutes, case law, and conventions.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "uncodified"
+      ]
+    },
+    {
+      "id": "pol-082",
+      "text": "The UK House of Lords has roughly 800 members, including life peers, hereditary peers, and Lords Spiritual.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "house-of-lords"
+      ]
+    },
+    {
+      "id": "pol-083",
+      "text": "UK general elections must be held within five years of the previous election.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "elections"
+      ]
+    },
+    {
+      "id": "pol-084",
+      "text": "The Westminster system is used in many Commonwealth countries including Canada, Australia, New Zealand, and India.",
+      "confidence": 0.93,
+      "tags": [
+        "westminster",
+        "commonwealth"
+      ]
+    },
+    {
+      "id": "pol-085",
+      "text": "In a Westminster system, the executive is formed from and accountable to the legislature.",
+      "confidence": 0.93,
+      "tags": [
+        "westminster",
+        "executive"
+      ]
+    },
+    {
+      "id": "pol-086",
+      "text": "UK ministers are typically members of either the House of Commons or the House of Lords.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "ministers"
+      ]
+    },
+    {
+      "id": "pol-087",
+      "text": "The UK Supreme Court was established in 2009, replacing the Law Lords as the country's highest court.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "supreme-court"
+      ]
+    },
+    {
+      "id": "pol-088",
+      "text": "The Speaker of the UK House of Commons is politically neutral once elected.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "speaker"
+      ]
+    },
+    {
+      "id": "pol-089",
+      "text": "Devolved governments operate in Scotland, Wales, and Northern Ireland with varying powers.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "devolution"
+      ]
+    },
+    {
+      "id": "pol-090",
+      "text": "The Scottish Parliament was established in 1999 with 129 members.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "scotland",
+        "devolution"
+      ]
+    },
+    {
+      "id": "pol-091",
+      "text": "The Senedd (Welsh Parliament) has 60 members and was renamed from the National Assembly for Wales in 2020.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "wales",
+        "devolution"
+      ]
+    },
+    {
+      "id": "pol-092",
+      "text": "The Northern Ireland Assembly was established under the 1998 Good Friday Agreement.",
+      "confidence": 0.93,
+      "tags": [
+        "uk-gov",
+        "northern-ireland",
+        "devolution"
+      ]
+    },
+    {
+      "id": "pol-093",
+      "text": "Germany has a federal parliamentary system with a Bundestag (lower house) and Bundesrat (representing states).",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "germany"
+      ]
+    },
+    {
+      "id": "pol-094",
+      "text": "The German Chancellor is elected by the Bundestag and is the head of government.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "germany",
+        "chancellor"
+      ]
+    },
+    {
+      "id": "pol-095",
+      "text": "France's Fifth Republic is a semi-presidential system; the directly elected President shares executive power with a Prime Minister.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "france"
+      ]
+    },
+    {
+      "id": "pol-096",
+      "text": "French presidential elections use a two-round system; if no candidate wins a majority in round one, the top two compete in a runoff.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "france",
+        "two-round"
+      ]
+    },
+    {
+      "id": "pol-097",
+      "text": "Italy is a parliamentary republic with a bicameral parliament: Chamber of Deputies (400 members) and Senate (200 elected senators plus life senators).",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "italy"
+      ]
+    },
+    {
+      "id": "pol-098",
+      "text": "India is a federal parliamentary republic with a Lok Sabha (lower house) and Rajya Sabha (upper house).",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "india"
+      ]
+    },
+    {
+      "id": "pol-099",
+      "text": "China's National People's Congress is constitutionally the highest organ of state, though the Communist Party of China holds ultimate authority.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "china"
+      ]
+    },
+    {
+      "id": "pol-100",
+      "text": "China's State Council is the chief administrative authority, headed by the Premier.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "china"
+      ]
+    },
+    {
+      "id": "pol-101",
+      "text": "Japan has a parliamentary system with the Emperor as a ceremonial head of state under the 1947 Constitution.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "japan"
+      ]
+    },
+    {
+      "id": "pol-102",
+      "text": "The Japanese Diet consists of the House of Representatives and the House of Councillors.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "japan",
+        "diet"
+      ]
+    },
+    {
+      "id": "pol-103",
+      "text": "Russia is a federal semi-presidential republic with a powerful President and a State Duma.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "russia"
+      ]
+    },
+    {
+      "id": "pol-104",
+      "text": "Brazil is a federal presidential republic with a National Congress comprising the Chamber of Deputies and Federal Senate.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "brazil"
+      ]
+    },
+    {
+      "id": "pol-105",
+      "text": "Mexico is a federal presidential republic; the President is limited to a single six-year term.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "mexico"
+      ]
+    },
+    {
+      "id": "pol-106",
+      "text": "Switzerland uses a directorial system with a 7-member Federal Council that collectively serves as head of state.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "switzerland"
+      ]
+    },
+    {
+      "id": "pol-107",
+      "text": "Australia is a federal parliamentary constitutional monarchy with King Charles III as head of state, represented by a Governor-General.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "australia"
+      ]
+    },
+    {
+      "id": "pol-108",
+      "text": "Canada is a federal parliamentary constitutional monarchy; the King is represented by the Governor General.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "canada"
+      ]
+    },
+    {
+      "id": "pol-109",
+      "text": "Iran's political system combines elected institutions with the Supreme Leader, who holds ultimate authority.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "iran"
+      ]
+    },
+    {
+      "id": "pol-110",
+      "text": "Saudi Arabia is an absolute monarchy with the King as head of state and government, advised by a Council of Ministers and an appointed Shura Council.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "pol-111",
+      "text": "North Korea is governed by the Workers' Party of Korea under a hereditary leadership system since 1948.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "north-korea"
+      ]
+    },
+    {
+      "id": "pol-112",
+      "text": "South Africa is a parliamentary republic; the President is both head of state and head of government, elected by the National Assembly.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "pol-113",
+      "text": "Israel is a parliamentary democracy with a unicameral Knesset of 120 members elected by nationwide proportional representation.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "israel"
+      ]
+    },
+    {
+      "id": "pol-114",
+      "text": "New Zealand is a parliamentary constitutional monarchy with a unicameral House of Representatives.",
+      "confidence": 0.93,
+      "tags": [
+        "national-gov",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "pol-115",
+      "text": "First-past-the-post (FPTP) is a single-winner system in which the candidate with the most votes wins; used in the UK, US, India, and Canada.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "fptp"
+      ]
+    },
+    {
+      "id": "pol-116",
+      "text": "Proportional representation (PR) allocates seats roughly in proportion to vote share; widely used in Europe and Latin America.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "pr"
+      ]
+    },
+    {
+      "id": "pol-117",
+      "text": "Mixed-member proportional (MMP) combines single-member districts with PR top-up seats; used in Germany, New Zealand, and Scotland.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "mmp"
+      ]
+    },
+    {
+      "id": "pol-118",
+      "text": "Ranked-choice voting (also called instant-runoff voting) lets voters rank candidates in order of preference; used in Australian House elections, Ireland's presidential elections, and several US jurisdictions.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "rcv"
+      ]
+    },
+    {
+      "id": "pol-119",
+      "text": "Two-round (runoff) systems hold a second round between the top finishers if no candidate wins a majority in the first round; used for French presidential elections.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "two-round"
+      ]
+    },
+    {
+      "id": "pol-120",
+      "text": "Single transferable vote (STV) is a proportional ranked system used in Ireland, Malta, and Australian Senate elections.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "stv"
+      ]
+    },
+    {
+      "id": "pol-121",
+      "text": "Approval voting allows voters to support any number of candidates; the candidate with the most approvals wins.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "approval"
+      ]
+    },
+    {
+      "id": "pol-122",
+      "text": "Borda count assigns points to candidates by rank; used in some private-organization and parliamentary elections.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "borda"
+      ]
+    },
+    {
+      "id": "pol-123",
+      "text": "Compulsory voting is enforced in countries including Australia, Belgium, Brazil, and Argentina.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "compulsory"
+      ]
+    },
+    {
+      "id": "pol-124",
+      "text": "Universal adult suffrage is the standard in modern democracies; New Zealand was the first self-governing country to grant it in 1893.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "suffrage"
+      ]
+    },
+    {
+      "id": "pol-125",
+      "text": "Voter eligibility usually requires citizenship and a minimum age (commonly 18, though Austria, Brazil, and Cuba allow voting from age 16).",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "eligibility"
+      ]
+    },
+    {
+      "id": "pol-126",
+      "text": "Gerrymandering is the manipulation of electoral district boundaries for partisan advantage; especially controversial in the United States.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "gerrymandering"
+      ]
+    },
+    {
+      "id": "pol-127",
+      "text": "Electoral systems shape party systems: FPTP tends to produce two-party systems; PR tends to produce multi-party coalitions.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "duvergers-law"
+      ]
+    },
+    {
+      "id": "pol-128",
+      "text": "Single non-transferable vote (SNTV) gives each voter one vote in a multi-member district; used in some Asian elections.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "sntv"
+      ]
+    },
+    {
+      "id": "pol-129",
+      "text": "Closed-list PR has parties present an ordered list of candidates; voters choose a party.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "closed-list"
+      ]
+    },
+    {
+      "id": "pol-130",
+      "text": "Open-list PR allows voters to influence the order of candidates within their chosen party's list.",
+      "confidence": 0.93,
+      "tags": [
+        "election-system",
+        "open-list"
+      ]
+    },
+    {
+      "id": "pol-131",
+      "text": "The UN Charter, signed in San Francisco on June 26, 1945, is the founding treaty of the United Nations.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "un-charter"
+      ]
+    },
+    {
+      "id": "pol-132",
+      "text": "The Universal Declaration of Human Rights was adopted by the UN General Assembly on December 10, 1948.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "udhr"
+      ]
+    },
+    {
+      "id": "pol-133",
+      "text": "The Geneva Conventions of 1949 comprise four treaties governing the humanitarian treatment of war.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "geneva-conventions"
+      ]
+    },
+    {
+      "id": "pol-134",
+      "text": "The Geneva Conventions are supplemented by three Additional Protocols (1977, 1977, 2005).",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "geneva-conventions"
+      ]
+    },
+    {
+      "id": "pol-135",
+      "text": "The Hague Conventions of 1899 and 1907 codified the laws of war.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "hague"
+      ]
+    },
+    {
+      "id": "pol-136",
+      "text": "The Rome Statute of 1998 established the International Criminal Court (ICC).",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "rome-statute",
+        "icc"
+      ]
+    },
+    {
+      "id": "pol-137",
+      "text": "The ICC has jurisdiction over genocide, crimes against humanity, war crimes, and the crime of aggression.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "icc"
+      ]
+    },
+    {
+      "id": "pol-138",
+      "text": "The Genocide Convention of 1948 obligates parties to prevent and punish genocide.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "genocide-convention"
+      ]
+    },
+    {
+      "id": "pol-139",
+      "text": "The Vienna Convention on Diplomatic Relations of 1961 codified rules on diplomatic immunity.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "vienna-convention"
+      ]
+    },
+    {
+      "id": "pol-140",
+      "text": "The Vienna Convention on the Law of Treaties of 1969 provides general rules for the formation, interpretation, and termination of treaties.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "vclt"
+      ]
+    },
+    {
+      "id": "pol-141",
+      "text": "The Refugee Convention of 1951 defines who is a refugee and the rights of asylum.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "refugee-convention"
+      ]
+    },
+    {
+      "id": "pol-142",
+      "text": "The Convention on the Rights of the Child of 1989 has been ratified by 196 states (only the United States has not ratified).",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "crc"
+      ]
+    },
+    {
+      "id": "pol-143",
+      "text": "The UN Convention on the Law of the Sea (UNCLOS) was concluded in 1982 and entered into force in 1994.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "unclos"
+      ]
+    },
+    {
+      "id": "pol-144",
+      "text": "UNCLOS established a 12-nautical-mile territorial sea and a 200-nautical-mile exclusive economic zone (EEZ).",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "unclos",
+        "eez"
+      ]
+    },
+    {
+      "id": "pol-145",
+      "text": "The International Court of Justice (ICJ) settles legal disputes between states; its decisions are binding on parties.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "icj"
+      ]
+    },
+    {
+      "id": "pol-146",
+      "text": "The Permanent Court of Arbitration in The Hague handles disputes between states, international organizations, and private parties.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "pca"
+      ]
+    },
+    {
+      "id": "pol-147",
+      "text": "The Nuremberg Principles (1947) codify principles of international criminal law from the Nuremberg trials.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "nuremberg"
+      ]
+    },
+    {
+      "id": "pol-148",
+      "text": "Universal jurisdiction allows national courts to prosecute certain serious international crimes regardless of where they were committed.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "universal-jurisdiction"
+      ]
+    },
+    {
+      "id": "pol-149",
+      "text": "The Responsibility to Protect (R2P) doctrine, endorsed at the 2005 World Summit, holds states responsible for protecting populations from atrocity crimes.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "r2p"
+      ]
+    },
+    {
+      "id": "pol-150",
+      "text": "Customary international law arises from consistent state practice undertaken from a sense of legal obligation.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "custom"
+      ]
+    },
+    {
+      "id": "pol-151",
+      "text": "Jus cogens norms are peremptory rules of international law from which no derogation is permitted, including prohibitions on genocide, slavery, and torture.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "jus-cogens"
+      ]
+    },
+    {
+      "id": "pol-152",
+      "text": "The Convention against Torture (1984) prohibits torture and cruel, inhuman or degrading treatment.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "cat"
+      ]
+    },
+    {
+      "id": "pol-153",
+      "text": "The Treaty on the Non-Proliferation of Nuclear Weapons (NPT) opened for signature in 1968 and has 191 state parties.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "npt"
+      ]
+    },
+    {
+      "id": "pol-154",
+      "text": "The five recognized nuclear-weapon states under the NPT are the US, Russia, UK, France, and China.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "npt"
+      ]
+    },
+    {
+      "id": "pol-155",
+      "text": "Israel, India, and Pakistan are not parties to the NPT and possess nuclear weapons; North Korea withdrew in 2003.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "npt"
+      ]
+    },
+    {
+      "id": "pol-156",
+      "text": "The Comprehensive Nuclear-Test-Ban Treaty (CTBT) was opened for signature in 1996 but has not yet entered into force.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "ctbt"
+      ]
+    },
+    {
+      "id": "pol-157",
+      "text": "The Chemical Weapons Convention (CWC) entered into force in 1997 and prohibits the production and use of chemical weapons.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "cwc"
+      ]
+    },
+    {
+      "id": "pol-158",
+      "text": "The Biological Weapons Convention (BWC) entered into force in 1975 prohibiting biological and toxin weapons.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "bwc"
+      ]
+    },
+    {
+      "id": "pol-159",
+      "text": "The Mine Ban Treaty (Ottawa Treaty) of 1997 prohibits anti-personnel landmines and has 164 state parties.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "ottawa-treaty"
+      ]
+    },
+    {
+      "id": "pol-160",
+      "text": "The Arms Trade Treaty (2014) regulates international trade in conventional arms.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "att"
+      ]
+    },
+    {
+      "id": "pol-161",
+      "text": "The Outer Space Treaty (1967) bars weapons of mass destruction in outer space and limits military activities on the Moon.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "outer-space-treaty"
+      ]
+    },
+    {
+      "id": "pol-162",
+      "text": "The Antarctic Treaty (1959) preserves Antarctica for peaceful scientific use.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "antarctic-treaty"
+      ]
+    },
+    {
+      "id": "pol-163",
+      "text": "The Paris Agreement on climate change (2015) commits parties to limit global warming to well below 2 °C.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "paris-agreement"
+      ]
+    },
+    {
+      "id": "pol-164",
+      "text": "The Kyoto Protocol (1997) committed industrialized countries to reduce greenhouse gas emissions; superseded in practice by the Paris Agreement.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "kyoto-protocol"
+      ]
+    },
+    {
+      "id": "pol-165",
+      "text": "The Montreal Protocol (1987) phases out substances that deplete the ozone layer and is widely seen as the most successful environmental treaty.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "montreal-protocol"
+      ]
+    },
+    {
+      "id": "pol-166",
+      "text": "The Convention on Biological Diversity (1992) addresses conservation, sustainable use, and benefit sharing of biodiversity.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "cbd"
+      ]
+    },
+    {
+      "id": "pol-167",
+      "text": "The CITES treaty (1973) regulates international trade in endangered species.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "cites"
+      ]
+    },
+    {
+      "id": "pol-168",
+      "text": "The Basel Convention (1989) controls transboundary movements of hazardous wastes.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "basel-convention"
+      ]
+    },
+    {
+      "id": "pol-169",
+      "text": "The North American Free Trade Agreement (NAFTA) entered into force in 1994 and was replaced by the USMCA on July 1, 2020.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "nafta",
+        "usmca"
+      ]
+    },
+    {
+      "id": "pol-170",
+      "text": "The Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) entered into force in 2018.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "cptpp"
+      ]
+    },
+    {
+      "id": "pol-171",
+      "text": "The Regional Comprehensive Economic Partnership (RCEP) entered into force in January 2022.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "rcep"
+      ]
+    },
+    {
+      "id": "pol-172",
+      "text": "The African Continental Free Trade Area (AfCFTA) was launched on January 1, 2021.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "afcfta"
+      ]
+    },
+    {
+      "id": "pol-173",
+      "text": "The Treaty of Rome (1957) established the European Economic Community, predecessor to the European Union.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "treaty-of-rome"
+      ]
+    },
+    {
+      "id": "pol-174",
+      "text": "The Maastricht Treaty (1992) created the European Union and laid the groundwork for the euro.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "maastricht"
+      ]
+    },
+    {
+      "id": "pol-175",
+      "text": "The Treaty of Lisbon (2007) reformed EU institutions and gave legal force to the Charter of Fundamental Rights.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "lisbon"
+      ]
+    },
+    {
+      "id": "pol-176",
+      "text": "The North Atlantic Treaty (1949) committed signatories to mutual defense under Article 5.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "nato",
+        "article-5"
+      ]
+    },
+    {
+      "id": "pol-177",
+      "text": "Article 5 of the North Atlantic Treaty has been invoked once, after the September 11, 2001 attacks.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "nato",
+        "article-5"
+      ]
+    },
+    {
+      "id": "pol-178",
+      "text": "The Treaty of Tlatelolco (1967) established a nuclear-weapon-free zone in Latin America and the Caribbean.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "nuclear-weapon-free-zone"
+      ]
+    },
+    {
+      "id": "pol-179",
+      "text": "The Treaty on the Prohibition of Nuclear Weapons (TPNW) entered into force on January 22, 2021 but is not joined by nuclear-weapon states.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "tpnw"
+      ]
+    },
+    {
+      "id": "pol-180",
+      "text": "The Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) was adopted in 1979.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "cedaw"
+      ]
+    },
+    {
+      "id": "pol-181",
+      "text": "The Convention on the Rights of Persons with Disabilities (CRPD) was adopted in 2006.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "crpd"
+      ]
+    },
+    {
+      "id": "pol-182",
+      "text": "The Migrant Workers Convention of 1990 protects rights of migrants and their families.",
+      "confidence": 0.93,
+      "tags": [
+        "treaty",
+        "migrant-workers"
+      ]
+    },
+    {
+      "id": "pol-183",
+      "text": "Civil and political rights include freedoms of speech, assembly, religion, and the right to vote.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "civil-political"
+      ]
+    },
+    {
+      "id": "pol-184",
+      "text": "Economic, social, and cultural rights include rights to work, education, health, and an adequate standard of living.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "economic-social"
+      ]
+    },
+    {
+      "id": "pol-185",
+      "text": "The European Convention on Human Rights (1950) is enforced by the European Court of Human Rights in Strasbourg.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "echr"
+      ]
+    },
+    {
+      "id": "pol-186",
+      "text": "The American Convention on Human Rights (1969) is enforced by the Inter-American Court of Human Rights in San José, Costa Rica.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "achr"
+      ]
+    },
+    {
+      "id": "pol-187",
+      "text": "The African Charter on Human and Peoples' Rights (1981) is enforced by the African Commission and Court.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "achpr"
+      ]
+    },
+    {
+      "id": "pol-188",
+      "text": "Habeas corpus protects against unlawful detention by requiring a court to determine the legality of imprisonment.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "habeas-corpus"
+      ]
+    },
+    {
+      "id": "pol-189",
+      "text": "Due process is the legal requirement that the state respect all legal rights owed to a person.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "due-process"
+      ]
+    },
+    {
+      "id": "pol-190",
+      "text": "Freedom of the press is protected as a constitutional right in most democracies.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "press-freedom"
+      ]
+    },
+    {
+      "id": "pol-191",
+      "text": "Same-sex marriage is legally recognized in over 35 countries as of 2024.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "lgbtq",
+        "marriage-equality"
+      ]
+    },
+    {
+      "id": "pol-192",
+      "text": "The Netherlands became the first country to legalize same-sex marriage in 2001.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "lgbtq",
+        "netherlands"
+      ]
+    },
+    {
+      "id": "pol-193",
+      "text": "Capital punishment has been abolished in law or practice in over 140 countries.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "capital-punishment"
+      ]
+    },
+    {
+      "id": "pol-194",
+      "text": "China carries out the most executions worldwide, though exact numbers are state secrets.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "capital-punishment",
+        "china"
+      ]
+    },
+    {
+      "id": "pol-195",
+      "text": "Freedom of religion is protected by Article 18 of the UDHR and many national constitutions.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "religion"
+      ]
+    },
+    {
+      "id": "pol-196",
+      "text": "Universal Periodic Review at the UN Human Rights Council assesses the human rights records of all UN member states every four years.",
+      "confidence": 0.93,
+      "tags": [
+        "rights",
+        "upr"
+      ]
+    },
+    {
+      "id": "pol-197",
+      "text": "Separation of powers divides government into legislative, executive, and judicial branches to prevent concentration of authority.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "separation-of-powers"
+      ]
+    },
+    {
+      "id": "pol-198",
+      "text": "Checks and balances allow each branch of government to limit the others.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "checks-and-balances"
+      ]
+    },
+    {
+      "id": "pol-199",
+      "text": "The rule of law holds that all individuals and institutions are accountable to publicly known and fairly applied law.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "rule-of-law"
+      ]
+    },
+    {
+      "id": "pol-200",
+      "text": "Sovereignty is the supreme authority of a state to govern itself within its territory.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "sovereignty"
+      ]
+    },
+    {
+      "id": "pol-201",
+      "text": "Subsidiarity is the principle that decisions should be made at the lowest competent level of government.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "subsidiarity"
+      ]
+    },
+    {
+      "id": "pol-202",
+      "text": "Federalism distributes governmental powers between central and constituent governments.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "federalism"
+      ]
+    },
+    {
+      "id": "pol-203",
+      "text": "Devolution is the transfer of powers from a central government to subnational entities.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "devolution"
+      ]
+    },
+    {
+      "id": "pol-204",
+      "text": "Secularism is the principle of separation between government institutions and religious institutions.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "secularism"
+      ]
+    },
+    {
+      "id": "pol-205",
+      "text": "Civil society refers to the non-governmental and non-commercial associations active in public life.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "civil-society"
+      ]
+    },
+    {
+      "id": "pol-206",
+      "text": "A coalition government is formed when multiple political parties combine to support a cabinet.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "coalition"
+      ]
+    },
+    {
+      "id": "pol-207",
+      "text": "A minority government is one that does not have a majority in the legislature.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "minority-government"
+      ]
+    },
+    {
+      "id": "pol-208",
+      "text": "A vote of no confidence in a parliamentary system can force a government's resignation or new elections.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "no-confidence"
+      ]
+    },
+    {
+      "id": "pol-209",
+      "text": "A snap election is called before the legally required date, often to take advantage of political circumstances.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "snap-election"
+      ]
+    },
+    {
+      "id": "pol-210",
+      "text": "A referendum is a direct vote by the electorate on a specific proposal.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "referendum"
+      ]
+    },
+    {
+      "id": "pol-211",
+      "text": "A plebiscite is a non-binding referendum or vote on a question of political significance.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "plebiscite"
+      ]
+    },
+    {
+      "id": "pol-212",
+      "text": "Lobbying is the practice of attempting to influence decisions made by officials, regulated heavily in many democracies.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "lobbying"
+      ]
+    },
+    {
+      "id": "pol-213",
+      "text": "A filibuster is a procedure used to prolong debate and delay or prevent a vote on a proposal, notably in the U.S. Senate.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "filibuster"
+      ]
+    },
+    {
+      "id": "pol-214",
+      "text": "Bicameralism is the practice of having a legislature divided into two chambers.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "bicameralism"
+      ]
+    },
+    {
+      "id": "pol-215",
+      "text": "Unicameralism is the practice of having a single legislative chamber, used by countries including New Zealand, Sweden, and Israel.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "unicameralism"
+      ]
+    },
+    {
+      "id": "pol-216",
+      "text": "The freedom of information principle gives citizens the right to access information held by public bodies.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "freedom-of-information"
+      ]
+    },
+    {
+      "id": "pol-217",
+      "text": "Judicial review is the power of courts to assess the constitutionality of laws and government actions.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "judicial-review"
+      ]
+    },
+    {
+      "id": "pol-218",
+      "text": "Constitutional review may be conducted by a specialized constitutional court (as in Germany) or a general supreme court (as in the U.S.).",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "constitutional-review"
+      ]
+    },
+    {
+      "id": "pol-219",
+      "text": "Term limits restrict the number of terms an elected official may serve in a particular office.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "term-limits"
+      ]
+    },
+    {
+      "id": "pol-220",
+      "text": "Proportional representation tends to favor coalition governments and broader party representation.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "pr-effects"
+      ]
+    },
+    {
+      "id": "pol-221",
+      "text": "Political polarization measures the divergence of political attitudes from a moderate center.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "polarization"
+      ]
+    },
+    {
+      "id": "pol-222",
+      "text": "Gerrymandering refers to manipulation of electoral district boundaries to favor a particular party or group.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "gerrymandering"
+      ]
+    },
+    {
+      "id": "pol-223",
+      "text": "Voter turnout varies widely; Belgium and Australia (with compulsory voting) typically exceed 90%, while US presidential turnout is around 60–66%.",
+      "confidence": 0.93,
+      "tags": [
+        "concept",
+        "turnout"
+      ]
+    },
+    {
+      "id": "pol-224",
+      "text": "The European Council brings together heads of state or government of EU members and sets political direction.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "european-council"
+      ]
+    },
+    {
+      "id": "pol-225",
+      "text": "The Council of the European Union represents member-state governments in EU decision-making.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "council"
+      ]
+    },
+    {
+      "id": "pol-226",
+      "text": "The European Parliament is directly elected and shares legislative power with the Council.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "european-parliament"
+      ]
+    },
+    {
+      "id": "pol-227",
+      "text": "The European Commission proposes EU legislation and enforces EU treaties as the executive branch.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "commission"
+      ]
+    },
+    {
+      "id": "pol-228",
+      "text": "The Court of Justice of the EU ensures uniform interpretation of EU law and is based in Luxembourg.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "cjeu"
+      ]
+    },
+    {
+      "id": "pol-229",
+      "text": "The European Central Bank in Frankfurt manages monetary policy for the eurozone.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "ecb"
+      ]
+    },
+    {
+      "id": "pol-230",
+      "text": "Qualified majority voting in the EU Council requires support from 55% of member states representing 65% of EU population.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "qmv"
+      ]
+    },
+    {
+      "id": "pol-231",
+      "text": "The EU's four freedoms are the free movement of goods, services, capital, and people within the single market.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "single-market"
+      ]
+    },
+    {
+      "id": "pol-232",
+      "text": "The Schengen Area abolishes most border controls between participating European countries.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "schengen"
+      ]
+    },
+    {
+      "id": "pol-233",
+      "text": "The European Citizens' Initiative allows EU citizens to propose legislation if 1 million signatures are collected from at least 7 member states.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "eci"
+      ]
+    },
+    {
+      "id": "pol-234",
+      "text": "Apportionment in the United States redistributes House seats among states every 10 years based on the census.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "apportionment"
+      ]
+    },
+    {
+      "id": "pol-235",
+      "text": "The U.S. census is conducted every 10 years; the most recent was in 2020.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "census"
+      ]
+    },
+    {
+      "id": "pol-236",
+      "text": "The U.S. has 50 states, the federal District of Columbia, and 5 inhabited territories (Puerto Rico, Guam, US Virgin Islands, American Samoa, Northern Mariana Islands).",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "territories"
+      ]
+    },
+    {
+      "id": "pol-237",
+      "text": "Puerto Rico's residents are U.S. citizens but cannot vote in presidential general elections.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "puerto-rico"
+      ]
+    },
+    {
+      "id": "pol-238",
+      "text": "The U.S. Senate filibuster effectively requires 60 votes to end debate on most legislation under the cloture rule.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "filibuster"
+      ]
+    },
+    {
+      "id": "pol-239",
+      "text": "The U.S. National Security Council was established in 1947 to coordinate foreign and defense policy.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "nsc"
+      ]
+    },
+    {
+      "id": "pol-240",
+      "text": "Executive orders are directives issued by the U.S. President to manage the operations of the federal government.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "executive-order"
+      ]
+    },
+    {
+      "id": "pol-241",
+      "text": "The U.S. Federal Reserve System was created in 1913 as the central bank of the United States.",
+      "confidence": 0.93,
+      "tags": [
+        "us-gov",
+        "federal-reserve"
+      ]
+    },
+    {
+      "id": "pol-242",
+      "text": "The European Union budget for 2021–2027 totals approximately €1.2 trillion plus a €750 billion NextGenerationEU recovery fund.",
+      "confidence": 0.93,
+      "tags": [
+        "eu",
+        "budget"
+      ]
+    },
+    {
+      "id": "pol-243",
+      "text": "The OECD publishes the PISA international student assessment every three years.",
+      "confidence": 0.93,
+      "tags": [
+        "oecd",
+        "pisa"
+      ]
+    },
+    {
+      "id": "pol-244",
+      "text": "The G20 was elevated to a leaders-level summit during the 2008 financial crisis.",
+      "confidence": 0.93,
+      "tags": [
+        "g20",
+        "history"
+      ]
+    },
+    {
+      "id": "pol-245",
+      "text": "Diplomatic relations are governed largely by the 1961 Vienna Convention on Diplomatic Relations.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "pol-246",
+      "text": "Consular relations are governed by the 1963 Vienna Convention on Consular Relations.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "consular"
+      ]
+    },
+    {
+      "id": "pol-247",
+      "text": "Asylum is the protection granted by a state to a person who has fled persecution in their home country.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "asylum"
+      ]
+    },
+    {
+      "id": "pol-248",
+      "text": "Extradition is the formal surrender of a person accused or convicted of a crime to another jurisdiction.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "extradition"
+      ]
+    },
+    {
+      "id": "pol-249",
+      "text": "Sanctions are economic or political measures used by states or international bodies to influence behavior of other states or entities.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "sanctions"
+      ]
+    },
+    {
+      "id": "pol-250",
+      "text": "UN Security Council sanctions are binding on all member states under Article 25 of the UN Charter.",
+      "confidence": 0.93,
+      "tags": [
+        "un",
+        "sanctions"
+      ]
+    },
+    {
+      "id": "pol-251",
+      "text": "The Magnitsky Act, first enacted by the U.S. in 2012, allows targeted sanctions against individuals for human rights abuses or corruption.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "magnitsky"
+      ]
+    },
+    {
+      "id": "pol-252",
+      "text": "Most-favored-nation (MFN) treatment in WTO law requires equal treatment of trading partners.",
+      "confidence": 0.93,
+      "tags": [
+        "wto",
+        "mfn"
+      ]
+    },
+    {
+      "id": "pol-253",
+      "text": "National treatment in WTO law requires imported goods to be treated no less favorably than domestic ones once within the market.",
+      "confidence": 0.93,
+      "tags": [
+        "wto",
+        "national-treatment"
+      ]
+    },
+    {
+      "id": "pol-254",
+      "text": "Free trade agreements lower or eliminate tariffs and quotas between participating countries.",
+      "confidence": 0.93,
+      "tags": [
+        "trade",
+        "fta"
+      ]
+    },
+    {
+      "id": "pol-255",
+      "text": "Customs unions add a common external tariff to free trade arrangements; the EU is a leading example.",
+      "confidence": 0.93,
+      "tags": [
+        "trade",
+        "customs-union"
+      ]
+    },
+    {
+      "id": "pol-256",
+      "text": "Common markets allow free movement of goods, services, capital, and labor between members.",
+      "confidence": 0.93,
+      "tags": [
+        "trade",
+        "common-market"
+      ]
+    },
+    {
+      "id": "pol-257",
+      "text": "Tariff and non-tariff barriers are the main instruments of protectionist trade policy.",
+      "confidence": 0.93,
+      "tags": [
+        "trade",
+        "protectionism"
+      ]
+    },
+    {
+      "id": "pol-258",
+      "text": "The Mauritius Convention on Transparency in Treaty-based Investor-State Arbitration entered into force in 2017.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "investor-state"
+      ]
+    },
+    {
+      "id": "pol-259",
+      "text": "Bilateral investment treaties (BITs) protect cross-border investments; over 2,500 are in force.",
+      "confidence": 0.93,
+      "tags": [
+        "intl-law",
+        "bit"
+      ]
+    }
+  ]
+}

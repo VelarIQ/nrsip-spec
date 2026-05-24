@@ -1,0 +1,33 @@
+# Claims-to-evidence registry for papers/nrsip-protocol/
+# See .cursor/skills/scientific-paper-authoring/references/claims-evidence-policy.md
+# Run scripts/verify_claims.py before any submission.
+
+paper: "nrsip-protocol"
+version: 0.1.0
+
+claims:
+  - id: C1
+    statement: >-
+      Replace with one-sentence headline claim (cited as [claim:C1] in paper.md).
+    type: empirical                     # empirical | theoretical | comparative | architectural
+    evidence:
+      kind: citation                    # repro_pack | benchmark | patent | citation | script
+      bibkey: REPLACE_ME
+    sections: ["abstract", "4.2"]
+    risk_if_wrong: medium               # low | medium | high
+    status: planned                     # planned | drafted | verified | retracted
+    last_verified: null
+    verified_by: null
+
+  - id: C2
+    statement: >-
+      Replace with secondary claim (cited as [claim:C2] in paper.md).
+    type: comparative
+    evidence:
+      kind: citation
+      bibkey: REPLACE_ME
+    sections: ["abstract"]
+    risk_if_wrong: medium
+    status: planned
+    last_verified: null
+    verified_by: null

@@ -1,0 +1,6050 @@
+{
+  "domain": "biology",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "bio-001",
+      "text": "All living organisms are composed of one or more cells, which are the basic structural and functional units of life.",
+      "confidence": 0.99,
+      "tags": [
+        "cell-theory",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "bio-002",
+      "text": "The cell theory was developed by Matthias Schleiden, Theodor Schwann, and Rudolf Virchow in the mid-19th century.",
+      "confidence": 0.97,
+      "tags": [
+        "cell-theory",
+        "history"
+      ]
+    },
+    {
+      "id": "bio-003",
+      "text": "Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles, while eukaryotic cells contain both.",
+      "confidence": 0.99,
+      "tags": [
+        "cell-types",
+        "prokaryote",
+        "eukaryote"
+      ]
+    },
+    {
+      "id": "bio-004",
+      "text": "Bacteria and archaea are the two domains of prokaryotic life.",
+      "confidence": 0.99,
+      "tags": [
+        "prokaryote",
+        "domains"
+      ]
+    },
+    {
+      "id": "bio-005",
+      "text": "The plasma membrane is a phospholipid bilayer with embedded proteins that regulates the movement of substances into and out of the cell.",
+      "confidence": 0.99,
+      "tags": [
+        "membrane",
+        "structure"
+      ]
+    },
+    {
+      "id": "bio-006",
+      "text": "Phospholipids in cell membranes have hydrophilic phosphate heads and hydrophobic fatty acid tails.",
+      "confidence": 0.99,
+      "tags": [
+        "membrane",
+        "phospholipid"
+      ]
+    },
+    {
+      "id": "bio-007",
+      "text": "The fluid mosaic model describes the cell membrane as a dynamic structure of lipids and proteins that move laterally within the bilayer.",
+      "confidence": 0.98,
+      "tags": [
+        "membrane",
+        "fluid-mosaic"
+      ]
+    },
+    {
+      "id": "bio-008",
+      "text": "Cholesterol in animal cell membranes modulates membrane fluidity across temperature ranges.",
+      "confidence": 0.97,
+      "tags": [
+        "membrane",
+        "cholesterol"
+      ]
+    },
+    {
+      "id": "bio-009",
+      "text": "Integral membrane proteins span the lipid bilayer, while peripheral proteins associate with one membrane surface.",
+      "confidence": 0.98,
+      "tags": [
+        "membrane",
+        "proteins"
+      ]
+    },
+    {
+      "id": "bio-010",
+      "text": "Passive transport moves substances across membranes down their concentration gradient without requiring ATP.",
+      "confidence": 0.99,
+      "tags": [
+        "transport",
+        "passive"
+      ]
+    },
+    {
+      "id": "bio-011",
+      "text": "Simple diffusion allows small nonpolar molecules such as O2 and CO2 to cross the lipid bilayer directly.",
+      "confidence": 0.99,
+      "tags": [
+        "transport",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "bio-012",
+      "text": "Facilitated diffusion uses channel or carrier proteins to move polar or charged molecules down their gradient.",
+      "confidence": 0.99,
+      "tags": [
+        "transport",
+        "facilitated-diffusion"
+      ]
+    },
+    {
+      "id": "bio-013",
+      "text": "Osmosis is the passive movement of water across a selectively permeable membrane from low to high solute concentration.",
+      "confidence": 0.99,
+      "tags": [
+        "transport",
+        "osmosis"
+      ]
+    },
+    {
+      "id": "bio-014",
+      "text": "Active transport requires ATP to move substances against their concentration gradient.",
+      "confidence": 0.99,
+      "tags": [
+        "transport",
+        "active"
+      ]
+    },
+    {
+      "id": "bio-015",
+      "text": "The sodium-potassium pump exports 3 Na+ and imports 2 K+ per ATP hydrolyzed.",
+      "confidence": 0.99,
+      "tags": [
+        "transport",
+        "na-k-pump"
+      ]
+    },
+    {
+      "id": "bio-016",
+      "text": "Endocytosis brings material into the cell by membrane invagination, including phagocytosis, pinocytosis, and receptor-mediated endocytosis.",
+      "confidence": 0.98,
+      "tags": [
+        "transport",
+        "endocytosis"
+      ]
+    },
+    {
+      "id": "bio-017",
+      "text": "Exocytosis releases cellular contents by fusion of secretory vesicles with the plasma membrane.",
+      "confidence": 0.98,
+      "tags": [
+        "transport",
+        "exocytosis"
+      ]
+    },
+    {
+      "id": "bio-018",
+      "text": "The nucleus contains the cell's DNA organized into chromosomes and is enclosed by a double membrane called the nuclear envelope.",
+      "confidence": 0.99,
+      "tags": [
+        "organelle",
+        "nucleus"
+      ]
+    },
+    {
+      "id": "bio-019",
+      "text": "Nuclear pores in the nuclear envelope regulate the passage of RNA and proteins between the nucleus and cytoplasm.",
+      "confidence": 0.98,
+      "tags": [
+        "organelle",
+        "nuclear-pore"
+      ]
+    },
+    {
+      "id": "bio-020",
+      "text": "The nucleolus, located within the nucleus, is the site of ribosomal RNA synthesis and ribosome assembly.",
+      "confidence": 0.98,
+      "tags": [
+        "organelle",
+        "nucleolus"
+      ]
+    },
+    {
+      "id": "bio-021",
+      "text": "Ribosomes synthesize proteins by translating messenger RNA and consist of large and small subunits made of rRNA and proteins.",
+      "confidence": 0.99,
+      "tags": [
+        "organelle",
+        "ribosome",
+        "translation"
+      ]
+    },
+    {
+      "id": "bio-022",
+      "text": "Eukaryotic ribosomes are 80S, composed of 60S and 40S subunits, while prokaryotic ribosomes are 70S with 50S and 30S subunits.",
+      "confidence": 0.98,
+      "tags": [
+        "ribosome",
+        "prokaryote",
+        "eukaryote"
+      ]
+    },
+    {
+      "id": "bio-023",
+      "text": "The endoplasmic reticulum is a network of membranes; rough ER bears ribosomes and synthesizes proteins, while smooth ER synthesizes lipids and detoxifies compounds.",
+      "confidence": 0.99,
+      "tags": [
+        "organelle",
+        "er"
+      ]
+    },
+    {
+      "id": "bio-024",
+      "text": "The Golgi apparatus modifies, sorts, and packages proteins and lipids received from the endoplasmic reticulum.",
+      "confidence": 0.99,
+      "tags": [
+        "organelle",
+        "golgi"
+      ]
+    },
+    {
+      "id": "bio-025",
+      "text": "Lysosomes contain hydrolytic enzymes active at acidic pH that degrade cellular waste, damaged organelles, and engulfed particles.",
+      "confidence": 0.98,
+      "tags": [
+        "organelle",
+        "lysosome"
+      ]
+    },
+    {
+      "id": "bio-026",
+      "text": "Peroxisomes break down fatty acids and detoxify hydrogen peroxide using catalase.",
+      "confidence": 0.97,
+      "tags": [
+        "organelle",
+        "peroxisome"
+      ]
+    },
+    {
+      "id": "bio-027",
+      "text": "Mitochondria generate ATP through oxidative phosphorylation and have their own circular DNA and 70S ribosomes.",
+      "confidence": 0.99,
+      "tags": [
+        "organelle",
+        "mitochondria"
+      ]
+    },
+    {
+      "id": "bio-028",
+      "text": "Mitochondria are bounded by a smooth outer membrane and an inner membrane folded into cristae that house the electron transport chain.",
+      "confidence": 0.98,
+      "tags": [
+        "organelle",
+        "mitochondria",
+        "cristae"
+      ]
+    },
+    {
+      "id": "bio-029",
+      "text": "Chloroplasts in plant cells perform photosynthesis and contain chlorophyll within thylakoid membranes stacked into grana.",
+      "confidence": 0.99,
+      "tags": [
+        "organelle",
+        "chloroplast"
+      ]
+    },
+    {
+      "id": "bio-030",
+      "text": "The endosymbiotic theory proposes that mitochondria and chloroplasts evolved from free-living prokaryotes engulfed by ancestral eukaryotic cells.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "endosymbiosis"
+      ]
+    },
+    {
+      "id": "bio-031",
+      "text": "The cytoskeleton consists of microfilaments, intermediate filaments, and microtubules that give cells shape and enable movement.",
+      "confidence": 0.98,
+      "tags": [
+        "cytoskeleton",
+        "structure"
+      ]
+    },
+    {
+      "id": "bio-032",
+      "text": "Microfilaments are made of actin and are involved in muscle contraction, cytokinesis, and cell shape changes.",
+      "confidence": 0.98,
+      "tags": [
+        "cytoskeleton",
+        "actin"
+      ]
+    },
+    {
+      "id": "bio-033",
+      "text": "Microtubules are hollow tubes of tubulin that form the mitotic spindle, cilia, flagella, and intracellular transport tracks.",
+      "confidence": 0.98,
+      "tags": [
+        "cytoskeleton",
+        "microtubule"
+      ]
+    },
+    {
+      "id": "bio-034",
+      "text": "Intermediate filaments provide mechanical strength to cells and include keratins, vimentin, and lamins.",
+      "confidence": 0.97,
+      "tags": [
+        "cytoskeleton",
+        "intermediate-filament"
+      ]
+    },
+    {
+      "id": "bio-035",
+      "text": "Centrioles, organized as centrosomes in animal cells, nucleate microtubules and organize the mitotic spindle.",
+      "confidence": 0.96,
+      "tags": [
+        "centriole",
+        "spindle"
+      ]
+    },
+    {
+      "id": "bio-036",
+      "text": "Cilia and flagella have a 9+2 microtubule arrangement and move via dynein-driven sliding.",
+      "confidence": 0.97,
+      "tags": [
+        "cilia",
+        "flagella"
+      ]
+    },
+    {
+      "id": "bio-037",
+      "text": "Plant cells have a rigid cell wall composed primarily of cellulose, located outside the plasma membrane.",
+      "confidence": 0.99,
+      "tags": [
+        "plant-cell",
+        "cell-wall",
+        "cellulose"
+      ]
+    },
+    {
+      "id": "bio-038",
+      "text": "Fungal cell walls are made of chitin, while bacterial cell walls contain peptidoglycan.",
+      "confidence": 0.98,
+      "tags": [
+        "cell-wall",
+        "chitin",
+        "peptidoglycan"
+      ]
+    },
+    {
+      "id": "bio-039",
+      "text": "The central vacuole in plant cells stores water, ions, and pigments, and maintains turgor pressure.",
+      "confidence": 0.98,
+      "tags": [
+        "plant-cell",
+        "vacuole"
+      ]
+    },
+    {
+      "id": "bio-040",
+      "text": "Plasmodesmata are channels that connect adjacent plant cells, allowing transport of materials.",
+      "confidence": 0.97,
+      "tags": [
+        "plant-cell",
+        "plasmodesmata"
+      ]
+    },
+    {
+      "id": "bio-041",
+      "text": "Tight junctions form watertight seals between adjacent animal epithelial cells.",
+      "confidence": 0.97,
+      "tags": [
+        "junction",
+        "tight-junction"
+      ]
+    },
+    {
+      "id": "bio-042",
+      "text": "Desmosomes anchor adjacent cells together via intermediate filaments, providing mechanical strength.",
+      "confidence": 0.97,
+      "tags": [
+        "junction",
+        "desmosome"
+      ]
+    },
+    {
+      "id": "bio-043",
+      "text": "Gap junctions allow direct cytoplasmic communication between adjacent animal cells via connexin channels.",
+      "confidence": 0.97,
+      "tags": [
+        "junction",
+        "gap-junction"
+      ]
+    },
+    {
+      "id": "bio-044",
+      "text": "The cell cycle consists of interphase (G1, S, G2) and the mitotic phase (M phase and cytokinesis).",
+      "confidence": 0.99,
+      "tags": [
+        "cell-cycle",
+        "phases"
+      ]
+    },
+    {
+      "id": "bio-045",
+      "text": "DNA replication occurs during S phase of interphase.",
+      "confidence": 0.99,
+      "tags": [
+        "cell-cycle",
+        "s-phase"
+      ]
+    },
+    {
+      "id": "bio-046",
+      "text": "G1 is the period of growth before DNA synthesis, and G2 prepares the cell for mitosis.",
+      "confidence": 0.98,
+      "tags": [
+        "cell-cycle",
+        "g1",
+        "g2"
+      ]
+    },
+    {
+      "id": "bio-047",
+      "text": "Cell cycle checkpoints at G1/S, G2/M, and the spindle assembly checkpoint ensure proper progression.",
+      "confidence": 0.97,
+      "tags": [
+        "cell-cycle",
+        "checkpoint"
+      ]
+    },
+    {
+      "id": "bio-048",
+      "text": "Cyclins and cyclin-dependent kinases (CDKs) regulate progression through the cell cycle.",
+      "confidence": 0.98,
+      "tags": [
+        "cell-cycle",
+        "cyclin",
+        "cdk"
+      ]
+    },
+    {
+      "id": "bio-049",
+      "text": "Mitosis produces two genetically identical diploid daughter cells from one parent cell.",
+      "confidence": 0.99,
+      "tags": [
+        "mitosis"
+      ]
+    },
+    {
+      "id": "bio-050",
+      "text": "The phases of mitosis are prophase, prometaphase, metaphase, anaphase, and telophase.",
+      "confidence": 0.99,
+      "tags": [
+        "mitosis",
+        "phases"
+      ]
+    },
+    {
+      "id": "bio-051",
+      "text": "During prophase, chromatin condenses into visible chromosomes and the nuclear envelope begins to break down.",
+      "confidence": 0.98,
+      "tags": [
+        "mitosis",
+        "prophase"
+      ]
+    },
+    {
+      "id": "bio-052",
+      "text": "During metaphase, chromosomes align at the cell's equatorial metaphase plate.",
+      "confidence": 0.99,
+      "tags": [
+        "mitosis",
+        "metaphase"
+      ]
+    },
+    {
+      "id": "bio-053",
+      "text": "During anaphase, sister chromatids separate and move to opposite poles of the cell.",
+      "confidence": 0.99,
+      "tags": [
+        "mitosis",
+        "anaphase"
+      ]
+    },
+    {
+      "id": "bio-054",
+      "text": "During telophase, nuclear envelopes reform around the two sets of chromosomes.",
+      "confidence": 0.98,
+      "tags": [
+        "mitosis",
+        "telophase"
+      ]
+    },
+    {
+      "id": "bio-055",
+      "text": "Cytokinesis divides the cytoplasm; in animal cells via a contractile ring and in plant cells via a cell plate.",
+      "confidence": 0.98,
+      "tags": [
+        "cytokinesis"
+      ]
+    },
+    {
+      "id": "bio-056",
+      "text": "Meiosis produces four haploid daughter cells from one diploid parent cell through two successive divisions.",
+      "confidence": 0.99,
+      "tags": [
+        "meiosis"
+      ]
+    },
+    {
+      "id": "bio-057",
+      "text": "Meiosis I separates homologous chromosomes, while meiosis II separates sister chromatids.",
+      "confidence": 0.99,
+      "tags": [
+        "meiosis",
+        "division"
+      ]
+    },
+    {
+      "id": "bio-058",
+      "text": "Crossing over during prophase I of meiosis exchanges DNA segments between homologous chromosomes, creating genetic variation.",
+      "confidence": 0.98,
+      "tags": [
+        "meiosis",
+        "crossing-over"
+      ]
+    },
+    {
+      "id": "bio-059",
+      "text": "Independent assortment during metaphase I of meiosis randomly orients homologous chromosome pairs, producing 2^n gamete combinations.",
+      "confidence": 0.97,
+      "tags": [
+        "meiosis",
+        "independent-assortment"
+      ]
+    },
+    {
+      "id": "bio-060",
+      "text": "Apoptosis is programmed cell death that eliminates damaged or unnecessary cells without inflammation.",
+      "confidence": 0.98,
+      "tags": [
+        "apoptosis",
+        "cell-death"
+      ]
+    },
+    {
+      "id": "bio-061",
+      "text": "Necrosis is uncontrolled cell death typically caused by injury, leading to inflammation.",
+      "confidence": 0.97,
+      "tags": [
+        "necrosis",
+        "cell-death"
+      ]
+    },
+    {
+      "id": "bio-062",
+      "text": "Stem cells are undifferentiated cells capable of self-renewal and differentiation into specialized cell types.",
+      "confidence": 0.98,
+      "tags": [
+        "stem-cell"
+      ]
+    },
+    {
+      "id": "bio-063",
+      "text": "Totipotent stem cells can give rise to all cell types including extraembryonic tissues.",
+      "confidence": 0.96,
+      "tags": [
+        "stem-cell",
+        "totipotent"
+      ]
+    },
+    {
+      "id": "bio-064",
+      "text": "Pluripotent stem cells can differentiate into any of the three germ layers but not extraembryonic tissue.",
+      "confidence": 0.96,
+      "tags": [
+        "stem-cell",
+        "pluripotent"
+      ]
+    },
+    {
+      "id": "bio-065",
+      "text": "The four major classes of biomolecules are carbohydrates, lipids, proteins, and nucleic acids.",
+      "confidence": 0.99,
+      "tags": [
+        "macromolecules"
+      ]
+    },
+    {
+      "id": "bio-066",
+      "text": "Monomers are joined into polymers by dehydration synthesis (condensation) reactions, releasing water.",
+      "confidence": 0.98,
+      "tags": [
+        "polymerization"
+      ]
+    },
+    {
+      "id": "bio-067",
+      "text": "Hydrolysis breaks polymers into monomers by adding water.",
+      "confidence": 0.98,
+      "tags": [
+        "hydrolysis"
+      ]
+    },
+    {
+      "id": "bio-068",
+      "text": "Carbohydrates have the general formula (CH2O)n and serve as energy storage and structural molecules.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate"
+      ]
+    },
+    {
+      "id": "bio-069",
+      "text": "Glucose is a six-carbon monosaccharide with the molecular formula C6H12O6.",
+      "confidence": 0.99,
+      "tags": [
+        "carbohydrate",
+        "glucose"
+      ]
+    },
+    {
+      "id": "bio-070",
+      "text": "Common monosaccharides include glucose, fructose, and galactose.",
+      "confidence": 0.99,
+      "tags": [
+        "carbohydrate",
+        "monosaccharide"
+      ]
+    },
+    {
+      "id": "bio-071",
+      "text": "Disaccharides include sucrose (glucose+fructose), lactose (glucose+galactose), and maltose (glucose+glucose).",
+      "confidence": 0.99,
+      "tags": [
+        "carbohydrate",
+        "disaccharide"
+      ]
+    },
+    {
+      "id": "bio-072",
+      "text": "Polysaccharides include starch (plant energy storage), glycogen (animal energy storage), cellulose (plant structure), and chitin (fungal/arthropod structure).",
+      "confidence": 0.99,
+      "tags": [
+        "carbohydrate",
+        "polysaccharide"
+      ]
+    },
+    {
+      "id": "bio-073",
+      "text": "Cellulose contains beta-1,4 glycosidic bonds that humans cannot digest due to lacking cellulase enzymes.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate",
+        "cellulose"
+      ]
+    },
+    {
+      "id": "bio-074",
+      "text": "Lipids are hydrophobic molecules including triglycerides, phospholipids, steroids, and waxes.",
+      "confidence": 0.98,
+      "tags": [
+        "lipid"
+      ]
+    },
+    {
+      "id": "bio-075",
+      "text": "A triglyceride consists of one glycerol molecule linked to three fatty acids via ester bonds.",
+      "confidence": 0.98,
+      "tags": [
+        "lipid",
+        "triglyceride"
+      ]
+    },
+    {
+      "id": "bio-076",
+      "text": "Saturated fatty acids have no carbon-carbon double bonds and are typically solid at room temperature.",
+      "confidence": 0.98,
+      "tags": [
+        "lipid",
+        "saturated"
+      ]
+    },
+    {
+      "id": "bio-077",
+      "text": "Unsaturated fatty acids contain one or more carbon-carbon double bonds and are typically liquid at room temperature.",
+      "confidence": 0.98,
+      "tags": [
+        "lipid",
+        "unsaturated"
+      ]
+    },
+    {
+      "id": "bio-078",
+      "text": "Phospholipids contain a glycerol backbone, two fatty acids, and a phosphate-containing head group.",
+      "confidence": 0.98,
+      "tags": [
+        "lipid",
+        "phospholipid"
+      ]
+    },
+    {
+      "id": "bio-079",
+      "text": "Steroids share a four-fused-ring carbon skeleton; cholesterol is the precursor for steroid hormones.",
+      "confidence": 0.98,
+      "tags": [
+        "lipid",
+        "steroid"
+      ]
+    },
+    {
+      "id": "bio-080",
+      "text": "Proteins are polymers of amino acids linked by peptide bonds.",
+      "confidence": 0.99,
+      "tags": [
+        "protein"
+      ]
+    },
+    {
+      "id": "bio-081",
+      "text": "There are 20 standard amino acids encoded by the genetic code in most organisms.",
+      "confidence": 0.99,
+      "tags": [
+        "protein",
+        "amino-acid"
+      ]
+    },
+    {
+      "id": "bio-082",
+      "text": "An amino acid contains a central alpha carbon bonded to an amino group, a carboxyl group, a hydrogen, and a variable R group.",
+      "confidence": 0.99,
+      "tags": [
+        "protein",
+        "amino-acid",
+        "structure"
+      ]
+    },
+    {
+      "id": "bio-083",
+      "text": "Essential amino acids cannot be synthesized by humans and must be obtained from the diet; there are nine essential amino acids in adults.",
+      "confidence": 0.97,
+      "tags": [
+        "protein",
+        "essential-amino-acid"
+      ]
+    },
+    {
+      "id": "bio-084",
+      "text": "Primary protein structure is the linear sequence of amino acids.",
+      "confidence": 0.99,
+      "tags": [
+        "protein",
+        "primary-structure"
+      ]
+    },
+    {
+      "id": "bio-085",
+      "text": "Secondary protein structure includes alpha helices and beta-pleated sheets stabilized by hydrogen bonds.",
+      "confidence": 0.99,
+      "tags": [
+        "protein",
+        "secondary-structure"
+      ]
+    },
+    {
+      "id": "bio-086",
+      "text": "Tertiary protein structure is the three-dimensional folding of a single polypeptide stabilized by R-group interactions.",
+      "confidence": 0.99,
+      "tags": [
+        "protein",
+        "tertiary-structure"
+      ]
+    },
+    {
+      "id": "bio-087",
+      "text": "Quaternary protein structure refers to the assembly of multiple polypeptide subunits into a functional protein.",
+      "confidence": 0.99,
+      "tags": [
+        "protein",
+        "quaternary-structure"
+      ]
+    },
+    {
+      "id": "bio-088",
+      "text": "Protein denaturation disrupts higher-order structure due to heat, pH changes, or chaotropic agents, often causing loss of function.",
+      "confidence": 0.98,
+      "tags": [
+        "protein",
+        "denaturation"
+      ]
+    },
+    {
+      "id": "bio-089",
+      "text": "Hemoglobin is a quaternary protein with four subunits (two alpha and two beta) that each bind one heme group containing iron.",
+      "confidence": 0.98,
+      "tags": [
+        "protein",
+        "hemoglobin"
+      ]
+    },
+    {
+      "id": "bio-090",
+      "text": "Enzymes are biological catalysts that lower the activation energy of biochemical reactions.",
+      "confidence": 0.99,
+      "tags": [
+        "enzyme"
+      ]
+    },
+    {
+      "id": "bio-091",
+      "text": "Most enzymes are proteins, although some catalytic RNAs called ribozymes also exist.",
+      "confidence": 0.98,
+      "tags": [
+        "enzyme",
+        "ribozyme"
+      ]
+    },
+    {
+      "id": "bio-092",
+      "text": "Enzyme activity depends on temperature, pH, substrate concentration, and the presence of cofactors or inhibitors.",
+      "confidence": 0.98,
+      "tags": [
+        "enzyme",
+        "kinetics"
+      ]
+    },
+    {
+      "id": "bio-093",
+      "text": "Competitive inhibitors bind to the active site, while noncompetitive inhibitors bind elsewhere on the enzyme.",
+      "confidence": 0.98,
+      "tags": [
+        "enzyme",
+        "inhibition"
+      ]
+    },
+    {
+      "id": "bio-094",
+      "text": "The Michaelis constant Km is the substrate concentration at which an enzyme operates at half its maximum velocity (Vmax).",
+      "confidence": 0.97,
+      "tags": [
+        "enzyme",
+        "michaelis-menten"
+      ]
+    },
+    {
+      "id": "bio-095",
+      "text": "Cofactors include inorganic ions (e.g., Zn2+, Mg2+) and organic coenzymes such as NAD+ and FAD.",
+      "confidence": 0.97,
+      "tags": [
+        "enzyme",
+        "cofactor"
+      ]
+    },
+    {
+      "id": "bio-096",
+      "text": "Nucleic acids are polymers of nucleotides; DNA and RNA store and transmit genetic information.",
+      "confidence": 0.99,
+      "tags": [
+        "nucleic-acid"
+      ]
+    },
+    {
+      "id": "bio-097",
+      "text": "A nucleotide consists of a five-carbon sugar, a phosphate group, and a nitrogenous base.",
+      "confidence": 0.99,
+      "tags": [
+        "nucleic-acid",
+        "nucleotide"
+      ]
+    },
+    {
+      "id": "bio-098",
+      "text": "DNA contains deoxyribose sugar, while RNA contains ribose sugar.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "rna"
+      ]
+    },
+    {
+      "id": "bio-099",
+      "text": "DNA bases are adenine, thymine, cytosine, and guanine, while RNA replaces thymine with uracil.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "rna",
+        "bases"
+      ]
+    },
+    {
+      "id": "bio-100",
+      "text": "Purines (adenine, guanine) have a double-ring structure, while pyrimidines (cytosine, thymine, uracil) have a single ring.",
+      "confidence": 0.98,
+      "tags": [
+        "nucleic-acid",
+        "bases"
+      ]
+    },
+    {
+      "id": "bio-101",
+      "text": "In double-stranded DNA, adenine pairs with thymine via two hydrogen bonds, and guanine pairs with cytosine via three hydrogen bonds.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "base-pairing"
+      ]
+    },
+    {
+      "id": "bio-102",
+      "text": "ATP (adenosine triphosphate) is the primary short-term energy currency of the cell.",
+      "confidence": 0.99,
+      "tags": [
+        "energy",
+        "atp"
+      ]
+    },
+    {
+      "id": "bio-103",
+      "text": "Cellular respiration converts glucose and oxygen into carbon dioxide, water, and ATP.",
+      "confidence": 0.99,
+      "tags": [
+        "respiration"
+      ]
+    },
+    {
+      "id": "bio-104",
+      "text": "The overall equation for aerobic respiration is C6H12O6 + 6O2 -> 6CO2 + 6H2O + ~30-32 ATP.",
+      "confidence": 0.98,
+      "tags": [
+        "respiration",
+        "equation"
+      ]
+    },
+    {
+      "id": "bio-105",
+      "text": "Glycolysis splits one glucose molecule into two pyruvate molecules in the cytoplasm, producing a net 2 ATP and 2 NADH.",
+      "confidence": 0.99,
+      "tags": [
+        "respiration",
+        "glycolysis"
+      ]
+    },
+    {
+      "id": "bio-106",
+      "text": "Glycolysis does not require oxygen and occurs in nearly all living cells.",
+      "confidence": 0.99,
+      "tags": [
+        "respiration",
+        "glycolysis"
+      ]
+    },
+    {
+      "id": "bio-107",
+      "text": "Pyruvate is converted to acetyl-CoA in the mitochondrial matrix, releasing one CO2 and producing one NADH per pyruvate.",
+      "confidence": 0.98,
+      "tags": [
+        "respiration",
+        "pyruvate"
+      ]
+    },
+    {
+      "id": "bio-108",
+      "text": "The citric acid cycle (Krebs cycle) oxidizes acetyl-CoA, producing 3 NADH, 1 FADH2, 1 GTP/ATP, and 2 CO2 per turn.",
+      "confidence": 0.98,
+      "tags": [
+        "respiration",
+        "krebs-cycle"
+      ]
+    },
+    {
+      "id": "bio-109",
+      "text": "The electron transport chain on the inner mitochondrial membrane transfers electrons through complexes I-IV, pumping protons into the intermembrane space.",
+      "confidence": 0.98,
+      "tags": [
+        "respiration",
+        "etc"
+      ]
+    },
+    {
+      "id": "bio-110",
+      "text": "Oxidative phosphorylation uses the proton gradient across the inner mitochondrial membrane to drive ATP synthase, producing ATP.",
+      "confidence": 0.99,
+      "tags": [
+        "respiration",
+        "oxidative-phosphorylation"
+      ]
+    },
+    {
+      "id": "bio-111",
+      "text": "Oxygen is the final electron acceptor in the electron transport chain, forming water.",
+      "confidence": 0.99,
+      "tags": [
+        "respiration",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "bio-112",
+      "text": "Anaerobic respiration in the absence of oxygen produces lactate (in animals) or ethanol and CO2 (in yeast) via fermentation.",
+      "confidence": 0.98,
+      "tags": [
+        "respiration",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "bio-113",
+      "text": "Fermentation regenerates NAD+ so glycolysis can continue when oxygen is unavailable.",
+      "confidence": 0.98,
+      "tags": [
+        "respiration",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "bio-114",
+      "text": "Photosynthesis converts light energy, water, and CO2 into glucose and O2 in plants, algae, and cyanobacteria.",
+      "confidence": 0.99,
+      "tags": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "bio-115",
+      "text": "The overall equation for photosynthesis is 6CO2 + 6H2O + light -> C6H12O6 + 6O2.",
+      "confidence": 0.99,
+      "tags": [
+        "photosynthesis",
+        "equation"
+      ]
+    },
+    {
+      "id": "bio-116",
+      "text": "Photosynthesis occurs in two stages: the light-dependent reactions in the thylakoid membrane and the Calvin cycle in the stroma.",
+      "confidence": 0.99,
+      "tags": [
+        "photosynthesis",
+        "stages"
+      ]
+    },
+    {
+      "id": "bio-117",
+      "text": "The light-dependent reactions split water (photolysis), produce O2, and generate ATP and NADPH.",
+      "confidence": 0.98,
+      "tags": [
+        "photosynthesis",
+        "light-reactions"
+      ]
+    },
+    {
+      "id": "bio-118",
+      "text": "Chlorophyll a and chlorophyll b absorb light primarily in the red and blue wavelengths and reflect green.",
+      "confidence": 0.98,
+      "tags": [
+        "photosynthesis",
+        "chlorophyll"
+      ]
+    },
+    {
+      "id": "bio-119",
+      "text": "Photosystem II (P680) and Photosystem I (P700) work in series, with the Z-scheme transferring electrons from water to NADP+.",
+      "confidence": 0.97,
+      "tags": [
+        "photosynthesis",
+        "photosystem"
+      ]
+    },
+    {
+      "id": "bio-120",
+      "text": "The Calvin cycle fixes CO2 onto RuBP via the enzyme RuBisCO to produce G3P, which can be used to make glucose and other carbohydrates.",
+      "confidence": 0.98,
+      "tags": [
+        "photosynthesis",
+        "calvin-cycle"
+      ]
+    },
+    {
+      "id": "bio-121",
+      "text": "RuBisCO is the most abundant protein on Earth.",
+      "confidence": 0.95,
+      "tags": [
+        "photosynthesis",
+        "rubisco"
+      ]
+    },
+    {
+      "id": "bio-122",
+      "text": "C4 plants concentrate CO2 in bundle sheath cells to reduce photorespiration; examples include corn and sugarcane.",
+      "confidence": 0.97,
+      "tags": [
+        "photosynthesis",
+        "c4"
+      ]
+    },
+    {
+      "id": "bio-123",
+      "text": "CAM plants such as cacti and pineapples open stomata at night to fix CO2 as malate, reducing water loss in arid environments.",
+      "confidence": 0.97,
+      "tags": [
+        "photosynthesis",
+        "cam"
+      ]
+    },
+    {
+      "id": "bio-124",
+      "text": "DNA is a double helix structure first proposed by James Watson and Francis Crick in 1953, with key data from Rosalind Franklin and Maurice Wilkins.",
+      "confidence": 0.98,
+      "tags": [
+        "dna",
+        "history"
+      ]
+    },
+    {
+      "id": "bio-125",
+      "text": "The two strands of DNA are antiparallel, running in opposite 5' to 3' directions.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "antiparallel"
+      ]
+    },
+    {
+      "id": "bio-126",
+      "text": "DNA replication is semiconservative: each new double helix contains one parental and one newly synthesized strand.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "replication"
+      ]
+    },
+    {
+      "id": "bio-127",
+      "text": "DNA replication begins at origins of replication and proceeds bidirectionally via replication forks.",
+      "confidence": 0.98,
+      "tags": [
+        "dna",
+        "replication"
+      ]
+    },
+    {
+      "id": "bio-128",
+      "text": "Helicase unwinds the DNA double helix at the replication fork.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "replication",
+        "helicase"
+      ]
+    },
+    {
+      "id": "bio-129",
+      "text": "DNA polymerase synthesizes new DNA strands in the 5' to 3' direction, using a template strand.",
+      "confidence": 0.99,
+      "tags": [
+        "dna",
+        "replication",
+        "polymerase"
+      ]
+    },
+    {
+      "id": "bio-130",
+      "text": "The leading strand is synthesized continuously, while the lagging strand is synthesized in short Okazaki fragments later joined by DNA ligase.",
+      "confidence": 0.98,
+      "tags": [
+        "dna",
+        "replication",
+        "okazaki"
+      ]
+    },
+    {
+      "id": "bio-131",
+      "text": "RNA primase synthesizes short RNA primers that DNA polymerase uses to initiate DNA synthesis.",
+      "confidence": 0.98,
+      "tags": [
+        "dna",
+        "replication",
+        "primase"
+      ]
+    },
+    {
+      "id": "bio-132",
+      "text": "Telomeres are repetitive DNA sequences at chromosome ends that protect against degradation; telomerase extends them in germ and stem cells.",
+      "confidence": 0.97,
+      "tags": [
+        "dna",
+        "telomere"
+      ]
+    },
+    {
+      "id": "bio-133",
+      "text": "Transcription synthesizes RNA from a DNA template using RNA polymerase.",
+      "confidence": 0.99,
+      "tags": [
+        "transcription"
+      ]
+    },
+    {
+      "id": "bio-134",
+      "text": "Eukaryotic RNA polymerase II transcribes mRNA, while RNA polymerase I transcribes most rRNA, and RNA polymerase III transcribes tRNA and 5S rRNA.",
+      "confidence": 0.97,
+      "tags": [
+        "transcription",
+        "rna-polymerase"
+      ]
+    },
+    {
+      "id": "bio-135",
+      "text": "Transcription begins at promoter regions and ends at terminator sequences.",
+      "confidence": 0.98,
+      "tags": [
+        "transcription",
+        "promoter"
+      ]
+    },
+    {
+      "id": "bio-136",
+      "text": "In eukaryotes, mRNA is processed by adding a 5' cap, a 3' poly-A tail, and removing introns through splicing.",
+      "confidence": 0.98,
+      "tags": [
+        "mrna",
+        "processing"
+      ]
+    },
+    {
+      "id": "bio-137",
+      "text": "Introns are non-coding regions removed during splicing, while exons are coding regions retained in mature mRNA.",
+      "confidence": 0.98,
+      "tags": [
+        "intron",
+        "exon"
+      ]
+    },
+    {
+      "id": "bio-138",
+      "text": "The spliceosome, composed of snRNPs, removes introns from pre-mRNA in eukaryotes.",
+      "confidence": 0.97,
+      "tags": [
+        "splicing",
+        "spliceosome"
+      ]
+    },
+    {
+      "id": "bio-139",
+      "text": "Alternative splicing allows a single gene to produce multiple protein isoforms.",
+      "confidence": 0.97,
+      "tags": [
+        "splicing",
+        "alternative"
+      ]
+    },
+    {
+      "id": "bio-140",
+      "text": "Translation synthesizes proteins from mRNA at ribosomes, using tRNAs to deliver amino acids.",
+      "confidence": 0.99,
+      "tags": [
+        "translation"
+      ]
+    },
+    {
+      "id": "bio-141",
+      "text": "The genetic code consists of 64 codons: 61 specifying amino acids and 3 stop codons (UAA, UAG, UGA).",
+      "confidence": 0.99,
+      "tags": [
+        "genetic-code"
+      ]
+    },
+    {
+      "id": "bio-142",
+      "text": "AUG is the start codon and codes for methionine.",
+      "confidence": 0.99,
+      "tags": [
+        "genetic-code",
+        "start-codon"
+      ]
+    },
+    {
+      "id": "bio-143",
+      "text": "The genetic code is degenerate, meaning multiple codons can specify the same amino acid.",
+      "confidence": 0.99,
+      "tags": [
+        "genetic-code",
+        "degeneracy"
+      ]
+    },
+    {
+      "id": "bio-144",
+      "text": "The genetic code is nearly universal across all organisms, with minor exceptions in mitochondria and some protists.",
+      "confidence": 0.97,
+      "tags": [
+        "genetic-code",
+        "universal"
+      ]
+    },
+    {
+      "id": "bio-145",
+      "text": "tRNA molecules have an anticodon that base-pairs with mRNA codons and a 3' CCA end that carries a specific amino acid.",
+      "confidence": 0.98,
+      "tags": [
+        "trna"
+      ]
+    },
+    {
+      "id": "bio-146",
+      "text": "Aminoacyl-tRNA synthetases attach the correct amino acid to each tRNA, ensuring fidelity of translation.",
+      "confidence": 0.97,
+      "tags": [
+        "trna",
+        "aminoacyl-trna-synthetase"
+      ]
+    },
+    {
+      "id": "bio-147",
+      "text": "Translation has three stages: initiation, elongation, and termination.",
+      "confidence": 0.99,
+      "tags": [
+        "translation",
+        "stages"
+      ]
+    },
+    {
+      "id": "bio-148",
+      "text": "Mutations are heritable changes in DNA sequence; they may be silent, missense, nonsense, or frameshift.",
+      "confidence": 0.99,
+      "tags": [
+        "mutation"
+      ]
+    },
+    {
+      "id": "bio-149",
+      "text": "A point mutation alters a single nucleotide; substitutions can be transitions or transversions.",
+      "confidence": 0.98,
+      "tags": [
+        "mutation",
+        "point"
+      ]
+    },
+    {
+      "id": "bio-150",
+      "text": "A missense mutation changes one amino acid, while a nonsense mutation creates a premature stop codon.",
+      "confidence": 0.98,
+      "tags": [
+        "mutation",
+        "missense",
+        "nonsense"
+      ]
+    },
+    {
+      "id": "bio-151",
+      "text": "A silent mutation changes the DNA sequence but not the encoded amino acid due to code degeneracy.",
+      "confidence": 0.98,
+      "tags": [
+        "mutation",
+        "silent"
+      ]
+    },
+    {
+      "id": "bio-152",
+      "text": "Frameshift mutations result from insertions or deletions of nucleotides not in multiples of three, shifting the reading frame.",
+      "confidence": 0.98,
+      "tags": [
+        "mutation",
+        "frameshift"
+      ]
+    },
+    {
+      "id": "bio-153",
+      "text": "Mutagens such as UV light, ionizing radiation, and chemicals can increase mutation rates.",
+      "confidence": 0.97,
+      "tags": [
+        "mutation",
+        "mutagen"
+      ]
+    },
+    {
+      "id": "bio-154",
+      "text": "DNA repair mechanisms include mismatch repair, base excision repair, nucleotide excision repair, and double-strand break repair.",
+      "confidence": 0.96,
+      "tags": [
+        "dna",
+        "repair"
+      ]
+    },
+    {
+      "id": "bio-155",
+      "text": "A gene is a segment of DNA that codes for a functional product, typically a protein or RNA.",
+      "confidence": 0.99,
+      "tags": [
+        "gene"
+      ]
+    },
+    {
+      "id": "bio-156",
+      "text": "Gene expression is regulated at transcriptional, post-transcriptional, translational, and post-translational levels.",
+      "confidence": 0.98,
+      "tags": [
+        "gene",
+        "regulation"
+      ]
+    },
+    {
+      "id": "bio-157",
+      "text": "In prokaryotes, related genes are often organized into operons sharing a single promoter, such as the lac operon.",
+      "confidence": 0.98,
+      "tags": [
+        "operon",
+        "lac"
+      ]
+    },
+    {
+      "id": "bio-158",
+      "text": "The lac operon in E. coli is induced by lactose and repressed by the lac repressor in its absence.",
+      "confidence": 0.97,
+      "tags": [
+        "operon",
+        "lac"
+      ]
+    },
+    {
+      "id": "bio-159",
+      "text": "The trp operon in E. coli is repressed when tryptophan is abundant.",
+      "confidence": 0.97,
+      "tags": [
+        "operon",
+        "trp"
+      ]
+    },
+    {
+      "id": "bio-160",
+      "text": "Transcription factors are proteins that regulate gene expression by binding to specific DNA sequences.",
+      "confidence": 0.98,
+      "tags": [
+        "transcription",
+        "regulation"
+      ]
+    },
+    {
+      "id": "bio-161",
+      "text": "Epigenetics refers to heritable changes in gene expression that do not alter DNA sequence, including DNA methylation and histone modification.",
+      "confidence": 0.97,
+      "tags": [
+        "epigenetics"
+      ]
+    },
+    {
+      "id": "bio-162",
+      "text": "DNA methylation typically occurs at CpG dinucleotides and generally represses gene expression.",
+      "confidence": 0.97,
+      "tags": [
+        "epigenetics",
+        "methylation"
+      ]
+    },
+    {
+      "id": "bio-163",
+      "text": "Chromatin consists of DNA wrapped around histone proteins; the basic unit is the nucleosome.",
+      "confidence": 0.98,
+      "tags": [
+        "chromatin",
+        "nucleosome"
+      ]
+    },
+    {
+      "id": "bio-164",
+      "text": "Heterochromatin is densely packed and transcriptionally inactive; euchromatin is loosely packed and transcriptionally active.",
+      "confidence": 0.97,
+      "tags": [
+        "chromatin"
+      ]
+    },
+    {
+      "id": "bio-165",
+      "text": "Humans have 46 chromosomes organized as 23 pairs, including 22 autosomal pairs and 1 pair of sex chromosomes.",
+      "confidence": 0.99,
+      "tags": [
+        "chromosome",
+        "human"
+      ]
+    },
+    {
+      "id": "bio-166",
+      "text": "Females have two X chromosomes (XX); males have one X and one Y chromosome (XY).",
+      "confidence": 0.99,
+      "tags": [
+        "chromosome",
+        "sex"
+      ]
+    },
+    {
+      "id": "bio-167",
+      "text": "Karyotype analysis arranges chromosomes by size and centromere position to detect abnormalities.",
+      "confidence": 0.97,
+      "tags": [
+        "chromosome",
+        "karyotype"
+      ]
+    },
+    {
+      "id": "bio-168",
+      "text": "Aneuploidy is an abnormal chromosome number; trisomy 21 (Down syndrome) is the most common viable autosomal aneuploidy in humans.",
+      "confidence": 0.98,
+      "tags": [
+        "chromosome",
+        "aneuploidy"
+      ]
+    },
+    {
+      "id": "bio-169",
+      "text": "Gregor Mendel established the principles of inheritance through experiments on pea plants in the 1860s.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "mendel"
+      ]
+    },
+    {
+      "id": "bio-170",
+      "text": "Mendel's law of segregation states that allele pairs separate during gamete formation, with each gamete receiving one allele.",
+      "confidence": 0.99,
+      "tags": [
+        "mendel",
+        "segregation"
+      ]
+    },
+    {
+      "id": "bio-171",
+      "text": "Mendel's law of independent assortment states that alleles of different genes segregate independently during gamete formation.",
+      "confidence": 0.98,
+      "tags": [
+        "mendel",
+        "independent-assortment"
+      ]
+    },
+    {
+      "id": "bio-172",
+      "text": "An allele is one of two or more alternative forms of a gene.",
+      "confidence": 0.99,
+      "tags": [
+        "allele"
+      ]
+    },
+    {
+      "id": "bio-173",
+      "text": "A genotype is an organism's genetic makeup; a phenotype is its observable characteristics.",
+      "confidence": 0.99,
+      "tags": [
+        "genotype",
+        "phenotype"
+      ]
+    },
+    {
+      "id": "bio-174",
+      "text": "Homozygous individuals carry two identical alleles for a gene; heterozygous individuals carry two different alleles.",
+      "confidence": 0.99,
+      "tags": [
+        "genetics",
+        "zygosity"
+      ]
+    },
+    {
+      "id": "bio-175",
+      "text": "In complete dominance, the dominant allele masks the recessive allele in heterozygotes.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "dominance"
+      ]
+    },
+    {
+      "id": "bio-176",
+      "text": "In incomplete dominance, the heterozygous phenotype is intermediate between the two homozygous phenotypes.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "incomplete-dominance"
+      ]
+    },
+    {
+      "id": "bio-177",
+      "text": "In codominance, both alleles are fully expressed in the heterozygote, as in the AB blood type.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "codominance"
+      ]
+    },
+    {
+      "id": "bio-178",
+      "text": "A monohybrid cross between two heterozygotes (Aa x Aa) produces a 3:1 phenotypic ratio.",
+      "confidence": 0.99,
+      "tags": [
+        "genetics",
+        "monohybrid"
+      ]
+    },
+    {
+      "id": "bio-179",
+      "text": "A dihybrid cross between two heterozygotes (AaBb x AaBb) produces a 9:3:3:1 phenotypic ratio.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "dihybrid"
+      ]
+    },
+    {
+      "id": "bio-180",
+      "text": "Sex-linked traits are encoded on sex chromosomes; X-linked recessive traits are more common in males because they have only one X chromosome.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "sex-linked"
+      ]
+    },
+    {
+      "id": "bio-181",
+      "text": "Hemophilia and red-green color blindness are X-linked recessive disorders in humans.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "x-linked"
+      ]
+    },
+    {
+      "id": "bio-182",
+      "text": "ABO blood types are determined by three alleles (IA, IB, i), with IA and IB codominant and both dominant over i.",
+      "confidence": 0.98,
+      "tags": [
+        "blood-type",
+        "genetics"
+      ]
+    },
+    {
+      "id": "bio-183",
+      "text": "Pedigree analysis traces inheritance patterns of traits through families across generations.",
+      "confidence": 0.97,
+      "tags": [
+        "pedigree",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "bio-184",
+      "text": "Polygenic traits such as height and skin color are influenced by multiple genes, producing continuous variation.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "polygenic"
+      ]
+    },
+    {
+      "id": "bio-185",
+      "text": "Pleiotropy occurs when one gene affects multiple phenotypic traits.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "pleiotropy"
+      ]
+    },
+    {
+      "id": "bio-186",
+      "text": "Epistasis occurs when one gene's expression masks or modifies the expression of another gene.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "epistasis"
+      ]
+    },
+    {
+      "id": "bio-187",
+      "text": "Genetic linkage occurs when genes located close together on the same chromosome tend to be inherited together.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "linkage"
+      ]
+    },
+    {
+      "id": "bio-188",
+      "text": "The frequency of recombination between two genes is used to construct genetic maps in centimorgans.",
+      "confidence": 0.96,
+      "tags": [
+        "genetics",
+        "linkage-map"
+      ]
+    },
+    {
+      "id": "bio-189",
+      "text": "Hardy-Weinberg equilibrium describes a non-evolving population where allele and genotype frequencies remain constant.",
+      "confidence": 0.97,
+      "tags": [
+        "population-genetics",
+        "hardy-weinberg"
+      ]
+    },
+    {
+      "id": "bio-190",
+      "text": "The Hardy-Weinberg equation is p^2 + 2pq + q^2 = 1, where p and q are allele frequencies.",
+      "confidence": 0.98,
+      "tags": [
+        "population-genetics",
+        "hardy-weinberg"
+      ]
+    },
+    {
+      "id": "bio-191",
+      "text": "Five conditions for Hardy-Weinberg equilibrium are large population, no mutation, no migration, no selection, and random mating.",
+      "confidence": 0.97,
+      "tags": [
+        "population-genetics",
+        "hardy-weinberg"
+      ]
+    },
+    {
+      "id": "bio-192",
+      "text": "Mitochondrial DNA is inherited maternally because sperm mitochondria are typically destroyed after fertilization.",
+      "confidence": 0.97,
+      "tags": [
+        "mitochondria",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "bio-193",
+      "text": "The Human Genome Project, completed in 2003, sequenced approximately 3 billion base pairs of human DNA.",
+      "confidence": 0.97,
+      "tags": [
+        "genome",
+        "human-genome-project"
+      ]
+    },
+    {
+      "id": "bio-194",
+      "text": "PCR (polymerase chain reaction) amplifies specific DNA sequences exponentially using thermostable Taq polymerase, primers, and thermal cycling.",
+      "confidence": 0.98,
+      "tags": [
+        "pcr",
+        "biotechnology"
+      ]
+    },
+    {
+      "id": "bio-195",
+      "text": "Gel electrophoresis separates DNA fragments by size by applying an electric field through an agarose gel.",
+      "confidence": 0.98,
+      "tags": [
+        "electrophoresis",
+        "biotechnology"
+      ]
+    },
+    {
+      "id": "bio-196",
+      "text": "Restriction enzymes cut DNA at specific recognition sequences and are used in molecular cloning.",
+      "confidence": 0.98,
+      "tags": [
+        "restriction-enzyme",
+        "biotechnology"
+      ]
+    },
+    {
+      "id": "bio-197",
+      "text": "Recombinant DNA technology combines DNA from different sources, often using plasmid vectors and bacteria.",
+      "confidence": 0.98,
+      "tags": [
+        "recombinant-dna",
+        "biotechnology"
+      ]
+    },
+    {
+      "id": "bio-198",
+      "text": "CRISPR-Cas9 is a genome-editing tool that uses guide RNA to direct the Cas9 nuclease to specific DNA sequences.",
+      "confidence": 0.97,
+      "tags": [
+        "crispr",
+        "biotechnology"
+      ]
+    },
+    {
+      "id": "bio-199",
+      "text": "Sanger sequencing uses dideoxynucleotide chain terminators to determine DNA sequences.",
+      "confidence": 0.97,
+      "tags": [
+        "sequencing",
+        "sanger"
+      ]
+    },
+    {
+      "id": "bio-200",
+      "text": "Next-generation sequencing platforms perform massively parallel sequencing of millions of DNA fragments.",
+      "confidence": 0.96,
+      "tags": [
+        "sequencing",
+        "ngs"
+      ]
+    },
+    {
+      "id": "bio-201",
+      "text": "Evolution is the change in heritable traits of populations over successive generations.",
+      "confidence": 0.99,
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "bio-202",
+      "text": "Charles Darwin and Alfred Russel Wallace independently proposed natural selection as a mechanism of evolution.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "darwin",
+        "wallace"
+      ]
+    },
+    {
+      "id": "bio-203",
+      "text": "Darwin published 'On the Origin of Species' in 1859.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "darwin",
+        "history"
+      ]
+    },
+    {
+      "id": "bio-204",
+      "text": "Natural selection acts on heritable variation, with individuals better adapted to their environment being more likely to survive and reproduce.",
+      "confidence": 0.99,
+      "tags": [
+        "evolution",
+        "natural-selection"
+      ]
+    },
+    {
+      "id": "bio-205",
+      "text": "Fitness in evolutionary biology refers to an organism's reproductive success.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "fitness"
+      ]
+    },
+    {
+      "id": "bio-206",
+      "text": "Sources of genetic variation include mutation, sexual recombination, and gene flow.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "variation"
+      ]
+    },
+    {
+      "id": "bio-207",
+      "text": "Genetic drift is a random change in allele frequencies, especially significant in small populations.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "drift"
+      ]
+    },
+    {
+      "id": "bio-208",
+      "text": "The bottleneck effect is a sharp reduction in population size that reduces genetic diversity.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "bottleneck"
+      ]
+    },
+    {
+      "id": "bio-209",
+      "text": "The founder effect occurs when a small group establishes a new population, carrying only a subset of the original gene pool.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "founder"
+      ]
+    },
+    {
+      "id": "bio-210",
+      "text": "Gene flow is the transfer of alleles between populations through migration and interbreeding.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "gene-flow"
+      ]
+    },
+    {
+      "id": "bio-211",
+      "text": "Sexual selection favors traits that improve mating success, sometimes at the cost of survival.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "sexual-selection"
+      ]
+    },
+    {
+      "id": "bio-212",
+      "text": "Stabilizing selection favors intermediate phenotypes; directional selection favors one extreme; disruptive selection favors both extremes.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "selection-types"
+      ]
+    },
+    {
+      "id": "bio-213",
+      "text": "Adaptation is a heritable trait that enhances an organism's survival or reproduction in its environment.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "bio-214",
+      "text": "Convergent evolution produces similar traits in unrelated species due to similar selective pressures, as seen in dolphins and sharks.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "convergent"
+      ]
+    },
+    {
+      "id": "bio-215",
+      "text": "Divergent evolution produces different traits in related species adapting to different environments.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "divergent"
+      ]
+    },
+    {
+      "id": "bio-216",
+      "text": "Coevolution occurs when two or more species reciprocally influence each other's evolution, as in pollinators and flowering plants.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "coevolution"
+      ]
+    },
+    {
+      "id": "bio-217",
+      "text": "Speciation is the process by which new species arise.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "speciation"
+      ]
+    },
+    {
+      "id": "bio-218",
+      "text": "Allopatric speciation occurs when populations are geographically isolated and diverge.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "allopatric"
+      ]
+    },
+    {
+      "id": "bio-219",
+      "text": "Sympatric speciation occurs when populations diverge while inhabiting the same geographic area.",
+      "confidence": 0.96,
+      "tags": [
+        "evolution",
+        "sympatric"
+      ]
+    },
+    {
+      "id": "bio-220",
+      "text": "The biological species concept defines a species as a group of organisms that can interbreed and produce fertile offspring.",
+      "confidence": 0.97,
+      "tags": [
+        "species",
+        "biological-species-concept"
+      ]
+    },
+    {
+      "id": "bio-221",
+      "text": "Reproductive isolation mechanisms include prezygotic barriers (e.g., temporal, behavioral) and postzygotic barriers (e.g., hybrid sterility).",
+      "confidence": 0.97,
+      "tags": [
+        "speciation",
+        "reproductive-isolation"
+      ]
+    },
+    {
+      "id": "bio-222",
+      "text": "Punctuated equilibrium proposes that species remain relatively unchanged for long periods, with rapid speciation events.",
+      "confidence": 0.95,
+      "tags": [
+        "evolution",
+        "punctuated-equilibrium"
+      ]
+    },
+    {
+      "id": "bio-223",
+      "text": "Phylogenetic trees depict evolutionary relationships among species, with branching points indicating common ancestors.",
+      "confidence": 0.98,
+      "tags": [
+        "phylogeny"
+      ]
+    },
+    {
+      "id": "bio-224",
+      "text": "All life on Earth shares a common ancestor, evidenced by the universal genetic code, conserved metabolic pathways, and homologous structures.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "common-ancestor"
+      ]
+    },
+    {
+      "id": "bio-225",
+      "text": "Homologous structures share a common evolutionary origin but may serve different functions, like the forelimbs of vertebrates.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "homology"
+      ]
+    },
+    {
+      "id": "bio-226",
+      "text": "Analogous structures serve similar functions but evolved independently, like insect wings and bird wings.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "analogy"
+      ]
+    },
+    {
+      "id": "bio-227",
+      "text": "Vestigial structures are reduced or non-functional remnants of features that were functional in ancestors, such as the human appendix.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "vestigial"
+      ]
+    },
+    {
+      "id": "bio-228",
+      "text": "The fossil record provides evidence of past life and evolutionary change over deep time.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "fossil"
+      ]
+    },
+    {
+      "id": "bio-229",
+      "text": "Earth is approximately 4.54 billion years old, and the earliest known life appeared at least 3.5 billion years ago.",
+      "confidence": 0.97,
+      "tags": [
+        "earth",
+        "age"
+      ]
+    },
+    {
+      "id": "bio-230",
+      "text": "The Cambrian explosion ~538 million years ago saw a rapid diversification of complex animal life.",
+      "confidence": 0.96,
+      "tags": [
+        "evolution",
+        "cambrian"
+      ]
+    },
+    {
+      "id": "bio-231",
+      "text": "Mass extinctions, including the end-Permian and end-Cretaceous events, drastically reduced biodiversity.",
+      "confidence": 0.97,
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "bio-232",
+      "text": "The end-Cretaceous extinction ~66 million years ago, likely caused by an asteroid impact, eliminated the non-avian dinosaurs.",
+      "confidence": 0.97,
+      "tags": [
+        "extinction",
+        "cretaceous"
+      ]
+    },
+    {
+      "id": "bio-233",
+      "text": "Birds evolved from theropod dinosaurs and are considered living dinosaurs.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "birds"
+      ]
+    },
+    {
+      "id": "bio-234",
+      "text": "Modern humans (Homo sapiens) emerged in Africa approximately 300,000 years ago.",
+      "confidence": 0.95,
+      "tags": [
+        "evolution",
+        "human"
+      ]
+    },
+    {
+      "id": "bio-235",
+      "text": "Humans share approximately 98.8% of their DNA with chimpanzees, our closest living relatives.",
+      "confidence": 0.96,
+      "tags": [
+        "evolution",
+        "human",
+        "chimp"
+      ]
+    },
+    {
+      "id": "bio-236",
+      "text": "Antibiotic resistance in bacteria is a clear example of natural selection occurring on observable timescales.",
+      "confidence": 0.98,
+      "tags": [
+        "evolution",
+        "antibiotic-resistance"
+      ]
+    },
+    {
+      "id": "bio-237",
+      "text": "The peppered moth (Biston betularia) shifted to dark coloration in industrialized regions due to natural selection on tree bark color.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "peppered-moth"
+      ]
+    },
+    {
+      "id": "bio-238",
+      "text": "The Galápagos finches, with diverse beak shapes, illustrated adaptive radiation to Darwin.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "finches",
+        "galapagos"
+      ]
+    },
+    {
+      "id": "bio-239",
+      "text": "Modern evolutionary synthesis (Neo-Darwinism) integrates Mendelian genetics with Darwinian natural selection.",
+      "confidence": 0.97,
+      "tags": [
+        "evolution",
+        "modern-synthesis"
+      ]
+    },
+    {
+      "id": "bio-240",
+      "text": "Molecular clocks use the rate of genetic mutations to estimate divergence times between species.",
+      "confidence": 0.96,
+      "tags": [
+        "evolution",
+        "molecular-clock"
+      ]
+    },
+    {
+      "id": "bio-241",
+      "text": "Taxonomy is the science of classifying and naming living organisms.",
+      "confidence": 0.99,
+      "tags": [
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "bio-242",
+      "text": "Carolus Linnaeus established the binomial nomenclature system in the 18th century.",
+      "confidence": 0.98,
+      "tags": [
+        "taxonomy",
+        "linnaeus"
+      ]
+    },
+    {
+      "id": "bio-243",
+      "text": "Binomial nomenclature uses two Latin names: genus (capitalized) and species (lowercase), both italicized, e.g., Homo sapiens.",
+      "confidence": 0.99,
+      "tags": [
+        "taxonomy",
+        "binomial"
+      ]
+    },
+    {
+      "id": "bio-244",
+      "text": "The traditional Linnaean hierarchy from broadest to narrowest is: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+      "confidence": 0.99,
+      "tags": [
+        "taxonomy",
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "bio-245",
+      "text": "The three-domain system divides life into Bacteria, Archaea, and Eukarya, proposed by Carl Woese.",
+      "confidence": 0.98,
+      "tags": [
+        "taxonomy",
+        "three-domain"
+      ]
+    },
+    {
+      "id": "bio-246",
+      "text": "The traditional five-kingdom system includes Animalia, Plantae, Fungi, Protista, and Monera.",
+      "confidence": 0.96,
+      "tags": [
+        "taxonomy",
+        "five-kingdom"
+      ]
+    },
+    {
+      "id": "bio-247",
+      "text": "Modern systematics often replaces Monera with Bacteria and Archaea as separate domains.",
+      "confidence": 0.95,
+      "tags": [
+        "taxonomy",
+        "modern"
+      ]
+    },
+    {
+      "id": "bio-248",
+      "text": "Cladistics groups organisms based on shared derived characteristics inherited from a common ancestor.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "cladistics"
+      ]
+    },
+    {
+      "id": "bio-249",
+      "text": "A clade is a group consisting of a common ancestor and all its descendants (a monophyletic group).",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "clade"
+      ]
+    },
+    {
+      "id": "bio-250",
+      "text": "Domain Bacteria contains prokaryotic organisms with peptidoglycan cell walls.",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria",
+        "domain"
+      ]
+    },
+    {
+      "id": "bio-251",
+      "text": "Domain Archaea contains prokaryotic organisms often found in extreme environments and lacks peptidoglycan in cell walls.",
+      "confidence": 0.97,
+      "tags": [
+        "archaea",
+        "domain"
+      ]
+    },
+    {
+      "id": "bio-252",
+      "text": "Domain Eukarya includes all organisms with eukaryotic cells: animals, plants, fungi, and protists.",
+      "confidence": 0.99,
+      "tags": [
+        "eukarya",
+        "domain"
+      ]
+    },
+    {
+      "id": "bio-253",
+      "text": "Kingdom Animalia consists of multicellular, heterotrophic eukaryotes that develop from a blastula.",
+      "confidence": 0.98,
+      "tags": [
+        "animalia"
+      ]
+    },
+    {
+      "id": "bio-254",
+      "text": "Kingdom Plantae consists of multicellular, photosynthetic eukaryotes with cellulose cell walls.",
+      "confidence": 0.99,
+      "tags": [
+        "plantae"
+      ]
+    },
+    {
+      "id": "bio-255",
+      "text": "Kingdom Fungi consists of heterotrophic eukaryotes with chitin cell walls that absorb nutrients externally.",
+      "confidence": 0.98,
+      "tags": [
+        "fungi"
+      ]
+    },
+    {
+      "id": "bio-256",
+      "text": "Kingdom Protista is a polyphyletic grouping of mostly unicellular eukaryotes that don't fit into other kingdoms.",
+      "confidence": 0.95,
+      "tags": [
+        "protista"
+      ]
+    },
+    {
+      "id": "bio-257",
+      "text": "Phylum Porifera (sponges) are sessile, lack true tissues, and filter feed.",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "porifera"
+      ]
+    },
+    {
+      "id": "bio-258",
+      "text": "Phylum Cnidaria includes jellyfish, corals, and hydras; they have radial symmetry and stinging cells (cnidocytes).",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "cnidaria"
+      ]
+    },
+    {
+      "id": "bio-259",
+      "text": "Phylum Platyhelminthes (flatworms) includes planarians, flukes, and tapeworms; they exhibit bilateral symmetry.",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "platyhelminthes"
+      ]
+    },
+    {
+      "id": "bio-260",
+      "text": "Phylum Nematoda (roundworms) are pseudocoelomates and include parasitic species like Ascaris.",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "nematoda"
+      ]
+    },
+    {
+      "id": "bio-261",
+      "text": "Phylum Annelida (segmented worms) includes earthworms, leeches, and polychaetes.",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "annelida"
+      ]
+    },
+    {
+      "id": "bio-262",
+      "text": "Phylum Mollusca includes snails, clams, octopuses, and squid; many have a mantle and a muscular foot.",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "mollusca"
+      ]
+    },
+    {
+      "id": "bio-263",
+      "text": "Phylum Arthropoda is the largest animal phylum, with jointed appendages and exoskeletons; includes insects, arachnids, crustaceans, and myriapods.",
+      "confidence": 0.98,
+      "tags": [
+        "phylum",
+        "arthropoda"
+      ]
+    },
+    {
+      "id": "bio-264",
+      "text": "Insects are the most diverse class of arthropods, with three body segments, six legs, and typically two pairs of wings.",
+      "confidence": 0.98,
+      "tags": [
+        "arthropoda",
+        "insect"
+      ]
+    },
+    {
+      "id": "bio-265",
+      "text": "Phylum Echinodermata includes starfish, sea urchins, and sea cucumbers; they have radial symmetry as adults and a water vascular system.",
+      "confidence": 0.97,
+      "tags": [
+        "phylum",
+        "echinodermata"
+      ]
+    },
+    {
+      "id": "bio-266",
+      "text": "Phylum Chordata includes all vertebrates and is characterized by a notochord, dorsal hollow nerve cord, pharyngeal slits, and post-anal tail at some stage.",
+      "confidence": 0.98,
+      "tags": [
+        "phylum",
+        "chordata"
+      ]
+    },
+    {
+      "id": "bio-267",
+      "text": "Vertebrates are chordates with a vertebral column, including fish, amphibians, reptiles, birds, and mammals.",
+      "confidence": 0.98,
+      "tags": [
+        "chordata",
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-268",
+      "text": "Class Mammalia includes vertebrates with hair, mammary glands, and three middle ear bones.",
+      "confidence": 0.99,
+      "tags": [
+        "mammal",
+        "class"
+      ]
+    },
+    {
+      "id": "bio-269",
+      "text": "Mammals are divided into monotremes (egg-laying), marsupials (pouched), and placental mammals.",
+      "confidence": 0.98,
+      "tags": [
+        "mammal",
+        "subclass"
+      ]
+    },
+    {
+      "id": "bio-270",
+      "text": "Class Aves (birds) have feathers, beaks without teeth, lay hard-shelled eggs, and have a four-chambered heart.",
+      "confidence": 0.98,
+      "tags": [
+        "aves",
+        "bird"
+      ]
+    },
+    {
+      "id": "bio-271",
+      "text": "Class Reptilia includes turtles, lizards, snakes, and crocodilians; they have scaly skin and lay amniotic eggs.",
+      "confidence": 0.97,
+      "tags": [
+        "reptile",
+        "class"
+      ]
+    },
+    {
+      "id": "bio-272",
+      "text": "Class Amphibia includes frogs, salamanders, and caecilians; most undergo metamorphosis from aquatic larvae to terrestrial adults.",
+      "confidence": 0.97,
+      "tags": [
+        "amphibian",
+        "class"
+      ]
+    },
+    {
+      "id": "bio-273",
+      "text": "Bony fish (Osteichthyes) have skeletons of bone, while cartilaginous fish (Chondrichthyes) such as sharks have skeletons of cartilage.",
+      "confidence": 0.97,
+      "tags": [
+        "fish",
+        "class"
+      ]
+    },
+    {
+      "id": "bio-274",
+      "text": "Plants are divided into nonvascular plants (bryophytes) and vascular plants (tracheophytes).",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "division"
+      ]
+    },
+    {
+      "id": "bio-275",
+      "text": "Bryophytes include mosses, liverworts, and hornworts; they lack true vascular tissue.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "bryophyte"
+      ]
+    },
+    {
+      "id": "bio-276",
+      "text": "Vascular plants are subdivided into seedless (ferns, club mosses) and seed plants (gymnosperms, angiosperms).",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "vascular"
+      ]
+    },
+    {
+      "id": "bio-277",
+      "text": "Gymnosperms produce 'naked' seeds not enclosed in a fruit and include conifers, cycads, ginkgoes, and gnetophytes.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "gymnosperm"
+      ]
+    },
+    {
+      "id": "bio-278",
+      "text": "Angiosperms (flowering plants) produce seeds enclosed in fruits and are divided into monocots and dicots (eudicots).",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "angiosperm"
+      ]
+    },
+    {
+      "id": "bio-279",
+      "text": "Monocots have one cotyledon, parallel leaf veins, and floral parts in multiples of three (e.g., grasses, lilies).",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "monocot"
+      ]
+    },
+    {
+      "id": "bio-280",
+      "text": "Eudicots have two cotyledons, net-like leaf veins, and floral parts in multiples of four or five (e.g., roses, sunflowers).",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "eudicot"
+      ]
+    },
+    {
+      "id": "bio-281",
+      "text": "Fungi are classified into phyla including Chytridiomycota, Zygomycota, Glomeromycota, Ascomycota, and Basidiomycota.",
+      "confidence": 0.95,
+      "tags": [
+        "fungi",
+        "phyla"
+      ]
+    },
+    {
+      "id": "bio-282",
+      "text": "Lichens are mutualistic associations between fungi and photosynthetic algae or cyanobacteria.",
+      "confidence": 0.97,
+      "tags": [
+        "lichen",
+        "mutualism"
+      ]
+    },
+    {
+      "id": "bio-283",
+      "text": "Mycorrhizae are mutualistic associations between fungi and plant roots that improve nutrient uptake.",
+      "confidence": 0.97,
+      "tags": [
+        "mycorrhiza",
+        "mutualism"
+      ]
+    },
+    {
+      "id": "bio-284",
+      "text": "Ecology is the study of interactions between organisms and their environment.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology"
+      ]
+    },
+    {
+      "id": "bio-285",
+      "text": "The biosphere encompasses all regions of Earth where life exists.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "biosphere"
+      ]
+    },
+    {
+      "id": "bio-286",
+      "text": "An ecosystem includes all biotic and abiotic components in a defined area.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "bio-287",
+      "text": "A community is all interacting populations of different species in a given area.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "community"
+      ]
+    },
+    {
+      "id": "bio-288",
+      "text": "A population is a group of individuals of the same species living in a given area.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "population"
+      ]
+    },
+    {
+      "id": "bio-289",
+      "text": "A habitat is the physical place where an organism lives; a niche is its functional role.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "habitat",
+        "niche"
+      ]
+    },
+    {
+      "id": "bio-290",
+      "text": "Producers (autotrophs) synthesize their own food, typically through photosynthesis.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "producer"
+      ]
+    },
+    {
+      "id": "bio-291",
+      "text": "Consumers (heterotrophs) obtain energy by consuming other organisms.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "consumer"
+      ]
+    },
+    {
+      "id": "bio-292",
+      "text": "Primary consumers eat producers; secondary consumers eat primary consumers; tertiary consumers eat secondary consumers.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "food-chain"
+      ]
+    },
+    {
+      "id": "bio-293",
+      "text": "Decomposers, including bacteria and fungi, break down dead organic matter and recycle nutrients.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "decomposer"
+      ]
+    },
+    {
+      "id": "bio-294",
+      "text": "A food chain represents linear energy transfer from one trophic level to the next.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "food-chain"
+      ]
+    },
+    {
+      "id": "bio-295",
+      "text": "A food web depicts interconnected food chains within an ecosystem.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "food-web"
+      ]
+    },
+    {
+      "id": "bio-296",
+      "text": "Roughly 10% of energy is transferred between trophic levels, with the rest lost as heat.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "energy-pyramid"
+      ]
+    },
+    {
+      "id": "bio-297",
+      "text": "Biomass typically decreases at higher trophic levels, forming a pyramid of biomass.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "biomass"
+      ]
+    },
+    {
+      "id": "bio-298",
+      "text": "The carbon cycle moves carbon between the atmosphere, oceans, soil, and living organisms.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "carbon-cycle"
+      ]
+    },
+    {
+      "id": "bio-299",
+      "text": "Photosynthesis removes CO2 from the atmosphere; respiration and combustion return it.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "carbon-cycle"
+      ]
+    },
+    {
+      "id": "bio-300",
+      "text": "The nitrogen cycle includes nitrogen fixation, nitrification, assimilation, ammonification, and denitrification.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "nitrogen-cycle"
+      ]
+    },
+    {
+      "id": "bio-301",
+      "text": "Nitrogen-fixing bacteria, including Rhizobium in legume root nodules, convert atmospheric N2 into ammonia.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "nitrogen-fixation"
+      ]
+    },
+    {
+      "id": "bio-302",
+      "text": "The water (hydrologic) cycle moves water between oceans, atmosphere, land, and living organisms via evaporation, condensation, precipitation, and transpiration.",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "water-cycle"
+      ]
+    },
+    {
+      "id": "bio-303",
+      "text": "The phosphorus cycle is unique among major cycles in that it does not include a significant atmospheric phase.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "phosphorus"
+      ]
+    },
+    {
+      "id": "bio-304",
+      "text": "Symbiosis describes close ecological relationships between species, including mutualism, commensalism, and parasitism.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "bio-305",
+      "text": "Mutualism benefits both species, as in pollinators and flowering plants.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "mutualism"
+      ]
+    },
+    {
+      "id": "bio-306",
+      "text": "Commensalism benefits one species while the other is unaffected, as in barnacles on whales.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "commensalism"
+      ]
+    },
+    {
+      "id": "bio-307",
+      "text": "Parasitism benefits the parasite at the host's expense.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "parasitism"
+      ]
+    },
+    {
+      "id": "bio-308",
+      "text": "Competition occurs when species or individuals require the same limited resources.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "competition"
+      ]
+    },
+    {
+      "id": "bio-309",
+      "text": "The competitive exclusion principle states that two species cannot coexist indefinitely if they occupy the same niche.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "competitive-exclusion"
+      ]
+    },
+    {
+      "id": "bio-310",
+      "text": "Predation is when one organism (predator) kills and consumes another (prey).",
+      "confidence": 0.99,
+      "tags": [
+        "ecology",
+        "predation"
+      ]
+    },
+    {
+      "id": "bio-311",
+      "text": "Keystone species exert disproportionate effects on ecosystem structure relative to their abundance, e.g., sea otters in kelp forests.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "keystone"
+      ]
+    },
+    {
+      "id": "bio-312",
+      "text": "Ecological succession is the sequential change in species composition over time, including primary and secondary succession.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "succession"
+      ]
+    },
+    {
+      "id": "bio-313",
+      "text": "Primary succession occurs in lifeless areas without soil, while secondary succession occurs after disturbance leaves soil intact.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "succession"
+      ]
+    },
+    {
+      "id": "bio-314",
+      "text": "A biome is a major ecological community classified by climate and dominant vegetation.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "biome"
+      ]
+    },
+    {
+      "id": "bio-315",
+      "text": "Tropical rainforests near the equator have high rainfall, warm temperatures, and the highest biodiversity of any biome.",
+      "confidence": 0.98,
+      "tags": [
+        "biome",
+        "tropical-rainforest"
+      ]
+    },
+    {
+      "id": "bio-316",
+      "text": "Deserts receive less than 25 cm of rainfall annually and have plants and animals adapted to water scarcity.",
+      "confidence": 0.98,
+      "tags": [
+        "biome",
+        "desert"
+      ]
+    },
+    {
+      "id": "bio-317",
+      "text": "Tundra is characterized by permafrost, low temperatures, short growing seasons, and treeless landscapes.",
+      "confidence": 0.98,
+      "tags": [
+        "biome",
+        "tundra"
+      ]
+    },
+    {
+      "id": "bio-318",
+      "text": "Taiga (boreal forest) features coniferous trees, cold winters, and short growing seasons in northern latitudes.",
+      "confidence": 0.97,
+      "tags": [
+        "biome",
+        "taiga"
+      ]
+    },
+    {
+      "id": "bio-319",
+      "text": "Temperate deciduous forests have four distinct seasons and trees that lose leaves annually.",
+      "confidence": 0.97,
+      "tags": [
+        "biome",
+        "temperate-forest"
+      ]
+    },
+    {
+      "id": "bio-320",
+      "text": "Grasslands (savannas and prairies) are dominated by grasses with few trees due to low rainfall and grazing.",
+      "confidence": 0.97,
+      "tags": [
+        "biome",
+        "grassland"
+      ]
+    },
+    {
+      "id": "bio-321",
+      "text": "Wetlands are ecosystems saturated with water and include marshes, swamps, and bogs; they provide flood control and water filtration.",
+      "confidence": 0.97,
+      "tags": [
+        "biome",
+        "wetland"
+      ]
+    },
+    {
+      "id": "bio-322",
+      "text": "Coral reefs are diverse marine ecosystems built by cnidarians; they are threatened by ocean warming and acidification.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "coral-reef"
+      ]
+    },
+    {
+      "id": "bio-323",
+      "text": "Estuaries are transitional zones where freshwater meets saltwater and support high productivity.",
+      "confidence": 0.97,
+      "tags": [
+        "ecosystem",
+        "estuary"
+      ]
+    },
+    {
+      "id": "bio-324",
+      "text": "Carrying capacity (K) is the maximum population size an environment can sustainably support.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "carrying-capacity"
+      ]
+    },
+    {
+      "id": "bio-325",
+      "text": "Exponential growth (J-curve) occurs under unlimited resources, while logistic growth (S-curve) reflects environmental limits.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "population-growth"
+      ]
+    },
+    {
+      "id": "bio-326",
+      "text": "r-selected species produce many offspring with little parental investment; K-selected species produce few offspring with high investment.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "r-k-selection"
+      ]
+    },
+    {
+      "id": "bio-327",
+      "text": "Biodiversity encompasses genetic, species, and ecosystem diversity.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "bio-328",
+      "text": "Habitat destruction, invasive species, pollution, climate change, and overharvesting are major threats to biodiversity.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "extinction-threats"
+      ]
+    },
+    {
+      "id": "bio-329",
+      "text": "Hotspots of biodiversity have high concentrations of endemic species and significant habitat loss, e.g., Madagascar, the Amazon, and Borneo.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "biodiversity-hotspot"
+      ]
+    },
+    {
+      "id": "bio-330",
+      "text": "The greenhouse effect is the trapping of infrared radiation by atmospheric gases such as CO2, CH4, and water vapor.",
+      "confidence": 0.98,
+      "tags": [
+        "ecology",
+        "greenhouse-effect"
+      ]
+    },
+    {
+      "id": "bio-331",
+      "text": "Biomagnification concentrates persistent toxins (e.g., DDT, mercury) at higher trophic levels.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "biomagnification"
+      ]
+    },
+    {
+      "id": "bio-332",
+      "text": "Eutrophication is excess nutrient runoff (often nitrogen and phosphorus) that triggers algal blooms and oxygen depletion in water bodies.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "eutrophication"
+      ]
+    },
+    {
+      "id": "bio-333",
+      "text": "Vertebrates are characterized by a vertebral column protecting the spinal cord and a cranium protecting the brain.",
+      "confidence": 0.98,
+      "tags": [
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-334",
+      "text": "Endothermic animals (mammals, birds) regulate body temperature internally; ectothermic animals (reptiles, amphibians, fish) rely on external heat sources.",
+      "confidence": 0.98,
+      "tags": [
+        "physiology",
+        "thermoregulation"
+      ]
+    },
+    {
+      "id": "bio-335",
+      "text": "Fish gills extract dissolved oxygen from water using countercurrent exchange for high efficiency.",
+      "confidence": 0.98,
+      "tags": [
+        "fish",
+        "respiration"
+      ]
+    },
+    {
+      "id": "bio-336",
+      "text": "Amphibians can exchange gases through their skin (cutaneous respiration) in addition to lungs.",
+      "confidence": 0.97,
+      "tags": [
+        "amphibian",
+        "respiration"
+      ]
+    },
+    {
+      "id": "bio-337",
+      "text": "Bird respiratory systems use unidirectional airflow through air sacs and lungs, providing very efficient gas exchange.",
+      "confidence": 0.98,
+      "tags": [
+        "bird",
+        "respiration"
+      ]
+    },
+    {
+      "id": "bio-338",
+      "text": "Mammalian lungs use tidal (bidirectional) breathing with alveoli as the site of gas exchange.",
+      "confidence": 0.99,
+      "tags": [
+        "mammal",
+        "respiration"
+      ]
+    },
+    {
+      "id": "bio-339",
+      "text": "Vertebrate hearts vary from two chambers (fish) to three (amphibians, most reptiles), and four (birds, mammals, crocodiles).",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-340",
+      "text": "A four-chambered heart fully separates oxygenated and deoxygenated blood, supporting high metabolic demands.",
+      "confidence": 0.98,
+      "tags": [
+        "heart",
+        "four-chambered"
+      ]
+    },
+    {
+      "id": "bio-341",
+      "text": "The vertebrate digestive system includes the mouth, esophagus, stomach, small intestine, large intestine, and accessory organs.",
+      "confidence": 0.99,
+      "tags": [
+        "digestion",
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-342",
+      "text": "Ruminants (cattle, sheep, deer) have four-chambered stomachs (rumen, reticulum, omasum, abomasum) that ferment cellulose with symbiotic microbes.",
+      "confidence": 0.97,
+      "tags": [
+        "digestion",
+        "ruminant"
+      ]
+    },
+    {
+      "id": "bio-343",
+      "text": "Herbivores typically have longer intestines than carnivores to accommodate plant material digestion.",
+      "confidence": 0.97,
+      "tags": [
+        "digestion",
+        "herbivore"
+      ]
+    },
+    {
+      "id": "bio-344",
+      "text": "The vertebrate excretory system includes kidneys that filter blood and produce urine.",
+      "confidence": 0.99,
+      "tags": [
+        "excretion",
+        "kidney"
+      ]
+    },
+    {
+      "id": "bio-345",
+      "text": "Fish excrete ammonia directly; mammals excrete urea; birds and reptiles excrete uric acid.",
+      "confidence": 0.97,
+      "tags": [
+        "excretion",
+        "nitrogenous-waste"
+      ]
+    },
+    {
+      "id": "bio-346",
+      "text": "Mammals have a four-chambered heart, hair, and produce milk via mammary glands.",
+      "confidence": 0.99,
+      "tags": [
+        "mammal",
+        "characteristics"
+      ]
+    },
+    {
+      "id": "bio-347",
+      "text": "The mammalian nervous system includes a central nervous system (brain, spinal cord) and peripheral nervous system.",
+      "confidence": 0.99,
+      "tags": [
+        "nervous-system",
+        "mammal"
+      ]
+    },
+    {
+      "id": "bio-348",
+      "text": "Neurons transmit electrical signals via action potentials and communicate at synapses through neurotransmitters.",
+      "confidence": 0.98,
+      "tags": [
+        "nervous-system",
+        "neuron"
+      ]
+    },
+    {
+      "id": "bio-349",
+      "text": "The resting membrane potential of a typical neuron is approximately -70 mV.",
+      "confidence": 0.97,
+      "tags": [
+        "neuron",
+        "membrane-potential"
+      ]
+    },
+    {
+      "id": "bio-350",
+      "text": "An action potential involves rapid depolarization and repolarization driven by voltage-gated Na+ and K+ channels.",
+      "confidence": 0.98,
+      "tags": [
+        "neuron",
+        "action-potential"
+      ]
+    },
+    {
+      "id": "bio-351",
+      "text": "Myelin sheaths produced by Schwann cells (PNS) and oligodendrocytes (CNS) speed nerve conduction via saltatory conduction.",
+      "confidence": 0.98,
+      "tags": [
+        "neuron",
+        "myelin"
+      ]
+    },
+    {
+      "id": "bio-352",
+      "text": "Sensory receptors include mechanoreceptors, thermoreceptors, photoreceptors, chemoreceptors, and nociceptors.",
+      "confidence": 0.97,
+      "tags": [
+        "sensory",
+        "receptor"
+      ]
+    },
+    {
+      "id": "bio-353",
+      "text": "The vertebrate eye uses a lens to focus light onto the retina, where rods detect light intensity and cones detect color.",
+      "confidence": 0.98,
+      "tags": [
+        "eye",
+        "vision"
+      ]
+    },
+    {
+      "id": "bio-354",
+      "text": "The vertebrate ear converts sound waves into neural signals via the cochlea's hair cells.",
+      "confidence": 0.98,
+      "tags": [
+        "ear",
+        "hearing"
+      ]
+    },
+    {
+      "id": "bio-355",
+      "text": "Vertebrate skeletons can be cartilaginous (sharks) or bony (most fish, tetrapods); they provide support and protection.",
+      "confidence": 0.98,
+      "tags": [
+        "skeleton",
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-356",
+      "text": "Skeletal muscles attach to bones via tendons and contract through the sliding filament mechanism involving actin and myosin.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "sliding-filament"
+      ]
+    },
+    {
+      "id": "bio-357",
+      "text": "Smooth muscle is found in walls of internal organs and blood vessels; it is involuntary.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "smooth"
+      ]
+    },
+    {
+      "id": "bio-358",
+      "text": "Cardiac muscle, found only in the heart, is striated, branched, and involuntary.",
+      "confidence": 0.98,
+      "tags": [
+        "muscle",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "bio-359",
+      "text": "The endocrine system uses hormones secreted into the bloodstream to coordinate long-term physiological processes.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine"
+      ]
+    },
+    {
+      "id": "bio-360",
+      "text": "The hypothalamus integrates the nervous and endocrine systems, controlling the pituitary gland.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "hypothalamus"
+      ]
+    },
+    {
+      "id": "bio-361",
+      "text": "Insulin, secreted by pancreatic beta cells, lowers blood glucose by promoting cellular uptake.",
+      "confidence": 0.99,
+      "tags": [
+        "endocrine",
+        "insulin"
+      ]
+    },
+    {
+      "id": "bio-362",
+      "text": "Glucagon, secreted by pancreatic alpha cells, raises blood glucose by stimulating glycogen breakdown.",
+      "confidence": 0.98,
+      "tags": [
+        "endocrine",
+        "glucagon"
+      ]
+    },
+    {
+      "id": "bio-363",
+      "text": "Sexual reproduction involves the fusion of haploid gametes (sperm and egg) to form a diploid zygote.",
+      "confidence": 0.99,
+      "tags": [
+        "reproduction"
+      ]
+    },
+    {
+      "id": "bio-364",
+      "text": "Asexual reproduction produces offspring genetically identical to the parent, e.g., binary fission, budding, parthenogenesis.",
+      "confidence": 0.98,
+      "tags": [
+        "reproduction",
+        "asexual"
+      ]
+    },
+    {
+      "id": "bio-365",
+      "text": "Internal fertilization is common in terrestrial vertebrates; external fertilization is common in aquatic species like fish and amphibians.",
+      "confidence": 0.97,
+      "tags": [
+        "reproduction",
+        "fertilization"
+      ]
+    },
+    {
+      "id": "bio-366",
+      "text": "Oviparous animals lay eggs that develop outside the body; viviparous animals give birth to live young.",
+      "confidence": 0.98,
+      "tags": [
+        "reproduction",
+        "oviparous"
+      ]
+    },
+    {
+      "id": "bio-367",
+      "text": "Mammalian embryonic development includes cleavage, blastocyst formation, gastrulation, and organogenesis.",
+      "confidence": 0.97,
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "id": "bio-368",
+      "text": "The three primary germ layers are ectoderm (skin, nervous system), mesoderm (muscle, bone, blood), and endoderm (gut lining, lungs).",
+      "confidence": 0.98,
+      "tags": [
+        "development",
+        "germ-layer"
+      ]
+    },
+    {
+      "id": "bio-369",
+      "text": "Mammalian gestation lengths vary from ~16 days (Virginia opossum) to ~22 months (African elephant).",
+      "confidence": 0.95,
+      "tags": [
+        "mammal",
+        "gestation"
+      ]
+    },
+    {
+      "id": "bio-370",
+      "text": "The placenta in eutherian mammals enables maternal-fetal exchange of gases, nutrients, and wastes.",
+      "confidence": 0.98,
+      "tags": [
+        "mammal",
+        "placenta"
+      ]
+    },
+    {
+      "id": "bio-371",
+      "text": "Plants are multicellular, photosynthetic eukaryotes with cell walls of cellulose.",
+      "confidence": 0.99,
+      "tags": [
+        "plant"
+      ]
+    },
+    {
+      "id": "bio-372",
+      "text": "The plant body has a shoot system (stems, leaves, flowers) and a root system.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "body"
+      ]
+    },
+    {
+      "id": "bio-373",
+      "text": "Roots anchor the plant, absorb water and minerals, and store food.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "root"
+      ]
+    },
+    {
+      "id": "bio-374",
+      "text": "Stems support leaves and flowers, transport materials, and may store food.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "stem"
+      ]
+    },
+    {
+      "id": "bio-375",
+      "text": "Leaves are the main sites of photosynthesis and gas exchange in most plants.",
+      "confidence": 0.99,
+      "tags": [
+        "plant",
+        "leaf"
+      ]
+    },
+    {
+      "id": "bio-376",
+      "text": "Stomata are small pores on leaves, flanked by guard cells, that regulate gas exchange and water loss.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "stomata"
+      ]
+    },
+    {
+      "id": "bio-377",
+      "text": "Xylem transports water and dissolved minerals from roots to shoots.",
+      "confidence": 0.99,
+      "tags": [
+        "plant",
+        "xylem"
+      ]
+    },
+    {
+      "id": "bio-378",
+      "text": "Phloem transports sugars produced in photosynthesis from sources to sinks.",
+      "confidence": 0.99,
+      "tags": [
+        "plant",
+        "phloem"
+      ]
+    },
+    {
+      "id": "bio-379",
+      "text": "Transpiration is the loss of water vapor from plant leaves, primarily through stomata.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "transpiration"
+      ]
+    },
+    {
+      "id": "bio-380",
+      "text": "The cohesion-tension theory explains water transport in xylem via transpirational pull and water's cohesive properties.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "cohesion-tension"
+      ]
+    },
+    {
+      "id": "bio-381",
+      "text": "Plant tissues include dermal (epidermis), vascular (xylem, phloem), and ground (parenchyma, collenchyma, sclerenchyma) tissues.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "tissue"
+      ]
+    },
+    {
+      "id": "bio-382",
+      "text": "Meristems are regions of actively dividing cells; apical meristems extend roots and shoots, while lateral meristems increase girth.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "meristem"
+      ]
+    },
+    {
+      "id": "bio-383",
+      "text": "Primary plant growth lengthens roots and shoots; secondary growth thickens stems via the vascular cambium.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "growth"
+      ]
+    },
+    {
+      "id": "bio-384",
+      "text": "Tree rings result from seasonal differences in xylem cell production by the vascular cambium.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "tree-ring"
+      ]
+    },
+    {
+      "id": "bio-385",
+      "text": "Photosynthesis in plants takes place in chloroplasts, primarily in mesophyll cells of leaves.",
+      "confidence": 0.99,
+      "tags": [
+        "plant",
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "bio-386",
+      "text": "Plant hormones include auxins, gibberellins, cytokinins, ethylene, and abscisic acid.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "hormone"
+      ]
+    },
+    {
+      "id": "bio-387",
+      "text": "Auxins, such as IAA, promote cell elongation and are involved in phototropism.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "auxin"
+      ]
+    },
+    {
+      "id": "bio-388",
+      "text": "Gibberellins promote stem elongation, seed germination, and flowering.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "gibberellin"
+      ]
+    },
+    {
+      "id": "bio-389",
+      "text": "Ethylene is a gaseous hormone that promotes fruit ripening and leaf senescence.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "ethylene"
+      ]
+    },
+    {
+      "id": "bio-390",
+      "text": "Abscisic acid promotes stomatal closure under water stress and seed dormancy.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "aba"
+      ]
+    },
+    {
+      "id": "bio-391",
+      "text": "Phototropism is plant growth toward light, mediated by auxin redistribution.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "tropism"
+      ]
+    },
+    {
+      "id": "bio-392",
+      "text": "Gravitropism (geotropism) directs root growth downward and shoot growth upward in response to gravity.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "gravitropism"
+      ]
+    },
+    {
+      "id": "bio-393",
+      "text": "Thigmotropism is plant growth in response to touch, as in tendrils wrapping around supports.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "thigmotropism"
+      ]
+    },
+    {
+      "id": "bio-394",
+      "text": "Flowers are reproductive structures of angiosperms with sepals, petals, stamens (male), and carpels (female).",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "flower"
+      ]
+    },
+    {
+      "id": "bio-395",
+      "text": "Pollination is the transfer of pollen from anther to stigma; it can be by wind, water, or animals (especially insects).",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "pollination"
+      ]
+    },
+    {
+      "id": "bio-396",
+      "text": "Double fertilization, unique to angiosperms, produces a diploid zygote and a triploid endosperm.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "double-fertilization"
+      ]
+    },
+    {
+      "id": "bio-397",
+      "text": "Seeds consist of an embryo, stored food (endosperm or cotyledons), and a protective seed coat.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "seed"
+      ]
+    },
+    {
+      "id": "bio-398",
+      "text": "Fruits are mature ovaries that protect seeds and aid dispersal; examples include berries, drupes, pomes, and legumes.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "fruit"
+      ]
+    },
+    {
+      "id": "bio-399",
+      "text": "Vegetative reproduction allows plants to reproduce asexually via runners, rhizomes, tubers, or bulbs.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "vegetative"
+      ]
+    },
+    {
+      "id": "bio-400",
+      "text": "C3 photosynthesis fixes CO2 directly via RuBisCO and is used by most plants.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "c3"
+      ]
+    },
+    {
+      "id": "bio-401",
+      "text": "Conifers produce seeds in cones; common examples include pines, spruces, and firs.",
+      "confidence": 0.98,
+      "tags": [
+        "plant",
+        "conifer"
+      ]
+    },
+    {
+      "id": "bio-402",
+      "text": "The world's tallest trees are coast redwoods (Sequoia sempervirens), reaching over 115 meters.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "redwood"
+      ]
+    },
+    {
+      "id": "bio-403",
+      "text": "Mosses lack vascular tissue and roots, absorbing water directly through their leaves.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "moss"
+      ]
+    },
+    {
+      "id": "bio-404",
+      "text": "Ferns reproduce via spores produced in sporangia, often clustered into sori on leaf undersides.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "fern"
+      ]
+    },
+    {
+      "id": "bio-405",
+      "text": "Microbiology is the study of microorganisms, including bacteria, archaea, viruses, fungi, and protists.",
+      "confidence": 0.99,
+      "tags": [
+        "microbiology"
+      ]
+    },
+    {
+      "id": "bio-406",
+      "text": "Bacteria are single-celled prokaryotes typically 0.5-5 micrometers in size.",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria"
+      ]
+    },
+    {
+      "id": "bio-407",
+      "text": "Bacterial shapes include cocci (spherical), bacilli (rod), spirilla (spiral), and vibrios (comma-shaped).",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria",
+        "morphology"
+      ]
+    },
+    {
+      "id": "bio-408",
+      "text": "Gram-positive bacteria have thick peptidoglycan walls that retain crystal violet stain; gram-negative bacteria have thin peptidoglycan and an outer membrane.",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria",
+        "gram-stain"
+      ]
+    },
+    {
+      "id": "bio-409",
+      "text": "Bacteria reproduce asexually by binary fission, with doubling times as short as 20 minutes.",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "bio-410",
+      "text": "Bacteria can transfer genetic material via conjugation, transformation, and transduction.",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "gene-transfer"
+      ]
+    },
+    {
+      "id": "bio-411",
+      "text": "Plasmids are small, circular DNA molecules in bacteria that often carry antibiotic resistance genes.",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria",
+        "plasmid"
+      ]
+    },
+    {
+      "id": "bio-412",
+      "text": "Endospores are dormant, highly resistant structures formed by some bacteria (e.g., Bacillus, Clostridium) under stress.",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "endospore"
+      ]
+    },
+    {
+      "id": "bio-413",
+      "text": "Cyanobacteria are photosynthetic bacteria that produce oxygen and were responsible for the Great Oxygenation Event ~2.4 billion years ago.",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "cyanobacteria"
+      ]
+    },
+    {
+      "id": "bio-414",
+      "text": "Nitrifying bacteria convert ammonia to nitrite (Nitrosomonas) and nitrite to nitrate (Nitrobacter).",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "nitrification"
+      ]
+    },
+    {
+      "id": "bio-415",
+      "text": "Escherichia coli is a common gut bacterium widely used as a model organism in molecular biology.",
+      "confidence": 0.98,
+      "tags": [
+        "bacteria",
+        "e-coli"
+      ]
+    },
+    {
+      "id": "bio-416",
+      "text": "Pathogenic bacteria can cause diseases via toxins (exotoxins, endotoxins) or invasion of host tissues.",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "pathogen"
+      ]
+    },
+    {
+      "id": "bio-417",
+      "text": "Mycobacterium tuberculosis causes tuberculosis, a leading infectious cause of death worldwide.",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "tuberculosis"
+      ]
+    },
+    {
+      "id": "bio-418",
+      "text": "Streptococcus pneumoniae causes pneumonia, meningitis, and otitis media.",
+      "confidence": 0.96,
+      "tags": [
+        "bacteria",
+        "streptococcus"
+      ]
+    },
+    {
+      "id": "bio-419",
+      "text": "Staphylococcus aureus can cause skin infections, bacteremia, and toxic shock syndrome; MRSA is methicillin-resistant.",
+      "confidence": 0.97,
+      "tags": [
+        "bacteria",
+        "staphylococcus",
+        "mrsa"
+      ]
+    },
+    {
+      "id": "bio-420",
+      "text": "Antibiotics target bacterial structures or processes absent in human cells, e.g., penicillin inhibits peptidoglycan synthesis.",
+      "confidence": 0.98,
+      "tags": [
+        "antibiotic"
+      ]
+    },
+    {
+      "id": "bio-421",
+      "text": "Viruses are acellular infectious agents requiring host cells to replicate.",
+      "confidence": 0.99,
+      "tags": [
+        "virus"
+      ]
+    },
+    {
+      "id": "bio-422",
+      "text": "A virus particle (virion) consists of nucleic acid (DNA or RNA) enclosed in a protein capsid, sometimes with a lipid envelope.",
+      "confidence": 0.99,
+      "tags": [
+        "virus",
+        "structure"
+      ]
+    },
+    {
+      "id": "bio-423",
+      "text": "Viruses can have DNA or RNA genomes, single- or double-stranded, and linear or circular.",
+      "confidence": 0.98,
+      "tags": [
+        "virus",
+        "genome"
+      ]
+    },
+    {
+      "id": "bio-424",
+      "text": "Bacteriophages are viruses that infect bacteria.",
+      "confidence": 0.98,
+      "tags": [
+        "virus",
+        "bacteriophage"
+      ]
+    },
+    {
+      "id": "bio-425",
+      "text": "The lytic cycle results in immediate viral replication and host cell lysis; the lysogenic cycle integrates viral DNA into the host genome.",
+      "confidence": 0.98,
+      "tags": [
+        "virus",
+        "lytic-lysogenic"
+      ]
+    },
+    {
+      "id": "bio-426",
+      "text": "Retroviruses such as HIV use reverse transcriptase to convert RNA into DNA, which integrates into the host genome.",
+      "confidence": 0.98,
+      "tags": [
+        "virus",
+        "retrovirus",
+        "hiv"
+      ]
+    },
+    {
+      "id": "bio-427",
+      "text": "HIV (human immunodeficiency virus) attacks CD4+ T cells and causes AIDS.",
+      "confidence": 0.98,
+      "tags": [
+        "virus",
+        "hiv"
+      ]
+    },
+    {
+      "id": "bio-428",
+      "text": "Influenza viruses have segmented RNA genomes that can undergo antigenic drift and antigenic shift.",
+      "confidence": 0.97,
+      "tags": [
+        "virus",
+        "influenza"
+      ]
+    },
+    {
+      "id": "bio-429",
+      "text": "SARS-CoV-2 is a coronavirus with a single-stranded RNA genome that causes COVID-19.",
+      "confidence": 0.97,
+      "tags": [
+        "virus",
+        "coronavirus"
+      ]
+    },
+    {
+      "id": "bio-430",
+      "text": "Vaccines stimulate adaptive immunity to provide protection against subsequent infection.",
+      "confidence": 0.98,
+      "tags": [
+        "vaccine",
+        "immunity"
+      ]
+    },
+    {
+      "id": "bio-431",
+      "text": "Smallpox, caused by variola virus, was declared eradicated by the WHO in 1980 due to global vaccination.",
+      "confidence": 0.97,
+      "tags": [
+        "virus",
+        "smallpox",
+        "eradication"
+      ]
+    },
+    {
+      "id": "bio-432",
+      "text": "Prions are infectious misfolded proteins that cause neurodegenerative diseases such as Creutzfeldt-Jakob disease.",
+      "confidence": 0.97,
+      "tags": [
+        "prion"
+      ]
+    },
+    {
+      "id": "bio-433",
+      "text": "Archaea are prokaryotes distinct from bacteria, often inhabiting extreme environments such as hot springs and salt lakes.",
+      "confidence": 0.97,
+      "tags": [
+        "archaea"
+      ]
+    },
+    {
+      "id": "bio-434",
+      "text": "Halophiles are archaea that thrive in high-salt environments; thermophiles thrive at high temperatures.",
+      "confidence": 0.97,
+      "tags": [
+        "archaea",
+        "extremophile"
+      ]
+    },
+    {
+      "id": "bio-435",
+      "text": "Methanogens are archaea that produce methane as a metabolic byproduct in anaerobic environments.",
+      "confidence": 0.97,
+      "tags": [
+        "archaea",
+        "methanogen"
+      ]
+    },
+    {
+      "id": "bio-436",
+      "text": "Fungi obtain nutrients by absorption, secreting digestive enzymes externally and absorbing the products.",
+      "confidence": 0.98,
+      "tags": [
+        "fungi",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "bio-437",
+      "text": "Yeasts are unicellular fungi; molds are multicellular fungi forming filamentous hyphae.",
+      "confidence": 0.98,
+      "tags": [
+        "fungi",
+        "yeast",
+        "mold"
+      ]
+    },
+    {
+      "id": "bio-438",
+      "text": "Saccharomyces cerevisiae (baker's/brewer's yeast) is widely used in bread, beer, and wine production.",
+      "confidence": 0.98,
+      "tags": [
+        "fungi",
+        "saccharomyces"
+      ]
+    },
+    {
+      "id": "bio-439",
+      "text": "Penicillium chrysogenum produces penicillin, the first widely used antibiotic, discovered by Alexander Fleming in 1928.",
+      "confidence": 0.98,
+      "tags": [
+        "fungi",
+        "penicillin"
+      ]
+    },
+    {
+      "id": "bio-440",
+      "text": "Mushrooms are the spore-producing fruiting bodies of certain fungi.",
+      "confidence": 0.98,
+      "tags": [
+        "fungi",
+        "mushroom"
+      ]
+    },
+    {
+      "id": "bio-441",
+      "text": "Fungal infections (mycoses) include candidiasis, ringworm, athlete's foot, and aspergillosis.",
+      "confidence": 0.97,
+      "tags": [
+        "fungi",
+        "mycosis"
+      ]
+    },
+    {
+      "id": "bio-442",
+      "text": "Protozoa are single-celled eukaryotes that can be free-living or parasitic; examples include Amoeba, Paramecium, and Plasmodium.",
+      "confidence": 0.97,
+      "tags": [
+        "protist",
+        "protozoa"
+      ]
+    },
+    {
+      "id": "bio-443",
+      "text": "Plasmodium causes malaria and is transmitted by Anopheles mosquitoes.",
+      "confidence": 0.98,
+      "tags": [
+        "protist",
+        "plasmodium",
+        "malaria"
+      ]
+    },
+    {
+      "id": "bio-444",
+      "text": "Algae are photosynthetic protists ranging from unicellular diatoms to multicellular kelps.",
+      "confidence": 0.97,
+      "tags": [
+        "protist",
+        "algae"
+      ]
+    },
+    {
+      "id": "bio-445",
+      "text": "Diatoms are unicellular algae with silica cell walls and are major contributors to global oxygen production.",
+      "confidence": 0.97,
+      "tags": [
+        "protist",
+        "diatom"
+      ]
+    },
+    {
+      "id": "bio-446",
+      "text": "The microbiome is the community of microorganisms living on or within a host organism.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiome"
+      ]
+    },
+    {
+      "id": "bio-447",
+      "text": "The human gut microbiome contains an estimated 10^13 to 10^14 bacterial cells from hundreds of species.",
+      "confidence": 0.95,
+      "tags": [
+        "microbiome",
+        "gut"
+      ]
+    },
+    {
+      "id": "bio-448",
+      "text": "Autophagy is the process by which cells degrade and recycle their own components via lysosomes.",
+      "confidence": 0.97,
+      "tags": [
+        "cell",
+        "autophagy"
+      ]
+    },
+    {
+      "id": "bio-449",
+      "text": "Signal transduction pathways convert extracellular signals into cellular responses, often via phosphorylation cascades.",
+      "confidence": 0.97,
+      "tags": [
+        "signaling"
+      ]
+    },
+    {
+      "id": "bio-450",
+      "text": "G-protein-coupled receptors (GPCRs) are the largest family of cell surface receptors and targets of about a third of marketed drugs.",
+      "confidence": 0.97,
+      "tags": [
+        "signaling",
+        "gpcr"
+      ]
+    },
+    {
+      "id": "bio-451",
+      "text": "Receptor tyrosine kinases dimerize upon ligand binding and autophosphorylate to activate downstream signaling.",
+      "confidence": 0.96,
+      "tags": [
+        "signaling",
+        "rtk"
+      ]
+    },
+    {
+      "id": "bio-452",
+      "text": "Second messengers such as cAMP, cGMP, IP3, DAG, and Ca2+ amplify intracellular signals.",
+      "confidence": 0.97,
+      "tags": [
+        "signaling",
+        "second-messenger"
+      ]
+    },
+    {
+      "id": "bio-453",
+      "text": "The MAP kinase cascade transduces signals from receptors to the nucleus, regulating cell proliferation and differentiation.",
+      "confidence": 0.96,
+      "tags": [
+        "signaling",
+        "mapk"
+      ]
+    },
+    {
+      "id": "bio-454",
+      "text": "p53 is a tumor suppressor protein that arrests the cell cycle or triggers apoptosis in response to DNA damage.",
+      "confidence": 0.97,
+      "tags": [
+        "cancer",
+        "p53"
+      ]
+    },
+    {
+      "id": "bio-455",
+      "text": "Oncogenes are mutated versions of proto-oncogenes that drive uncontrolled cell division; examples include RAS and MYC.",
+      "confidence": 0.97,
+      "tags": [
+        "cancer",
+        "oncogene"
+      ]
+    },
+    {
+      "id": "bio-456",
+      "text": "Tumor suppressor genes such as TP53, RB1, and BRCA1/2 normally restrain cell division.",
+      "confidence": 0.97,
+      "tags": [
+        "cancer",
+        "tumor-suppressor"
+      ]
+    },
+    {
+      "id": "bio-457",
+      "text": "Cancer arises from accumulated mutations affecting cell cycle control, apoptosis, and DNA repair.",
+      "confidence": 0.97,
+      "tags": [
+        "cancer"
+      ]
+    },
+    {
+      "id": "bio-458",
+      "text": "Telomere shortening with cell division contributes to cellular senescence; activation of telomerase is common in cancer cells.",
+      "confidence": 0.96,
+      "tags": [
+        "telomere",
+        "cancer"
+      ]
+    },
+    {
+      "id": "bio-459",
+      "text": "Stem cell niches provide signals that maintain stem cell self-renewal and regulate differentiation.",
+      "confidence": 0.95,
+      "tags": [
+        "stem-cell",
+        "niche"
+      ]
+    },
+    {
+      "id": "bio-460",
+      "text": "Embryonic stem cells from the blastocyst inner cell mass are pluripotent.",
+      "confidence": 0.97,
+      "tags": [
+        "stem-cell",
+        "embryonic"
+      ]
+    },
+    {
+      "id": "bio-461",
+      "text": "Induced pluripotent stem cells (iPSCs) are adult cells reprogrammed to a pluripotent state, originally via Oct4, Sox2, Klf4, and c-Myc (Yamanaka factors).",
+      "confidence": 0.96,
+      "tags": [
+        "stem-cell",
+        "ipsc"
+      ]
+    },
+    {
+      "id": "bio-462",
+      "text": "CRISPR-Cas systems are bacterial adaptive immune mechanisms repurposed for genome editing in eukaryotes.",
+      "confidence": 0.97,
+      "tags": [
+        "crispr"
+      ]
+    },
+    {
+      "id": "bio-463",
+      "text": "RNA interference (RNAi) silences gene expression via small RNA molecules (siRNA, miRNA) directing cleavage or translational repression of target mRNAs.",
+      "confidence": 0.96,
+      "tags": [
+        "rnai"
+      ]
+    },
+    {
+      "id": "bio-464",
+      "text": "MicroRNAs (miRNAs) are short non-coding RNAs that regulate gene expression post-transcriptionally.",
+      "confidence": 0.96,
+      "tags": [
+        "mirna"
+      ]
+    },
+    {
+      "id": "bio-465",
+      "text": "Long non-coding RNAs (lncRNAs) are transcripts longer than 200 nucleotides that play roles in gene regulation.",
+      "confidence": 0.94,
+      "tags": [
+        "lncrna"
+      ]
+    },
+    {
+      "id": "bio-466",
+      "text": "The Krebs cycle is also called the citric acid cycle or tricarboxylic acid (TCA) cycle.",
+      "confidence": 0.99,
+      "tags": [
+        "respiration",
+        "krebs-cycle"
+      ]
+    },
+    {
+      "id": "bio-467",
+      "text": "Beta-oxidation in mitochondria breaks down fatty acids two carbons at a time to produce acetyl-CoA.",
+      "confidence": 0.97,
+      "tags": [
+        "metabolism",
+        "beta-oxidation"
+      ]
+    },
+    {
+      "id": "bio-468",
+      "text": "Gluconeogenesis synthesizes glucose from non-carbohydrate precursors such as lactate, glycerol, and amino acids, primarily in the liver.",
+      "confidence": 0.97,
+      "tags": [
+        "metabolism",
+        "gluconeogenesis"
+      ]
+    },
+    {
+      "id": "bio-469",
+      "text": "Glycogenesis stores glucose as glycogen; glycogenolysis breaks glycogen back into glucose.",
+      "confidence": 0.97,
+      "tags": [
+        "metabolism",
+        "glycogen"
+      ]
+    },
+    {
+      "id": "bio-470",
+      "text": "The pentose phosphate pathway generates NADPH and ribose-5-phosphate for nucleotide biosynthesis.",
+      "confidence": 0.96,
+      "tags": [
+        "metabolism",
+        "ppp"
+      ]
+    },
+    {
+      "id": "bio-471",
+      "text": "Catabolic reactions break down complex molecules and release energy; anabolic reactions build complex molecules and require energy.",
+      "confidence": 0.98,
+      "tags": [
+        "metabolism",
+        "catabolism",
+        "anabolism"
+      ]
+    },
+    {
+      "id": "bio-472",
+      "text": "ATP yields approximately 7.3 kcal/mol of free energy upon hydrolysis to ADP and inorganic phosphate under standard conditions.",
+      "confidence": 0.96,
+      "tags": [
+        "energy",
+        "atp"
+      ]
+    },
+    {
+      "id": "bio-473",
+      "text": "NAD+ and FAD serve as electron carriers in catabolic reactions, becoming NADH and FADH2.",
+      "confidence": 0.97,
+      "tags": [
+        "metabolism",
+        "cofactor"
+      ]
+    },
+    {
+      "id": "bio-474",
+      "text": "NADPH provides reducing power for biosynthetic reactions, especially fatty acid and nucleotide synthesis.",
+      "confidence": 0.97,
+      "tags": [
+        "metabolism",
+        "nadph"
+      ]
+    },
+    {
+      "id": "bio-475",
+      "text": "Symmetry in animals can be radial (e.g., cnidarians, echinoderms) or bilateral (most animals).",
+      "confidence": 0.97,
+      "tags": [
+        "animal",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "bio-476",
+      "text": "Cephalization, the concentration of sensory and neural structures at the anterior end, is associated with bilateral symmetry.",
+      "confidence": 0.97,
+      "tags": [
+        "animal",
+        "cephalization"
+      ]
+    },
+    {
+      "id": "bio-477",
+      "text": "Coelomates have a true body cavity lined by mesoderm; pseudocoelomates have a partially lined cavity; acoelomates lack a body cavity.",
+      "confidence": 0.97,
+      "tags": [
+        "animal",
+        "coelom"
+      ]
+    },
+    {
+      "id": "bio-478",
+      "text": "Protostomes (e.g., arthropods, mollusks, annelids) form the mouth first during embryonic development.",
+      "confidence": 0.96,
+      "tags": [
+        "animal",
+        "protostome"
+      ]
+    },
+    {
+      "id": "bio-479",
+      "text": "Deuterostomes (e.g., echinoderms, chordates) form the anus first during embryonic development.",
+      "confidence": 0.96,
+      "tags": [
+        "animal",
+        "deuterostome"
+      ]
+    },
+    {
+      "id": "bio-480",
+      "text": "Insects undergo either incomplete metamorphosis (egg-nymph-adult) or complete metamorphosis (egg-larva-pupa-adult).",
+      "confidence": 0.97,
+      "tags": [
+        "insect",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "bio-481",
+      "text": "Honeybees communicate the location of food sources via the waggle dance.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "bee"
+      ]
+    },
+    {
+      "id": "bio-482",
+      "text": "Imprinting is a form of learning during a critical period, famously studied by Konrad Lorenz with goslings.",
+      "confidence": 0.96,
+      "tags": [
+        "behavior",
+        "imprinting"
+      ]
+    },
+    {
+      "id": "bio-483",
+      "text": "Pavlovian (classical) conditioning associates a neutral stimulus with a reflexive response.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "conditioning"
+      ]
+    },
+    {
+      "id": "bio-484",
+      "text": "Operant conditioning shapes voluntary behavior through reinforcement and punishment, studied by B.F. Skinner.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "operant"
+      ]
+    },
+    {
+      "id": "bio-485",
+      "text": "Altruistic behavior in animals can be explained by kin selection, where individuals help relatives sharing genes.",
+      "confidence": 0.96,
+      "tags": [
+        "behavior",
+        "altruism"
+      ]
+    },
+    {
+      "id": "bio-486",
+      "text": "Inclusive fitness includes both direct reproductive success and indirect contributions through aiding relatives.",
+      "confidence": 0.96,
+      "tags": [
+        "evolution",
+        "inclusive-fitness"
+      ]
+    },
+    {
+      "id": "bio-487",
+      "text": "Migration is seasonal movement, often for breeding or feeding, observed in birds, fish, and mammals.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "migration"
+      ]
+    },
+    {
+      "id": "bio-488",
+      "text": "Hibernation is a state of reduced metabolism allowing animals to survive winter; estivation is its summer equivalent.",
+      "confidence": 0.96,
+      "tags": [
+        "behavior",
+        "hibernation"
+      ]
+    },
+    {
+      "id": "bio-489",
+      "text": "Circadian rhythms are ~24-hour biological cycles regulated by an internal clock and entrained by environmental cues like light.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "circadian"
+      ]
+    },
+    {
+      "id": "bio-490",
+      "text": "Pheromones are chemical signals used in intraspecific communication, e.g., for mating or marking territory.",
+      "confidence": 0.97,
+      "tags": [
+        "behavior",
+        "pheromone"
+      ]
+    },
+    {
+      "id": "bio-491",
+      "text": "Water has high specific heat capacity, high heat of vaporization, cohesion, and acts as a universal solvent—properties critical for life.",
+      "confidence": 0.98,
+      "tags": [
+        "water",
+        "biology"
+      ]
+    },
+    {
+      "id": "bio-492",
+      "text": "Hydrogen bonds between water molecules account for many of water's unique properties.",
+      "confidence": 0.98,
+      "tags": [
+        "water",
+        "hydrogen-bond"
+      ]
+    },
+    {
+      "id": "bio-493",
+      "text": "Carbon's four valence electrons enable formation of long, complex chains and rings, making it the central element of organic chemistry.",
+      "confidence": 0.98,
+      "tags": [
+        "carbon",
+        "organic"
+      ]
+    },
+    {
+      "id": "bio-494",
+      "text": "Functional groups such as hydroxyl (-OH), carboxyl (-COOH), amino (-NH2), phosphate, and methyl define organic molecule properties.",
+      "confidence": 0.97,
+      "tags": [
+        "organic",
+        "functional-group"
+      ]
+    },
+    {
+      "id": "bio-495",
+      "text": "Buffers maintain pH within narrow ranges by neutralizing added acid or base; bicarbonate is a major buffer in blood.",
+      "confidence": 0.98,
+      "tags": [
+        "buffer",
+        "ph"
+      ]
+    },
+    {
+      "id": "bio-496",
+      "text": "Acids release H+ ions in solution; bases release OH- or accept H+; pH measures hydrogen ion concentration on a logarithmic scale from 0 to 14.",
+      "confidence": 0.99,
+      "tags": [
+        "ph",
+        "acid-base"
+      ]
+    },
+    {
+      "id": "bio-497",
+      "text": "Enzymes have optimum pH and temperature ranges, often near physiological conditions of 37°C and pH 7.4 in humans.",
+      "confidence": 0.97,
+      "tags": [
+        "enzyme",
+        "optimum"
+      ]
+    },
+    {
+      "id": "bio-498",
+      "text": "ATP synthase is a rotary enzyme that synthesizes ATP using a transmembrane proton gradient.",
+      "confidence": 0.98,
+      "tags": [
+        "atp-synthase"
+      ]
+    },
+    {
+      "id": "bio-499",
+      "text": "Chemiosmosis couples electron transport to ATP synthesis via a proton gradient across a membrane.",
+      "confidence": 0.97,
+      "tags": [
+        "chemiosmosis"
+      ]
+    },
+    {
+      "id": "bio-500",
+      "text": "Glycoproteins and glycolipids on cell surfaces play roles in cell recognition and signaling.",
+      "confidence": 0.97,
+      "tags": [
+        "membrane",
+        "glycoprotein"
+      ]
+    },
+    {
+      "id": "bio-501",
+      "text": "The endomembrane system includes the nuclear envelope, ER, Golgi, lysosomes, vesicles, and plasma membrane.",
+      "confidence": 0.97,
+      "tags": [
+        "organelle",
+        "endomembrane"
+      ]
+    },
+    {
+      "id": "bio-502",
+      "text": "Vault, microbody, and proteasome are additional cellular structures involved in transport, oxidation, and protein degradation respectively.",
+      "confidence": 0.93,
+      "tags": [
+        "organelle",
+        "misc"
+      ]
+    },
+    {
+      "id": "bio-503",
+      "text": "Proteasomes degrade ubiquitin-tagged proteins via ATP-dependent proteolysis.",
+      "confidence": 0.96,
+      "tags": [
+        "proteasome",
+        "ubiquitin"
+      ]
+    },
+    {
+      "id": "bio-504",
+      "text": "Ubiquitin tags target proteins for degradation by the proteasome; the discovery earned the 2004 Nobel Prize in Chemistry.",
+      "confidence": 0.96,
+      "tags": [
+        "ubiquitin",
+        "proteasome"
+      ]
+    },
+    {
+      "id": "bio-505",
+      "text": "Heat shock proteins act as chaperones to help proteins fold correctly under stress.",
+      "confidence": 0.96,
+      "tags": [
+        "protein",
+        "chaperone"
+      ]
+    },
+    {
+      "id": "bio-506",
+      "text": "The unfolded protein response is triggered when misfolded proteins accumulate in the endoplasmic reticulum.",
+      "confidence": 0.94,
+      "tags": [
+        "er",
+        "upr"
+      ]
+    },
+    {
+      "id": "bio-507",
+      "text": "Genus Homo currently has one extant species, Homo sapiens, after the extinction of Neanderthals (~40,000 years ago) and Denisovans.",
+      "confidence": 0.95,
+      "tags": [
+        "taxonomy",
+        "homo"
+      ]
+    },
+    {
+      "id": "bio-508",
+      "text": "Order Primates includes prosimians (lemurs), monkeys, apes, and humans.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "primates"
+      ]
+    },
+    {
+      "id": "bio-509",
+      "text": "Order Carnivora includes cats, dogs, bears, and seals.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "carnivora"
+      ]
+    },
+    {
+      "id": "bio-510",
+      "text": "Order Cetacea (whales, dolphins, porpoises) is now placed within the order Artiodactyla based on molecular evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "taxonomy",
+        "cetacea"
+      ]
+    },
+    {
+      "id": "bio-511",
+      "text": "Order Rodentia is the largest mammalian order, including rats, mice, squirrels, and beavers.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "rodentia"
+      ]
+    },
+    {
+      "id": "bio-512",
+      "text": "Order Chiroptera (bats) are the only mammals capable of true flight.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "chiroptera"
+      ]
+    },
+    {
+      "id": "bio-513",
+      "text": "Class Insecta is the largest class of animals, with over a million described species.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "insecta"
+      ]
+    },
+    {
+      "id": "bio-514",
+      "text": "Order Coleoptera (beetles) is the most species-rich order of insects with over 350,000 described species.",
+      "confidence": 0.96,
+      "tags": [
+        "taxonomy",
+        "coleoptera"
+      ]
+    },
+    {
+      "id": "bio-515",
+      "text": "Order Lepidoptera includes butterflies and moths.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "lepidoptera"
+      ]
+    },
+    {
+      "id": "bio-516",
+      "text": "Order Hymenoptera includes bees, wasps, and ants.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "hymenoptera"
+      ]
+    },
+    {
+      "id": "bio-517",
+      "text": "Order Diptera (true flies) have one pair of wings and a pair of halteres for balance.",
+      "confidence": 0.96,
+      "tags": [
+        "taxonomy",
+        "diptera"
+      ]
+    },
+    {
+      "id": "bio-518",
+      "text": "Class Arachnida includes spiders, scorpions, ticks, and mites; they have eight legs.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "arachnida"
+      ]
+    },
+    {
+      "id": "bio-519",
+      "text": "Class Crustacea includes crabs, lobsters, shrimp, and barnacles.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "crustacea"
+      ]
+    },
+    {
+      "id": "bio-520",
+      "text": "Family Felidae includes all cats, both domestic and wild.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "felidae"
+      ]
+    },
+    {
+      "id": "bio-521",
+      "text": "Family Canidae includes dogs, wolves, foxes, and coyotes.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "canidae"
+      ]
+    },
+    {
+      "id": "bio-522",
+      "text": "Family Hominidae (great apes) includes orangutans, gorillas, chimpanzees, bonobos, and humans.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "hominidae"
+      ]
+    },
+    {
+      "id": "bio-523",
+      "text": "Family Bovidae includes cattle, sheep, goats, and antelopes.",
+      "confidence": 0.96,
+      "tags": [
+        "taxonomy",
+        "bovidae"
+      ]
+    },
+    {
+      "id": "bio-524",
+      "text": "Family Rosaceae includes roses, apples, strawberries, and peaches.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "rosaceae"
+      ]
+    },
+    {
+      "id": "bio-525",
+      "text": "Family Poaceae (grasses) includes wheat, rice, corn, and bamboo.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "poaceae"
+      ]
+    },
+    {
+      "id": "bio-526",
+      "text": "Family Fabaceae (legumes) fix nitrogen via symbiotic Rhizobium bacteria; includes beans, peas, and clover.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "fabaceae"
+      ]
+    },
+    {
+      "id": "bio-527",
+      "text": "Family Solanaceae (nightshades) includes tomatoes, potatoes, eggplants, and peppers.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "solanaceae"
+      ]
+    },
+    {
+      "id": "bio-528",
+      "text": "Family Brassicaceae includes cabbage, broccoli, mustard, and canola.",
+      "confidence": 0.96,
+      "tags": [
+        "taxonomy",
+        "brassicaceae"
+      ]
+    },
+    {
+      "id": "bio-529",
+      "text": "Class Gastropoda includes snails and slugs; class Bivalvia includes clams, oysters, and mussels; class Cephalopoda includes octopuses, squid, and nautiluses.",
+      "confidence": 0.97,
+      "tags": [
+        "taxonomy",
+        "mollusc-classes"
+      ]
+    },
+    {
+      "id": "bio-530",
+      "text": "Sickle cell disease is caused by a single point mutation (Glu6Val) in the beta-globin gene.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "sickle-cell"
+      ]
+    },
+    {
+      "id": "bio-531",
+      "text": "Cystic fibrosis is caused by mutations in the CFTR gene encoding a chloride channel.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "cystic-fibrosis"
+      ]
+    },
+    {
+      "id": "bio-532",
+      "text": "Huntington's disease is an autosomal dominant disorder caused by CAG repeat expansion in the HTT gene.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "huntington"
+      ]
+    },
+    {
+      "id": "bio-533",
+      "text": "Phenylketonuria (PKU) is an autosomal recessive disorder of phenylalanine metabolism, screened in newborns.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "pku"
+      ]
+    },
+    {
+      "id": "bio-534",
+      "text": "Tay-Sachs disease is caused by deficient hexosaminidase A activity, resulting in lipid accumulation in neurons.",
+      "confidence": 0.96,
+      "tags": [
+        "genetics",
+        "tay-sachs"
+      ]
+    },
+    {
+      "id": "bio-535",
+      "text": "Duchenne muscular dystrophy is an X-linked recessive disorder of the dystrophin gene.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "dmd"
+      ]
+    },
+    {
+      "id": "bio-536",
+      "text": "BRCA1 and BRCA2 mutations greatly increase risk of breast and ovarian cancers.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "brca"
+      ]
+    },
+    {
+      "id": "bio-537",
+      "text": "Down syndrome (trisomy 21) results from an extra copy of chromosome 21.",
+      "confidence": 0.98,
+      "tags": [
+        "genetics",
+        "trisomy-21"
+      ]
+    },
+    {
+      "id": "bio-538",
+      "text": "Klinefelter syndrome (XXY) and Turner syndrome (X0) are sex chromosome aneuploidies.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "aneuploidy"
+      ]
+    },
+    {
+      "id": "bio-539",
+      "text": "Mitochondrial inheritance follows maternal lineage and affects high-energy tissues like muscle and nerve.",
+      "confidence": 0.96,
+      "tags": [
+        "genetics",
+        "mitochondrial"
+      ]
+    },
+    {
+      "id": "bio-540",
+      "text": "Genome-wide association studies (GWAS) identify SNPs associated with traits or diseases across populations.",
+      "confidence": 0.95,
+      "tags": [
+        "genetics",
+        "gwas"
+      ]
+    },
+    {
+      "id": "bio-541",
+      "text": "Pharmacogenomics uses genetic information to tailor drug choice and dose, e.g., CYP2D6 variants affecting drug metabolism.",
+      "confidence": 0.95,
+      "tags": [
+        "genetics",
+        "pharmacogenomics"
+      ]
+    },
+    {
+      "id": "bio-542",
+      "text": "The vertebrate immune system has innate (nonspecific) and adaptive (specific) components.",
+      "confidence": 0.98,
+      "tags": [
+        "immunity",
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-543",
+      "text": "The lymphatic system in vertebrates returns interstitial fluid to the bloodstream and houses immune cells.",
+      "confidence": 0.97,
+      "tags": [
+        "lymphatic",
+        "vertebrate"
+      ]
+    },
+    {
+      "id": "bio-544",
+      "text": "Erythrocytes (red blood cells) carry oxygen via hemoglobin; mammalian RBCs lack a nucleus at maturity.",
+      "confidence": 0.98,
+      "tags": [
+        "blood",
+        "erythrocyte"
+      ]
+    },
+    {
+      "id": "bio-545",
+      "text": "Leukocytes (white blood cells) include neutrophils, lymphocytes, monocytes, eosinophils, and basophils.",
+      "confidence": 0.98,
+      "tags": [
+        "blood",
+        "leukocyte"
+      ]
+    },
+    {
+      "id": "bio-546",
+      "text": "Platelets (thrombocytes) are cell fragments involved in blood clotting.",
+      "confidence": 0.98,
+      "tags": [
+        "blood",
+        "platelet"
+      ]
+    },
+    {
+      "id": "bio-547",
+      "text": "Endotherms maintain a relatively constant body temperature, while ectotherms vary with environment.",
+      "confidence": 0.98,
+      "tags": [
+        "thermoregulation"
+      ]
+    },
+    {
+      "id": "bio-548",
+      "text": "Countercurrent heat exchange in extremities of cold-climate animals minimizes heat loss.",
+      "confidence": 0.96,
+      "tags": [
+        "thermoregulation",
+        "countercurrent"
+      ]
+    },
+    {
+      "id": "bio-549",
+      "text": "Vertebrate reproduction may be oviparous, viviparous, or ovoviviparous (eggs hatch internally).",
+      "confidence": 0.96,
+      "tags": [
+        "reproduction",
+        "modes"
+      ]
+    },
+    {
+      "id": "bio-550",
+      "text": "The model plant Arabidopsis thaliana has a small genome (~135 Mb) and short generation time, making it a key research organism.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "arabidopsis"
+      ]
+    },
+    {
+      "id": "bio-551",
+      "text": "Wheat (Triticum aestivum) is a hexaploid cereal grain and a global staple food.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "wheat"
+      ]
+    },
+    {
+      "id": "bio-552",
+      "text": "Maize (Zea mays) was domesticated from teosinte in present-day Mexico ~9,000 years ago.",
+      "confidence": 0.95,
+      "tags": [
+        "plant",
+        "maize"
+      ]
+    },
+    {
+      "id": "bio-553",
+      "text": "Rice (Oryza sativa) feeds more than half of the world's population.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "rice"
+      ]
+    },
+    {
+      "id": "bio-554",
+      "text": "Photoperiodism is the response of plants to day length, controlling flowering in many species.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "photoperiod"
+      ]
+    },
+    {
+      "id": "bio-555",
+      "text": "Long-day plants flower when day length exceeds a critical threshold; short-day plants flower when it falls below.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "photoperiod"
+      ]
+    },
+    {
+      "id": "bio-556",
+      "text": "Tropisms are directional growth responses to environmental stimuli.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "tropism"
+      ]
+    },
+    {
+      "id": "bio-557",
+      "text": "Apical dominance is the suppression of lateral bud growth by the apical meristem, mediated largely by auxin.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "apical-dominance"
+      ]
+    },
+    {
+      "id": "bio-558",
+      "text": "Phytochromes detect red and far-red light to regulate seed germination and shade avoidance.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "phytochrome"
+      ]
+    },
+    {
+      "id": "bio-559",
+      "text": "Cryptochromes detect blue light and influence circadian rhythms in plants.",
+      "confidence": 0.95,
+      "tags": [
+        "plant",
+        "cryptochrome"
+      ]
+    },
+    {
+      "id": "bio-560",
+      "text": "Robert Koch developed Koch's postulates to establish a causal relationship between a microbe and a disease.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiology",
+        "koch"
+      ]
+    },
+    {
+      "id": "bio-561",
+      "text": "Louis Pasteur developed germ theory and pioneered vaccination and pasteurization.",
+      "confidence": 0.98,
+      "tags": [
+        "microbiology",
+        "pasteur"
+      ]
+    },
+    {
+      "id": "bio-562",
+      "text": "Antonie van Leeuwenhoek made early observations of microorganisms with single-lens microscopes in the 17th century.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiology",
+        "leeuwenhoek"
+      ]
+    },
+    {
+      "id": "bio-563",
+      "text": "Aerobic organisms require oxygen; anaerobic organisms do not, with obligate anaerobes harmed by oxygen.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiology",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "bio-564",
+      "text": "Facultative anaerobes can use oxygen when available but switch to fermentation when it is not.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiology",
+        "facultative"
+      ]
+    },
+    {
+      "id": "bio-565",
+      "text": "Halophilic, thermophilic, acidophilic, and psychrophilic microbes thrive in salty, hot, acidic, and cold environments respectively.",
+      "confidence": 0.96,
+      "tags": [
+        "microbiology",
+        "extremophile"
+      ]
+    },
+    {
+      "id": "bio-566",
+      "text": "Quorum sensing allows bacteria to coordinate behavior based on population density via signaling molecules.",
+      "confidence": 0.95,
+      "tags": [
+        "microbiology",
+        "quorum-sensing"
+      ]
+    },
+    {
+      "id": "bio-567",
+      "text": "Biofilms are structured communities of microorganisms attached to a surface within a self-produced matrix.",
+      "confidence": 0.96,
+      "tags": [
+        "microbiology",
+        "biofilm"
+      ]
+    },
+    {
+      "id": "bio-568",
+      "text": "Antimicrobial resistance arises through mutation and horizontal gene transfer, accelerated by overuse of antibiotics.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiology",
+        "amr"
+      ]
+    },
+    {
+      "id": "bio-569",
+      "text": "CRISPR was discovered as part of bacterial defense against bacteriophages.",
+      "confidence": 0.97,
+      "tags": [
+        "microbiology",
+        "crispr"
+      ]
+    },
+    {
+      "id": "bio-570",
+      "text": "Net primary productivity (NPP) is gross primary productivity minus respiration, representing energy available to consumers.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "npp"
+      ]
+    },
+    {
+      "id": "bio-571",
+      "text": "Tropical rainforests have high NPP; deserts and tundra have low NPP.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "npp"
+      ]
+    },
+    {
+      "id": "bio-572",
+      "text": "Limiting factors restrict population growth; common ones include food, water, light, and nesting space.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "limiting-factor"
+      ]
+    },
+    {
+      "id": "bio-573",
+      "text": "Density-dependent factors (e.g., disease, competition) intensify as population increases; density-independent factors (e.g., weather, fire) act regardless of density.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "density-factors"
+      ]
+    },
+    {
+      "id": "bio-574",
+      "text": "Ecological niches are described as fundamental (potential) versus realized (actual due to interactions).",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "niche"
+      ]
+    },
+    {
+      "id": "bio-575",
+      "text": "Resource partitioning allows similar species to coexist by using resources differently.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "resource-partitioning"
+      ]
+    },
+    {
+      "id": "bio-576",
+      "text": "Mutualistic relationships include nitrogen-fixing bacteria in legumes and mycorrhizae with plant roots.",
+      "confidence": 0.97,
+      "tags": [
+        "ecology",
+        "mutualism"
+      ]
+    },
+    {
+      "id": "bio-577",
+      "text": "Parasitoids, common among wasps, ultimately kill their hosts, distinguishing them from typical parasites.",
+      "confidence": 0.95,
+      "tags": [
+        "ecology",
+        "parasitoid"
+      ]
+    },
+    {
+      "id": "bio-578",
+      "text": "The IUCN Red List categorizes species from Least Concern to Critically Endangered to Extinct.",
+      "confidence": 0.96,
+      "tags": [
+        "conservation",
+        "iucn"
+      ]
+    },
+    {
+      "id": "bio-579",
+      "text": "Ex situ conservation preserves species outside natural habitats, e.g., zoos, seed banks, botanical gardens.",
+      "confidence": 0.95,
+      "tags": [
+        "conservation",
+        "ex-situ"
+      ]
+    },
+    {
+      "id": "bio-580",
+      "text": "In situ conservation protects species within their natural habitats via parks and reserves.",
+      "confidence": 0.96,
+      "tags": [
+        "conservation",
+        "in-situ"
+      ]
+    },
+    {
+      "id": "bio-581",
+      "text": "Restoration ecology aims to repair damaged ecosystems through reintroductions, planting, and habitat reconstruction.",
+      "confidence": 0.95,
+      "tags": [
+        "conservation",
+        "restoration"
+      ]
+    },
+    {
+      "id": "bio-582",
+      "text": "Test crosses with a homozygous recessive individual reveal the genotype of an unknown.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "test-cross"
+      ]
+    },
+    {
+      "id": "bio-583",
+      "text": "Penetrance is the proportion of individuals with a genotype expressing the corresponding phenotype.",
+      "confidence": 0.95,
+      "tags": [
+        "genetics",
+        "penetrance"
+      ]
+    },
+    {
+      "id": "bio-584",
+      "text": "Expressivity describes the degree to which a phenotype is expressed when present.",
+      "confidence": 0.94,
+      "tags": [
+        "genetics",
+        "expressivity"
+      ]
+    },
+    {
+      "id": "bio-585",
+      "text": "Genomic imprinting causes expression of a gene depending on parental origin of the allele.",
+      "confidence": 0.95,
+      "tags": [
+        "genetics",
+        "imprinting"
+      ]
+    },
+    {
+      "id": "bio-586",
+      "text": "X-inactivation in female mammals randomly silences one X chromosome per cell, forming a Barr body.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "x-inactivation"
+      ]
+    },
+    {
+      "id": "bio-587",
+      "text": "Mitochondrial DNA (mtDNA) is inherited maternally and used for tracing maternal lineages.",
+      "confidence": 0.97,
+      "tags": [
+        "genetics",
+        "mtdna"
+      ]
+    },
+    {
+      "id": "bio-588",
+      "text": "Mitochondrial cristae increase surface area for oxidative phosphorylation.",
+      "confidence": 0.97,
+      "tags": [
+        "organelle",
+        "mitochondria",
+        "cristae"
+      ]
+    },
+    {
+      "id": "bio-589",
+      "text": "Lipid rafts are microdomains in cell membranes enriched in cholesterol and sphingolipids.",
+      "confidence": 0.95,
+      "tags": [
+        "membrane",
+        "lipid-raft"
+      ]
+    },
+    {
+      "id": "bio-590",
+      "text": "Caveolae are flask-shaped invaginations of the plasma membrane involved in endocytosis and signaling.",
+      "confidence": 0.94,
+      "tags": [
+        "membrane",
+        "caveolae"
+      ]
+    },
+    {
+      "id": "bio-591",
+      "text": "Coated vesicles use clathrin, COPI, or COPII coats to mediate selective transport between membranes.",
+      "confidence": 0.95,
+      "tags": [
+        "vesicle",
+        "clathrin"
+      ]
+    },
+    {
+      "id": "bio-592",
+      "text": "SNARE proteins mediate vesicle fusion with target membranes.",
+      "confidence": 0.95,
+      "tags": [
+        "vesicle",
+        "snare"
+      ]
+    },
+    {
+      "id": "bio-593",
+      "text": "Mitosis lasts about 1 hour in many human cells, while interphase typically lasts 18-23 hours.",
+      "confidence": 0.93,
+      "tags": [
+        "cell-cycle",
+        "duration"
+      ]
+    },
+    {
+      "id": "bio-594",
+      "text": "The G0 phase is a quiescent state in which cells exit the cell cycle, often reversibly.",
+      "confidence": 0.96,
+      "tags": [
+        "cell-cycle",
+        "g0"
+      ]
+    },
+    {
+      "id": "bio-595",
+      "text": "Sister chromatids are held together by cohesin proteins until anaphase.",
+      "confidence": 0.97,
+      "tags": [
+        "mitosis",
+        "cohesin"
+      ]
+    },
+    {
+      "id": "bio-596",
+      "text": "Condensin proteins help compact chromosomes during mitosis.",
+      "confidence": 0.95,
+      "tags": [
+        "mitosis",
+        "condensin"
+      ]
+    },
+    {
+      "id": "bio-597",
+      "text": "The mitotic spindle attaches to chromosomes at kinetochores assembled on centromeres.",
+      "confidence": 0.97,
+      "tags": [
+        "mitosis",
+        "kinetochore"
+      ]
+    },
+    {
+      "id": "bio-598",
+      "text": "Aurora kinases regulate chromosome alignment and segregation during mitosis.",
+      "confidence": 0.94,
+      "tags": [
+        "mitosis",
+        "aurora-kinase"
+      ]
+    },
+    {
+      "id": "bio-599",
+      "text": "HeLa cells, derived from Henrietta Lacks in 1951, were the first immortal human cell line.",
+      "confidence": 0.97,
+      "tags": [
+        "cell-culture",
+        "hela"
+      ]
+    },
+    {
+      "id": "bio-600",
+      "text": "DNA polymerase has 3' to 5' exonuclease proofreading activity that removes mispaired nucleotides.",
+      "confidence": 0.97,
+      "tags": [
+        "dna",
+        "proofreading"
+      ]
+    },
+    {
+      "id": "bio-601",
+      "text": "DNA polymerase III is the main replicative polymerase in E. coli.",
+      "confidence": 0.96,
+      "tags": [
+        "dna",
+        "polymerase-iii"
+      ]
+    },
+    {
+      "id": "bio-602",
+      "text": "Eukaryotic DNA polymerases include alpha (priming), delta (lagging strand), and epsilon (leading strand).",
+      "confidence": 0.94,
+      "tags": [
+        "dna",
+        "eukaryotic-polymerases"
+      ]
+    },
+    {
+      "id": "bio-603",
+      "text": "Topoisomerases relieve DNA supercoiling ahead of the replication fork.",
+      "confidence": 0.96,
+      "tags": [
+        "dna",
+        "topoisomerase"
+      ]
+    },
+    {
+      "id": "bio-604",
+      "text": "Single-strand binding proteins (SSBs) stabilize unwound DNA during replication.",
+      "confidence": 0.96,
+      "tags": [
+        "dna",
+        "ssb"
+      ]
+    },
+    {
+      "id": "bio-605",
+      "text": "DNA ligase joins Okazaki fragments by sealing nicks in the sugar-phosphate backbone.",
+      "confidence": 0.97,
+      "tags": [
+        "dna",
+        "ligase"
+      ]
+    },
+    {
+      "id": "bio-606",
+      "text": "The Sanger method uses dideoxy chain terminators to determine DNA sequence.",
+      "confidence": 0.96,
+      "tags": [
+        "sequencing",
+        "sanger"
+      ]
+    },
+    {
+      "id": "bio-607",
+      "text": "Illumina sequencing-by-synthesis uses fluorescently labeled reversible terminators read by imaging.",
+      "confidence": 0.94,
+      "tags": [
+        "sequencing",
+        "illumina"
+      ]
+    },
+    {
+      "id": "bio-608",
+      "text": "Nanopore sequencing reads single DNA molecules by measuring ionic current changes through a protein pore.",
+      "confidence": 0.94,
+      "tags": [
+        "sequencing",
+        "nanopore"
+      ]
+    },
+    {
+      "id": "bio-609",
+      "text": "The lac operon includes a promoter, operator, and structural genes lacZ (beta-galactosidase), lacY (permease), and lacA (transacetylase).",
+      "confidence": 0.96,
+      "tags": [
+        "operon",
+        "lac"
+      ]
+    },
+    {
+      "id": "bio-610",
+      "text": "Allolactose, a metabolic intermediate, is the actual inducer of the lac operon.",
+      "confidence": 0.94,
+      "tags": [
+        "operon",
+        "lac",
+        "allolactose"
+      ]
+    },
+    {
+      "id": "bio-611",
+      "text": "Eukaryotic genes are typically transcribed individually, not in operons.",
+      "confidence": 0.96,
+      "tags": [
+        "transcription",
+        "eukaryote"
+      ]
+    },
+    {
+      "id": "bio-612",
+      "text": "The TATA box is a common eukaryotic promoter element about 25 bp upstream of the transcription start site.",
+      "confidence": 0.95,
+      "tags": [
+        "transcription",
+        "tata"
+      ]
+    },
+    {
+      "id": "bio-613",
+      "text": "Enhancers are distant DNA elements that increase transcription via DNA looping to bring transcription factors near promoters.",
+      "confidence": 0.95,
+      "tags": [
+        "transcription",
+        "enhancer"
+      ]
+    },
+    {
+      "id": "bio-614",
+      "text": "CpG islands near promoters are typically unmethylated in actively expressed genes.",
+      "confidence": 0.95,
+      "tags": [
+        "epigenetics",
+        "cpg"
+      ]
+    },
+    {
+      "id": "bio-615",
+      "text": "Histone acetylation by HATs generally activates transcription; deacetylation by HDACs represses it.",
+      "confidence": 0.96,
+      "tags": [
+        "epigenetics",
+        "hat"
+      ]
+    },
+    {
+      "id": "bio-616",
+      "text": "Histone methylation can either activate or repress transcription depending on the residue and context.",
+      "confidence": 0.94,
+      "tags": [
+        "epigenetics",
+        "methylation"
+      ]
+    },
+    {
+      "id": "bio-617",
+      "text": "Polyploidy (more than two chromosome sets) is common in plants and contributes to speciation.",
+      "confidence": 0.96,
+      "tags": [
+        "genetics",
+        "polyploidy"
+      ]
+    },
+    {
+      "id": "bio-618",
+      "text": "Triploid (3n) and tetraploid (4n) crops are often larger or seedless.",
+      "confidence": 0.94,
+      "tags": [
+        "genetics",
+        "polyploidy"
+      ]
+    },
+    {
+      "id": "bio-619",
+      "text": "The age of Earth is estimated by radiometric dating of meteorites at 4.54 billion years.",
+      "confidence": 0.97,
+      "tags": [
+        "earth",
+        "radiometric-dating"
+      ]
+    },
+    {
+      "id": "bio-620",
+      "text": "Stromatolites are layered structures formed by cyanobacterial mats and are among the oldest fossil evidence of life.",
+      "confidence": 0.97,
+      "tags": [
+        "fossil",
+        "stromatolite"
+      ]
+    },
+    {
+      "id": "bio-621",
+      "text": "The Permian-Triassic mass extinction ~252 million years ago killed roughly 96% of marine species.",
+      "confidence": 0.96,
+      "tags": [
+        "extinction",
+        "permian"
+      ]
+    },
+    {
+      "id": "bio-622",
+      "text": "The Burgess Shale of British Columbia preserves exceptionally detailed Cambrian-era animal fossils.",
+      "confidence": 0.96,
+      "tags": [
+        "fossil",
+        "burgess-shale"
+      ]
+    },
+    {
+      "id": "bio-623",
+      "text": "The first land plants appeared ~470 million years ago, and the first land animals appeared ~430 million years ago.",
+      "confidence": 0.95,
+      "tags": [
+        "evolution",
+        "land"
+      ]
+    },
+    {
+      "id": "bio-624",
+      "text": "Tiktaalik is a transitional fossil between fish and tetrapods discovered in Devonian rocks.",
+      "confidence": 0.95,
+      "tags": [
+        "fossil",
+        "tiktaalik"
+      ]
+    },
+    {
+      "id": "bio-625",
+      "text": "Archaeopteryx is a transitional fossil between non-avian dinosaurs and modern birds.",
+      "confidence": 0.96,
+      "tags": [
+        "fossil",
+        "archaeopteryx"
+      ]
+    },
+    {
+      "id": "bio-626",
+      "text": "Lucy is a famous Australopithecus afarensis fossil discovered in Ethiopia in 1974.",
+      "confidence": 0.96,
+      "tags": [
+        "fossil",
+        "lucy"
+      ]
+    },
+    {
+      "id": "bio-627",
+      "text": "Mitochondrial DNA studies suggest a 'Mitochondrial Eve' lived in Africa ~150,000-200,000 years ago.",
+      "confidence": 0.95,
+      "tags": [
+        "evolution",
+        "mitochondrial-eve"
+      ]
+    },
+    {
+      "id": "bio-628",
+      "text": "Modern humans interbred with Neanderthals; non-African humans carry ~1-2% Neanderthal DNA.",
+      "confidence": 0.95,
+      "tags": [
+        "evolution",
+        "neanderthal"
+      ]
+    },
+    {
+      "id": "bio-629",
+      "text": "The Amazon rainforest covers ~5.5 million km² across nine South American countries.",
+      "confidence": 0.95,
+      "tags": [
+        "ecology",
+        "amazon"
+      ]
+    },
+    {
+      "id": "bio-630",
+      "text": "Mangrove forests provide coastal protection, nursery habitat, and significant carbon sequestration.",
+      "confidence": 0.96,
+      "tags": [
+        "ecology",
+        "mangrove"
+      ]
+    },
+    {
+      "id": "bio-631",
+      "text": "Coral bleaching occurs when symbiotic zooxanthellae algae are expelled from coral tissue, often due to thermal stress.",
+      "confidence": 0.97,
+      "tags": [
+        "coral",
+        "bleaching"
+      ]
+    },
+    {
+      "id": "bio-632",
+      "text": "Phytoplankton produce ~50% of Earth's atmospheric oxygen.",
+      "confidence": 0.95,
+      "tags": [
+        "ecology",
+        "phytoplankton"
+      ]
+    },
+    {
+      "id": "bio-633",
+      "text": "Atmospheric CO2 has increased from ~280 ppm in pre-industrial times to over 420 ppm today.",
+      "confidence": 0.96,
+      "tags": [
+        "climate",
+        "co2"
+      ]
+    },
+    {
+      "id": "bio-634",
+      "text": "Methane (CH4) is roughly 28-34 times more potent than CO2 as a greenhouse gas over a 100-year period.",
+      "confidence": 0.95,
+      "tags": [
+        "climate",
+        "methane"
+      ]
+    },
+    {
+      "id": "bio-635",
+      "text": "Ocean acidification is reducing seawater pH and threatens calcifying organisms like corals and mollusks.",
+      "confidence": 0.96,
+      "tags": [
+        "ocean",
+        "acidification"
+      ]
+    },
+    {
+      "id": "bio-636",
+      "text": "Tropical rainforest soils are typically nutrient-poor; most nutrients are stored in living biomass.",
+      "confidence": 0.95,
+      "tags": [
+        "ecology",
+        "tropical-soil"
+      ]
+    },
+    {
+      "id": "bio-637",
+      "text": "Boreal forests (taiga) store about a third of the world's terrestrial carbon.",
+      "confidence": 0.94,
+      "tags": [
+        "ecology",
+        "taiga",
+        "carbon"
+      ]
+    },
+    {
+      "id": "bio-638",
+      "text": "Wetland drainage releases stored carbon and contributes to greenhouse gas emissions.",
+      "confidence": 0.94,
+      "tags": [
+        "ecology",
+        "wetland",
+        "carbon"
+      ]
+    },
+    {
+      "id": "bio-639",
+      "text": "Stomatal opening is driven by uptake of K+ ions causing water influx into guard cells.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "stomata",
+        "guard-cell"
+      ]
+    },
+    {
+      "id": "bio-640",
+      "text": "Plants have alternation of generations between haploid gametophyte and diploid sporophyte stages.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "alternation-of-generations"
+      ]
+    },
+    {
+      "id": "bio-641",
+      "text": "In flowering plants, the sporophyte is dominant; in mosses, the gametophyte is dominant.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "alternation-of-generations"
+      ]
+    },
+    {
+      "id": "bio-642",
+      "text": "Pollen grains are male gametophytes encased in a tough exine wall of sporopollenin.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "pollen"
+      ]
+    },
+    {
+      "id": "bio-643",
+      "text": "Wind-pollinated flowers tend to be small and inconspicuous, while animal-pollinated flowers are often colorful and scented.",
+      "confidence": 0.96,
+      "tags": [
+        "plant",
+        "pollination"
+      ]
+    },
+    {
+      "id": "bio-644",
+      "text": "Seed dormancy can be broken by environmental cues such as cold stratification, fire, scarification, or imbibition.",
+      "confidence": 0.95,
+      "tags": [
+        "plant",
+        "seed",
+        "dormancy"
+      ]
+    },
+    {
+      "id": "bio-645",
+      "text": "Carnivorous plants such as Venus flytraps and pitcher plants supplement nitrogen by trapping insects.",
+      "confidence": 0.97,
+      "tags": [
+        "plant",
+        "carnivorous"
+      ]
+    },
+    {
+      "id": "bio-646",
+      "text": "Bamboo is the fastest-growing plant, with some species growing nearly 1 meter per day.",
+      "confidence": 0.95,
+      "tags": [
+        "plant",
+        "bamboo"
+      ]
+    },
+    {
+      "id": "bio-647",
+      "text": "The smallest flowering plant is Wolffia, a duckweed measuring under 1 mm.",
+      "confidence": 0.94,
+      "tags": [
+        "plant",
+        "wolffia"
+      ]
+    },
+    {
+      "id": "bio-648",
+      "text": "Plant defenses against herbivores include thorns, trichomes, secondary metabolites (e.g., alkaloids, tannins), and induced responses.",
+      "confidence": 0.95,
+      "tags": [
+        "plant",
+        "defense"
+      ]
+    },
+    {
+      "id": "bio-649",
+      "text": "Penicillin inhibits bacterial cell wall synthesis by binding penicillin-binding proteins (PBPs).",
+      "confidence": 0.97,
+      "tags": [
+        "antibiotic",
+        "penicillin"
+      ]
+    },
+    {
+      "id": "bio-650",
+      "text": "Beta-lactam antibiotics include penicillins, cephalosporins, carbapenems, and monobactams.",
+      "confidence": 0.96,
+      "tags": [
+        "antibiotic",
+        "beta-lactam"
+      ]
+    },
+    {
+      "id": "bio-651",
+      "text": "Aminoglycosides (e.g., gentamicin) inhibit bacterial protein synthesis by binding the 30S ribosomal subunit.",
+      "confidence": 0.95,
+      "tags": [
+        "antibiotic",
+        "aminoglycoside"
+      ]
+    },
+    {
+      "id": "bio-652",
+      "text": "Tetracyclines inhibit bacterial protein synthesis at the 30S ribosomal subunit.",
+      "confidence": 0.95,
+      "tags": [
+        "antibiotic",
+        "tetracycline"
+      ]
+    },
+    {
+      "id": "bio-653",
+      "text": "Macrolides (e.g., erythromycin, azithromycin) bind the 50S ribosomal subunit.",
+      "confidence": 0.95,
+      "tags": [
+        "antibiotic",
+        "macrolide"
+      ]
+    },
+    {
+      "id": "bio-654",
+      "text": "Fluoroquinolones (e.g., ciprofloxacin) inhibit bacterial DNA gyrase and topoisomerase IV.",
+      "confidence": 0.96,
+      "tags": [
+        "antibiotic",
+        "fluoroquinolone"
+      ]
+    },
+    {
+      "id": "bio-655",
+      "text": "Vancomycin inhibits cell wall synthesis and is used against gram-positive infections including MRSA.",
+      "confidence": 0.96,
+      "tags": [
+        "antibiotic",
+        "vancomycin"
+      ]
+    },
+    {
+      "id": "bio-656",
+      "text": "Antifungals such as azoles inhibit ergosterol synthesis; echinocandins inhibit beta-glucan synthesis in fungal cell walls.",
+      "confidence": 0.94,
+      "tags": [
+        "antifungal"
+      ]
+    },
+    {
+      "id": "bio-657",
+      "text": "Antiviral drugs target specific viral processes such as reverse transcription (zidovudine for HIV) or neuraminidase (oseltamivir for influenza).",
+      "confidence": 0.95,
+      "tags": [
+        "antiviral"
+      ]
+    },
+    {
+      "id": "bio-658",
+      "text": "The human microbiome contributes to digestion, immune training, vitamin synthesis (e.g., vitamin K), and pathogen exclusion.",
+      "confidence": 0.95,
+      "tags": [
+        "microbiome"
+      ]
+    },
+    {
+      "id": "bio-659",
+      "text": "The vertebrate immune system distinguishes self from non-self via MHC molecules.",
+      "confidence": 0.97,
+      "tags": [
+        "immunity",
+        "mhc"
+      ]
+    },
+    {
+      "id": "bio-660",
+      "text": "MHC class I presents endogenous antigens to CD8+ T cells; MHC class II presents exogenous antigens to CD4+ T cells.",
+      "confidence": 0.96,
+      "tags": [
+        "immunity",
+        "mhc"
+      ]
+    },
+    {
+      "id": "bio-661",
+      "text": "Natural killer (NK) cells are part of the innate immune system and target virus-infected and tumor cells.",
+      "confidence": 0.96,
+      "tags": [
+        "immunity",
+        "nk-cell"
+      ]
+    },
+    {
+      "id": "bio-662",
+      "text": "B cells produce antibodies; T cells provide cell-mediated immunity.",
+      "confidence": 0.98,
+      "tags": [
+        "immunity",
+        "lymphocyte"
+      ]
+    },
+    {
+      "id": "bio-663",
+      "text": "Antibodies (immunoglobulins) are Y-shaped proteins with two heavy and two light chains.",
+      "confidence": 0.97,
+      "tags": [
+        "immunity",
+        "antibody"
+      ]
+    },
+    {
+      "id": "bio-664",
+      "text": "The five antibody classes are IgG, IgM, IgA, IgE, and IgD.",
+      "confidence": 0.97,
+      "tags": [
+        "immunity",
+        "antibody-class"
+      ]
+    },
+    {
+      "id": "bio-665",
+      "text": "Vaccination produces immunological memory through long-lived memory B and T cells.",
+      "confidence": 0.97,
+      "tags": [
+        "immunity",
+        "vaccine"
+      ]
+    },
+    {
+      "id": "bio-666",
+      "text": "Allergies are inappropriate immune responses to harmless antigens, often involving IgE-mediated mast cell activation.",
+      "confidence": 0.96,
+      "tags": [
+        "immunity",
+        "allergy"
+      ]
+    },
+    {
+      "id": "bio-667",
+      "text": "Autoimmune diseases (e.g., type 1 diabetes, multiple sclerosis, lupus) result from immune attack on self-tissues.",
+      "confidence": 0.96,
+      "tags": [
+        "immunity",
+        "autoimmune"
+      ]
+    },
+    {
+      "id": "bio-668",
+      "text": "Adenosine triphosphate (ATP) consists of adenine, ribose, and three phosphate groups.",
+      "confidence": 0.98,
+      "tags": [
+        "energy",
+        "atp"
+      ]
+    },
+    {
+      "id": "bio-669",
+      "text": "Hydrolysis of ATP to ADP releases energy used for muscle contraction, active transport, and biosynthesis.",
+      "confidence": 0.98,
+      "tags": [
+        "energy",
+        "atp"
+      ]
+    },
+    {
+      "id": "bio-670",
+      "text": "The pH of human blood is tightly maintained between 7.35 and 7.45.",
+      "confidence": 0.98,
+      "tags": [
+        "physiology",
+        "ph"
+      ]
+    },
+    {
+      "id": "bio-671",
+      "text": "Body temperature in humans averages 37°C (98.6°F), with diurnal variation of about 0.5°C.",
+      "confidence": 0.97,
+      "tags": [
+        "physiology",
+        "temperature"
+      ]
+    },
+    {
+      "id": "bio-672",
+      "text": "Osmoregulation maintains water and solute balance in the body.",
+      "confidence": 0.97,
+      "tags": [
+        "physiology",
+        "osmoregulation"
+      ]
+    },
+    {
+      "id": "bio-673",
+      "text": "Marine bony fish lose water by osmosis and replace it by drinking seawater and excreting salt.",
+      "confidence": 0.96,
+      "tags": [
+        "physiology",
+        "osmoregulation",
+        "fish"
+      ]
+    },
+    {
+      "id": "bio-674",
+      "text": "Freshwater fish gain water by osmosis and excrete copious dilute urine while actively absorbing salts.",
+      "confidence": 0.96,
+      "tags": [
+        "physiology",
+        "osmoregulation",
+        "fish"
+      ]
+    }
+  ]
+}

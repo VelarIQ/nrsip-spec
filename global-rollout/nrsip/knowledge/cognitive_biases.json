@@ -1,0 +1,2429 @@
+{
+  "domain": "cognitive_biases",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "bias-001",
+      "text": "Confirmation bias: Tendency to search for, interpret, and recall information confirming existing beliefs while neglecting disconfirming evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-002",
+      "text": "Disconfirmation bias: Applying greater scrutiny to information contradicting one's beliefs than to confirming evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-003",
+      "text": "Anchoring bias: Reliance on the first piece of information encountered (anchor) when making subsequent judgments, even when arbitrary.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-004",
+      "text": "Availability heuristic: Estimating probability or frequency by the ease with which examples come to mind, biasing toward vivid or recent events.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making",
+        "heuristic"
+      ]
+    },
+    {
+      "id": "bias-005",
+      "text": "Representativeness heuristic: Judging probability by similarity to a prototype, ignoring base rates and sample size.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making",
+        "heuristic"
+      ]
+    },
+    {
+      "id": "bias-006",
+      "text": "Base rate neglect: Ignoring statistical base rates when judging the probability of an event in favor of case-specific information.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-007",
+      "text": "Conjunction fallacy: Judging the probability of two events together as greater than one alone, illustrated by the Linda problem.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-008",
+      "text": "Gambler's fallacy: Belief that past random events affect probabilities of future independent events (e.g., expecting heads after many tails).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-009",
+      "text": "Hot hand fallacy: Belief that a person who has experienced success has greater chance of further success in independent trials.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-010",
+      "text": "Sunk cost fallacy: Continuing investment in a losing endeavor because of resources already committed rather than future expected value.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-011",
+      "text": "Dunning-Kruger effect: Tendency for people with low ability in a domain to overestimate their ability while experts may slightly underestimate theirs.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-012",
+      "text": "Illusory superiority: Tendency to overestimate one's qualities and abilities relative to others, also called above-average effect.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-013",
+      "text": "Overconfidence effect: Excessive confidence in one's own answers, calibrated against actual accuracy.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-014",
+      "text": "Hard-easy effect: Tendency to overestimate accuracy on hard tasks and underestimate on easy tasks.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-015",
+      "text": "Halo effect: Overall positive impression in one trait biases evaluations of unrelated traits positively.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-016",
+      "text": "Horn effect: Negative impression in one trait biases evaluations of unrelated traits negatively.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-017",
+      "text": "Fundamental attribution error: Tendency to attribute others' behavior to dispositional factors and underestimate situational influences.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-018",
+      "text": "Actor-observer bias: Attributing one's own behavior to situation and others' behavior to disposition.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-019",
+      "text": "Self-serving bias: Attributing successes to internal factors and failures to external factors to protect self-esteem.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-020",
+      "text": "Defensive attribution hypothesis: Attributing causes of misfortune in ways that protect self from feeling vulnerable to similar fate.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-021",
+      "text": "Just-world hypothesis: Belief that people get what they deserve, leading to victim blaming and acceptance of inequality.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-022",
+      "text": "In-group favoritism: Preferential treatment of members of one's own group over outsiders.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-023",
+      "text": "Out-group homogeneity effect: Perceiving members of out-groups as more similar to each other than members of one's own group.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-024",
+      "text": "Ultimate attribution error: Attributing in-group success to disposition and failure to situation, with the reverse pattern for out-groups.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-025",
+      "text": "Bystander effect: Reduced likelihood of providing help when other bystanders are present.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-026",
+      "text": "Diffusion of responsibility: Reduced sense of personal responsibility when others share it, contributing to bystander effect and group inaction.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-027",
+      "text": "Conformity bias: Tendency to align beliefs and behaviors with group norms (Asch line studies).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-028",
+      "text": "Obedience to authority: Tendency to comply with directives from perceived authority figures (Milgram).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-029",
+      "text": "Groupthink: Pressure for cohesion and consensus in groups produces poor decision-making by suppressing dissent (Janis).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-030",
+      "text": "Group polarization: Group discussion tends to amplify members' pre-existing tendencies, producing more extreme positions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-031",
+      "text": "Loss aversion: Losses loom larger than equivalent gains psychologically (approximately 2:1 in prospect theory).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-032",
+      "text": "Endowment effect: Owners value an item more than non-owners would offer to acquire it.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-033",
+      "text": "Framing effect: Decisions influenced by how options are presented (gain vs loss framing) rather than substantive content.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-034",
+      "text": "Decoy effect: Adding a third asymmetrically dominated option changes preference between two original options.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-035",
+      "text": "Status quo bias: Preference for current state of affairs, treating change as loss.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-036",
+      "text": "Omission bias: Judging harmful actions as worse than equivalently harmful inactions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-037",
+      "text": "Action bias: Tendency to act when inaction would be equally or more effective.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-038",
+      "text": "Hindsight bias: Tendency to view past events as having been predictable after they have occurred (knew-it-all-along effect).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-039",
+      "text": "Outcome bias: Judging decisions based on outcome rather than quality of decision process given information at time.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-040",
+      "text": "Narrative fallacy: Forming explanatory stories from random events and post-hoc data, creating illusion of understanding.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-041",
+      "text": "Mere exposure effect: Repeated exposure to a stimulus increases liking, demonstrated for novel words, faces, and characters.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-042",
+      "text": "IKEA effect: Increased valuation of objects partially constructed by oneself.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-043",
+      "text": "Peak-end rule: Retrospective evaluation of experiences weighted toward peak intensity and ending.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-044",
+      "text": "Cognitive dissonance: Discomfort from holding inconsistent cognitions, motivating attitude or behavior change to reduce inconsistency (Festinger).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-045",
+      "text": "Self-justification: Rationalizing past decisions to maintain consistency and reduce dissonance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-046",
+      "text": "Choice-supportive bias: Remembering chosen options as better than they were and rejected options as worse.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-047",
+      "text": "Optimism bias: Tendency to overestimate likelihood of positive events and underestimate negative ones for self relative to others.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-048",
+      "text": "Planning fallacy: Underestimating time, costs, and risks of future actions while overestimating benefits.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-049",
+      "text": "Valence effect: Tendency to overestimate likelihood of positive outcomes affecting oneself.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-050",
+      "text": "Negativity bias: Tendency for negative events, emotions, and information to have stronger impact than equivalently intense positive ones.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-051",
+      "text": "Primacy effect: Items presented first are remembered better than middle items.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-052",
+      "text": "Recency effect: Items presented last are remembered better than middle items.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-053",
+      "text": "Authority bias: Attributing greater accuracy to opinions of authority figures and being more influenced by their opinions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-054",
+      "text": "Bandwagon effect: Adopting beliefs and behaviors because many others do.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-055",
+      "text": "Social proof: Reliance on others' actions and opinions as evidence of correct behavior in uncertain situations.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-056",
+      "text": "Reciprocity principle: Feeling obligated to return favors, gifts, or concessions, exploitable in influence campaigns.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-057",
+      "text": "Commitment and consistency: Tendency to act consistently with prior commitments, even when initial commitment was small or coerced.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-058",
+      "text": "Functional fixedness: Difficulty in seeing alternative uses for familiar objects (Duncker candle problem).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-059",
+      "text": "Einstellung effect: Tendency to apply familiar solutions even when better alternatives exist.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-060",
+      "text": "Information overload: Decreased decision quality and increased fatigue when faced with excessive information.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-061",
+      "text": "Choice overload: Reduced satisfaction and decision-making when faced with too many options (Iyengar jam study).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-062",
+      "text": "Hyperbolic discounting: Preferring smaller immediate rewards over larger delayed rewards more than exponential discounting predicts.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-063",
+      "text": "Present bias: Overweighting immediate consequences relative to future consequences.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-064",
+      "text": "Time inconsistency: Preferences change over time, often regretting prior choices that prioritized short-term.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-065",
+      "text": "Affect heuristic: Using current affective state as cue for evaluating unrelated options or risks.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "heuristic"
+      ]
+    },
+    {
+      "id": "bias-066",
+      "text": "Risk aversion: Preferring sure outcomes over equally valued risky outcomes when in domain of gains.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-067",
+      "text": "Risk seeking: Preferring risky outcomes over equally valued sure outcomes when in domain of losses (prospect theory).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-068",
+      "text": "Certainty effect: Overweighting outcomes considered certain relative to merely probable ones (Allais paradox).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-069",
+      "text": "Pseudocertainty effect: Treating uncertain outcomes as certain when their probabilities are not made salient.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-070",
+      "text": "Probability neglect: Ignoring small probabilities and treating them as either zero or substantial.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-071",
+      "text": "Zero-risk bias: Preference for completely eliminating one risk over reducing larger risks.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-072",
+      "text": "Ambiguity aversion: Preferring known risks over unknown risks (Ellsberg paradox).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-073",
+      "text": "Status quo bias: Resistance to change even when change would be beneficial.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-074",
+      "text": "Default effect: Tendency to choose preset default option, exploited in opt-in vs opt-out organ donation policies.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-075",
+      "text": "Backfire effect: Disputed phenomenon where presenting evidence against beliefs strengthens them; replications are mixed.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-076",
+      "text": "Dunning-Kruger plateau: Less competent often unaware of own incompetence; with learning, confidence may dip then recover.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-077",
+      "text": "Forer effect: Belief that vague generic personality descriptions apply specifically to oneself (e.g., horoscopes).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-078",
+      "text": "Spotlight effect: Overestimating the extent to which others notice and remember our actions and appearance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-079",
+      "text": "Illusion of transparency: Overestimating the extent to which our internal states are visible to others.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-080",
+      "text": "False consensus effect: Overestimating extent to which others share one's beliefs and behaviors.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-081",
+      "text": "False uniqueness effect: Underestimating the extent to which others share one's positive attributes or behaviors.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-082",
+      "text": "Pluralistic ignorance: Privately rejecting a norm but assuming others accept it, perpetuating its public expression.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-083",
+      "text": "Naive realism: Belief that one sees the world as it is, while others' views reflect bias or ignorance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-084",
+      "text": "Bias blind spot: Recognizing biases in others while failing to detect them in oneself.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-085",
+      "text": "Curse of knowledge: Difficulty imagining what it is like not to know something one knows.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-086",
+      "text": "Hindsight bias: Reconstructing past expectations to align with known outcomes ('I knew it all along').",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-087",
+      "text": "Hot-hand fallacy: Belief that streaks of success increase probability of further success in independent trials.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-088",
+      "text": "Apophenia: Tendency to perceive meaningful patterns in random data.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-089",
+      "text": "Pareidolia: Perceiving familiar patterns (especially faces) in random or ambiguous stimuli.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-090",
+      "text": "Clustering illusion: Seeing patterns in random clusters, like 'lucky' streaks in coin flips.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-091",
+      "text": "Texas sharpshooter fallacy: Cherry-picking data clusters and ignoring differences, akin to drawing target after firing.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-092",
+      "text": "Survivorship bias: Focusing on those who passed a selection process while ignoring those who did not, distorting conclusions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-093",
+      "text": "Selection bias: Sample selection that does not represent population produces misleading conclusions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-094",
+      "text": "Publication bias: Studies with significant findings are more likely to be published, distorting literature.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-095",
+      "text": "Self-selection bias: Participants selecting themselves into groups produces non-representative samples.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-096",
+      "text": "Recall bias: Differential accuracy or completeness of recalled information by participants in studies.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-097",
+      "text": "Observer-expectancy effect: Researcher's expectations influence experimental outcomes (avoided by blinding).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-098",
+      "text": "Subject-expectancy effect: Participant's expectations influence experimental outcomes (placebo effect).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-099",
+      "text": "Hawthorne effect: Behavior changes due to awareness of being observed.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-100",
+      "text": "Social desirability bias: Tendency to respond in ways perceived as socially acceptable rather than truthful.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-101",
+      "text": "Acquiescence bias: Tendency to agree with statements regardless of content.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-102",
+      "text": "Extreme response bias: Tendency to use extreme ends of scales over moderate options.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-103",
+      "text": "Central tendency bias: Tendency to use middle of scale and avoid extremes.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-104",
+      "text": "Demand characteristics: Cues that lead participants to guess and conform to study hypotheses.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-105",
+      "text": "Stereotype threat: Performance impairment when stereotypes about one's group are made salient.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-106",
+      "text": "Self-fulfilling prophecy: Expectations about an outcome shape behavior in ways that make outcome more likely.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-107",
+      "text": "Pygmalion effect: Higher expectations from teachers/leaders produce better performance from students/subordinates.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-108",
+      "text": "Golem effect: Lower expectations produce poorer performance, opposite of Pygmalion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-109",
+      "text": "Galatea effect: Higher self-expectations produce higher performance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-110",
+      "text": "Backfire effect: When confronted with disconfirming evidence, beliefs may strengthen rather than weaken (replication mixed).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-111",
+      "text": "Ostrich effect: Avoiding negative information by metaphorically burying head in sand.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-112",
+      "text": "Information avoidance: Active avoidance of information that might cause psychological discomfort.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-113",
+      "text": "Ambiguity effect: Tendency to avoid options for which the probability of a favorable outcome is unknown.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-114",
+      "text": "Anchoring and adjustment: Estimates start from anchor and adjust insufficiently toward correct value.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-115",
+      "text": "Conservatism bias: Insufficient updating of beliefs in light of new evidence relative to Bayesian norm.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-116",
+      "text": "Order effect: Order in which information is presented affects judgments.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-117",
+      "text": "Recency illusion: Belief that something recently noticed is actually new.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-118",
+      "text": "Frequency illusion (Baader-Meinhof): Recently learned thing seems to appear unusually often afterward.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-119",
+      "text": "Bizarreness effect: Bizarre material is remembered better than common material, but only with mixed lists.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-120",
+      "text": "Generation effect: Information generated by oneself is remembered better than read material.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-121",
+      "text": "Picture superiority effect: Pictures are remembered better than equivalent words.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-122",
+      "text": "Self-reference effect: Information related to self is remembered better.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-123",
+      "text": "Levels of processing effect: Deeper semantic processing produces better memory than shallow phonological processing.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "memory"
+      ]
+    },
+    {
+      "id": "bias-124",
+      "text": "Spacing effect: Distributed practice produces better long-term retention than massed practice.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-125",
+      "text": "Testing effect: Retrieval practice improves long-term retention more than restudying.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-126",
+      "text": "Source amnesia: Remembering information without remembering its source.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-127",
+      "text": "Cryptomnesia: Mistaking forgotten memory for original creative thought.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "memory"
+      ]
+    },
+    {
+      "id": "bias-128",
+      "text": "Reminiscence bump: Older adults recall disproportionate autobiographical memories from adolescence and early adulthood.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-129",
+      "text": "Rosy retrospection: Remembering past events more positively than experienced at the time.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-130",
+      "text": "Telescoping effect: Misremembering when events occurred, with recent events seeming farther and distant events nearer.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-131",
+      "text": "Misinformation effect: Post-event information distorts memory of original event (Loftus).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "memory"
+      ]
+    },
+    {
+      "id": "bias-132",
+      "text": "Imagination inflation: Imagining an event increases confidence that it occurred.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-133",
+      "text": "Source confusion: Mistaking the source of a memory (e.g., dreamed vs experienced).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "memory"
+      ]
+    },
+    {
+      "id": "bias-134",
+      "text": "Egocentric bias: Recalling past in self-serving ways, including overweighting own contributions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-135",
+      "text": "Ben Franklin effect: Doing a favor for someone increases liking of that person (vs being done a favor).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-136",
+      "text": "Foot-in-the-door technique: Compliance with small request increases likelihood of agreeing to larger request.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-137",
+      "text": "Door-in-the-face technique: Refusing large request makes person more likely to agree to smaller follow-up request.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-138",
+      "text": "Low-ball technique: Securing agreement to terms then changing them, exploiting commitment.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-139",
+      "text": "That's-not-all technique: Adding bonus before customer responds increases compliance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-140",
+      "text": "Disrupt-then-reframe technique: Confusing intro followed by reframing increases compliance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-141",
+      "text": "Pratfall effect: Competent person's attractiveness increases when they make minor mistake.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-142",
+      "text": "Halo effect in attractiveness: Attractive people are judged more positively on unrelated traits.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-143",
+      "text": "Beautiful is good stereotype: Attractive people assumed to have other positive traits.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-144",
+      "text": "Trait ascription bias: Tendency to view oneself as having flexible traits and others as having fixed traits.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-145",
+      "text": "Naïve cynicism: Expecting more egocentric bias from others than oneself.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-146",
+      "text": "Worse-than-average effect: Tendency to rate self as worse than others on difficult tasks (opposite of better-than-average).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-147",
+      "text": "Lake Wobegon effect: Most people believe themselves above average (after the fictional town).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-148",
+      "text": "Rosenthal effect: Researcher expectations influence subject behavior in experiments.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-149",
+      "text": "Ingroup-outgroup bias: Favorable attitudes toward members of one's group and unfavorable toward outsiders.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-150",
+      "text": "Black-and-white thinking: Viewing situations in extreme dichotomies, missing nuance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-151",
+      "text": "Catastrophizing: Imagining worst possible outcomes; cognitive distortion in anxiety.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-152",
+      "text": "Mind reading: Assuming what others are thinking without evidence; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-153",
+      "text": "Fortune telling: Predicting negative outcomes without evidence; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-154",
+      "text": "Personalization: Attributing external events to oneself without evidence; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-155",
+      "text": "Should statements: Holding rigid expectations about how things should be; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-156",
+      "text": "Magnification and minimization: Overemphasizing negatives or downplaying positives; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-157",
+      "text": "Disqualifying the positive: Rejecting positive experiences as unimportant; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-158",
+      "text": "Emotional reasoning: Concluding that something must be true because it feels true; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-159",
+      "text": "Mental filter: Focusing on negative details while ignoring positive aspects; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-160",
+      "text": "Overgeneralization: Drawing broad conclusions from single events; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-161",
+      "text": "Labeling: Attaching global negative labels to self or others based on specific behaviors; cognitive distortion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-162",
+      "text": "Authority misallocation: Trusting wrong sources or experts based on superficial credentials.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-163",
+      "text": "Motivated reasoning: Reasoning influenced by goal of reaching particular conclusion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-164",
+      "text": "Disconfirmation bias: Greater scrutiny applied to evidence contradicting one's beliefs.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-165",
+      "text": "Belief perseverance: Beliefs persist after their evidential basis is discredited.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-166",
+      "text": "Continued influence effect: Discredited misinformation continues to influence inferences and judgments.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-167",
+      "text": "Illusion of control: Overestimating one's control over events that involve chance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-168",
+      "text": "Illusion of explanatory depth: Overestimating one's understanding of how things work, revealed by attempts to explain.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-169",
+      "text": "Illusion of validity: Confidence in judgments based on coherent stories, regardless of accuracy.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-170",
+      "text": "Illusion of asymmetric insight: Believing one knows others better than they know oneself.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-171",
+      "text": "Magical thinking: Believing thoughts can directly affect external reality.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-172",
+      "text": "Sunk cost fallacy: Continuing investment because of past commitments rather than expected future value.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-173",
+      "text": "Escalation of commitment: Investing more resources in a failing course of action to justify prior investment.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-174",
+      "text": "Endowment effect: Demanding more to give up an item than one would pay to acquire it.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-175",
+      "text": "Loss aversion: Losses weigh more heavily than equivalent gains in decision-making.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-176",
+      "text": "Reference dependence: Outcomes evaluated relative to reference point rather than absolute level.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-177",
+      "text": "Mental accounting: Treating money differently based on subjective categories despite economic equivalence (Thaler).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-178",
+      "text": "Sunk cost in economics vs psychology: Standard economics ignores sunk costs; psychology shows people often factor them in.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-179",
+      "text": "Pseudocertainty: Treating likely outcomes as certain in two-stage decisions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-180",
+      "text": "Disposition effect: Selling winning investments too early and holding losing investments too long.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-181",
+      "text": "Recency bias in finance: Overweighting recent performance in investment decisions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-182",
+      "text": "Familiarity bias: Preferring familiar options over unfamiliar ones.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-183",
+      "text": "Home bias in investing: Over-allocating to domestic investments relative to global market portfolio.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-184",
+      "text": "Herding behavior: Tendency to follow the actions of larger groups in financial markets.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-185",
+      "text": "Confirmation bias in investing: Seeking information that supports investment decisions while avoiding contradictory information.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-186",
+      "text": "Recency illusion in language: Belief that linguistic features one has just noticed are recent innovations.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-187",
+      "text": "Frequency illusion: After noticing something, perceiving it more often despite no actual change in frequency.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-188",
+      "text": "Hot cognition vs cold cognition: Decisions made under emotional arousal differ systematically from calm deliberation.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-189",
+      "text": "Empathy gap: Difficulty predicting one's behavior in different affective state.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-190",
+      "text": "Hindsight bias in expert prediction: After events, experts overestimate prior predictability.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-191",
+      "text": "Outcome bias in evaluation: Judging decisions by outcomes rather than process quality.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-192",
+      "text": "Survivorship bias in business: Studying successful companies without comparison to failed ones produces misleading conclusions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-193",
+      "text": "Selection bias in clinical trials: Volunteer samples differ from broader population, limiting generalizability.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-194",
+      "text": "Self-deception: Believing comforting falsehoods about oneself, possibly evolved for social signaling.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-195",
+      "text": "Wishful thinking: Forming beliefs based on what one desires rather than evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-196",
+      "text": "Optimism bias in health: Underestimating personal risk of illness or injury relative to others.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-197",
+      "text": "Pessimism bias: Overestimating likelihood of negative outcomes; common in depression.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-198",
+      "text": "Depressive realism: Disputed claim that mildly depressed people see reality more accurately.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-199",
+      "text": "Better-than-average effect: Most people rate themselves above average on positive traits like driving ability.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-200",
+      "text": "Worse-than-average effect on hard tasks: On difficult tasks, people sometimes rate themselves below average.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-201",
+      "text": "Overconfidence in difficult judgments: Confidence does not adjust adequately to task difficulty.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-202",
+      "text": "Underconfidence in easy tasks: On easy tasks, performance often exceeds confidence ratings.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-203",
+      "text": "Calibration: Match between expressed confidence and actual accuracy; often poor in humans.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-204",
+      "text": "Frequency vs probability format: Statistical reasoning improves when problems are framed as natural frequencies rather than probabilities (Gigerenzer).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-205",
+      "text": "Conjunction fallacy: Judging conjunction of events as more probable than constituents (e.g., Linda the bank teller).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-206",
+      "text": "Disjunction fallacy: Underestimating probability of disjunction relative to constituents.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-207",
+      "text": "Zero-sum bias: Treating non-zero-sum interactions as if one party's gain must equal another's loss.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-208",
+      "text": "Asymmetric insight illusion: Believing one understands others better than they understand oneself.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-209",
+      "text": "Halo effect in performance evaluation: Single positive trait inflates ratings of unrelated traits in employees.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-210",
+      "text": "Recency effect in performance review: Recent performance dominates evaluation over earlier work.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-211",
+      "text": "Leniency bias: Tendency to rate more positively than warranted in evaluations.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-212",
+      "text": "Severity bias: Tendency to rate more negatively than warranted.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-213",
+      "text": "Contrast effect: Item's evaluation influenced by comparison with recently encountered items.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-214",
+      "text": "Assimilation effect: Item's evaluation pulled toward characteristics of contextual items.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-215",
+      "text": "Primacy effect in impressions: First information disproportionately shapes overall impression (Asch).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-216",
+      "text": "Recency effect in persuasion: Last argument heard has disproportionate influence in some conditions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-217",
+      "text": "Sleeper effect: Persuasion impact increases over time as source-message link weakens.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-218",
+      "text": "Inoculation effect: Exposure to weak counterarguments builds resistance to stronger persuasion.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-219",
+      "text": "Reactance: Perceived threat to freedom motivates restoration of that freedom (Brehm).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-220",
+      "text": "Boomerang effect: Persuasion attempts can produce opposite of intended attitude change.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-221",
+      "text": "Mere measurement effect: Asking about intentions makes them more likely to be carried out.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-222",
+      "text": "Question-behavior effect: Surveying intentions can change subsequent behavior.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-223",
+      "text": "Pratfall effect: Competent people become more attractive after minor mistakes.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-224",
+      "text": "Birthday paradox illusion: Underestimating probability that two people in a group share a birthday.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-225",
+      "text": "Linda problem: Classic conjunction fallacy demonstration where 'feminist bank teller' is rated more probable than 'bank teller'.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-226",
+      "text": "Prosecutor's fallacy: Confusing probability of evidence given innocence with probability of innocence given evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-227",
+      "text": "Defendant's fallacy: Underestimating probability of guilt given matching evidence in large reference class.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-228",
+      "text": "Berkson's paradox: Selection bias creating spurious correlation between two characteristics in selected sample.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-229",
+      "text": "Simpson's paradox: Trend appearing in groups disappears or reverses when groups are combined.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-230",
+      "text": "Will Rogers phenomenon: Moving an item from one group to another can raise the average of both groups.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-231",
+      "text": "Regression to the mean: Extreme measurements tend to be followed by less extreme ones, often misattributed to interventions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-232",
+      "text": "Goodhart's law: When a measure becomes a target, it ceases to be a good measure.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-233",
+      "text": "Campbell's law: Quantitative indicators corrupt the social processes they intend to monitor.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-234",
+      "text": "McNamara fallacy: Decision-making based solely on quantitative observations, ignoring what cannot be measured.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-235",
+      "text": "Streetlight effect: Searching only where it is easy to look rather than where the answer might be.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-236",
+      "text": "File drawer problem: Unpublished negative results bias published literature.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-237",
+      "text": "Garden of forking paths: Flexibility in data analysis inflates false positives even without explicit p-hacking (Gelman).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-238",
+      "text": "Stopping rule problem: Deciding when to stop data collection based on results inflates false positives.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-239",
+      "text": "Multiple comparisons problem: Increased false positive rate when testing many hypotheses simultaneously.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-240",
+      "text": "Researcher degrees of freedom: Choices in data collection and analysis enable false positive findings.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-241",
+      "text": "Confirmation bias in science: Researchers may selectively analyze data confirming hypotheses.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-242",
+      "text": "Pro-innovation bias: Tendency to overestimate benefits of an innovation while ignoring weaknesses.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-243",
+      "text": "Status quo bias in policy: Resistance to policy changes even when evidence supports them.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-244",
+      "text": "Loss aversion in negotiation: Negotiators value losses more than equivalent gains, producing impasses.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-245",
+      "text": "Identifiable victim effect: Greater empathy and giving for individual victim than statistical many.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-246",
+      "text": "Compassion fade: Empathy and helping decrease as number of victims increases (Slovic).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-247",
+      "text": "Drop in the bucket effect: Helping less when problem feels overwhelming relative to one's contribution.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-248",
+      "text": "Pseudoinefficacy: Helping less when also aware of those one cannot help.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-249",
+      "text": "Wishful seeing: Visual perception biased by desires.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-250",
+      "text": "Cheerleader effect: People appear more attractive in groups than alone.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-251",
+      "text": "Beauty bias: Attractive individuals receive favorable treatment in many contexts.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-252",
+      "text": "Just-noticeable difference fallacy: Treating barely detectable differences as practically significant.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-253",
+      "text": "Goal gradient effect: Effort increases as goal approaches (rats run faster near food).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-254",
+      "text": "Endowed progress effect: Progress feels greater when artificial early progress is given.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-255",
+      "text": "Zeigarnik effect: Uncompleted tasks are remembered better than completed ones.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-256",
+      "text": "Ovsiankina effect: Tendency to resume interrupted tasks even without external incentive.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-257",
+      "text": "Restraint bias: Overestimating one's ability to control impulses.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-258",
+      "text": "Empathy gap (cold-hot): Underestimating how visceral states (hunger, arousal) will affect future behavior.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-259",
+      "text": "Projection bias: Assuming current preferences will persist into the future.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-260",
+      "text": "Impact bias: Overestimating intensity and duration of future emotional reactions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-261",
+      "text": "Immune neglect: Underestimating one's ability to cope with negative events.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-262",
+      "text": "Focusing illusion: Nothing in life is as important as you think it is when thinking about it (Kahneman).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-263",
+      "text": "Diminishing sensitivity: Differences feel smaller as we move away from reference point (e.g., $10 to $20 vs $1010 to $1020).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-264",
+      "text": "Asymmetric paternalism: Policies that help less rational people without harming more rational ones.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-265",
+      "text": "Choice architecture: How options are presented influences decisions; basis of nudge theory (Thaler & Sunstein).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-266",
+      "text": "Default effect in nudges: Default option chosen more often, exploited in retirement enrollment.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-267",
+      "text": "Salience nudges: Making information more visually prominent influences decisions.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-268",
+      "text": "Social norm nudges: Communicating peer norms influences behavior (e.g., energy use).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-269",
+      "text": "Loss-framed nudges: Framing as loss often more motivating than equivalent gain framing.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "prospect-theory"
+      ]
+    },
+    {
+      "id": "bias-270",
+      "text": "Backfire from nudges: Some nudges produce opposite of intended effect via reactance or stigma.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-271",
+      "text": "Information nudges: Providing data alone is often insufficient to change behavior.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-272",
+      "text": "Boomerang effect in social norms: Showing low energy use to high users may reduce use; showing to low users may increase it (Cialdini).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-273",
+      "text": "System 1 vs System 2 (Kahneman): Fast intuitive vs slow deliberative processing; biases often arise from System 1 dominance.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-274",
+      "text": "Cognitive reflection test (Frederick): Three-question test reveals reliance on System 1 vs System 2.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-275",
+      "text": "Rationality and intelligence dissociation: Rationality (avoiding biases) is partially independent of IQ (Stanovich).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-276",
+      "text": "Attribute substitution: Substituting easier question for harder one when judging (Kahneman & Frederick).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-277",
+      "text": "Anchoring in numerical estimates: Estimates pulled toward exposed anchors even when irrelevant.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-278",
+      "text": "Priming effects on judgment: Recently activated concepts influence subsequent judgments; some priming effects fail to replicate.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-279",
+      "text": "Mood as information: Current mood used as cue for evaluating unrelated targets.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-280",
+      "text": "Affective forecasting errors: Overestimating intensity and duration of future emotional responses.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-281",
+      "text": "Hedonic adaptation: Returning toward emotional baseline after positive or negative events.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-282",
+      "text": "Heritability of biases: Some cognitive biases show modest heritability suggesting genetic influence.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-283",
+      "text": "Cultural variation in biases: Some biases (fundamental attribution error) weaker in collectivist cultures.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "attribution"
+      ]
+    },
+    {
+      "id": "bias-284",
+      "text": "Debiasing strategies: Approaches include training, accountability, considering opposite, taking outside view.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-285",
+      "text": "Considering the opposite: Asking 'why might I be wrong' reduces overconfidence and confirmation bias.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-286",
+      "text": "Outside view (Kahneman): Forecasting based on similar past cases reduces planning fallacy.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-287",
+      "text": "Premortem: Imagining project failure to anticipate risks reduces optimism bias (Klein).",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-288",
+      "text": "Devil's advocate: Designating someone to argue against group consensus reduces groupthink.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "social"
+      ]
+    },
+    {
+      "id": "bias-289",
+      "text": "Red team analysis: Adversarial review reduces overconfidence in plans.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias"
+      ]
+    },
+    {
+      "id": "bias-290",
+      "text": "Calibration training: Practice with feedback on probability estimates improves calibration.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-291",
+      "text": "Bayesian updating practice: Explicit probability training reduces base rate neglect.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "bias-292",
+      "text": "Statistical literacy: Understanding probability reduces conjunction fallacy and base rate neglect.",
+      "confidence": 0.95,
+      "tags": [
+        "cognitive-bias",
+        "decision-making"
+      ]
+    }
+  ]
+}

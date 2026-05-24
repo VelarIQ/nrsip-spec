@@ -1,0 +1,5548 @@
+{
+  "domain": "cybersecurity",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "sec-001",
+      "text": "The CIA triad consists of confidentiality, integrity, and availability.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "cia-triad"
+      ]
+    },
+    {
+      "id": "sec-002",
+      "text": "Confidentiality protects information from unauthorized disclosure.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "cia"
+      ]
+    },
+    {
+      "id": "sec-003",
+      "text": "Integrity ensures data is not modified by unauthorized parties or accidents.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "cia"
+      ]
+    },
+    {
+      "id": "sec-004",
+      "text": "Availability ensures information and systems are accessible when needed.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "cia"
+      ]
+    },
+    {
+      "id": "sec-005",
+      "text": "AAA in security stands for Authentication, Authorization, and Accounting.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "aaa"
+      ]
+    },
+    {
+      "id": "sec-006",
+      "text": "Authentication verifies the identity of a user or system.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "authentication"
+      ]
+    },
+    {
+      "id": "sec-007",
+      "text": "Authorization grants permissions to authenticated identities to access specific resources.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "authorization"
+      ]
+    },
+    {
+      "id": "sec-008",
+      "text": "Non-repudiation ensures a party cannot credibly deny having performed an action, often via digital signatures.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "non-repudiation"
+      ]
+    },
+    {
+      "id": "sec-009",
+      "text": "Defense in depth layers multiple, independent security controls so that compromising one does not break the system.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "defense-in-depth"
+      ]
+    },
+    {
+      "id": "sec-010",
+      "text": "Least privilege grants users and processes only the permissions necessary to perform their tasks.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "least-privilege"
+      ]
+    },
+    {
+      "id": "sec-011",
+      "text": "Separation of duties splits sensitive operations across multiple parties to reduce insider risk.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "separation-of-duties"
+      ]
+    },
+    {
+      "id": "sec-012",
+      "text": "Threat modeling systematically identifies threats, vulnerabilities, and mitigations for a system.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "threat-modeling"
+      ]
+    },
+    {
+      "id": "sec-013",
+      "text": "STRIDE is a Microsoft threat-modeling framework covering Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "stride"
+      ]
+    },
+    {
+      "id": "sec-014",
+      "text": "DREAD is a (now discouraged) risk-rating model for Damage, Reproducibility, Exploitability, Affected users, and Discoverability.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "dread"
+      ]
+    },
+    {
+      "id": "sec-015",
+      "text": "Attack surface is the set of points where an attacker can attempt to interact with a system.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "attack-surface"
+      ]
+    },
+    {
+      "id": "sec-016",
+      "text": "Blast radius is the scope of damage if a particular component or credential is compromised.",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "blast-radius"
+      ]
+    },
+    {
+      "id": "sec-017",
+      "text": "Security through obscurity is widely considered insufficient on its own; systems should be secure even when their design is known (Kerckhoffs's principle).",
+      "confidence": 0.97,
+      "tags": [
+        "foundations",
+        "kerckhoffs"
+      ]
+    },
+    {
+      "id": "sec-018",
+      "text": "SQL injection (SQLi) occurs when untrusted input is interpolated into SQL queries, allowing attackers to alter query semantics.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "sqli"
+      ]
+    },
+    {
+      "id": "sec-019",
+      "text": "Parameterized queries / prepared statements are the primary defense against SQL injection.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "sqli",
+        "defense"
+      ]
+    },
+    {
+      "id": "sec-020",
+      "text": "Cross-site scripting (XSS) executes attacker-controlled JavaScript in a victim's browser context.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "xss"
+      ]
+    },
+    {
+      "id": "sec-021",
+      "text": "Reflected XSS bounces malicious input off the server back to the user; stored XSS persists in a backend store; DOM-based XSS executes purely in the browser.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "xss"
+      ]
+    },
+    {
+      "id": "sec-022",
+      "text": "Content Security Policy (CSP) is a browser-enforced policy that restricts allowable script and resource sources.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "csp",
+        "defense"
+      ]
+    },
+    {
+      "id": "sec-023",
+      "text": "Cross-site request forgery (CSRF) tricks an authenticated browser into issuing unwanted state-changing requests.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "csrf"
+      ]
+    },
+    {
+      "id": "sec-024",
+      "text": "CSRF defenses include synchronizer tokens, SameSite cookies, and double-submit cookies.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "csrf",
+        "defense"
+      ]
+    },
+    {
+      "id": "sec-025",
+      "text": "Server-side request forgery (SSRF) abuses server-side fetch functionality to access internal or restricted resources.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "ssrf"
+      ]
+    },
+    {
+      "id": "sec-026",
+      "text": "Cloud metadata endpoints (e.g., 169.254.169.254 on AWS) are common SSRF targets for credential theft.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "ssrf",
+        "cloud"
+      ]
+    },
+    {
+      "id": "sec-027",
+      "text": "Remote code execution (RCE) lets an attacker run arbitrary code on a target system, the most severe class of vulnerability.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "rce"
+      ]
+    },
+    {
+      "id": "sec-028",
+      "text": "Local file inclusion (LFI) and remote file inclusion (RFI) abuse insecure file-handling logic to read or execute unintended files.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "lfi",
+        "rfi"
+      ]
+    },
+    {
+      "id": "sec-029",
+      "text": "XML External Entity (XXE) attacks exploit XML parsers that resolve external entities, often leading to file disclosure or SSRF.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "xxe"
+      ]
+    },
+    {
+      "id": "sec-030",
+      "text": "Insecure deserialization can lead to RCE when untrusted serialized data is processed by gadget chains.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "deserialization"
+      ]
+    },
+    {
+      "id": "sec-031",
+      "text": "Prototype pollution alters JavaScript object prototypes via attacker-controlled keys, enabling RCE or auth bypass in some applications.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "prototype-pollution"
+      ]
+    },
+    {
+      "id": "sec-032",
+      "text": "ReDoS (Regular Expression Denial of Service) exploits catastrophic backtracking in poorly written regular expressions.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "redos"
+      ]
+    },
+    {
+      "id": "sec-033",
+      "text": "Open redirect vulnerabilities allow attackers to use a trusted domain as a stepping stone to phishing pages.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "open-redirect"
+      ]
+    },
+    {
+      "id": "sec-034",
+      "text": "HTTP request smuggling abuses inconsistent parsing between front-end and back-end servers to bypass security controls.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "request-smuggling"
+      ]
+    },
+    {
+      "id": "sec-035",
+      "text": "HTTP response splitting injects CRLF sequences into headers to manipulate responses.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "response-splitting"
+      ]
+    },
+    {
+      "id": "sec-036",
+      "text": "Clickjacking tricks users into clicking on hidden UI elements; X-Frame-Options and CSP frame-ancestors mitigate it.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "clickjacking"
+      ]
+    },
+    {
+      "id": "sec-037",
+      "text": "Cross-Origin Resource Sharing (CORS) misconfigurations can expose APIs to malicious origins.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "cors"
+      ]
+    },
+    {
+      "id": "sec-038",
+      "text": "Same-origin policy (SOP) restricts how documents from different origins can interact in the browser.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "sop"
+      ]
+    },
+    {
+      "id": "sec-039",
+      "text": "HTTPS-only cookies (Secure flag) and HttpOnly cookies mitigate certain credential theft risks.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "cookies",
+        "defense"
+      ]
+    },
+    {
+      "id": "sec-040",
+      "text": "SameSite cookie attribute (Lax, Strict, None) restricts when cookies are sent on cross-site requests.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "cookies",
+        "samesite"
+      ]
+    },
+    {
+      "id": "sec-041",
+      "text": "Subresource Integrity (SRI) lets browsers verify cryptographic hashes of fetched scripts and stylesheets.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "sri"
+      ]
+    },
+    {
+      "id": "sec-042",
+      "text": "HSTS (HTTP Strict Transport Security) instructs browsers to use HTTPS for a domain for a fixed period.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "hsts"
+      ]
+    },
+    {
+      "id": "sec-043",
+      "text": "HSTS preload lists are baked into browsers, removing the first-visit window of vulnerability.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "hsts",
+        "preload"
+      ]
+    },
+    {
+      "id": "sec-044",
+      "text": "Referrer-Policy controls how much referrer information is sent on cross-origin requests.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "referrer-policy"
+      ]
+    },
+    {
+      "id": "sec-045",
+      "text": "Web cache deception abuses caching layers to leak per-user dynamic content to attackers.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "cache-deception"
+      ]
+    },
+    {
+      "id": "sec-046",
+      "text": "CSWSH (cross-site WebSocket hijacking) is the WebSocket analog of CSRF on persistent connections.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "websockets"
+      ]
+    },
+    {
+      "id": "sec-047",
+      "text": "OAuth open redirect and PKCE bypasses are common authorization-flow vulnerabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "oauth",
+        "open-redirect"
+      ]
+    },
+    {
+      "id": "sec-048",
+      "text": "OWASP (Open Worldwide Application Security Project) publishes free security guidance and tools.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp"
+      ]
+    },
+    {
+      "id": "sec-049",
+      "text": "OWASP Top 10 (2021) lists Broken Access Control as the #1 web application risk.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-050",
+      "text": "OWASP Top 10 (2021) #2 is Cryptographic Failures (formerly 'Sensitive Data Exposure').",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-051",
+      "text": "OWASP Top 10 (2021) #3 is Injection (consolidating SQL, NoSQL, command, etc.).",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-052",
+      "text": "OWASP Top 10 (2021) #4 is Insecure Design, a category emphasizing secure architecture.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-053",
+      "text": "OWASP Top 10 (2021) #5 is Security Misconfiguration.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-054",
+      "text": "OWASP Top 10 (2021) #6 is Vulnerable and Outdated Components.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-055",
+      "text": "OWASP Top 10 (2021) #7 is Identification and Authentication Failures.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-056",
+      "text": "OWASP Top 10 (2021) #8 is Software and Data Integrity Failures, covering supply-chain risks.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-057",
+      "text": "OWASP Top 10 (2021) #9 is Security Logging and Monitoring Failures.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-058",
+      "text": "OWASP Top 10 (2021) #10 is Server-Side Request Forgery (SSRF).",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-top-10"
+      ]
+    },
+    {
+      "id": "sec-059",
+      "text": "OWASP API Security Top 10 (2023) focuses on API-specific risks like broken object-level authorization (BOLA) and broken authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "owasp-api"
+      ]
+    },
+    {
+      "id": "sec-060",
+      "text": "OWASP ASVS (Application Security Verification Standard) provides a checklist for application security testing.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "asvs"
+      ]
+    },
+    {
+      "id": "sec-061",
+      "text": "OWASP SAMM (Software Assurance Maturity Model) is a framework for assessing software security maturity.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "samm"
+      ]
+    },
+    {
+      "id": "sec-062",
+      "text": "OWASP ZAP and OWASP Dependency-Check are popular open-source security tools.",
+      "confidence": 0.97,
+      "tags": [
+        "tools",
+        "owasp"
+      ]
+    },
+    {
+      "id": "sec-063",
+      "text": "CWE (Common Weakness Enumeration) is a community list of software weakness types maintained by MITRE.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "cwe"
+      ]
+    },
+    {
+      "id": "sec-064",
+      "text": "CVE (Common Vulnerabilities and Exposures) provides unique identifiers for publicly disclosed vulnerabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "cve"
+      ]
+    },
+    {
+      "id": "sec-065",
+      "text": "CVSS (Common Vulnerability Scoring System) is the standard scoring framework for vulnerability severity.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "cvss"
+      ]
+    },
+    {
+      "id": "sec-066",
+      "text": "CVSS v3.1 produces a base score from 0.0 to 10.0; CVSS v4.0 (2023) refines metrics and includes supplemental groups.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "cvss"
+      ]
+    },
+    {
+      "id": "sec-067",
+      "text": "EPSS (Exploit Prediction Scoring System) estimates the probability a CVE will be exploited in the next 30 days.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "epss"
+      ]
+    },
+    {
+      "id": "sec-068",
+      "text": "KEV (Known Exploited Vulnerabilities) catalog from CISA lists CVEs known to be actively exploited.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "kev",
+        "cisa"
+      ]
+    },
+    {
+      "id": "sec-069",
+      "text": "NIST Cybersecurity Framework (CSF) is structured around Identify, Protect, Detect, Respond, and Recover; CSF 2.0 (2024) added a Govern function.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "nist-csf"
+      ]
+    },
+    {
+      "id": "sec-070",
+      "text": "ISO/IEC 27001 specifies requirements for an information security management system (ISMS).",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "iso-27001"
+      ]
+    },
+    {
+      "id": "sec-071",
+      "text": "ISO/IEC 27002 provides controls referenced by ISO 27001 implementations.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "iso-27002"
+      ]
+    },
+    {
+      "id": "sec-072",
+      "text": "SOC 2 reports cover service organizations' controls related to Security, Availability, Processing Integrity, Confidentiality, and Privacy.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "soc2"
+      ]
+    },
+    {
+      "id": "sec-073",
+      "text": "SOC 2 Type I evaluates control design at a point in time; Type II evaluates operating effectiveness over a period.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "soc2"
+      ]
+    },
+    {
+      "id": "sec-074",
+      "text": "PCI DSS (Payment Card Industry Data Security Standard) governs the handling of cardholder data.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "pci-dss"
+      ]
+    },
+    {
+      "id": "sec-075",
+      "text": "PCI DSS 4.0 was released in 2022 and becomes mandatory in 2025.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "pci-dss"
+      ]
+    },
+    {
+      "id": "sec-076",
+      "text": "HIPAA (Health Insurance Portability and Accountability Act) regulates protected health information (PHI) in the United States.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "hipaa"
+      ]
+    },
+    {
+      "id": "sec-077",
+      "text": "HITECH Act expanded HIPAA's enforcement and breach notification requirements.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "hitech"
+      ]
+    },
+    {
+      "id": "sec-078",
+      "text": "GDPR (General Data Protection Regulation) is the EU regulation that took effect May 25, 2018, governing personal data processing.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "gdpr"
+      ]
+    },
+    {
+      "id": "sec-079",
+      "text": "GDPR fines can reach up to 4% of global annual turnover or €20 million, whichever is greater.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "gdpr"
+      ]
+    },
+    {
+      "id": "sec-080",
+      "text": "CCPA (California Consumer Privacy Act) and CPRA give California residents data-protection rights.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "ccpa"
+      ]
+    },
+    {
+      "id": "sec-081",
+      "text": "FedRAMP authorizes cloud service providers for use by U.S. federal agencies at Low, Moderate, and High impact baselines.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "fedramp"
+      ]
+    },
+    {
+      "id": "sec-082",
+      "text": "NIST SP 800-53 catalogs security and privacy controls for federal information systems.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "nist-800-53"
+      ]
+    },
+    {
+      "id": "sec-083",
+      "text": "NIST SP 800-171 specifies controls for protecting Controlled Unclassified Information (CUI) in non-federal systems.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "nist-800-171"
+      ]
+    },
+    {
+      "id": "sec-084",
+      "text": "CMMC (Cybersecurity Maturity Model Certification) is a U.S. DoD certification framework derived from NIST 800-171.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "cmmc"
+      ]
+    },
+    {
+      "id": "sec-085",
+      "text": "FIPS 140-3 specifies requirements for cryptographic modules used by U.S. federal systems.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "fips-140-3"
+      ]
+    },
+    {
+      "id": "sec-086",
+      "text": "FIPS 199 categorizes information systems by potential impact on confidentiality, integrity, and availability.",
+      "confidence": 0.97,
+      "tags": [
+        "compliance",
+        "fips-199"
+      ]
+    },
+    {
+      "id": "sec-087",
+      "text": "Center for Internet Security (CIS) publishes Critical Security Controls and benchmark hardening guides.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "cis"
+      ]
+    },
+    {
+      "id": "sec-088",
+      "text": "MITRE ATT&CK is a knowledge base of adversary tactics, techniques, and procedures (TTPs).",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "attack"
+      ]
+    },
+    {
+      "id": "sec-089",
+      "text": "MITRE D3FEND maps defensive techniques to ATT&CK adversary techniques.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "d3fend"
+      ]
+    },
+    {
+      "id": "sec-090",
+      "text": "Symmetric encryption uses the same key for encryption and decryption.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "symmetric"
+      ]
+    },
+    {
+      "id": "sec-091",
+      "text": "AES (Advanced Encryption Standard) is a symmetric block cipher with 128-bit blocks and 128/192/256-bit keys.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "aes"
+      ]
+    },
+    {
+      "id": "sec-092",
+      "text": "AES-128 is considered secure against classical brute-force attacks.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "aes"
+      ]
+    },
+    {
+      "id": "sec-093",
+      "text": "AES-GCM is an authenticated encryption mode combining counter mode encryption with GMAC for integrity.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "aes-gcm"
+      ]
+    },
+    {
+      "id": "sec-094",
+      "text": "ChaCha20 is a stream cipher; ChaCha20-Poly1305 is the corresponding authenticated encryption construction.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "chacha20"
+      ]
+    },
+    {
+      "id": "sec-095",
+      "text": "AES-CBC requires unpredictable IVs and is vulnerable to padding-oracle attacks if used without authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "aes-cbc"
+      ]
+    },
+    {
+      "id": "sec-096",
+      "text": "ECB (Electronic Codebook) mode is insecure for most data because it reveals patterns.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ecb"
+      ]
+    },
+    {
+      "id": "sec-097",
+      "text": "Authenticated encryption with associated data (AEAD) ensures both confidentiality and integrity.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "aead"
+      ]
+    },
+    {
+      "id": "sec-098",
+      "text": "Asymmetric (public-key) cryptography uses a public key for encryption/verification and a private key for decryption/signing.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "asymmetric"
+      ]
+    },
+    {
+      "id": "sec-099",
+      "text": "RSA is a public-key algorithm based on the difficulty of factoring large semiprimes.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "rsa"
+      ]
+    },
+    {
+      "id": "sec-100",
+      "text": "RSA-2048 is widely deployed; NIST recommends transitioning to 3072-bit RSA or elliptic-curve alternatives for higher security.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "rsa"
+      ]
+    },
+    {
+      "id": "sec-101",
+      "text": "Elliptic-curve cryptography (ECC) achieves equivalent security to RSA with smaller key sizes (e.g., 256-bit ECC ≈ 3072-bit RSA).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ecc"
+      ]
+    },
+    {
+      "id": "sec-102",
+      "text": "ECDSA (Elliptic Curve Digital Signature Algorithm) is the EC analog of DSA.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ecdsa"
+      ]
+    },
+    {
+      "id": "sec-103",
+      "text": "Ed25519 is an EdDSA signature scheme over Curve25519, popular for performance and resistance to side channels.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ed25519"
+      ]
+    },
+    {
+      "id": "sec-104",
+      "text": "X25519 is the corresponding key-agreement scheme over Curve25519.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "x25519"
+      ]
+    },
+    {
+      "id": "sec-105",
+      "text": "Diffie-Hellman key exchange enables two parties to derive a shared secret over an insecure channel.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "diffie-hellman"
+      ]
+    },
+    {
+      "id": "sec-106",
+      "text": "Forward secrecy ensures past session keys remain safe even if long-term keys are later compromised.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "forward-secrecy"
+      ]
+    },
+    {
+      "id": "sec-107",
+      "text": "HMAC (Hash-based Message Authentication Code) provides authentication using a hash function and shared secret.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "hmac"
+      ]
+    },
+    {
+      "id": "sec-108",
+      "text": "SHA-2 family includes SHA-224, SHA-256, SHA-384, and SHA-512.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "sha-2"
+      ]
+    },
+    {
+      "id": "sec-109",
+      "text": "SHA-1 is considered broken for collision resistance after the 2017 SHAttered attack.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "sha-1"
+      ]
+    },
+    {
+      "id": "sec-110",
+      "text": "MD5 is broken for collision resistance and unsuitable for security purposes.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "md5"
+      ]
+    },
+    {
+      "id": "sec-111",
+      "text": "SHA-3 is based on the Keccak sponge construction.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "sha-3"
+      ]
+    },
+    {
+      "id": "sec-112",
+      "text": "BLAKE2 and BLAKE3 are modern fast cryptographic hash functions.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "blake"
+      ]
+    },
+    {
+      "id": "sec-113",
+      "text": "HKDF (HMAC-based Key Derivation Function) extracts and expands shared secrets into multiple keys.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "hkdf"
+      ]
+    },
+    {
+      "id": "sec-114",
+      "text": "Argon2 is the winner of the 2015 Password Hashing Competition; Argon2id is recommended by OWASP for password hashing.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "argon2"
+      ]
+    },
+    {
+      "id": "sec-115",
+      "text": "scrypt is a memory-hard password-hashing function designed by Colin Percival.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "scrypt"
+      ]
+    },
+    {
+      "id": "sec-116",
+      "text": "bcrypt is a long-standing password-hashing function based on Blowfish; OWASP recommends a work factor of 10 or higher.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bcrypt"
+      ]
+    },
+    {
+      "id": "sec-117",
+      "text": "PBKDF2 is a key-derivation function specified in RFC 2898; modern guidance suggests Argon2id where possible.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pbkdf2"
+      ]
+    },
+    {
+      "id": "sec-118",
+      "text": "Storing passwords as plain text or single-iteration hashes (e.g., raw SHA-256) is insecure.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "passwords"
+      ]
+    },
+    {
+      "id": "sec-119",
+      "text": "Salting passwords with per-user random values prevents precomputed rainbow-table attacks.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "salting"
+      ]
+    },
+    {
+      "id": "sec-120",
+      "text": "Pepper is a system-wide secret added to passwords before hashing, stored separately from the database.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "pepper"
+      ]
+    },
+    {
+      "id": "sec-121",
+      "text": "CSPRNGs (cryptographically secure pseudo-random number generators) are required for keys, IVs, and nonces.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "csprng"
+      ]
+    },
+    {
+      "id": "sec-122",
+      "text": "/dev/urandom on Linux is suitable for cryptographic randomness after kernel initialization.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "urandom"
+      ]
+    },
+    {
+      "id": "sec-123",
+      "text": "Side-channel attacks (timing, power, electromagnetic) extract secrets from physical implementation details.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "side-channel"
+      ]
+    },
+    {
+      "id": "sec-124",
+      "text": "Constant-time implementations of cryptographic primitives mitigate timing side channels.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "constant-time"
+      ]
+    },
+    {
+      "id": "sec-125",
+      "text": "TLS uses authenticated key exchange (e.g., ECDHE) followed by symmetric AEAD bulk encryption.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "tls"
+      ]
+    },
+    {
+      "id": "sec-126",
+      "text": "ECDHE provides forward secrecy by generating ephemeral elliptic-curve keys per session.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ecdhe"
+      ]
+    },
+    {
+      "id": "sec-127",
+      "text": "SSL 2.0 (1995) and SSL 3.0 (1996) are deprecated; TLS replaced them.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "history"
+      ]
+    },
+    {
+      "id": "sec-128",
+      "text": "TLS 1.0 (1999) and TLS 1.1 (2006) are deprecated as of 2020 by major browsers.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "history"
+      ]
+    },
+    {
+      "id": "sec-129",
+      "text": "TLS 1.2 (2008) remains widely deployed and supports modern AEAD ciphers.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "tls-1-2"
+      ]
+    },
+    {
+      "id": "sec-130",
+      "text": "TLS 1.3 (2018, RFC 8446) simplifies the handshake to a single round trip and removes legacy ciphers.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "tls-1-3"
+      ]
+    },
+    {
+      "id": "sec-131",
+      "text": "TLS 1.3 supports 0-RTT resumption with replay considerations.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "tls-1-3",
+        "0-rtt"
+      ]
+    },
+    {
+      "id": "sec-132",
+      "text": "Heartbleed (CVE-2014-0160) was a buffer over-read in OpenSSL's TLS heartbeat extension allowing memory disclosure.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "heartbleed"
+      ]
+    },
+    {
+      "id": "sec-133",
+      "text": "POODLE (CVE-2014-3566) exploited SSL 3.0 padding oracles, accelerating its deprecation.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "poodle"
+      ]
+    },
+    {
+      "id": "sec-134",
+      "text": "BEAST attacked CBC-mode ciphers in TLS 1.0 by exploiting predictable IVs.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "beast"
+      ]
+    },
+    {
+      "id": "sec-135",
+      "text": "CRIME and BREACH attacks exploited TLS/HTTP compression to recover secrets via chosen-plaintext techniques.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "crime",
+        "breach"
+      ]
+    },
+    {
+      "id": "sec-136",
+      "text": "Lucky 13 was a timing attack against CBC-mode TLS implementations.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "lucky-13"
+      ]
+    },
+    {
+      "id": "sec-137",
+      "text": "DROWN attacked servers that supported both SSLv2 and modern TLS sharing keys.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "drown"
+      ]
+    },
+    {
+      "id": "sec-138",
+      "text": "FREAK and Logjam attacks exploited export-grade cryptography to downgrade TLS connections.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "freak",
+        "logjam"
+      ]
+    },
+    {
+      "id": "sec-139",
+      "text": "ROBOT (Return Of Bleichenbacher's Oracle Threat) revived a classic RSA padding-oracle attack.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "robot"
+      ]
+    },
+    {
+      "id": "sec-140",
+      "text": "Certificate transparency (CT) logs publicly record issued certificates to detect mis-issuance.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "ct"
+      ]
+    },
+    {
+      "id": "sec-141",
+      "text": "HPKP (HTTP Public Key Pinning) is deprecated in favor of CT-based monitoring and Expect-CT.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "hpkp"
+      ]
+    },
+    {
+      "id": "sec-142",
+      "text": "OCSP (Online Certificate Status Protocol) checks revocation; OCSP stapling allows servers to provide signed status to clients.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "ocsp"
+      ]
+    },
+    {
+      "id": "sec-143",
+      "text": "Let's Encrypt is a free, automated certificate authority widely used for HTTPS deployment.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "lets-encrypt"
+      ]
+    },
+    {
+      "id": "sec-144",
+      "text": "ACME (Automated Certificate Management Environment) is the protocol used by Let's Encrypt and other CAs.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "acme"
+      ]
+    },
+    {
+      "id": "sec-145",
+      "text": "Mutual TLS (mTLS) authenticates both client and server using certificates.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "mtls"
+      ]
+    },
+    {
+      "id": "sec-146",
+      "text": "DNS over HTTPS (DoH) and DNS over TLS (DoT) encrypt DNS queries to prevent eavesdropping.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "doh",
+        "dot"
+      ]
+    },
+    {
+      "id": "sec-147",
+      "text": "X.509 is the standard format for public-key certificates used in TLS, S/MIME, and code signing.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "x509"
+      ]
+    },
+    {
+      "id": "sec-148",
+      "text": "A certificate authority (CA) issues digital certificates, vouching for the binding between a public key and an identity.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "ca"
+      ]
+    },
+    {
+      "id": "sec-149",
+      "text": "Root CAs sign their own certificates and are trusted by browsers and operating systems.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "root-ca"
+      ]
+    },
+    {
+      "id": "sec-150",
+      "text": "Intermediate CAs are signed by root CAs and used for day-to-day issuance to limit root key exposure.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "intermediate-ca"
+      ]
+    },
+    {
+      "id": "sec-151",
+      "text": "Domain Validation (DV), Organization Validation (OV), and Extended Validation (EV) are common certificate vetting levels.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "validation"
+      ]
+    },
+    {
+      "id": "sec-152",
+      "text": "Certificate revocation can be communicated via CRLs (Certificate Revocation Lists) or OCSP.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "revocation"
+      ]
+    },
+    {
+      "id": "sec-153",
+      "text": "CA/Browser Forum sets baseline requirements that public CAs must follow.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "cab-forum"
+      ]
+    },
+    {
+      "id": "sec-154",
+      "text": "Internal/private PKI is commonly used for service-to-service mutual TLS within organizations.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "internal-pki"
+      ]
+    },
+    {
+      "id": "sec-155",
+      "text": "HSMs (Hardware Security Modules) store and use cryptographic keys in tamper-resistant hardware.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "hsm"
+      ]
+    },
+    {
+      "id": "sec-156",
+      "text": "FIPS 140-2/3 Level 3 HSMs offer physical tamper resistance and identity-based authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "pki",
+        "hsm",
+        "fips"
+      ]
+    },
+    {
+      "id": "sec-157",
+      "text": "OAuth 2.0 (RFC 6749) is an authorization framework allowing third-party access to resources without sharing credentials.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "oauth-2"
+      ]
+    },
+    {
+      "id": "sec-158",
+      "text": "OAuth 2.0 grant types include authorization code, client credentials, refresh token, and (deprecated) implicit and password grants.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "oauth-2",
+        "grants"
+      ]
+    },
+    {
+      "id": "sec-159",
+      "text": "Authorization Code with PKCE is the recommended OAuth 2.0 flow for native and SPA clients.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "oauth-2",
+        "pkce"
+      ]
+    },
+    {
+      "id": "sec-160",
+      "text": "OpenID Connect (OIDC) is an identity layer built on top of OAuth 2.0 that issues ID tokens (JWTs).",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "oidc"
+      ]
+    },
+    {
+      "id": "sec-161",
+      "text": "SAML 2.0 is an XML-based standard for exchanging authentication and authorization between identity providers and service providers.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "saml"
+      ]
+    },
+    {
+      "id": "sec-162",
+      "text": "FIDO2 / WebAuthn enables phishing-resistant authentication using public-key credentials stored on user devices.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "webauthn"
+      ]
+    },
+    {
+      "id": "sec-163",
+      "text": "Passkeys are FIDO2/WebAuthn credentials synchronized across a user's devices via cloud providers (Apple, Google, Microsoft).",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "passkeys"
+      ]
+    },
+    {
+      "id": "sec-164",
+      "text": "U2F (Universal 2nd Factor) was the predecessor of FIDO2.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "u2f"
+      ]
+    },
+    {
+      "id": "sec-165",
+      "text": "TOTP (Time-based One-Time Password, RFC 6238) generates 6-digit codes from a shared secret and the current time.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "totp"
+      ]
+    },
+    {
+      "id": "sec-166",
+      "text": "HOTP (HMAC-based One-Time Password, RFC 4226) uses a counter rather than time.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "hotp"
+      ]
+    },
+    {
+      "id": "sec-167",
+      "text": "SMS-based 2FA is vulnerable to SIM swapping and is no longer recommended by NIST SP 800-63B for high-value accounts.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "sms-2fa"
+      ]
+    },
+    {
+      "id": "sec-168",
+      "text": "JWT (JSON Web Token, RFC 7519) is a compact token format commonly used for stateless authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "jwt"
+      ]
+    },
+    {
+      "id": "sec-169",
+      "text": "JWT 'alg: none' acceptance is a classic vulnerability that allowed forging tokens; modern libraries reject it by default.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "jwt",
+        "vuln"
+      ]
+    },
+    {
+      "id": "sec-170",
+      "text": "PASETO (Platform-Agnostic Security Tokens) is an alternative to JWT designed to avoid common cryptographic foot-guns.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "paseto"
+      ]
+    },
+    {
+      "id": "sec-171",
+      "text": "Macaroons are bearer tokens supporting attenuated, contextually constrained capabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "macaroons"
+      ]
+    },
+    {
+      "id": "sec-172",
+      "text": "Bearer tokens grant access to whoever holds them; they should always be transmitted over TLS and stored carefully.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "bearer"
+      ]
+    },
+    {
+      "id": "sec-173",
+      "text": "Refresh tokens allow clients to obtain new access tokens without re-prompting the user.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "refresh-token"
+      ]
+    },
+    {
+      "id": "sec-174",
+      "text": "Session fixation attacks set a known session ID for a victim before login; servers should regenerate session IDs after authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "session"
+      ]
+    },
+    {
+      "id": "sec-175",
+      "text": "Account enumeration via subtly different login or signup responses helps attackers identify valid usernames.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "enumeration"
+      ]
+    },
+    {
+      "id": "sec-176",
+      "text": "Credential stuffing reuses leaked username/password pairs against other services.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "credential-stuffing"
+      ]
+    },
+    {
+      "id": "sec-177",
+      "text": "Password spraying attempts a few common passwords across many accounts to evade lockouts.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "password-spraying"
+      ]
+    },
+    {
+      "id": "sec-178",
+      "text": "Single sign-on (SSO) lets users authenticate once and access multiple applications.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "sso"
+      ]
+    },
+    {
+      "id": "sec-179",
+      "text": "SCIM (System for Cross-domain Identity Management) is a standard for automating user lifecycle across SaaS applications.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "scim"
+      ]
+    },
+    {
+      "id": "sec-180",
+      "text": "RBAC (Role-Based Access Control) assigns permissions to roles and roles to users.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "rbac"
+      ]
+    },
+    {
+      "id": "sec-181",
+      "text": "ABAC (Attribute-Based Access Control) makes decisions based on attributes of subjects, resources, and environment.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "abac"
+      ]
+    },
+    {
+      "id": "sec-182",
+      "text": "ReBAC (Relationship-Based Access Control) models permissions via relationships, popularized by Google Zanzibar.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "rebac"
+      ]
+    },
+    {
+      "id": "sec-183",
+      "text": "Google Zanzibar is the consistent, globally distributed authorization system underlying many Google products.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "zanzibar"
+      ]
+    },
+    {
+      "id": "sec-184",
+      "text": "OPA (Open Policy Agent) is a general-purpose policy engine often used with Kubernetes and microservices.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "opa"
+      ]
+    },
+    {
+      "id": "sec-185",
+      "text": "Cedar is AWS's policy language for fine-grained authorization, used in Verified Permissions.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "cedar"
+      ]
+    },
+    {
+      "id": "sec-186",
+      "text": "A firewall enforces traffic filtering rules between network segments.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "firewall"
+      ]
+    },
+    {
+      "id": "sec-187",
+      "text": "Stateful firewalls track connection state to allow return traffic for established sessions.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "firewall",
+        "stateful"
+      ]
+    },
+    {
+      "id": "sec-188",
+      "text": "Next-generation firewalls combine application-layer awareness, IDS/IPS, and identity controls.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "firewall",
+        "ngfw"
+      ]
+    },
+    {
+      "id": "sec-189",
+      "text": "IDS (Intrusion Detection System) monitors traffic for suspicious activity; IPS (Intrusion Prevention System) actively blocks it.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "ids",
+        "ips"
+      ]
+    },
+    {
+      "id": "sec-190",
+      "text": "Snort and Suricata are open-source signature-based IDS/IPS engines.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "snort",
+        "suricata"
+      ]
+    },
+    {
+      "id": "sec-191",
+      "text": "Zeek (formerly Bro) is an open-source network analysis framework producing rich traffic logs.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "zeek"
+      ]
+    },
+    {
+      "id": "sec-192",
+      "text": "NAT (Network Address Translation) translates IP addresses between networks, often hiding internal addressing.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "nat"
+      ]
+    },
+    {
+      "id": "sec-193",
+      "text": "VPNs (Virtual Private Networks) tunnel traffic over untrusted networks with encryption and authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "vpn"
+      ]
+    },
+    {
+      "id": "sec-194",
+      "text": "IPsec provides authentication and encryption at the IP layer, with AH and ESP protocols and transport/tunnel modes.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "ipsec"
+      ]
+    },
+    {
+      "id": "sec-195",
+      "text": "WireGuard is a modern VPN protocol using state-of-the-art cryptography (Curve25519, ChaCha20-Poly1305, BLAKE2s).",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "wireguard"
+      ]
+    },
+    {
+      "id": "sec-196",
+      "text": "OpenVPN is a popular SSL/TLS-based VPN solution.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "openvpn"
+      ]
+    },
+    {
+      "id": "sec-197",
+      "text": "Tor anonymizes traffic by routing through multiple volunteer-operated relays with layered encryption.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "tor"
+      ]
+    },
+    {
+      "id": "sec-198",
+      "text": "DNS spoofing / cache poisoning manipulates DNS responses to redirect users.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "dns-spoofing"
+      ]
+    },
+    {
+      "id": "sec-199",
+      "text": "DNSSEC adds cryptographic signatures to DNS records to prevent spoofing.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "dnssec"
+      ]
+    },
+    {
+      "id": "sec-200",
+      "text": "ARP spoofing on local networks lets attackers intercept traffic by claiming another host's IP.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "arp-spoofing"
+      ]
+    },
+    {
+      "id": "sec-201",
+      "text": "BGP hijacking misroutes Internet traffic by announcing incorrect prefixes; RPKI mitigates this.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "bgp",
+        "rpki"
+      ]
+    },
+    {
+      "id": "sec-202",
+      "text": "VLAN segmentation isolates broadcast domains; private VLANs further restrict intra-segment communication.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "vlan"
+      ]
+    },
+    {
+      "id": "sec-203",
+      "text": "Network segmentation limits lateral movement by separating sensitive systems from general user networks.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "segmentation"
+      ]
+    },
+    {
+      "id": "sec-204",
+      "text": "DDoS (Distributed Denial of Service) attacks overwhelm targets with traffic from many compromised hosts.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "ddos"
+      ]
+    },
+    {
+      "id": "sec-205",
+      "text": "Volumetric DDoS attacks flood bandwidth; protocol attacks exhaust connection state; application-layer attacks target specific endpoints.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "ddos"
+      ]
+    },
+    {
+      "id": "sec-206",
+      "text": "Cloudflare, Akamai, AWS Shield, and Google Cloud Armor offer DDoS protection services.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "ddos",
+        "providers"
+      ]
+    },
+    {
+      "id": "sec-207",
+      "text": "Anycast routing distributes incoming requests to the nearest of many points-of-presence, helpful for absorbing DDoS.",
+      "confidence": 0.97,
+      "tags": [
+        "network",
+        "anycast"
+      ]
+    },
+    {
+      "id": "sec-208",
+      "text": "A virus is malware that propagates by infecting host files; a worm spreads autonomously over networks.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "virus",
+        "worm"
+      ]
+    },
+    {
+      "id": "sec-209",
+      "text": "A trojan disguises malicious functionality as benign software to trick users into running it.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "trojan"
+      ]
+    },
+    {
+      "id": "sec-210",
+      "text": "Ransomware encrypts victim data and demands payment for decryption; recent variants also exfiltrate data for double-extortion.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "ransomware"
+      ]
+    },
+    {
+      "id": "sec-211",
+      "text": "RATs (Remote Access Trojans) provide attackers ongoing interactive control of compromised systems.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "rat"
+      ]
+    },
+    {
+      "id": "sec-212",
+      "text": "Rootkits hide malicious code from the operating system, often by tampering with kernel structures.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "rootkit"
+      ]
+    },
+    {
+      "id": "sec-213",
+      "text": "Bootkits infect boot sequences to persist below the operating system.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "bootkit"
+      ]
+    },
+    {
+      "id": "sec-214",
+      "text": "Fileless malware operates in memory or via legitimate system tools (LOLBins) to evade disk-based detection.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "fileless"
+      ]
+    },
+    {
+      "id": "sec-215",
+      "text": "Cryptominers hijack CPU/GPU resources for unauthorized cryptocurrency mining.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "cryptominer"
+      ]
+    },
+    {
+      "id": "sec-216",
+      "text": "Stalkerware monitors victims' devices, often installed by people known to the victim.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "stalkerware"
+      ]
+    },
+    {
+      "id": "sec-217",
+      "text": "Adware injects unwanted advertisements and may track user behavior.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "adware"
+      ]
+    },
+    {
+      "id": "sec-218",
+      "text": "Wipers destroy data outright; examples include NotPetya and HermeticWiper.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "wiper"
+      ]
+    },
+    {
+      "id": "sec-219",
+      "text": "Polymorphic and metamorphic malware change their code to evade signature-based detection.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "polymorphic"
+      ]
+    },
+    {
+      "id": "sec-220",
+      "text": "Living-off-the-land (LOTL) techniques abuse built-in system tools (e.g., PowerShell, WMI) for malicious activity.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "lotl"
+      ]
+    },
+    {
+      "id": "sec-221",
+      "text": "Mimikatz is a famous tool for extracting credentials from Windows memory.",
+      "confidence": 0.97,
+      "tags": [
+        "malware",
+        "mimikatz",
+        "tools"
+      ]
+    },
+    {
+      "id": "sec-222",
+      "text": "EDR (Endpoint Detection and Response) tools (e.g., CrowdStrike Falcon, Microsoft Defender for Endpoint, SentinelOne) monitor and respond to threats on endpoints.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "edr"
+      ]
+    },
+    {
+      "id": "sec-223",
+      "text": "XDR (Extended Detection and Response) integrates telemetry from endpoints, networks, identity, and cloud.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "xdr"
+      ]
+    },
+    {
+      "id": "sec-224",
+      "text": "Antivirus engines combine signature, heuristic, and behavioral detection.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "antivirus"
+      ]
+    },
+    {
+      "id": "sec-225",
+      "text": "Sandboxing (e.g., Cuckoo, ANY.RUN) detonates suspect files in isolated environments to observe behavior.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "sec-226",
+      "text": "APT28 (Fancy Bear) is attributed to Russia's GRU and is known for cyberespionage operations.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "apt",
+        "apt28"
+      ]
+    },
+    {
+      "id": "sec-227",
+      "text": "APT29 (Cozy Bear) is attributed to Russia's SVR and was linked to the SolarWinds compromise.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "apt",
+        "apt29"
+      ]
+    },
+    {
+      "id": "sec-228",
+      "text": "APT1 / Comment Crew is attributed to China's PLA Unit 61398, exposed by Mandiant in 2013.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "apt",
+        "apt1"
+      ]
+    },
+    {
+      "id": "sec-229",
+      "text": "Lazarus Group is a North Korea-linked APT known for the Sony Pictures breach and cryptocurrency theft.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "apt",
+        "lazarus"
+      ]
+    },
+    {
+      "id": "sec-230",
+      "text": "Equation Group, exposed by The Shadow Brokers leaks, is linked to the U.S. NSA.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "apt",
+        "equation-group"
+      ]
+    },
+    {
+      "id": "sec-231",
+      "text": "Stuxnet (discovered 2010) was a worm that sabotaged Iranian uranium-enrichment centrifuges.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "stuxnet"
+      ]
+    },
+    {
+      "id": "sec-232",
+      "text": "WannaCry (May 2017) was a ransomware worm exploiting SMB via the EternalBlue exploit.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "wannacry"
+      ]
+    },
+    {
+      "id": "sec-233",
+      "text": "NotPetya (June 2017) was a destructive wiper masquerading as ransomware, attributed to Russia's GRU.",
+      "confidence": 0.97,
+      "tags": [
+        "threats",
+        "notpetya"
+      ]
+    },
+    {
+      "id": "sec-234",
+      "text": "The 2013 Target breach exposed 40M payment cards via an HVAC vendor compromise.",
+      "confidence": 0.97,
+      "tags": [
+        "breaches",
+        "target"
+      ]
+    },
+    {
+      "id": "sec-235",
+      "text": "The 2017 Equifax breach exposed sensitive data of ~147M people via an unpatched Apache Struts vulnerability (CVE-2017-5638).",
+      "confidence": 0.97,
+      "tags": [
+        "breaches",
+        "equifax"
+      ]
+    },
+    {
+      "id": "sec-236",
+      "text": "The 2014 Sony Pictures hack was attributed to North Korea's Lazarus Group.",
+      "confidence": 0.97,
+      "tags": [
+        "breaches",
+        "sony"
+      ]
+    },
+    {
+      "id": "sec-237",
+      "text": "The 2020 SolarWinds Orion supply-chain attack inserted a backdoor (SUNBURST) into a software update.",
+      "confidence": 0.97,
+      "tags": [
+        "breaches",
+        "solarwinds"
+      ]
+    },
+    {
+      "id": "sec-238",
+      "text": "Log4Shell (CVE-2021-44228) was a critical RCE in Apache Log4j 2 disclosed in December 2021.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "log4shell"
+      ]
+    },
+    {
+      "id": "sec-239",
+      "text": "The 2014 Heartbleed bug affected millions of TLS servers running OpenSSL.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "heartbleed"
+      ]
+    },
+    {
+      "id": "sec-240",
+      "text": "The 2017 WPA2 KRACK attack exploited weaknesses in the 4-way handshake of Wi-Fi WPA2.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "krack"
+      ]
+    },
+    {
+      "id": "sec-241",
+      "text": "Spectre and Meltdown (2018) were CPU side-channel vulnerabilities that read kernel memory across security boundaries.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "spectre",
+        "meltdown"
+      ]
+    },
+    {
+      "id": "sec-242",
+      "text": "Rowhammer attacks flip DRAM bits by repeatedly accessing adjacent rows.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "rowhammer"
+      ]
+    },
+    {
+      "id": "sec-243",
+      "text": "BlueKeep (CVE-2019-0708) was a wormable RCE in Windows Remote Desktop Services.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "bluekeep"
+      ]
+    },
+    {
+      "id": "sec-244",
+      "text": "ProxyShell and ProxyLogon were Microsoft Exchange vulnerabilities exploited by APTs in 2021.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "exchange"
+      ]
+    },
+    {
+      "id": "sec-245",
+      "text": "The 2023 MOVEit Transfer SQLi (CVE-2023-34362) led to mass data theft via the Cl0p ransomware group.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "moveit"
+      ]
+    },
+    {
+      "id": "sec-246",
+      "text": "The 2024 XZ Utils backdoor (CVE-2024-3094) was a near-miss supply-chain attack inserted into a widely used compression library.",
+      "confidence": 0.97,
+      "tags": [
+        "vulnerabilities",
+        "xz-backdoor"
+      ]
+    },
+    {
+      "id": "sec-247",
+      "text": "Penetration testing methodology typically follows reconnaissance, scanning, exploitation, post-exploitation, and reporting phases.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "methodology"
+      ]
+    },
+    {
+      "id": "sec-248",
+      "text": "Reconnaissance gathers public information (OSINT) and enumerates services and users.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "recon"
+      ]
+    },
+    {
+      "id": "sec-249",
+      "text": "Active scanning probes targets to identify hosts, open ports, and software versions.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "scanning"
+      ]
+    },
+    {
+      "id": "sec-250",
+      "text": "Nmap is the de facto port scanner with support for service/version detection and NSE scripts.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "nmap"
+      ]
+    },
+    {
+      "id": "sec-251",
+      "text": "Masscan is a high-speed Internet-scale port scanner.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "masscan"
+      ]
+    },
+    {
+      "id": "sec-252",
+      "text": "Metasploit Framework is an open-source exploitation framework with thousands of modules.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "metasploit"
+      ]
+    },
+    {
+      "id": "sec-253",
+      "text": "Burp Suite is a commercial web application security testing tool with proxy, scanner, and intruder.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "burp"
+      ]
+    },
+    {
+      "id": "sec-254",
+      "text": "OWASP ZAP is a free open-source web application scanner.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "zap"
+      ]
+    },
+    {
+      "id": "sec-255",
+      "text": "sqlmap automates detection and exploitation of SQL injection vulnerabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "sqlmap"
+      ]
+    },
+    {
+      "id": "sec-256",
+      "text": "Wireshark is a widely used packet analyzer for inspecting network traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "wireshark"
+      ]
+    },
+    {
+      "id": "sec-257",
+      "text": "Hashcat and John the Ripper are popular password-cracking tools.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "hashcat",
+        "john"
+      ]
+    },
+    {
+      "id": "sec-258",
+      "text": "Hydra is a network login cracker supporting many protocols.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "hydra"
+      ]
+    },
+    {
+      "id": "sec-259",
+      "text": "BloodHound visualizes Active Directory attack paths using graph analysis.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "bloodhound",
+        "ad"
+      ]
+    },
+    {
+      "id": "sec-260",
+      "text": "Mimikatz dumps Windows credentials from LSASS memory.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "mimikatz"
+      ]
+    },
+    {
+      "id": "sec-261",
+      "text": "Cobalt Strike is a commercial post-exploitation framework, frequently abused in real intrusions.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "cobalt-strike"
+      ]
+    },
+    {
+      "id": "sec-262",
+      "text": "Sliver is an open-source command-and-control framework used in red teaming.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "sliver"
+      ]
+    },
+    {
+      "id": "sec-263",
+      "text": "Empire and Covenant are .NET-focused C2 frameworks.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "c2"
+      ]
+    },
+    {
+      "id": "sec-264",
+      "text": "Ghidra (NSA, 2019) is an open-source software reverse-engineering suite.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "ghidra"
+      ]
+    },
+    {
+      "id": "sec-265",
+      "text": "IDA Pro is a commercial disassembler and decompiler from Hex-Rays.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "ida"
+      ]
+    },
+    {
+      "id": "sec-266",
+      "text": "Binary Ninja and radare2/Cutter are alternative reverse-engineering platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "rev"
+      ]
+    },
+    {
+      "id": "sec-267",
+      "text": "Frida is a dynamic instrumentation toolkit used for reverse-engineering and runtime hooking.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "frida"
+      ]
+    },
+    {
+      "id": "sec-268",
+      "text": "Objection wraps Frida to automate common mobile app security tasks.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "objection"
+      ]
+    },
+    {
+      "id": "sec-269",
+      "text": "Red teaming simulates realistic adversaries; purple teaming pairs offensive and defensive teams to improve detection.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "red-team"
+      ]
+    },
+    {
+      "id": "sec-270",
+      "text": "Capture-the-flag (CTF) competitions train and assess offensive security skills.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "ctf"
+      ]
+    },
+    {
+      "id": "sec-271",
+      "text": "HackTheBox, TryHackMe, and PortSwigger Web Security Academy are popular training platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "training"
+      ]
+    },
+    {
+      "id": "sec-272",
+      "text": "A SOC (Security Operations Center) monitors and responds to security events around the clock.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "soc"
+      ]
+    },
+    {
+      "id": "sec-273",
+      "text": "SIEM (Security Information and Event Management) collects logs from many sources and supports detection and investigation.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "siem"
+      ]
+    },
+    {
+      "id": "sec-274",
+      "text": "Common SIEMs include Splunk, IBM QRadar, Microsoft Sentinel, and Elastic SIEM.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "siem",
+        "tools"
+      ]
+    },
+    {
+      "id": "sec-275",
+      "text": "SOAR (Security Orchestration, Automation, and Response) automates investigation and response workflows.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "soar"
+      ]
+    },
+    {
+      "id": "sec-276",
+      "text": "Incident response lifecycle (NIST SP 800-61) includes Preparation, Detection & Analysis, Containment, Eradication, Recovery, and Post-Incident.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "ir",
+        "nist"
+      ]
+    },
+    {
+      "id": "sec-277",
+      "text": "Tabletop exercises walk teams through hypothetical incidents to validate playbooks and roles.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "tabletop"
+      ]
+    },
+    {
+      "id": "sec-278",
+      "text": "Forensic acquisition preserves evidence following a chain of custody for later analysis.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "forensics"
+      ]
+    },
+    {
+      "id": "sec-279",
+      "text": "Memory forensics tools include Volatility and Rekall.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "forensics",
+        "memory"
+      ]
+    },
+    {
+      "id": "sec-280",
+      "text": "Disk forensics tools include Autopsy and FTK; The Sleuth Kit underlies Autopsy.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "forensics",
+        "disk"
+      ]
+    },
+    {
+      "id": "sec-281",
+      "text": "Threat hunting proactively searches for malicious activity not surfaced by alerts, often using TTPs and behavioral analytics.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "threat-hunting"
+      ]
+    },
+    {
+      "id": "sec-282",
+      "text": "Indicators of Compromise (IoCs) include hashes, IPs, domains, and file paths associated with malicious activity.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "ioc"
+      ]
+    },
+    {
+      "id": "sec-283",
+      "text": "MITRE ATT&CK Navigator visualizes coverage of adversary techniques.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "attack-navigator"
+      ]
+    },
+    {
+      "id": "sec-284",
+      "text": "Sigma rules express SIEM detections in a vendor-neutral YAML format.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "sigma"
+      ]
+    },
+    {
+      "id": "sec-285",
+      "text": "YARA rules describe textual or binary patterns and are widely used to identify malware families.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "yara"
+      ]
+    },
+    {
+      "id": "sec-286",
+      "text": "STIX is a structured language for cyber threat intelligence; TAXII is the corresponding transport protocol.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "stix",
+        "taxii"
+      ]
+    },
+    {
+      "id": "sec-287",
+      "text": "CTI (Cyber Threat Intelligence) feeds inform detection rules and risk decisions.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "cti"
+      ]
+    },
+    {
+      "id": "sec-288",
+      "text": "Honeypots attract and observe attackers to gather intelligence; canaries (e.g., Thinkst Canary) detect intrusions.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "honeypot"
+      ]
+    },
+    {
+      "id": "sec-289",
+      "text": "IAM (Identity and Access Management) in cloud providers controls who can do what on which resources.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "iam"
+      ]
+    },
+    {
+      "id": "sec-290",
+      "text": "AWS IAM uses identity-based and resource-based JSON policies with allow/deny effects.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "iam"
+      ]
+    },
+    {
+      "id": "sec-291",
+      "text": "Service control policies (SCPs) enforce permission guardrails across AWS Organizations accounts.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "scp"
+      ]
+    },
+    {
+      "id": "sec-292",
+      "text": "Privileged access management (PAM) controls elevated credentials with workflow, monitoring, and rotation.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "pam"
+      ]
+    },
+    {
+      "id": "sec-293",
+      "text": "Secret managers (e.g., AWS Secrets Manager, HashiCorp Vault, Google Secret Manager, Azure Key Vault) securely store and rotate credentials.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "secrets"
+      ]
+    },
+    {
+      "id": "sec-294",
+      "text": "KMS (Key Management Service) provides managed cryptographic keys with auditable usage.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "kms"
+      ]
+    },
+    {
+      "id": "sec-295",
+      "text": "Envelope encryption uses a data key encrypted by a master key for scalable, secure encryption.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "kms",
+        "envelope"
+      ]
+    },
+    {
+      "id": "sec-296",
+      "text": "CSPM (Cloud Security Posture Management) tools detect cloud misconfigurations across accounts.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cspm"
+      ]
+    },
+    {
+      "id": "sec-297",
+      "text": "CWPP (Cloud Workload Protection Platform) protects VMs, containers, and serverless workloads.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cwpp"
+      ]
+    },
+    {
+      "id": "sec-298",
+      "text": "CNAPP (Cloud-Native Application Protection Platform) integrates CSPM, CWPP, IAM, and supply-chain security.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "cnapp"
+      ]
+    },
+    {
+      "id": "sec-299",
+      "text": "Container images should be built from minimal base images and scanned for vulnerabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "image-security"
+      ]
+    },
+    {
+      "id": "sec-300",
+      "text": "Trivy, Grype, and Clair are popular container vulnerability scanners.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "scanners"
+      ]
+    },
+    {
+      "id": "sec-301",
+      "text": "Container runtimes should drop unnecessary Linux capabilities and run as non-root users.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "runtime"
+      ]
+    },
+    {
+      "id": "sec-302",
+      "text": "Seccomp filters restrict the syscalls a container can issue.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "seccomp"
+      ]
+    },
+    {
+      "id": "sec-303",
+      "text": "AppArmor and SELinux provide mandatory access control on Linux.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "lsm",
+        "apparmor",
+        "selinux"
+      ]
+    },
+    {
+      "id": "sec-304",
+      "text": "gVisor and Kata Containers add additional isolation between containers and the host kernel.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "isolation"
+      ]
+    },
+    {
+      "id": "sec-305",
+      "text": "Kubernetes RBAC controls access to API resources via Roles, ClusterRoles, RoleBindings, and ClusterRoleBindings.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "rbac"
+      ]
+    },
+    {
+      "id": "sec-306",
+      "text": "Kubernetes NetworkPolicies restrict pod-to-pod traffic; CNI plugins like Calico and Cilium enforce them.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "network-policy"
+      ]
+    },
+    {
+      "id": "sec-307",
+      "text": "Pod Security Admission replaced PodSecurityPolicy in Kubernetes 1.25, with privileged, baseline, and restricted profiles.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "psa"
+      ]
+    },
+    {
+      "id": "sec-308",
+      "text": "Admission controllers (e.g., OPA Gatekeeper, Kyverno) enforce custom policies on Kubernetes API requests.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "admission"
+      ]
+    },
+    {
+      "id": "sec-309",
+      "text": "Service meshes (Istio, Linkerd) can transparently enforce mTLS between workloads.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "service-mesh",
+        "mtls"
+      ]
+    },
+    {
+      "id": "sec-310",
+      "text": "Workload identity (e.g., AWS IRSA, GCP Workload Identity, Azure Workload Identity) lets pods assume cloud IAM roles without static keys.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "workload-identity"
+      ]
+    },
+    {
+      "id": "sec-311",
+      "text": "etcd should be encrypted at rest and accessible only to the Kubernetes API server.",
+      "confidence": 0.97,
+      "tags": [
+        "kubernetes",
+        "etcd"
+      ]
+    },
+    {
+      "id": "sec-312",
+      "text": "Image signing (e.g., Cosign, Notary v2, Docker Content Trust) verifies provenance of container images.",
+      "confidence": 0.97,
+      "tags": [
+        "containers",
+        "signing",
+        "cosign"
+      ]
+    },
+    {
+      "id": "sec-313",
+      "text": "SBOMs (Software Bill of Materials) catalog components in a build; SPDX and CycloneDX are common formats.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "sbom"
+      ]
+    },
+    {
+      "id": "sec-314",
+      "text": "SLSA (Supply-chain Levels for Software Artifacts) defines incremental requirements for build provenance.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "slsa"
+      ]
+    },
+    {
+      "id": "sec-315",
+      "text": "Sigstore (Cosign, Fulcio, Rekor) provides keyless signing and a transparency log for software artifacts.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "sigstore"
+      ]
+    },
+    {
+      "id": "sec-316",
+      "text": "Android apps run inside per-app sandboxes with permissions enforced by SELinux.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "android",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "sec-317",
+      "text": "iOS apps run inside a sandbox with mandatory code signing by Apple-issued certificates.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "ios",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "sec-318",
+      "text": "Apple's Secure Enclave is a coprocessor that handles cryptographic operations and biometric authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "ios",
+        "secure-enclave"
+      ]
+    },
+    {
+      "id": "sec-319",
+      "text": "Android's Trusted Execution Environment (TEE) and StrongBox provide secure key storage.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "android",
+        "tee"
+      ]
+    },
+    {
+      "id": "sec-320",
+      "text": "Mobile app security testing standards include OWASP MASVS and the corresponding MSTG/MASTG.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "masvs"
+      ]
+    },
+    {
+      "id": "sec-321",
+      "text": "Certificate pinning binds a mobile app to a specific server certificate or public key.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "pinning"
+      ]
+    },
+    {
+      "id": "sec-322",
+      "text": "Jailbreaking iOS or rooting Android removes vendor-imposed restrictions and weakens the security model.",
+      "confidence": 0.97,
+      "tags": [
+        "mobile",
+        "jailbreak",
+        "root"
+      ]
+    },
+    {
+      "id": "sec-323",
+      "text": "Modern operating systems use ASLR, DEP/NX, and stack canaries to mitigate memory-corruption exploits.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "exploit-mitigations"
+      ]
+    },
+    {
+      "id": "sec-324",
+      "text": "Control-flow integrity (CFI) restricts indirect branches to legitimate targets.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "cfi"
+      ]
+    },
+    {
+      "id": "sec-325",
+      "text": "Intel CET and ARM Pointer Authentication are hardware features that mitigate ROP/JOP exploits.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "cet",
+        "pac"
+      ]
+    },
+    {
+      "id": "sec-326",
+      "text": "Memory-safe languages (Rust, Go, Swift) eliminate large classes of memory-corruption bugs.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "memory-safety"
+      ]
+    },
+    {
+      "id": "sec-327",
+      "text": "Buffer overflows write past the end of a memory buffer, potentially overwriting return addresses or function pointers.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "buffer-overflow"
+      ]
+    },
+    {
+      "id": "sec-328",
+      "text": "Stack canaries detect overwrites of the return address by checking a known value before returning.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "stack-canary"
+      ]
+    },
+    {
+      "id": "sec-329",
+      "text": "Heap exploitation abuses allocator metadata or chunk relationships to gain control flow.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "heap"
+      ]
+    },
+    {
+      "id": "sec-330",
+      "text": "Use-after-free occurs when a program continues to use a pointer after the underlying memory is freed.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "uaf"
+      ]
+    },
+    {
+      "id": "sec-331",
+      "text": "Type confusion arises when a value is operated on as the wrong type, often in dynamic languages or class hierarchies.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "type-confusion"
+      ]
+    },
+    {
+      "id": "sec-332",
+      "text": "Integer overflows can lead to undersized allocations and subsequent buffer overflows.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "integer-overflow"
+      ]
+    },
+    {
+      "id": "sec-333",
+      "text": "Format string vulnerabilities arise when user input is passed as a printf-style format argument.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "format-string"
+      ]
+    },
+    {
+      "id": "sec-334",
+      "text": "Race conditions and TOCTOU (time-of-check to time-of-use) bugs allow attackers to substitute resources between checks and uses.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "race"
+      ]
+    },
+    {
+      "id": "sec-335",
+      "text": "Hardware fault injection attacks (e.g., voltage glitching) bypass software protections by inducing computation errors.",
+      "confidence": 0.97,
+      "tags": [
+        "hardware",
+        "fault-injection"
+      ]
+    },
+    {
+      "id": "sec-336",
+      "text": "UEFI Secure Boot verifies signed bootloaders and kernels to prevent boot-time tampering.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "secure-boot"
+      ]
+    },
+    {
+      "id": "sec-337",
+      "text": "TPM (Trusted Platform Module) provides a hardware root of trust for measured boot, key storage, and remote attestation.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "tpm"
+      ]
+    },
+    {
+      "id": "sec-338",
+      "text": "Full-disk encryption (e.g., BitLocker, FileVault, LUKS) protects data at rest if devices are lost or stolen.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "fde"
+      ]
+    },
+    {
+      "id": "sec-339",
+      "text": "Zero trust assumes no implicit trust based on network location and continuously verifies access.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "zero-trust"
+      ]
+    },
+    {
+      "id": "sec-340",
+      "text": "BeyondCorp is Google's zero-trust architecture replacing the network perimeter with device and user identity.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "beyondcorp"
+      ]
+    },
+    {
+      "id": "sec-341",
+      "text": "ZTNA (Zero Trust Network Access) provides per-application access without traditional VPNs.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "ztna"
+      ]
+    },
+    {
+      "id": "sec-342",
+      "text": "SASE (Secure Access Service Edge) combines SD-WAN with cloud-delivered security services.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "sase"
+      ]
+    },
+    {
+      "id": "sec-343",
+      "text": "CASB (Cloud Access Security Broker) enforces policies on traffic to SaaS applications.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "casb"
+      ]
+    },
+    {
+      "id": "sec-344",
+      "text": "Data Loss Prevention (DLP) tools detect and block exfiltration of sensitive data.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "dlp"
+      ]
+    },
+    {
+      "id": "sec-345",
+      "text": "Microsegmentation enforces fine-grained network controls between workloads, often using software-defined networking.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "microsegmentation"
+      ]
+    },
+    {
+      "id": "sec-346",
+      "text": "E2EE (end-to-end encryption) ensures only sender and receiver can read messages, with intermediaries unable to decrypt.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "e2ee"
+      ]
+    },
+    {
+      "id": "sec-347",
+      "text": "Signal Protocol underpins end-to-end encryption in Signal, WhatsApp, and Messenger; it uses Double Ratchet over X3DH.",
+      "confidence": 0.97,
+      "tags": [
+        "architecture",
+        "signal"
+      ]
+    },
+    {
+      "id": "sec-348",
+      "text": "Coordinated vulnerability disclosure gives vendors time to fix issues before public release.",
+      "confidence": 0.97,
+      "tags": [
+        "disclosure",
+        "coordinated"
+      ]
+    },
+    {
+      "id": "sec-349",
+      "text": "Bug bounty programs reward researchers for responsibly reporting security issues.",
+      "confidence": 0.97,
+      "tags": [
+        "disclosure",
+        "bounty"
+      ]
+    },
+    {
+      "id": "sec-350",
+      "text": "HackerOne, Bugcrowd, Intigriti, and YesWeHack are major bug bounty platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "disclosure",
+        "platforms"
+      ]
+    },
+    {
+      "id": "sec-351",
+      "text": "Responsible disclosure policies typically include safe-harbor language for good-faith research.",
+      "confidence": 0.97,
+      "tags": [
+        "disclosure",
+        "safe-harbor"
+      ]
+    },
+    {
+      "id": "sec-352",
+      "text": "Vulnerability Disclosure Programs (VDPs) accept reports without offering monetary rewards.",
+      "confidence": 0.97,
+      "tags": [
+        "disclosure",
+        "vdp"
+      ]
+    },
+    {
+      "id": "sec-353",
+      "text": "Pwn2Own competitions award cash for novel exploits against widely used software.",
+      "confidence": 0.97,
+      "tags": [
+        "disclosure",
+        "pwn2own"
+      ]
+    },
+    {
+      "id": "sec-354",
+      "text": "Software supply-chain attacks compromise a trusted dependency, build system, or distribution channel.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "overview"
+      ]
+    },
+    {
+      "id": "sec-355",
+      "text": "Typosquatting publishes packages with names similar to popular ones (e.g., 'requestz' vs 'requests') to trick developers.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "typosquatting"
+      ]
+    },
+    {
+      "id": "sec-356",
+      "text": "Dependency confusion uploads internal package names to public registries to hijack builds.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "dependency-confusion"
+      ]
+    },
+    {
+      "id": "sec-357",
+      "text": "CodeQL is GitHub's semantic code analysis engine for finding vulnerabilities at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "codeql"
+      ]
+    },
+    {
+      "id": "sec-358",
+      "text": "Reproducible builds let independent parties verify that a binary corresponds to its source code.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "reproducible-builds"
+      ]
+    },
+    {
+      "id": "sec-359",
+      "text": "In-toto is a framework for cryptographically verifying software supply-chain steps.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "in-toto"
+      ]
+    },
+    {
+      "id": "sec-360",
+      "text": "OpenSSF (Open Source Security Foundation) coordinates initiatives like Scorecards and Allstar to improve OSS security posture.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "openssf"
+      ]
+    },
+    {
+      "id": "sec-361",
+      "text": "Dependabot, Renovate, and Snyk automate dependency updates and vulnerability alerts.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "dependabot"
+      ]
+    },
+    {
+      "id": "sec-362",
+      "text": "SAST (Static Application Security Testing) analyzes source code without executing it.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "sast"
+      ]
+    },
+    {
+      "id": "sec-363",
+      "text": "DAST (Dynamic Application Security Testing) tests running applications by sending crafted inputs.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "dast"
+      ]
+    },
+    {
+      "id": "sec-364",
+      "text": "IAST (Interactive Application Security Testing) combines instrumentation of running code with runtime analysis.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "iast"
+      ]
+    },
+    {
+      "id": "sec-365",
+      "text": "Fuzzing feeds random or mutated inputs to programs to discover crashes and vulnerabilities; AFL, libFuzzer, and Honggfuzz are popular fuzzers.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "fuzzing"
+      ]
+    },
+    {
+      "id": "sec-366",
+      "text": "Coverage-guided fuzzing (e.g., AFL++) prioritizes inputs that exercise new code paths.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "fuzzing",
+        "coverage"
+      ]
+    },
+    {
+      "id": "sec-367",
+      "text": "OSS-Fuzz continuously fuzzes critical open-source projects on Google's infrastructure.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "oss-fuzz"
+      ]
+    },
+    {
+      "id": "sec-368",
+      "text": "Differential privacy adds noise to released statistics so individual records cannot be inferred.",
+      "confidence": 0.97,
+      "tags": [
+        "privacy",
+        "dp"
+      ]
+    },
+    {
+      "id": "sec-369",
+      "text": "Homomorphic encryption allows computation on encrypted data without decryption.",
+      "confidence": 0.97,
+      "tags": [
+        "privacy",
+        "fhe"
+      ]
+    },
+    {
+      "id": "sec-370",
+      "text": "Multi-party computation (MPC) lets parties jointly compute a function without revealing their inputs.",
+      "confidence": 0.97,
+      "tags": [
+        "privacy",
+        "mpc"
+      ]
+    },
+    {
+      "id": "sec-371",
+      "text": "Zero-knowledge proofs (e.g., zk-SNARKs, zk-STARKs, Bulletproofs) prove statements without revealing underlying secrets.",
+      "confidence": 0.97,
+      "tags": [
+        "privacy",
+        "zk"
+      ]
+    },
+    {
+      "id": "sec-372",
+      "text": "Confidential computing uses TEEs (e.g., Intel SGX, AMD SEV-SNP, Arm CCA) to protect data in use.",
+      "confidence": 0.97,
+      "tags": [
+        "privacy",
+        "confidential-computing"
+      ]
+    },
+    {
+      "id": "sec-373",
+      "text": "AI / LLM security concerns include prompt injection, training data exfiltration, model theft, and jailbreaks.",
+      "confidence": 0.97,
+      "tags": [
+        "ai-security",
+        "overview"
+      ]
+    },
+    {
+      "id": "sec-374",
+      "text": "OWASP Top 10 for LLM Applications enumerates risks like prompt injection, insecure output handling, and training-data poisoning.",
+      "confidence": 0.97,
+      "tags": [
+        "ai-security",
+        "owasp-llm"
+      ]
+    },
+    {
+      "id": "sec-375",
+      "text": "Crypto-agility designs systems to swap cryptographic primitives as standards evolve (e.g., for post-quantum).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "agility"
+      ]
+    },
+    {
+      "id": "sec-376",
+      "text": "CBOM (Cryptography Bill of Materials) catalogs cryptographic usage to guide PQC migration.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "cbom"
+      ]
+    },
+    {
+      "id": "sec-377",
+      "text": "Zero-knowledge proofs are foundational to many privacy-preserving blockchain protocols.",
+      "confidence": 0.97,
+      "tags": [
+        "privacy",
+        "zk",
+        "blockchain"
+      ]
+    },
+    {
+      "id": "sec-378",
+      "text": "SPF (Sender Policy Framework, RFC 7208) lets domain owners list IPs authorized to send email for the domain.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "spf"
+      ]
+    },
+    {
+      "id": "sec-379",
+      "text": "DKIM (DomainKeys Identified Mail) signs outgoing email with a domain's private key for receiver verification.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "dkim"
+      ]
+    },
+    {
+      "id": "sec-380",
+      "text": "DMARC (Domain-based Message Authentication, Reporting, and Conformance) builds on SPF and DKIM with policy and reporting.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "dmarc"
+      ]
+    },
+    {
+      "id": "sec-381",
+      "text": "MTA-STS lets domains require TLS encryption for inbound SMTP traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "mta-sts"
+      ]
+    },
+    {
+      "id": "sec-382",
+      "text": "BIMI (Brand Indicators for Message Identification) lets brands display verified logos in supporting email clients.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "bimi"
+      ]
+    },
+    {
+      "id": "sec-383",
+      "text": "S/MIME and PGP provide end-to-end email encryption and signing.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "smime",
+        "pgp"
+      ]
+    },
+    {
+      "id": "sec-384",
+      "text": "Phishing emails impersonate trusted entities to steal credentials or deliver malware.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "phishing"
+      ]
+    },
+    {
+      "id": "sec-385",
+      "text": "Spear phishing targets specific individuals with personalized lures.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "spear-phishing"
+      ]
+    },
+    {
+      "id": "sec-386",
+      "text": "Whaling targets high-value individuals such as executives.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "whaling"
+      ]
+    },
+    {
+      "id": "sec-387",
+      "text": "Business Email Compromise (BEC) impersonates executives or vendors to redirect payments.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "bec"
+      ]
+    },
+    {
+      "id": "sec-388",
+      "text": "Email gateways (e.g., Proofpoint, Mimecast, Microsoft Defender for Office 365) filter spam, malware, and phishing.",
+      "confidence": 0.97,
+      "tags": [
+        "email",
+        "gateways"
+      ]
+    },
+    {
+      "id": "sec-389",
+      "text": "WEP (Wired Equivalent Privacy) is broken; its small IVs allow trivial key recovery.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "wep"
+      ]
+    },
+    {
+      "id": "sec-390",
+      "text": "WPA was an interim replacement for WEP using TKIP, also broken.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "wpa"
+      ]
+    },
+    {
+      "id": "sec-391",
+      "text": "WPA2 (2004) introduced AES-CCMP and was the dominant Wi-Fi security protocol for over a decade.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "wpa2"
+      ]
+    },
+    {
+      "id": "sec-392",
+      "text": "WPA3 (2018) adds Simultaneous Authentication of Equals (SAE) and forward secrecy.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "wpa3"
+      ]
+    },
+    {
+      "id": "sec-393",
+      "text": "KRACK attack (2017) exploited key reinstallation in the WPA2 4-way handshake.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "krack"
+      ]
+    },
+    {
+      "id": "sec-394",
+      "text": "Dragonblood attacks (2019) revealed weaknesses in WPA3-Personal SAE handshake.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "dragonblood"
+      ]
+    },
+    {
+      "id": "sec-395",
+      "text": "Evil twin Wi-Fi attacks set up rogue access points to intercept traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "evil-twin"
+      ]
+    },
+    {
+      "id": "sec-396",
+      "text": "802.1X with EAP-TLS provides certificate-based Wi-Fi authentication.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "8021x",
+        "eap-tls"
+      ]
+    },
+    {
+      "id": "sec-397",
+      "text": "Bluetooth security has had multiple vulnerabilities (e.g., BlueBorne, KNOB attack).",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "bluetooth"
+      ]
+    },
+    {
+      "id": "sec-398",
+      "text": "Cellular networks have known vulnerabilities in SS7 and Diameter signaling protocols.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "ss7"
+      ]
+    },
+    {
+      "id": "sec-399",
+      "text": "4G/5G networks introduced stronger authentication (5G-AKA) but face new IMSI-catcher and downgrade attacks.",
+      "confidence": 0.97,
+      "tags": [
+        "wireless",
+        "5g"
+      ]
+    },
+    {
+      "id": "sec-400",
+      "text": "IoT devices often ship with default credentials and outdated firmware, contributing to large botnets like Mirai.",
+      "confidence": 0.97,
+      "tags": [
+        "iot",
+        "mirai"
+      ]
+    },
+    {
+      "id": "sec-401",
+      "text": "Mirai (2016) infected hundreds of thousands of IoT devices and was used in major DDoS attacks.",
+      "confidence": 0.97,
+      "tags": [
+        "iot",
+        "mirai"
+      ]
+    },
+    {
+      "id": "sec-402",
+      "text": "ICS/SCADA systems control physical processes in industrial environments and historically prioritize availability over security.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "scada"
+      ]
+    },
+    {
+      "id": "sec-403",
+      "text": "Purdue Reference Model is a common architecture for segmenting industrial control system networks.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "purdue"
+      ]
+    },
+    {
+      "id": "sec-404",
+      "text": "Stuxnet specifically targeted Siemens PLCs used in uranium centrifuge control.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "stuxnet"
+      ]
+    },
+    {
+      "id": "sec-405",
+      "text": "Triton/Trisis malware (2017) targeted Schneider Electric Triconex safety instrumented systems.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "triton"
+      ]
+    },
+    {
+      "id": "sec-406",
+      "text": "ICS protocols (Modbus, DNP3, OPC UA) often lack built-in authentication or encryption in legacy deployments.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "protocols"
+      ]
+    },
+    {
+      "id": "sec-407",
+      "text": "Operational technology (OT) networks should be segmented from IT networks via DMZs and one-way data diodes when possible.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "segmentation"
+      ]
+    },
+    {
+      "id": "sec-408",
+      "text": "CVSS for ICS includes additional environmental considerations such as safety impact.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "cvss"
+      ]
+    },
+    {
+      "id": "sec-409",
+      "text": "ISA/IEC 62443 is the international standard for ICS security.",
+      "confidence": 0.97,
+      "tags": [
+        "ics",
+        "isa-62443"
+      ]
+    },
+    {
+      "id": "sec-410",
+      "text": "BOLA (Broken Object Level Authorization) lets attackers access objects belonging to other users by changing identifiers.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "bola"
+      ]
+    },
+    {
+      "id": "sec-411",
+      "text": "Mass assignment vulnerabilities expose internal fields when frameworks bind request bodies to objects without filtering.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "mass-assignment"
+      ]
+    },
+    {
+      "id": "sec-412",
+      "text": "Rate limiting protects APIs from abuse, brute force, and denial of service.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "rate-limiting"
+      ]
+    },
+    {
+      "id": "sec-413",
+      "text": "API gateways (e.g., Kong, Apigee, AWS API Gateway) centralize auth, rate limiting, and observability.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "gateway"
+      ]
+    },
+    {
+      "id": "sec-414",
+      "text": "GraphQL introduces specific risks like deeply nested queries causing DoS and over-fetching.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "graphql"
+      ]
+    },
+    {
+      "id": "sec-415",
+      "text": "gRPC traffic is binary and benefits from explicit schema-based validation and mTLS.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "grpc"
+      ]
+    },
+    {
+      "id": "sec-416",
+      "text": "Webhooks should verify signatures (e.g., HMAC) to prevent spoofed callbacks.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "webhooks"
+      ]
+    },
+    {
+      "id": "sec-417",
+      "text": "API keys should be rotatable, scoped, and never embedded in client-side code.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "api-keys"
+      ]
+    },
+    {
+      "id": "sec-418",
+      "text": "HTTP method override (e.g., _method) can bypass naive endpoint filters.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "method-override"
+      ]
+    },
+    {
+      "id": "sec-419",
+      "text": "Idempotency keys prevent duplicate processing of state-changing API calls.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "sec-420",
+      "text": "Centralized logging aggregates events from servers, applications, and network devices for analysis and retention.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "logging"
+      ]
+    },
+    {
+      "id": "sec-421",
+      "text": "OWASP recommends logging authentication events, access control failures, input validation failures, and high-value transactions.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "owasp",
+        "logging"
+      ]
+    },
+    {
+      "id": "sec-422",
+      "text": "Logs should be immutable, time-synced (NTP), and protected from tampering.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "log-integrity"
+      ]
+    },
+    {
+      "id": "sec-423",
+      "text": "Audit trails are required for compliance frameworks like SOC 2, HIPAA, and PCI DSS.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "audit"
+      ]
+    },
+    {
+      "id": "sec-424",
+      "text": "UEBA (User and Entity Behavior Analytics) detects anomalies in user/system behavior using statistical or ML models.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "ueba"
+      ]
+    },
+    {
+      "id": "sec-425",
+      "text": "Splunk SPL, KQL (Kusto), and Elastic ES|QL are common SIEM query languages.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "siem",
+        "queries"
+      ]
+    },
+    {
+      "id": "sec-426",
+      "text": "Endpoint logging (e.g., Sysmon on Windows, auditd on Linux, eBPF agents) is critical for detection.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "endpoint",
+        "sysmon"
+      ]
+    },
+    {
+      "id": "sec-427",
+      "text": "OSQuery is an open-source endpoint visibility tool that exposes OS state as SQL tables.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "osquery"
+      ]
+    },
+    {
+      "id": "sec-428",
+      "text": "eBPF allows safe, programmable kernel-level observability and security enforcement on Linux.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "ebpf"
+      ]
+    },
+    {
+      "id": "sec-429",
+      "text": "Falco is a CNCF runtime security tool that uses eBPF/audit to detect anomalous container behavior.",
+      "confidence": 0.97,
+      "tags": [
+        "monitoring",
+        "falco"
+      ]
+    },
+    {
+      "id": "sec-430",
+      "text": "Shellshock (CVE-2014-6271) was a critical remote code execution bug in Bash via crafted environment variables.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "shellshock"
+      ]
+    },
+    {
+      "id": "sec-431",
+      "text": "ImageTragick (CVE-2016-3714) allowed RCE via crafted images processed by ImageMagick.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "imagetragick"
+      ]
+    },
+    {
+      "id": "sec-432",
+      "text": "Drupalgeddon (CVE-2014-3704) was a SQL injection in Drupal 7 used for mass exploitation.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "drupalgeddon"
+      ]
+    },
+    {
+      "id": "sec-433",
+      "text": "Spring4Shell (CVE-2022-22965) was an RCE in Spring Framework via property binding to ClassLoader.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "spring4shell"
+      ]
+    },
+    {
+      "id": "sec-434",
+      "text": "Follina (CVE-2022-30190) was a Microsoft Office vulnerability via the Microsoft Diagnostic Tool URL handler.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "follina"
+      ]
+    },
+    {
+      "id": "sec-435",
+      "text": "PrintNightmare (CVE-2021-34527) was a Windows Print Spooler RCE/LPE.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "printnightmare"
+      ]
+    },
+    {
+      "id": "sec-436",
+      "text": "ZeroLogon (CVE-2020-1472) allowed domain takeover via cryptographic flaws in Netlogon.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "zerologon"
+      ]
+    },
+    {
+      "id": "sec-437",
+      "text": "EternalBlue (MS17-010) exploited SMBv1 and was used by WannaCry and NotPetya.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "eternalblue"
+      ]
+    },
+    {
+      "id": "sec-438",
+      "text": "Dirty COW (CVE-2016-5195) was a Linux kernel race condition allowing local privilege escalation.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "dirty-cow"
+      ]
+    },
+    {
+      "id": "sec-439",
+      "text": "Dirty Pipe (CVE-2022-0847) was a Linux kernel bug allowing arbitrary writes to read-only files.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "dirty-pipe"
+      ]
+    },
+    {
+      "id": "sec-440",
+      "text": "Sudo Baron Samedit (CVE-2021-3156) was a heap overflow in sudo allowing root escalation.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "sudo"
+      ]
+    },
+    {
+      "id": "sec-441",
+      "text": "PwnKit (CVE-2021-4034) was a polkit pkexec vulnerability granting local root on most Linux distros.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "pwnkit"
+      ]
+    },
+    {
+      "id": "sec-442",
+      "text": "OpenSSL CVE-2022-3786 / CVE-2022-3602 ('SPOOKY SSL') were buffer overflows in punycode parsing in OpenSSL 3.0.x.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "openssl"
+      ]
+    },
+    {
+      "id": "sec-443",
+      "text": "Apache Struts CVE-2017-5638 was the OGNL injection used in the Equifax breach.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "struts"
+      ]
+    },
+    {
+      "id": "sec-444",
+      "text": "Atlassian Confluence CVE-2022-26134 was an OGNL injection actively exploited in 2022.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "confluence"
+      ]
+    },
+    {
+      "id": "sec-445",
+      "text": "Citrix Bleed (CVE-2023-4966) leaked session tokens from NetScaler ADC/Gateway and was exploited at scale.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "citrix-bleed"
+      ]
+    },
+    {
+      "id": "sec-446",
+      "text": "Ivanti VPN appliance CVEs (2024) led to widespread compromise and CISA emergency directives.",
+      "confidence": 0.97,
+      "tags": [
+        "cves",
+        "ivanti"
+      ]
+    },
+    {
+      "id": "sec-447",
+      "text": "CrowdStrike Falcon Sensor July 2024 update incident caused global Windows outages, illustrating endpoint agent risks.",
+      "confidence": 0.97,
+      "tags": [
+        "incidents",
+        "crowdstrike-2024"
+      ]
+    },
+    {
+      "id": "sec-448",
+      "text": "Hash collision resistance means it should be infeasible to find two distinct inputs with the same hash.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "collision-resistance"
+      ]
+    },
+    {
+      "id": "sec-449",
+      "text": "Preimage resistance means it should be infeasible to recover an input from its hash.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "preimage"
+      ]
+    },
+    {
+      "id": "sec-450",
+      "text": "The birthday paradox implies n-bit hashes provide ~2^(n/2) collision resistance.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "birthday"
+      ]
+    },
+    {
+      "id": "sec-451",
+      "text": "ChaCha20 was designed by Daniel J. Bernstein and is faster than AES on platforms without hardware AES.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "chacha20",
+        "djb"
+      ]
+    },
+    {
+      "id": "sec-452",
+      "text": "Curve25519 was designed by Daniel J. Bernstein for high-speed, side-channel-resistant elliptic-curve Diffie-Hellman.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "curve25519"
+      ]
+    },
+    {
+      "id": "sec-453",
+      "text": "AES-NI is an Intel/AMD instruction set extension accelerating AES operations in hardware.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "aes-ni"
+      ]
+    },
+    {
+      "id": "sec-454",
+      "text": "Hardware random number generators (e.g., Intel RDRAND/RDSEED) provide entropy for cryptographic seeds.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "rdrand"
+      ]
+    },
+    {
+      "id": "sec-455",
+      "text": "Authenticated key exchange protocols include Noise framework patterns, TLS 1.3 handshake, and Signal X3DH.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ake"
+      ]
+    },
+    {
+      "id": "sec-456",
+      "text": "Noise Protocol Framework is used by WireGuard, Lightning Network, and others for AKE.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "noise"
+      ]
+    },
+    {
+      "id": "sec-457",
+      "text": "Nonce reuse with stream ciphers (e.g., AES-GCM, ChaCha20) destroys confidentiality and integrity.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "nonce-reuse"
+      ]
+    },
+    {
+      "id": "sec-458",
+      "text": "Initialization vectors (IVs) for AES-GCM must be unique per key; 96-bit random IVs are standard.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "iv"
+      ]
+    },
+    {
+      "id": "sec-459",
+      "text": "Key wrapping (e.g., RFC 3394) encrypts symmetric keys for storage or transport.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "key-wrap"
+      ]
+    },
+    {
+      "id": "sec-460",
+      "text": "Threshold cryptography splits a key into shares; any t of n shares can perform operations.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "threshold"
+      ]
+    },
+    {
+      "id": "sec-461",
+      "text": "Shamir secret sharing allows splitting a secret into n shares such that any t reveal it but t-1 reveal nothing.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "shamir"
+      ]
+    },
+    {
+      "id": "sec-462",
+      "text": "Format-preserving encryption (e.g., FF1) encrypts data while preserving its format (e.g., credit card number length).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "fpe"
+      ]
+    },
+    {
+      "id": "sec-463",
+      "text": "Tokenization replaces sensitive values with surrogate tokens, often used for PCI scope reduction.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "tokenization"
+      ]
+    },
+    {
+      "id": "sec-464",
+      "text": "OAuth scopes restrict the actions a token can perform on a resource.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "scopes"
+      ]
+    },
+    {
+      "id": "sec-465",
+      "text": "PKCE (RFC 7636) protects OAuth public clients from authorization code interception.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "pkce"
+      ]
+    },
+    {
+      "id": "sec-466",
+      "text": "State parameter in OAuth prevents CSRF on the redirect step.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "state"
+      ]
+    },
+    {
+      "id": "sec-467",
+      "text": "Redirect URI validation in OAuth must be strict to prevent open redirect and code-leak attacks.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "redirect-uri"
+      ]
+    },
+    {
+      "id": "sec-468",
+      "text": "Token introspection (RFC 7662) lets resource servers verify token validity with the authorization server.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "introspection"
+      ]
+    },
+    {
+      "id": "sec-469",
+      "text": "Token revocation (RFC 7009) lets clients invalidate access or refresh tokens.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "revocation"
+      ]
+    },
+    {
+      "id": "sec-470",
+      "text": "DPoP (Demonstrating Proof-of-Possession, RFC 9449) binds OAuth tokens to a client's key pair.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "dpop"
+      ]
+    },
+    {
+      "id": "sec-471",
+      "text": "mTLS-bound OAuth tokens (RFC 8705) bind tokens to client certificates.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "mtls"
+      ]
+    },
+    {
+      "id": "sec-472",
+      "text": "OIDC ID tokens are JWTs containing claims like sub, iss, aud, exp, and nonce.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "oidc",
+        "id-token"
+      ]
+    },
+    {
+      "id": "sec-473",
+      "text": "Just-In-Time (JIT) provisioning creates user accounts on first SSO login.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "jit"
+      ]
+    },
+    {
+      "id": "sec-474",
+      "text": "Step-up authentication requires stronger factors for sensitive actions.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "step-up"
+      ]
+    },
+    {
+      "id": "sec-475",
+      "text": "Risk-based authentication adapts auth requirements based on context (geolocation, device, behavior).",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "risk-based"
+      ]
+    },
+    {
+      "id": "sec-476",
+      "text": "FIDO2 attestation lets relying parties verify the model of an authenticator.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "attestation"
+      ]
+    },
+    {
+      "id": "sec-477",
+      "text": "Resident keys (discoverable credentials) in WebAuthn enable usernameless flows.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "passkeys"
+      ]
+    },
+    {
+      "id": "sec-478",
+      "text": "Active Directory Kerberos uses tickets to authenticate users to services without sending passwords across the network.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "kerberos",
+        "ad"
+      ]
+    },
+    {
+      "id": "sec-479",
+      "text": "Kerberos golden tickets forge TGTs using the KRBTGT account hash, enabling persistent domain compromise.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "kerberos",
+        "golden-ticket"
+      ]
+    },
+    {
+      "id": "sec-480",
+      "text": "Kerberoasting requests TGS tickets for service accounts and cracks them offline to recover plaintext passwords.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "kerberos",
+        "kerberoasting"
+      ]
+    },
+    {
+      "id": "sec-481",
+      "text": "Pass-the-hash attacks reuse NTLM hashes for authentication without knowing the plaintext password.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "pass-the-hash"
+      ]
+    },
+    {
+      "id": "sec-482",
+      "text": "Pass-the-ticket attacks use stolen Kerberos tickets to authenticate.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "pass-the-ticket"
+      ]
+    },
+    {
+      "id": "sec-483",
+      "text": "LAPS (Local Administrator Password Solution) randomizes local admin passwords on Windows endpoints.",
+      "confidence": 0.97,
+      "tags": [
+        "auth",
+        "laps",
+        "windows"
+      ]
+    },
+    {
+      "id": "sec-484",
+      "text": "Security champions embed security expertise within development teams.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "champions"
+      ]
+    },
+    {
+      "id": "sec-485",
+      "text": "Threat intelligence feeds (commercial and open) inform proactive defense.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "threat-intel"
+      ]
+    },
+    {
+      "id": "sec-486",
+      "text": "Risk register tracks identified risks, owners, treatments, and residual risk.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "risk-register"
+      ]
+    },
+    {
+      "id": "sec-487",
+      "text": "RACI charts assign Responsible, Accountable, Consulted, and Informed roles for security activities.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "raci"
+      ]
+    },
+    {
+      "id": "sec-488",
+      "text": "Security awareness training reduces human risk; phishing simulations measure susceptibility.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "awareness"
+      ]
+    },
+    {
+      "id": "sec-489",
+      "text": "Tabletop exercises and chaos drills validate incident response under realistic scenarios.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "exercises"
+      ]
+    },
+    {
+      "id": "sec-490",
+      "text": "Disaster recovery (DR) plans define RTOs (Recovery Time Objective) and RPOs (Recovery Point Objective).",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "dr"
+      ]
+    },
+    {
+      "id": "sec-491",
+      "text": "Business continuity planning ensures critical functions continue during disruptions.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "bcp"
+      ]
+    },
+    {
+      "id": "sec-492",
+      "text": "Background checks, separation of duties, and rotation of duties reduce insider risk.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "insider"
+      ]
+    },
+    {
+      "id": "sec-493",
+      "text": "Vendor risk management evaluates third-party security postures (questionnaires, SOC 2 reports).",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "vendor-risk"
+      ]
+    },
+    {
+      "id": "sec-494",
+      "text": "Shift-left security integrates security activities earlier in the SDLC.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "shift-left"
+      ]
+    },
+    {
+      "id": "sec-495",
+      "text": "Pre-commit hooks (e.g., gitleaks) catch secrets before they reach version control.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "secrets-scan"
+      ]
+    },
+    {
+      "id": "sec-496",
+      "text": "Secrets scanning tools include TruffleHog, gitleaks, and GitHub secret scanning.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "secrets-scan"
+      ]
+    },
+    {
+      "id": "sec-497",
+      "text": "CI/CD pipelines should enforce SAST, DAST, dependency scanning, and image scanning gates.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "cicd"
+      ]
+    },
+    {
+      "id": "sec-498",
+      "text": "Branch protections, signed commits, and required reviews reduce supply-chain risk.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "git"
+      ]
+    },
+    {
+      "id": "sec-499",
+      "text": "Infrastructure-as-Code scanning (Checkov, tfsec, KICS) detects misconfigurations before deployment.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "iac-scan"
+      ]
+    },
+    {
+      "id": "sec-500",
+      "text": "Policy-as-code (OPA, Sentinel) enforces guardrails on infrastructure changes.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "policy-as-code"
+      ]
+    },
+    {
+      "id": "sec-501",
+      "text": "Immutable infrastructure replaces servers entirely on update, reducing configuration drift.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "immutable"
+      ]
+    },
+    {
+      "id": "sec-502",
+      "text": "Just-in-time access provisioning grants elevated permissions for limited windows.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "jit-access"
+      ]
+    },
+    {
+      "id": "sec-503",
+      "text": "Service accounts should use short-lived credentials and workload identity wherever possible.",
+      "confidence": 0.97,
+      "tags": [
+        "devsecops",
+        "service-accounts"
+      ]
+    },
+    {
+      "id": "sec-504",
+      "text": "Honeytokens are decoy credentials or files whose use signals compromise.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "honeytokens"
+      ]
+    },
+    {
+      "id": "sec-505",
+      "text": "Canary tokens (Thinkst) generate alerts when accessed, triggered, or exfiltrated.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "canary-tokens"
+      ]
+    },
+    {
+      "id": "sec-506",
+      "text": "Deception technology proactively plants false assets to detect adversaries inside the network.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "deception"
+      ]
+    },
+    {
+      "id": "sec-507",
+      "text": "Browser isolation runs web sessions in remote sandboxes, returning only safe display data to the client.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "browser-isolation"
+      ]
+    },
+    {
+      "id": "sec-508",
+      "text": "Application allowlisting restricts execution to approved binaries only.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "allowlisting"
+      ]
+    },
+    {
+      "id": "sec-509",
+      "text": "Patch management programs track, prioritize, and deploy security updates across the fleet.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "patching"
+      ]
+    },
+    {
+      "id": "sec-510",
+      "text": "Vulnerability management programs combine scanning, prioritization (CVSS, EPSS, KEV), and remediation tracking.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "vuln-mgmt"
+      ]
+    },
+    {
+      "id": "sec-511",
+      "text": "Asset inventory is the foundation of effective vulnerability management; you can't secure what you can't see.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "asset-inventory"
+      ]
+    },
+    {
+      "id": "sec-512",
+      "text": "Configuration management baselines (CIS, DISA STIG) provide hardened defaults for common platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "baselines"
+      ]
+    },
+    {
+      "id": "sec-513",
+      "text": "DISA STIGs (Security Technical Implementation Guides) define hardening for U.S. DoD systems.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "stig"
+      ]
+    },
+    {
+      "id": "sec-514",
+      "text": "Continuous Monitoring (ConMon) provides ongoing assessment of security posture against authorized baselines.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "conmon"
+      ]
+    },
+    {
+      "id": "sec-515",
+      "text": "Vulnerability scanners (Nessus, Qualys, Rapid7) identify known weaknesses on networked hosts.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "scanners"
+      ]
+    },
+    {
+      "id": "sec-516",
+      "text": "Attack surface management (ASM) discovers external assets and exposures.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "asm"
+      ]
+    },
+    {
+      "id": "sec-517",
+      "text": "Breach and Attack Simulation (BAS) tools (e.g., AttackIQ, Cymulate) continuously test detective and preventive controls.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "bas"
+      ]
+    },
+    {
+      "id": "sec-518",
+      "text": "AWS GuardDuty provides threat detection across accounts using ML and threat intelligence.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "guardduty"
+      ]
+    },
+    {
+      "id": "sec-519",
+      "text": "AWS Security Hub aggregates findings from many security services into a single dashboard.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "security-hub"
+      ]
+    },
+    {
+      "id": "sec-520",
+      "text": "AWS Macie detects sensitive data (e.g., PII) in S3 buckets.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "macie"
+      ]
+    },
+    {
+      "id": "sec-521",
+      "text": "Amazon Inspector scans EC2 instances and container images for vulnerabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "inspector"
+      ]
+    },
+    {
+      "id": "sec-522",
+      "text": "AWS Config records and audits configuration changes against compliance rules.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "config"
+      ]
+    },
+    {
+      "id": "sec-523",
+      "text": "AWS CloudTrail logs API calls across an account for audit and detection.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "cloudtrail"
+      ]
+    },
+    {
+      "id": "sec-524",
+      "text": "GCP Security Command Center centralizes security findings across GCP projects.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "gcp",
+        "scc"
+      ]
+    },
+    {
+      "id": "sec-525",
+      "text": "Azure Defender / Microsoft Defender for Cloud provides CWPP and CSPM across multi-cloud environments.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "azure",
+        "defender"
+      ]
+    },
+    {
+      "id": "sec-526",
+      "text": "Cross-account roles in AWS use sts:AssumeRole with external IDs to limit confused-deputy risk.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "cross-account"
+      ]
+    },
+    {
+      "id": "sec-527",
+      "text": "Public S3 buckets misconfigured for read access have caused many high-profile data leaks.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "aws",
+        "s3"
+      ]
+    },
+    {
+      "id": "sec-528",
+      "text": "Cloudflare Access and Google IAP provide identity-aware proxies for application access.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "iap"
+      ]
+    },
+    {
+      "id": "sec-529",
+      "text": "Cloudflare Workers and edge platforms shift security closer to users; WAF rules should be enforced there as well.",
+      "confidence": 0.97,
+      "tags": [
+        "cloud",
+        "edge"
+      ]
+    },
+    {
+      "id": "sec-530",
+      "text": "Time-of-check vs time-of-use (TOCTOU) bugs are a class of race conditions exploitable in privileged code.",
+      "confidence": 0.97,
+      "tags": [
+        "bugs",
+        "toctou"
+      ]
+    },
+    {
+      "id": "sec-531",
+      "text": "Confused deputy occurs when a privileged service is tricked by a less-privileged one into misusing its authority.",
+      "confidence": 0.97,
+      "tags": [
+        "bugs",
+        "confused-deputy"
+      ]
+    },
+    {
+      "id": "sec-532",
+      "text": "Open Redirect can be combined with SSO flows to phish OAuth tokens.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "open-redirect"
+      ]
+    },
+    {
+      "id": "sec-533",
+      "text": "Side-channel attacks against TLS include cache timing (e.g., FLUSH+RELOAD) and electromagnetic emanations.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "side-channel"
+      ]
+    },
+    {
+      "id": "sec-534",
+      "text": "Speculative execution attacks include Spectre v1, v2, v4, Meltdown, Foreshadow, MDS, and Retbleed.",
+      "confidence": 0.97,
+      "tags": [
+        "cpu",
+        "spectre"
+      ]
+    },
+    {
+      "id": "sec-535",
+      "text": "Microcode updates and compiler mitigations (retpoline, IBRS, eIBRS) address many speculative execution issues.",
+      "confidence": 0.97,
+      "tags": [
+        "cpu",
+        "spectre",
+        "mitigations"
+      ]
+    },
+    {
+      "id": "sec-536",
+      "text": "USB attacks include BadUSB, Rubber Ducky devices, and juice jacking via charging ports.",
+      "confidence": 0.97,
+      "tags": [
+        "physical",
+        "usb"
+      ]
+    },
+    {
+      "id": "sec-537",
+      "text": "Physical security controls (locks, badges, mantraps, cameras) protect assets from in-person attackers.",
+      "confidence": 0.97,
+      "tags": [
+        "physical",
+        "controls"
+      ]
+    },
+    {
+      "id": "sec-538",
+      "text": "RFID/NFC cloning can bypass weak access control systems.",
+      "confidence": 0.97,
+      "tags": [
+        "physical",
+        "rfid"
+      ]
+    },
+    {
+      "id": "sec-539",
+      "text": "Tamper-evident seals and tamper-resistant hardware help detect or resist physical tampering.",
+      "confidence": 0.97,
+      "tags": [
+        "physical",
+        "tamper"
+      ]
+    },
+    {
+      "id": "sec-540",
+      "text": "OSINT leverages publicly available information (social media, breach data, certificate transparency) for reconnaissance.",
+      "confidence": 0.97,
+      "tags": [
+        "recon",
+        "osint"
+      ]
+    },
+    {
+      "id": "sec-541",
+      "text": "Shodan indexes Internet-exposed services and devices, useful for both attackers and defenders.",
+      "confidence": 0.97,
+      "tags": [
+        "recon",
+        "shodan"
+      ]
+    },
+    {
+      "id": "sec-542",
+      "text": "Censys and BinaryEdge are similar Internet-wide scanning data sources.",
+      "confidence": 0.97,
+      "tags": [
+        "recon",
+        "censys"
+      ]
+    },
+    {
+      "id": "sec-543",
+      "text": "crt.sh and Certificate Transparency logs help discover subdomains via issued certificates.",
+      "confidence": 0.97,
+      "tags": [
+        "recon",
+        "ct-logs"
+      ]
+    },
+    {
+      "id": "sec-544",
+      "text": "Subdomain takeover risks arise when DNS records point to deleted cloud resources still claimable by attackers.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "subdomain-takeover"
+      ]
+    },
+    {
+      "id": "sec-545",
+      "text": "Dangling DNS records (CNAMEs to deprovisioned services) are a common subdomain-takeover vector.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "dangling-dns"
+      ]
+    },
+    {
+      "id": "sec-546",
+      "text": "Web shells are scripts uploaded to compromised servers to provide persistent attacker access.",
+      "confidence": 0.97,
+      "tags": [
+        "webshells",
+        "post-exploit"
+      ]
+    },
+    {
+      "id": "sec-547",
+      "text": "Insider threats can be malicious, negligent, or compromised; controls include UEBA, DLP, and least privilege.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "insider"
+      ]
+    },
+    {
+      "id": "sec-548",
+      "text": "Security debt accumulates when security work is deferred; tracking it explicitly aids remediation.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "security-debt"
+      ]
+    },
+    {
+      "id": "sec-549",
+      "text": "Security KPIs include mean time to detect (MTTD), mean time to respond (MTTR), patch latency, and phishing click-through rate.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "kpis"
+      ]
+    },
+    {
+      "id": "sec-550",
+      "text": "Tabletop and red-team exercises should produce concrete remediation actions with owners and deadlines.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "exercises"
+      ]
+    },
+    {
+      "id": "sec-551",
+      "text": "Security culture matters more than tooling; psychologically safe reporting drives faster detection.",
+      "confidence": 0.97,
+      "tags": [
+        "governance",
+        "culture"
+      ]
+    },
+    {
+      "id": "sec-552",
+      "text": "Order of volatility prioritizes evidence collection from most to least volatile (CPU registers → memory → disk).",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "volatility"
+      ]
+    },
+    {
+      "id": "sec-553",
+      "text": "Live response collects evidence from running systems to capture volatile state.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "live-response"
+      ]
+    },
+    {
+      "id": "sec-554",
+      "text": "Disk imaging tools (dd, FTK Imager, EnCase) create bit-for-bit copies of storage media.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "imaging"
+      ]
+    },
+    {
+      "id": "sec-555",
+      "text": "Hashing acquired images (MD5/SHA-256) preserves integrity for chain of custody.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "hashing"
+      ]
+    },
+    {
+      "id": "sec-556",
+      "text": "Windows artifacts include Prefetch, ShimCache, AmCache, MFT, USNJrnl, and event logs.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "windows"
+      ]
+    },
+    {
+      "id": "sec-557",
+      "text": "Linux artifacts include syslog, journald, auth.log, bash history, and audit logs.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "linux"
+      ]
+    },
+    {
+      "id": "sec-558",
+      "text": "macOS artifacts include unified logs, Spotlight metadata, and TCC database entries.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "macos"
+      ]
+    },
+    {
+      "id": "sec-559",
+      "text": "Browser forensics analyzes history, downloads, cookies, and cache to reconstruct user activity.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "browsers"
+      ]
+    },
+    {
+      "id": "sec-560",
+      "text": "Memory forensics extracts processes, network connections, injected code, and credentials from RAM dumps.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "memory"
+      ]
+    },
+    {
+      "id": "sec-561",
+      "text": "Timeline analysis (super-timelines via plaso/log2timeline) correlates events across many sources.",
+      "confidence": 0.97,
+      "tags": [
+        "forensics",
+        "timelines"
+      ]
+    },
+    {
+      "id": "sec-562",
+      "text": "'Evil maid' attacks describe physical attacks on unattended devices to install malicious firmware.",
+      "confidence": 0.97,
+      "tags": [
+        "physical",
+        "evil-maid"
+      ]
+    },
+    {
+      "id": "sec-563",
+      "text": "Cold boot attacks recover keys from DRAM after power-off due to slow data decay.",
+      "confidence": 0.97,
+      "tags": [
+        "physical",
+        "cold-boot"
+      ]
+    },
+    {
+      "id": "sec-564",
+      "text": "Memory encryption (AMD SME/SEV, Intel TME, Arm CCA) protects against memory-bus snooping.",
+      "confidence": 0.97,
+      "tags": [
+        "cpu",
+        "memory-encryption"
+      ]
+    },
+    {
+      "id": "sec-565",
+      "text": "Virtualization-based security (VBS) on Windows isolates credentials in Hyper-V-protected memory.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "vbs"
+      ]
+    },
+    {
+      "id": "sec-566",
+      "text": "Secure boot chains measure each stage and store measurements in a TPM PCR.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "secure-boot"
+      ]
+    },
+    {
+      "id": "sec-567",
+      "text": "Remote attestation lets a verifier check that a device's boot state matches expected measurements.",
+      "confidence": 0.97,
+      "tags": [
+        "trust",
+        "attestation"
+      ]
+    },
+    {
+      "id": "sec-568",
+      "text": "Hardware roots of trust (Apple T2, Google Titan, Microsoft Pluton) anchor secure boot and key storage in dedicated silicon.",
+      "confidence": 0.97,
+      "tags": [
+        "trust",
+        "root-of-trust"
+      ]
+    },
+    {
+      "id": "sec-569",
+      "text": "TLS handshake includes key exchange, authentication, and (in TLS 1.3) handshake encryption from early in the exchange.",
+      "confidence": 0.97,
+      "tags": [
+        "tls",
+        "handshake"
+      ]
+    },
+    {
+      "id": "sec-570",
+      "text": "Service-to-service authentication patterns include mTLS, signed JWTs, and SPIFFE/SPIRE workload identities.",
+      "confidence": 0.97,
+      "tags": [
+        "microservices",
+        "auth"
+      ]
+    },
+    {
+      "id": "sec-571",
+      "text": "SPIFFE provides verifiable workload identities; SPIRE is a reference implementation.",
+      "confidence": 0.97,
+      "tags": [
+        "microservices",
+        "spiffe"
+      ]
+    },
+    {
+      "id": "sec-572",
+      "text": "ATT&CK matrices exist for Enterprise, Mobile, and ICS, each enumerating tactics and techniques.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "attack"
+      ]
+    },
+    {
+      "id": "sec-573",
+      "text": "Adversary emulation plans (e.g., from MITRE) translate APT TTPs into actionable test sequences.",
+      "confidence": 0.97,
+      "tags": [
+        "offsec",
+        "adversary-emulation"
+      ]
+    },
+    {
+      "id": "sec-574",
+      "text": "ASLR (Address Space Layout Randomization) randomizes addresses of code and data to hinder exploitation.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "aslr"
+      ]
+    },
+    {
+      "id": "sec-575",
+      "text": "DEP/NX marks data pages as non-executable to prevent shellcode execution from data regions.",
+      "confidence": 0.97,
+      "tags": [
+        "os",
+        "dep"
+      ]
+    },
+    {
+      "id": "sec-576",
+      "text": "Return-oriented programming (ROP) chains existing code gadgets to bypass DEP.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "rop"
+      ]
+    },
+    {
+      "id": "sec-577",
+      "text": "Jump-oriented programming (JOP) is a variant of ROP using indirect jumps instead of returns.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "jop"
+      ]
+    },
+    {
+      "id": "sec-578",
+      "text": "Stack pivoting changes the stack pointer to attacker-controlled memory during exploitation.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "stack-pivot"
+      ]
+    },
+    {
+      "id": "sec-579",
+      "text": "Shellcode is small position-independent payload code executed during exploitation.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "shellcode"
+      ]
+    },
+    {
+      "id": "sec-580",
+      "text": "Egghunter shellcodes search memory for a marker before executing the main payload.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "egghunter"
+      ]
+    },
+    {
+      "id": "sec-581",
+      "text": "Reverse shells connect from the victim back to the attacker, often bypassing inbound firewalls.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "reverse-shell"
+      ]
+    },
+    {
+      "id": "sec-582",
+      "text": "Bind shells listen on the victim for incoming attacker connections.",
+      "confidence": 0.97,
+      "tags": [
+        "exploit",
+        "bind-shell"
+      ]
+    },
+    {
+      "id": "sec-583",
+      "text": "DLL hijacking abuses Windows DLL search order to load attacker-controlled libraries.",
+      "confidence": 0.97,
+      "tags": [
+        "windows",
+        "dll-hijacking"
+      ]
+    },
+    {
+      "id": "sec-584",
+      "text": "UAC bypasses leverage auto-elevated binaries or COM objects to run code with higher privileges.",
+      "confidence": 0.97,
+      "tags": [
+        "windows",
+        "uac-bypass"
+      ]
+    },
+    {
+      "id": "sec-585",
+      "text": "Persistence techniques include scheduled tasks, services, registry Run keys, and WMI subscriptions.",
+      "confidence": 0.97,
+      "tags": [
+        "windows",
+        "persistence"
+      ]
+    },
+    {
+      "id": "sec-586",
+      "text": "Linux persistence techniques include systemd units, cron jobs, .bashrc edits, and SSH key insertion.",
+      "confidence": 0.97,
+      "tags": [
+        "linux",
+        "persistence"
+      ]
+    },
+    {
+      "id": "sec-587",
+      "text": "MITRE ATT&CK enumerates 14 enterprise tactics including Initial Access, Execution, Persistence, and Exfiltration.",
+      "confidence": 0.97,
+      "tags": [
+        "standards",
+        "attack",
+        "tactics"
+      ]
+    },
+    {
+      "id": "sec-588",
+      "text": "The pyramid of pain (Bianco) ranks defender-imposed cost: TTPs > tools > network/host artifacts > domains > IPs > hashes.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "pyramid-of-pain"
+      ]
+    },
+    {
+      "id": "sec-589",
+      "text": "Lockheed Martin Cyber Kill Chain models attacks in seven stages: Recon, Weaponization, Delivery, Exploitation, Installation, C2, and Actions on Objectives.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "kill-chain"
+      ]
+    },
+    {
+      "id": "sec-590",
+      "text": "Diamond Model of Intrusion Analysis describes events via adversary, capability, infrastructure, and victim vertices.",
+      "confidence": 0.97,
+      "tags": [
+        "defense",
+        "diamond-model"
+      ]
+    },
+    {
+      "id": "sec-591",
+      "text": "Active Directory tiering separates accounts and systems by privilege to limit credential theft impact.",
+      "confidence": 0.97,
+      "tags": [
+        "windows",
+        "ad-tiering"
+      ]
+    },
+    {
+      "id": "sec-592",
+      "text": "Just Enough Administration (JEA) constrains PowerShell sessions to specific commands and roles.",
+      "confidence": 0.97,
+      "tags": [
+        "windows",
+        "jea"
+      ]
+    },
+    {
+      "id": "sec-593",
+      "text": "Windows Defender Application Control (WDAC) and AppLocker restrict which executables can run on Windows.",
+      "confidence": 0.97,
+      "tags": [
+        "windows",
+        "wdac"
+      ]
+    },
+    {
+      "id": "sec-594",
+      "text": "Sandboxed code execution (e.g., gVisor, Firecracker) limits blast radius of multi-tenant workloads.",
+      "confidence": 0.97,
+      "tags": [
+        "isolation",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "sec-595",
+      "text": "Firecracker microVMs power AWS Lambda and Fargate, providing hardware-isolated function execution.",
+      "confidence": 0.97,
+      "tags": [
+        "isolation",
+        "firecracker"
+      ]
+    },
+    {
+      "id": "sec-596",
+      "text": "Web Application Firewalls (WAFs) like AWS WAF, Cloudflare WAF, and ModSecurity filter malicious HTTP traffic.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "waf"
+      ]
+    },
+    {
+      "id": "sec-597",
+      "text": "OWASP Core Rule Set (CRS) is a generic set of WAF rules used by ModSecurity and Coraza.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "waf",
+        "crs"
+      ]
+    },
+    {
+      "id": "sec-598",
+      "text": "Bot management distinguishes automated traffic from humans using fingerprinting and behavioral signals.",
+      "confidence": 0.97,
+      "tags": [
+        "web",
+        "bot-management"
+      ]
+    },
+    {
+      "id": "sec-599",
+      "text": "Account takeover (ATO) protection combines MFA, anomaly detection, and IP reputation.",
+      "confidence": 0.97,
+      "tags": [
+        "fraud",
+        "ato"
+      ]
+    },
+    {
+      "id": "sec-600",
+      "text": "Fraud detection systems use rules and ML to score transactions for risk in real time.",
+      "confidence": 0.97,
+      "tags": [
+        "fraud",
+        "detection"
+      ]
+    },
+    {
+      "id": "sec-601",
+      "text": "Common GraphQL DoS mitigations include query depth/complexity limiting, persisted queries, and rate limiting.",
+      "confidence": 0.97,
+      "tags": [
+        "api",
+        "graphql"
+      ]
+    },
+    {
+      "id": "sec-602",
+      "text": "Hash chain logs (e.g., Merkle-tree audit logs) provide tamper-evident audit trails.",
+      "confidence": 0.97,
+      "tags": [
+        "audit",
+        "merkle"
+      ]
+    },
+    {
+      "id": "sec-603",
+      "text": "Sigstore Rekor is a transparency log providing tamper-evident records of software signatures.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "rekor"
+      ]
+    },
+    {
+      "id": "sec-604",
+      "text": "Software attestations (in-toto, SLSA provenance) are increasingly required by regulators and customers.",
+      "confidence": 0.97,
+      "tags": [
+        "supply-chain",
+        "attestations"
+      ]
+    },
+    {
+      "id": "sec-605",
+      "text": "Static analysis tools include Semgrep, CodeQL, SonarQube, Brakeman, and Bandit.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "sast",
+        "tools"
+      ]
+    },
+    {
+      "id": "sec-606",
+      "text": "Dependency vulnerability databases include the GitHub Advisory Database, OSV.dev, and the NVD.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "vuln-db"
+      ]
+    },
+    {
+      "id": "sec-607",
+      "text": "OSV.dev is a distributed vulnerability database with machine-readable advisories.",
+      "confidence": 0.97,
+      "tags": [
+        "appsec",
+        "osv"
+      ]
+    }
+  ]
+}

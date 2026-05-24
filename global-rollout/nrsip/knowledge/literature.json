@@ -1,0 +1,2006 @@
+{
+  "domain": "literature",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "lit-001",
+      "text": "Literary genres are flexible contracts between writers and readers; the novel typically involves extended prose fiction, shaping psychological interiority in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.91,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-002",
+      "text": "Literary genres are flexible contracts between writers and readers; the novella typically involves compact narrative, shaping single arc focus in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.88,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-003",
+      "text": "Literary genres are flexible contracts between writers and readers; the short story typically involves economy and twist, shaping magazine culture in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.92,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-004",
+      "text": "Literary genres are flexible contracts between writers and readers; the poetry typically involves line and meter, shaping lyric intensity in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.98,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-005",
+      "text": "Literary genres are flexible contracts between writers and readers; the drama typically involves dialogue and staging, shaping theater collaboration in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.96,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-006",
+      "text": "Literary genres are flexible contracts between writers and readers; the essay typically involves argument and voice, shaping periodical tradition in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.87,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-007",
+      "text": "Literary genres are flexible contracts between writers and readers; the memoir typically involves autobiographical truth claims, shaping ethics of memory in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.86,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-008",
+      "text": "Literary genres are flexible contracts between writers and readers; the graphic novel typically involves sequential art, shaping hybrid narration in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.92,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-009",
+      "text": "Literary genres are flexible contracts between writers and readers; the epic typically involves long verse narrative, shaping oral and written transmission in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.94,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-010",
+      "text": "Literary genres are flexible contracts between writers and readers; the satire typically involves ridicule with purpose, shaping social critique in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.9,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-011",
+      "text": "Literary genres are flexible contracts between writers and readers; the gothic typically involves terror and ruin, shaping psychological sublime in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.96,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-012",
+      "text": "Literary genres are flexible contracts between writers and readers; the detective fiction typically involves clues and deduction, shaping genre rules in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.96,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-013",
+      "text": "Literary genres are flexible contracts between writers and readers; the romance typically involves courtship plots, shaping reader communities in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.94,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-014",
+      "text": "Literary genres are flexible contracts between writers and readers; the young adult typically involves coming-of-age stakes, shaping school markets in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.88,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-015",
+      "text": "Literary genres are flexible contracts between writers and readers; the creative nonfiction typically involves reportage craft, shaping factuality debates in how texts circulate through prizes, syllabi, and adaptations.",
+      "confidence": 0.88,
+      "tags": [
+        "genre",
+        "form",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-016",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Homer's Iliad and Odyssey illustrates oral-formulaic epic, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.85,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-017",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Virgil's Aeneid illustrates imperial Roman myth, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-018",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Ovid's Metamorphoses illustrates interlocking myths, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.92,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-019",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Sophocles's Oedipus Rex illustrates tragic fate, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.97,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-020",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Euripides's Medea illustrates psychological extremity, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.86,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-021",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Aristophanes's Old Comedy illustrates political satire, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.91,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-022",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Plato's dialogues illustrates philosophy as drama, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.94,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-023",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Herodotus's Histories illustrates ethnography origins, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-024",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Sappho's lyric fragments illustrates women's voices, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.95,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-025",
+      "text": "Ancient Mediterranean and early medieval literatures anchor Western curricula; Beowulf's heroic verse illustrates Germanic alliteration, inviting translation debates and comparative mythology studies.",
+      "confidence": 0.92,
+      "tags": [
+        "ancient",
+        "classics",
+        "epic"
+      ]
+    },
+    {
+      "id": "lit-026",
+      "text": "Medieval literatures blend sacred and secular registers; Dante Alighieri's Divine Comedy foregrounds vernacular epic theology, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.88,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-027",
+      "text": "Medieval literatures blend sacred and secular registers; Geoffrey Chaucer's The Canterbury Tales foregrounds estates satire, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.94,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-028",
+      "text": "Medieval literatures blend sacred and secular registers; Marie de France's lais foregrounds courtly love debates, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.85,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-029",
+      "text": "Medieval literatures blend sacred and secular registers; Chrétien de Troyes's Arthurian romance foregrounds chivalric quests, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.96,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-030",
+      "text": "Medieval literatures blend sacred and secular registers; Snorri Sturluson's Prose Edda foregrounds Norse mythography, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.96,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-031",
+      "text": "Medieval literatures blend sacred and secular registers; Saga literature's Icelandic family conflict foregrounds oral prose, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.86,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-032",
+      "text": "Medieval literatures blend sacred and secular registers; Sir Gawain and the Green Knight's alliterative romance foregrounds temptation test, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.91,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-033",
+      "text": "Medieval literatures blend sacred and secular registers; William Langland's Piers Plowman foregrounds allegorical social vision, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.87,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-034",
+      "text": "Medieval literatures blend sacred and secular registers; Thomas Malory's Le Morte d'Arthur foregrounds print compilation, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.98,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-035",
+      "text": "Medieval literatures blend sacred and secular registers; The Tale of Genji's court life foregrounds early novel debate, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-036",
+      "text": "Medieval literatures blend sacred and secular registers; Sei Shōnagon's Pillow Book foregrounds Heian wit lists, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.86,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-037",
+      "text": "Medieval literatures blend sacred and secular registers; Murasaki Shikibu's psychological interior foregrounds women's writing, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.88,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-038",
+      "text": "Medieval literatures blend sacred and secular registers; One Thousand and One Nights's frame tale foregrounds global circulation, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.97,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-039",
+      "text": "Medieval literatures blend sacred and secular registers; Bhagavad Gita's dialogue on duty foregrounds philosophical poetry, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.91,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-040",
+      "text": "Medieval literatures blend sacred and secular registers; Rumi's Sufi poetry foregrounds translation traditions, informing how modern readers interpret manuscript variance and performance contexts.",
+      "confidence": 0.96,
+      "tags": [
+        "medieval",
+        "manuscript",
+        "poetry"
+      ]
+    },
+    {
+      "id": "lit-041",
+      "text": "Renaissance and early modern writing experiments with persona and nation; William Shakespeare's Hamlet showcases soliloquy interiority, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.94,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-042",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Christopher Marlowe's Doctor Faustus showcases overreacher tragedy, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.99,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-043",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Ben Jonson's Volpone showcases comedy of humours, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.93,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-044",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Miguel de Cervantes's Don Quixote showcases novel self-awareness, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.98,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-045",
+      "text": "Renaissance and early modern writing experiments with persona and nation; John Milton's Paradise Lost showcases epic theology, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.97,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-046",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Edmund Spenser's The Faerie Queene showcases allegorical romance, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.94,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-047",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Thomas More's Utopia showcases speculative politics, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.95,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-048",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Montaigne's Essays showcases early modern subjectivity, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.92,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-049",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Francesco Petrarca's sonnet sequences showcases love lyric templates, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.97,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-050",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Giovanni Boccaccio's The Decameron showcases frame novella, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.93,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-051",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Niccolò Machiavelli's The Prince showcases political realism, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.98,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-052",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Baldassare Castiglione's The Book of the Courtier showcases conduct literature, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.95,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-053",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Torquato Tasso's Jerusalem Delivered showcases crusade epic, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.92,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-054",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Ludovico Ariosto's Orlando Furioso showcases romance epic digression, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.89,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-055",
+      "text": "Renaissance and early modern writing experiments with persona and nation; Thomas Kyd's The Spanish Tragedy showcases revenge drama, shaping theater history and the rise of vernacular prestige.",
+      "confidence": 0.88,
+      "tags": [
+        "renaissance",
+        "drama",
+        "early-modern"
+      ]
+    },
+    {
+      "id": "lit-056",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Jonathan Swift's Gulliver's Travels advances satirical travelogue, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.94,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-057",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Daniel Defoe's Robinson Crusoe advances rise of the novel, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.96,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-058",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Samuel Johnson's Rasselas advances moral philosophical tale, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.92,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-059",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Voltaire's Candide advances philosophical satire, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.94,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-060",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Jean-Jacques Rousseau's Confessions advances autobiographical sincerity, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.89,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-061",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Denis Diderot's Jacques the Fatalist advances anti-novel play, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.86,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-062",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Henry Fielding's Tom Jones advances omniscient narration, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.89,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-063",
+      "text": "Enlightenment prose tests reason, sentiment, and social order; Laurence Sterne's Tristram Shandy advances experimental typography, influencing later debates about realism, irony, and the public sphere.",
+      "confidence": 0.89,
+      "tags": [
+        "enlightenment",
+        "prose",
+        "satire"
+      ]
+    },
+    {
+      "id": "lit-064",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Mary Shelley's Frankenstein channels gothic science, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.89,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-065",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Percy Bysshe Shelley's Prometheus Unbound channels radical idealism, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.93,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-066",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; John Keats's odes channels sensuous mortality, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.87,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-067",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Lord Byron's Childe Harold channels Byronic hero, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.88,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-068",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; William Wordsworth's Lyrical Ballads channels nature and common speech, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.95,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-069",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Samuel Taylor Coleridge's The Rime of the Ancient Mariner channels supernatural ballad, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.95,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-070",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; William Blake's Songs of Innocence and of Experience channels illuminated printing, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.86,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-071",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Johann Wolfgang von Goethe's Faust channels Romantic striving, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.91,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-072",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Victor Hugo's Les Misérables channels social epic, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.93,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-073",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Alexandre Dumas's The Count of Monte Cristo channels serial adventure, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.91,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-074",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Jane Austen's Pride and Prejudice channels courtship irony, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.88,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-075",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Sir Walter Scott's Waverley channels historical novel template, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.91,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-076",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; John Keats letters's aesthetic philosophy channels epistolary craft, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.98,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-077",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Emily Brontë's Wuthering Heights channels gothic moor intensity, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.93,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-078",
+      "text": "Romantic literature stresses emotion, nature, and individual vision; Charlotte Brontë's Jane Eyre channels governess autonomy, informing later modernist breaks with Victorian moral narration.",
+      "confidence": 0.95,
+      "tags": [
+        "romanticism",
+        "poetry",
+        "emotion"
+      ]
+    },
+    {
+      "id": "lit-079",
+      "text": "Victorian fiction maps industrial change and moral debate; Charles Dickens's Bleak House engages institutional critique, shaping serial reading habits and later adaptations for stage and screen.",
+      "confidence": 0.97,
+      "tags": [
+        "victorian",
+        "novel",
+        "britain"
+      ]
+    },
+    {
+      "id": "lit-080",
+      "text": "Victorian fiction maps industrial change and moral debate; George Eliot's Middlemarch engages provincial web novel, shaping serial reading habits and later adaptations for stage and screen.",
+      "confidence": 0.96,
+      "tags": [
+        "victorian",
+        "novel",
+        "britain"
+      ]
+    },
+    {
+      "id": "lit-081",
+      "text": "Victorian fiction maps industrial change and moral debate; Thomas Hardy's Tess of the d'Urbervilles engages fatalism and class, shaping serial reading habits and later adaptations for stage and screen.",
+      "confidence": 0.9,
+      "tags": [
+        "victorian",
+        "novel",
+        "britain"
+      ]
+    },
+    {
+      "id": "lit-082",
+      "text": "Victorian fiction maps industrial change and moral debate; Anthony Trollope's Barsetshire novels engages institutional realism, shaping serial reading habits and later adaptations for stage and screen.",
+      "confidence": 0.85,
+      "tags": [
+        "victorian",
+        "novel",
+        "britain"
+      ]
+    },
+    {
+      "id": "lit-083",
+      "text": "Victorian fiction maps industrial change and moral debate; Elizabeth Gaskell's North and South engages industrial conflict, shaping serial reading habits and later adaptations for stage and screen.",
+      "confidence": 0.9,
+      "tags": [
+        "victorian",
+        "novel",
+        "britain"
+      ]
+    },
+    {
+      "id": "lit-084",
+      "text": "Victorian fiction maps industrial change and moral debate; Charles Darwin readers's cultural evolution engages narrative time, shaping serial reading habits and later adaptations for stage and screen.",
+      "confidence": 0.96,
+      "tags": [
+        "victorian",
+        "novel",
+        "britain"
+      ]
+    },
+    {
+      "id": "lit-085",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Leo Tolstoy's War and Peace exemplifies historical panorama, influencing global modernism and translation priorities.",
+      "confidence": 0.97,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-086",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Fyodor Dostoevsky's Crime and Punishment exemplifies moral psychology, influencing global modernism and translation priorities.",
+      "confidence": 0.98,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-087",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Anton Chekhov's short plays and stories exemplifies subtextual realism, influencing global modernism and translation priorities.",
+      "confidence": 0.91,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-088",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Ivan Turgenev's Fathers and Sons exemplifies generational conflict, influencing global modernism and translation priorities.",
+      "confidence": 0.95,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-089",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Nikolai Gogol's Dead Souls exemplifies satirical absurdity, influencing global modernism and translation priorities.",
+      "confidence": 0.93,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-090",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Alexander Pushkin's Eugene Onegin exemplifies verse novel, influencing global modernism and translation priorities.",
+      "confidence": 0.93,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-091",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Mikhail Lermontov's A Hero of Our Time exemplifies Byronic Russian, influencing global modernism and translation priorities.",
+      "confidence": 0.88,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-092",
+      "text": "Russian literature intertwines philosophical depth with political pressure; Isaac Babel's Red Cavalry exemplifies lyrical violence, influencing global modernism and translation priorities.",
+      "confidence": 0.88,
+      "tags": [
+        "russian",
+        "novel",
+        "realism"
+      ]
+    },
+    {
+      "id": "lit-093",
+      "text": "American literature debates nation, race, and region; Mark Twain's Adventures of Huckleberry Finn foregrounds vernacular innovation, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.91,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-094",
+      "text": "American literature debates nation, race, and region; Herman Melville's Moby-Dick foregrounds metaphysical quest, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.85,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-095",
+      "text": "American literature debates nation, race, and region; Nathaniel Hawthorne's The Scarlet Letter foregrounds Puritan conscience, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.9,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-096",
+      "text": "American literature debates nation, race, and region; Edgar Allan Poe's detective and gothic foregrounds short story theory, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.95,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-097",
+      "text": "American literature debates nation, race, and region; Walt Whitman's Leaves of Grass foregrounds expansive democratic verse, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.91,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-098",
+      "text": "American literature debates nation, race, and region; Emily Dickinson's lyric compression foregrounds posthumous editing debates, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.87,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-099",
+      "text": "American literature debates nation, race, and region; Henry James's The Portrait of a Lady foregrounds psychological point of view, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.92,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-100",
+      "text": "American literature debates nation, race, and region; F. Scott Fitzgerald's The Great Gatsby foregrounds Jazz Age critique, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.87,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-101",
+      "text": "American literature debates nation, race, and region; Ernest Hemingway's The Sun Also Rises foregrounds sparse style ethics, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.94,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-102",
+      "text": "American literature debates nation, race, and region; William Faulkner's The Sound and the Fury foregrounds stream of consciousness, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.85,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-103",
+      "text": "American literature debates nation, race, and region; Toni Morrison's Beloved foregrounds memory and trauma, shaping syllabi and canon controversies in multicultural classrooms.",
+      "confidence": 0.91,
+      "tags": [
+        "american",
+        "canon",
+        "fiction"
+      ]
+    },
+    {
+      "id": "lit-104",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; James Joyce's Ulysses demonstrates stream interior monologue, informing later postcolonial and experimental lineages.",
+      "confidence": 0.93,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-105",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Virginia Woolf's Mrs Dalloway demonstrates daylong consciousness, informing later postcolonial and experimental lineages.",
+      "confidence": 0.85,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-106",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Marcel Proust's In Search of Lost Time demonstrates memory and time, informing later postcolonial and experimental lineages.",
+      "confidence": 0.94,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-107",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Franz Kafka's The Trial demonstrates absurd bureaucracy, informing later postcolonial and experimental lineages.",
+      "confidence": 0.87,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-108",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; T.S. Eliot's The Waste Land demonstrates fragmentary myth, informing later postcolonial and experimental lineages.",
+      "confidence": 0.91,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-109",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Ezra Pound's Cantos demonstrates modernist collage, informing later postcolonial and experimental lineages.",
+      "confidence": 0.86,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-110",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; William Carlos Williams's Paterson demonstrates local modernism, informing later postcolonial and experimental lineages.",
+      "confidence": 0.9,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-111",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Gertrude Stein's Tender Buttons demonstrates language experiments, informing later postcolonial and experimental lineages.",
+      "confidence": 0.88,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-112",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; D.H. Lawrence's Sons and Lovers demonstrates psychological realism, informing later postcolonial and experimental lineages.",
+      "confidence": 0.9,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-113",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Joseph Conrad's Heart of Darkness demonstrates colonial critique, informing later postcolonial and experimental lineages.",
+      "confidence": 0.96,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-114",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Katherine Mansfield's short modernist stories demonstrates moment epiphanies, informing later postcolonial and experimental lineages.",
+      "confidence": 0.9,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-115",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Samuel Beckett's Waiting for Godot demonstrates theater of the absurd, informing later postcolonial and experimental lineages.",
+      "confidence": 0.96,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-116",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Luigi Pirandello's Six Characters in Search of an Author demonstrates meta-theater, informing later postcolonial and experimental lineages.",
+      "confidence": 0.97,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-117",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Italo Svevo's Zeno's Conscience demonstrates unreliable confession, informing later postcolonial and experimental lineages.",
+      "confidence": 0.89,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-118",
+      "text": "Modernist writers fractured narrative and language to mirror modernity; Lu Xun's The True Story of Ah Q demonstrates national awakening, informing later postcolonial and experimental lineages.",
+      "confidence": 0.86,
+      "tags": [
+        "modernism",
+        "experiment",
+        "novel"
+      ]
+    },
+    {
+      "id": "lit-119",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Thomas Pynchon's Gravity's Rainbow explores paranoid systems, feeding academic theory and adaptation into new media.",
+      "confidence": 0.85,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-120",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Jorge Luis Borges's labyrinths and libraries explores metafictional puzzles, feeding academic theory and adaptation into new media.",
+      "confidence": 0.93,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-121",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Italo Calvino's If on a winter's night a traveler explores readerly play, feeding academic theory and adaptation into new media.",
+      "confidence": 0.99,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-122",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Don DeLillo's White Noise explores media saturation, feeding academic theory and adaptation into new media.",
+      "confidence": 0.9,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-123",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Salman Rushdie's Midnight's Children explores magic history, feeding academic theory and adaptation into new media.",
+      "confidence": 0.94,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-124",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Umberto Eco's The Name of the Rose explores semiotic mystery, feeding academic theory and adaptation into new media.",
+      "confidence": 0.96,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-125",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Angela Carter's The Bloody Chamber explores feminist fairy tales, feeding academic theory and adaptation into new media.",
+      "confidence": 0.94,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-126",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Margaret Atwood's The Handmaid's Tale explores speculative dystopia, feeding academic theory and adaptation into new media.",
+      "confidence": 0.96,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-127",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; Kurt Vonnegut's Slaughterhouse-Five explores time-shift satire, feeding academic theory and adaptation into new media.",
+      "confidence": 0.98,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-128",
+      "text": "Postmodern fiction foregrounds intertextuality and unstable narration; David Foster Wallace's Infinite Jest explores recursive culture, feeding academic theory and adaptation into new media.",
+      "confidence": 0.88,
+      "tags": [
+        "postmodernism",
+        "metafiction",
+        "theory"
+      ]
+    },
+    {
+      "id": "lit-129",
+      "text": "Magical realism blends the marvelous with political realism; Gabriel García Márquez's One Hundred Years of Solitude uses Macondo cycles, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.85,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-130",
+      "text": "Magical realism blends the marvelous with political realism; Isabel Allende's The House of the Spirits uses family saga, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.87,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-131",
+      "text": "Magical realism blends the marvelous with political realism; Mario Vargas Llosa's conversation novels uses political Peru, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.87,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-132",
+      "text": "Magical realism blends the marvelous with political realism; Laura Esquivel's Like Water for Chocolate uses food and emotion, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.94,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-133",
+      "text": "Magical realism blends the marvelous with political realism; Salman Rushdie's fabulation uses postcolonial myth, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.93,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-134",
+      "text": "Magical realism blends the marvelous with political realism; Alejo Carpentier's lo real maravilloso uses Caribbean history, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.88,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-135",
+      "text": "Magical realism blends the marvelous with political realism; Angela Carter's mythic surrealism uses feminist fabulation, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.95,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-136",
+      "text": "Magical realism blends the marvelous with political realism; Haruki Murakami's urban surreal quests uses global popularity, influencing translation markets and Nobel-era world literature debates.",
+      "confidence": 0.96,
+      "tags": [
+        "magical-realism",
+        "latin-america",
+        "narrative"
+      ]
+    },
+    {
+      "id": "lit-137",
+      "text": "Poetic forms constrain invention through pattern; the sonnet typically involves fourteen lines, with Petrarchan and Shakespearean offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.87,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-138",
+      "text": "Poetic forms constrain invention through pattern; the haiku typically involves seasonal brevity, with Japanese syllable pattern offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.94,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-139",
+      "text": "Poetic forms constrain invention through pattern; the villanelle typically involves refrain repetition, with obsessive return offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.95,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-140",
+      "text": "Poetic forms constrain invention through pattern; the sestina typically involves word permutation, with medieval complexity offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.87,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-141",
+      "text": "Poetic forms constrain invention through pattern; the ode typically involves public praise, with Horatian and Pindaric offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.96,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-142",
+      "text": "Poetic forms constrain invention through pattern; the elegy typically involves mourning form, with consolation movement offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.99,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-143",
+      "text": "Poetic forms constrain invention through pattern; the ballad typically involves quatrains and refrain, with oral storytelling offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.87,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-144",
+      "text": "Poetic forms constrain invention through pattern; the epistle typically involves verse letter, with Horatian voice offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.85,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-145",
+      "text": "Poetic forms constrain invention through pattern; the ghazal typically involves couplet autonomy, with Urdu tradition offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.89,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-146",
+      "text": "Poetic forms constrain invention through pattern; the free verse typically involves lineation freedom, with Whitman legacy offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.94,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-147",
+      "text": "Poetic forms constrain invention through pattern; the blank verse typically involves unrhymed iambic pentameter, with Shakespearean drama offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.98,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-148",
+      "text": "Poetic forms constrain invention through pattern; the terza rima typically involves interlocking tercets, with Dante chain offering teachers clear close-reading anchors across anthologies.",
+      "confidence": 0.91,
+      "tags": [
+        "poetry",
+        "form",
+        "craft"
+      ]
+    },
+    {
+      "id": "lit-149",
+      "text": "Literary devices shape interpretation at sentence and structure levels; metaphor works through implicit comparison, enabling conceptual mapping when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.95,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-150",
+      "text": "Literary devices shape interpretation at sentence and structure levels; simile works through explicit comparison, enabling like or as when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.86,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-151",
+      "text": "Literary devices shape interpretation at sentence and structure levels; irony works through meaning mismatch, enabling dramatic and situational when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.95,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-152",
+      "text": "Literary devices shape interpretation at sentence and structure levels; symbolism works through recurring image, enabling thematic condensation when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.94,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-153",
+      "text": "Literary devices shape interpretation at sentence and structure levels; foreshadowing works through future hints, enabling narrative suspense when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.86,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-154",
+      "text": "Literary devices shape interpretation at sentence and structure levels; allusion works through referential density, enabling reader competence when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.96,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-155",
+      "text": "Literary devices shape interpretation at sentence and structure levels; imagery works through sensory language, enabling mood construction when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.97,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-156",
+      "text": "Literary devices shape interpretation at sentence and structure levels; personification works through human traits to objects, enabling pathetic fallacy debates when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.93,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-157",
+      "text": "Literary devices shape interpretation at sentence and structure levels; hyperbole works through exaggeration, enabling comic or tragic scale when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.87,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-158",
+      "text": "Literary devices shape interpretation at sentence and structure levels; zeugma works through yoked grammar, enabling wit and compression when critics analyze tone, ideology, and reader positioning.",
+      "confidence": 0.99,
+      "tags": [
+        "devices",
+        "criticism",
+        "style"
+      ]
+    },
+    {
+      "id": "lit-159",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Rabindranath Tagore won in 1913, often cited for Bengali lyric modernity in world-literature syllabi.",
+      "confidence": 0.96,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-160",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; William Faulkner won in 1949, often cited for American modernist prose in world-literature syllabi.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-161",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Gabriel García Márquez won in 1982, often cited for magical realism global in world-literature syllabi.",
+      "confidence": 0.91,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-162",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Toni Morrison won in 1993, often cited for African American narrative in world-literature syllabi.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-163",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Kazuo Ishiguro won in 2017, often cited for memory and service in world-literature syllabi.",
+      "confidence": 0.92,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-164",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Alice Munro won in 2013, often cited for short story mastery in world-literature syllabi.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-165",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Orhan Pamuk won in 2006, often cited for Istanbul identity in world-literature syllabi.",
+      "confidence": 0.97,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-166",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Wislawa Szymborska won in 1996, often cited for philosophical lyric in world-literature syllabi.",
+      "confidence": 0.97,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-167",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Derek Walcott won in 1992, often cited for Caribbean epic in world-literature syllabi.",
+      "confidence": 0.86,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-168",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Svetlana Alexievich won in 2015, often cited for oral testimony collage in world-literature syllabi.",
+      "confidence": 0.98,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-169",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Annie Ernaux won in 2022, often cited for autofiction sociology in world-literature syllabi.",
+      "confidence": 0.94,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-170",
+      "text": "The Nobel Prize in Literature highlights institutional judgment amid translation politics; Ernest Hemingway won in 1954, often cited for understatement ethics in world-literature syllabi.",
+      "confidence": 0.97,
+      "tags": [
+        "nobel",
+        "prize",
+        "canon"
+      ]
+    },
+    {
+      "id": "lit-171",
+      "text": "Banned books debates test free expression against community norms; Ulysses faced obscenity trials, illustrating modernist censorship when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.95,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-172",
+      "text": "Banned books debates test free expression against community norms; Lolita faced moral controversy, illustrating aesthetic risk when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.91,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-173",
+      "text": "Banned books debates test free expression against community norms; The Satanic Verses faced religious offense, illustrating author safety when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.95,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-174",
+      "text": "Banned books debates test free expression against community norms; Doctor Zhivago faced Cold War suppression, illustrating samizdat when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.99,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-175",
+      "text": "Banned books debates test free expression against community norms; Animal Farm faced allegory bans, illustrating political satire when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.89,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-176",
+      "text": "Banned books debates test free expression against community norms; 1984 faced authoritarian fears, illustrating dystopian resonance when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.96,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-177",
+      "text": "Banned books debates test free expression against community norms; The Grapes of Wrath faced labor politics, illustrating regional bans when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.93,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-178",
+      "text": "Banned books debates test free expression against community norms; Beloved faced curriculum debates, illustrating difficult history when schools and states negotiate age-appropriate reading lists.",
+      "confidence": 0.92,
+      "tags": [
+        "banned",
+        "censorship",
+        "rights"
+      ]
+    },
+    {
+      "id": "lit-179",
+      "text": "Children's literature balances wonder with pedagogy; Beatrix Potter's Peter Rabbit offers anthropomorphic caution, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.91,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-180",
+      "text": "Children's literature balances wonder with pedagogy; A.A. Milne's Winnie-the-Pooh offers gentle philosophy, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.95,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-181",
+      "text": "Children's literature balances wonder with pedagogy; Roald Dahl's dark whimsy offers moral comeuppance, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.89,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-182",
+      "text": "Children's literature balances wonder with pedagogy; J.K. Rowling's Harry Potter offers serial worldbuilding, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.97,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-183",
+      "text": "Children's literature balances wonder with pedagogy; C.S. Lewis's Narnia offers allegorical fantasy, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.97,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-184",
+      "text": "Children's literature balances wonder with pedagogy; Lewis Carroll's Alice offers nonsense logic, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.86,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-185",
+      "text": "Children's literature balances wonder with pedagogy; Madeleine L'Engle's A Wrinkle in Time offers science fantasy, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.97,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-186",
+      "text": "Children's literature balances wonder with pedagogy; E.B. White's Charlotte's Web offers friendship elegy, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.88,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-187",
+      "text": "Children's literature balances wonder with pedagogy; Dr. Seuss's rhymed anapests offers beginner literacy, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.92,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-188",
+      "text": "Children's literature balances wonder with pedagogy; Philip Pullman's His Dark Materials offers secular fantasy debate, shaping early reading habits and adaptation franchises across global markets.",
+      "confidence": 0.94,
+      "tags": [
+        "children",
+        "fantasy",
+        "reading"
+      ]
+    },
+    {
+      "id": "lit-189",
+      "text": "Science fiction and fantasy map power, technology, and myth; Mary Shelley's Frankenstein advances science fiction origin debate, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.9,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-190",
+      "text": "Science fiction and fantasy map power, technology, and myth; Jules Verne's adventure speculation advances industrial optimism, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.85,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-191",
+      "text": "Science fiction and fantasy map power, technology, and myth; H.G. Wells's scientific romance advances social prophecy, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.97,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-192",
+      "text": "Science fiction and fantasy map power, technology, and myth; Isaac Asimov's Foundation advances psychohistory epic, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.88,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-193",
+      "text": "Science fiction and fantasy map power, technology, and myth; Ursula K. Le Guin's Earthsea advances anthropological fantasy, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.88,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-194",
+      "text": "Science fiction and fantasy map power, technology, and myth; Frank Herbert's Dune advances ecological worldbuilding, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.96,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-195",
+      "text": "Science fiction and fantasy map power, technology, and myth; Octavia Butler's Kindred advances time-travel slavery, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.9,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-196",
+      "text": "Science fiction and fantasy map power, technology, and myth; Terry Pratchett's Discworld advances satirical fantasy, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.97,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-197",
+      "text": "Science fiction and fantasy map power, technology, and myth; J.R.R. Tolkien's The Lord of the Rings advances secondary-world myth, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.95,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-198",
+      "text": "Science fiction and fantasy map power, technology, and myth; George R.R. Martin's A Song of Ice and Fire advances grim political fantasy, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.89,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-199",
+      "text": "Science fiction and fantasy map power, technology, and myth; N.K. Jemisin's Broken Earth advances geological magic systems, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.85,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    },
+    {
+      "id": "lit-200",
+      "text": "Science fiction and fantasy map power, technology, and myth; Liu Cixin's Three-Body Problem advances hard SF translation boom, anchoring genre awards, fandom conventions, and streaming adaptations.",
+      "confidence": 0.98,
+      "tags": [
+        "science-fiction",
+        "fantasy",
+        "speculative"
+      ]
+    }
+  ]
+}

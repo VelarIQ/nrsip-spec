@@ -1,0 +1,2290 @@
+{
+  "domain": "calendars_time",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "cal-001",
+      "text": "The Gregorian calendar, introduced in 1582 by Pope Gregory XIII, is the international civil calendar standard.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-002",
+      "text": "The Gregorian calendar has 12 months and an average year of 365.2425 days.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian"
+      ]
+    },
+    {
+      "id": "cal-003",
+      "text": "Months: January (31), February (28 or 29), March (31), April (30), May (31), June (30), July (31), August (31), September (30), October (31), November (30), December (31).",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "months"
+      ]
+    },
+    {
+      "id": "cal-004",
+      "text": "Gregorian leap-year rule: divisible by 4, except century years not divisible by 400.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "leap-year"
+      ]
+    },
+    {
+      "id": "cal-005",
+      "text": "2000 was a leap year (divisible by 400); 1900 was not (divisible by 100 but not 400).",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "leap-year"
+      ]
+    },
+    {
+      "id": "cal-006",
+      "text": "A common Gregorian year is 365 days; a leap year is 366 days with February 29 added.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "leap-year"
+      ]
+    },
+    {
+      "id": "cal-007",
+      "text": "Days of the week (Monday-first per ISO 8601): Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "days"
+      ]
+    },
+    {
+      "id": "cal-008",
+      "text": "ISO 8601 dates use YYYY-MM-DD; ISO weeks run Monday–Sunday.",
+      "confidence": 0.97,
+      "tags": [
+        "iso",
+        "standard"
+      ]
+    },
+    {
+      "id": "cal-009",
+      "text": "Quarters: Q1 = Jan–Mar, Q2 = Apr–Jun, Q3 = Jul–Sep, Q4 = Oct–Dec.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "quarter"
+      ]
+    },
+    {
+      "id": "cal-010",
+      "text": "The Julian calendar, introduced by Julius Caesar in 45 BCE, has a 365.25-day mean year.",
+      "confidence": 0.97,
+      "tags": [
+        "julian",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-011",
+      "text": "The Julian calendar adds a leap day every 4 years without exception, accumulating ~3 days per 400 years drift vs the tropical year.",
+      "confidence": 0.97,
+      "tags": [
+        "julian"
+      ]
+    },
+    {
+      "id": "cal-012",
+      "text": "As of 2026, the Julian calendar lags the Gregorian by 13 days; this will become 14 days in 2100.",
+      "confidence": 0.97,
+      "tags": [
+        "julian",
+        "offset"
+      ]
+    },
+    {
+      "id": "cal-013",
+      "text": "Catholic Europe adopted Gregorian in October 1582; Britain and colonies switched in September 1752.",
+      "confidence": 0.97,
+      "tags": [
+        "calendar",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-014",
+      "text": "Russia switched to the Gregorian calendar in February 1918; Greece in 1923.",
+      "confidence": 0.97,
+      "tags": [
+        "calendar",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-015",
+      "text": "The Eastern Orthodox liturgical calendar still uses the Julian for many religious observances.",
+      "confidence": 0.97,
+      "tags": [
+        "julian",
+        "religion"
+      ]
+    },
+    {
+      "id": "cal-016",
+      "text": "Julian Day Number (JDN) counts days since 12:00 UTC on January 1, 4713 BCE (proleptic Julian).",
+      "confidence": 0.97,
+      "tags": [
+        "julian-day",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "cal-017",
+      "text": "Modified Julian Date (MJD) = JD − 2,400,000.5; starts at midnight UT on November 17, 1858.",
+      "confidence": 0.97,
+      "tags": [
+        "julian-day",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "cal-018",
+      "text": "The Islamic (Hijri) calendar is purely lunar, with 12 months totaling 354 or 355 days per year.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "lunar"
+      ]
+    },
+    {
+      "id": "cal-019",
+      "text": "Hijri year 1 began on July 16, 622 CE in the Julian calendar (the Hegira).",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-020",
+      "text": "Islamic months: Muharram, Safar, Rabi' al-Awwal, Rabi' al-Thani, Jumada al-Ula, Jumada al-Thani, Rajab, Sha'ban, Ramadan, Shawwal, Dhu al-Qi'dah, Dhu al-Hijjah.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "months"
+      ]
+    },
+    {
+      "id": "cal-021",
+      "text": "Ramadan is the 9th Islamic month, observed with daytime fasting (Sawm).",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "ramadan"
+      ]
+    },
+    {
+      "id": "cal-022",
+      "text": "Eid al-Fitr marks the end of Ramadan on 1 Shawwal.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-023",
+      "text": "Eid al-Adha (Festival of Sacrifice) falls on 10 Dhu al-Hijjah, marking the end of Hajj.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-024",
+      "text": "The Islamic year drifts ~11 days earlier each Gregorian year because lunar year < solar year.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic"
+      ]
+    },
+    {
+      "id": "cal-025",
+      "text": "Hajj pilgrimage occurs 8–13 Dhu al-Hijjah and is one of the Five Pillars of Islam.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "pilgrimage"
+      ]
+    },
+    {
+      "id": "cal-026",
+      "text": "The Hebrew calendar is lunisolar with 12 months in common years and 13 in leap years (Adar I added).",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "lunisolar"
+      ]
+    },
+    {
+      "id": "cal-027",
+      "text": "A 19-year Metonic cycle determines Hebrew leap years: years 3, 6, 8, 11, 14, 17, 19.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "metonic"
+      ]
+    },
+    {
+      "id": "cal-028",
+      "text": "Hebrew year 5786 begins at sunset of September 18, 2025 (Rosh Hashanah).",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "rosh-hashanah"
+      ]
+    },
+    {
+      "id": "cal-029",
+      "text": "Months: Nisan, Iyar, Sivan, Tammuz, Av, Elul, Tishrei, Cheshvan, Kislev, Tevet, Shevat, Adar.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "months"
+      ]
+    },
+    {
+      "id": "cal-030",
+      "text": "Yom Kippur (Day of Atonement) falls on 10 Tishrei, the holiest day in Judaism.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-031",
+      "text": "Hanukkah is an 8-day festival starting 25 Kislev.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-032",
+      "text": "Passover (Pesach) begins on 15 Nisan and lasts 7 days (8 in the Diaspora).",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-033",
+      "text": "Sukkot begins 15 Tishrei and lasts 7 days, followed by Shemini Atzeret/Simchat Torah.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-034",
+      "text": "Purim is celebrated on 14 Adar (15 Adar in walled cities, called Shushan Purim).",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-035",
+      "text": "Shabbat (the Jewish Sabbath) runs from sunset Friday to nightfall Saturday.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "weekly"
+      ]
+    },
+    {
+      "id": "cal-036",
+      "text": "Hindu calendars are largely lunisolar with regional variants (Vikram Samvat, Shaka Samvat, Saka, etc.).",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "lunisolar"
+      ]
+    },
+    {
+      "id": "cal-037",
+      "text": "Vikram Samvat begins in 57 BCE and is widely used in India and Nepal.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "vikram"
+      ]
+    },
+    {
+      "id": "cal-038",
+      "text": "Saka Samvat (national calendar of India) begins in 78 CE and was adopted in 1957 for civil use.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "saka"
+      ]
+    },
+    {
+      "id": "cal-039",
+      "text": "The Indian National Calendar (Saka) months: Chaitra, Vaishakha, Jyaistha, Asadha, Sravana, Bhadra, Asvina, Kartika, Agrahayana, Pausa, Magha, Phalguna.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "months"
+      ]
+    },
+    {
+      "id": "cal-040",
+      "text": "Diwali (Deepavali) falls on the new-moon day of Kartik (October–November Gregorian).",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-041",
+      "text": "Holi, the festival of colors, is celebrated on the full moon of Phalguna.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-042",
+      "text": "Navaratri spans nine nights honoring Devi; culminates in Vijayadashami / Dussehra.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-043",
+      "text": "Krishna Janmashtami is celebrated on the 8th day of Krishna Paksha in Bhadrapada.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-044",
+      "text": "Maha Shivaratri occurs on the 13th/14th night of Krishna Paksha in Phalguna.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-045",
+      "text": "The Chinese calendar is lunisolar; months follow the moon, intercalary months keep alignment with solar year.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "lunisolar"
+      ]
+    },
+    {
+      "id": "cal-046",
+      "text": "Chinese New Year (Spring Festival) falls between January 21 and February 20 in the Gregorian calendar.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-047",
+      "text": "The 12 Chinese zodiac animals cycle yearly: Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, Pig.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "zodiac"
+      ]
+    },
+    {
+      "id": "cal-048",
+      "text": "Chinese zodiac uses 60-year sexagenary cycle pairing 10 Heavenly Stems with 12 Earthly Branches.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "zodiac"
+      ]
+    },
+    {
+      "id": "cal-049",
+      "text": "Mid-Autumn Festival (Zhongqiu) is on 15th day of the 8th lunar month.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-050",
+      "text": "Dragon Boat Festival is on 5th day of the 5th lunar month.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-051",
+      "text": "Qingming (Tomb-Sweeping Day) falls around April 4–6 Gregorian.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-052",
+      "text": "Buddhist calendars vary by tradition; many begin in 543 BCE (parinirvana of the Buddha).",
+      "confidence": 0.97,
+      "tags": [
+        "buddhist",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-053",
+      "text": "Vesak (Buddha's birthday) is observed on a full moon in April–May; in 2026 it falls on May 31.",
+      "confidence": 0.97,
+      "tags": [
+        "buddhist",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-054",
+      "text": "Thai solar Buddhist calendar is offset from Gregorian by +543 years; year 2026 CE = BE 2569.",
+      "confidence": 0.97,
+      "tags": [
+        "buddhist",
+        "thai"
+      ]
+    },
+    {
+      "id": "cal-055",
+      "text": "Iranian (Persian Solar Hijri) calendar starts at the vernal equinox; year 1404 begins March 21, 2025.",
+      "confidence": 0.97,
+      "tags": [
+        "iranian",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-056",
+      "text": "Bahá'í calendar has 19 months of 19 days plus 4 or 5 intercalary days (Ayyám-i-Há).",
+      "confidence": 0.97,
+      "tags": [
+        "bahai",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-057",
+      "text": "Ethiopian calendar has 13 months (12 of 30 days + Pagumē of 5 or 6 days); ~7–8 years behind Gregorian.",
+      "confidence": 0.97,
+      "tags": [
+        "ethiopian",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-058",
+      "text": "Coptic calendar shares structure with Ethiopian; year begins September 11 (Tout 1).",
+      "confidence": 0.97,
+      "tags": [
+        "coptic",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-059",
+      "text": "Mayan Long Count counts days since August 11, 3114 BCE; Tzolk'in is 260 days, Haab' is 365 days.",
+      "confidence": 0.97,
+      "tags": [
+        "mayan",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-060",
+      "text": "UTC (Coordinated Universal Time) is the world's primary time standard.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "utc"
+      ]
+    },
+    {
+      "id": "cal-061",
+      "text": "UTC differs from TAI (International Atomic Time) by an integer number of leap seconds (currently 37 s as of 2024).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "atomic"
+      ]
+    },
+    {
+      "id": "cal-062",
+      "text": "GMT (Greenwich Mean Time) is the local time at the Royal Observatory in Greenwich; commonly equated with UTC for civil use.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "gmt"
+      ]
+    },
+    {
+      "id": "cal-063",
+      "text": "Time zones are conventionally written UTC±HH:MM; e.g., UTC−5:00 (Eastern Standard Time).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-064",
+      "text": "UTC−12:00 (Baker Island) is the westernmost civil time zone; UTC+14:00 (Line Islands, Kiribati) is easternmost.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-065",
+      "text": "Time zones using non-hour offsets include UTC+5:30 (India IST), UTC+5:45 (Nepal NPT), UTC+12:45 (Chatham Islands NZ).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-066",
+      "text": "PST = UTC−8; PDT = UTC−7 (US Pacific).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-067",
+      "text": "MST = UTC−7; MDT = UTC−6 (US Mountain).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-068",
+      "text": "CST (US Central) = UTC−6; CDT = UTC−5.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-069",
+      "text": "EST = UTC−5; EDT = UTC−4 (US Eastern).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-070",
+      "text": "AKST = UTC−9; AKDT = UTC−8 (US Alaska).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-071",
+      "text": "HST = UTC−10 (Hawaii; no DST observed).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-072",
+      "text": "UTC+0 includes London (GMT/BST), Lisbon, Reykjavik, Dakar.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-073",
+      "text": "CET (Central European Time) = UTC+1; CEST = UTC+2 (Berlin, Paris, Madrid, Rome).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "eu"
+      ]
+    },
+    {
+      "id": "cal-074",
+      "text": "EET (Eastern European Time) = UTC+2; EEST = UTC+3 (Athens, Helsinki, Bucharest).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "eu"
+      ]
+    },
+    {
+      "id": "cal-075",
+      "text": "MSK (Moscow) = UTC+3 (no DST since 2011).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "russia"
+      ]
+    },
+    {
+      "id": "cal-076",
+      "text": "GST (Gulf Standard Time) = UTC+4 (Dubai, Abu Dhabi).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-077",
+      "text": "IST (India) = UTC+5:30 (Mumbai, Delhi, Bangalore).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "india"
+      ]
+    },
+    {
+      "id": "cal-078",
+      "text": "PKT (Pakistan) = UTC+5; BST (Bangladesh) = UTC+6; ICT (Indochina) = UTC+7.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-079",
+      "text": "CST (China Standard Time) = UTC+8 (Beijing, Shanghai, Hong Kong, Singapore, Manila).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "asia"
+      ]
+    },
+    {
+      "id": "cal-080",
+      "text": "JST (Japan) = UTC+9; KST (Korea) = UTC+9.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "asia"
+      ]
+    },
+    {
+      "id": "cal-081",
+      "text": "AEST = UTC+10; AEDT = UTC+11 (Sydney, Melbourne).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "australia"
+      ]
+    },
+    {
+      "id": "cal-082",
+      "text": "ACST = UTC+9:30 (Adelaide, Darwin); ACDT = UTC+10:30.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "australia"
+      ]
+    },
+    {
+      "id": "cal-083",
+      "text": "AWST = UTC+8 (Perth, Western Australia; no DST).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "australia"
+      ]
+    },
+    {
+      "id": "cal-084",
+      "text": "NZST = UTC+12; NZDT = UTC+13 (Auckland, Wellington).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "newzealand"
+      ]
+    },
+    {
+      "id": "cal-085",
+      "text": "SST (Samoa Standard Time) = UTC−11; AST (Atlantic) = UTC−4; NST (Newfoundland) = UTC−3:30.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "cal-086",
+      "text": "BRT (Brasília) = UTC−3; ART (Argentina) = UTC−3 (no DST).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "south-america"
+      ]
+    },
+    {
+      "id": "cal-087",
+      "text": "Chile uses CLT/CLST (UTC−4/−3); CL Easter Island UTC−6/−5.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "south-america"
+      ]
+    },
+    {
+      "id": "cal-088",
+      "text": "South Africa SAST = UTC+2 (no DST); WAT (West Africa) = UTC+1.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "africa"
+      ]
+    },
+    {
+      "id": "cal-089",
+      "text": "Iran Standard Time IRST = UTC+3:30; IRDT = UTC+4:30 (DST eliminated 2022).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "iran"
+      ]
+    },
+    {
+      "id": "cal-090",
+      "text": "US Daylight Saving Time begins second Sunday of March and ends first Sunday of November.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-091",
+      "text": "EU Daylight Saving Time runs last Sunday of March to last Sunday of October.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "eu"
+      ]
+    },
+    {
+      "id": "cal-092",
+      "text": "UK BST (British Summer Time) follows EU rules: last Sunday March to last Sunday October.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "uk"
+      ]
+    },
+    {
+      "id": "cal-093",
+      "text": "Most of Australia observes DST first Sunday of October to first Sunday of April; QLD, NT, WA do not.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "australia"
+      ]
+    },
+    {
+      "id": "cal-094",
+      "text": "Russia abolished DST in 2011; Turkey in 2016; Iran in 2022.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-095",
+      "text": "Hawaii, most of Arizona, and US territories do not observe DST.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-096",
+      "text": "Equatorial countries generally do not observe DST due to minimal seasonal daylight variation.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "fact"
+      ]
+    },
+    {
+      "id": "cal-097",
+      "text": "The International Date Line roughly follows the 180° meridian, with deviations around national boundaries.",
+      "confidence": 0.97,
+      "tags": [
+        "date-line"
+      ]
+    },
+    {
+      "id": "cal-098",
+      "text": "Crossing the date line westward adds a day; eastward subtracts a day.",
+      "confidence": 0.97,
+      "tags": [
+        "date-line"
+      ]
+    },
+    {
+      "id": "cal-099",
+      "text": "Samoa moved west of the date line in December 2011, skipping December 30.",
+      "confidence": 0.97,
+      "tags": [
+        "date-line",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-100",
+      "text": "Kiribati's Line Islands (UTC+14) are the first inhabited locations to enter a new day.",
+      "confidence": 0.97,
+      "tags": [
+        "date-line",
+        "kiribati"
+      ]
+    },
+    {
+      "id": "cal-101",
+      "text": "TAI (International Atomic Time) is computed from over 400 atomic clocks worldwide.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "atomic"
+      ]
+    },
+    {
+      "id": "cal-102",
+      "text": "UTC = TAI − 37 s (as of 2017; constant until next leap second).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "utc",
+        "atomic"
+      ]
+    },
+    {
+      "id": "cal-103",
+      "text": "A leap second is occasionally inserted into UTC to keep it within 0.9 s of UT1 (Earth rotation time).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "leap-second"
+      ]
+    },
+    {
+      "id": "cal-104",
+      "text": "The CGPM voted in 2022 to abolish the leap second by 2035.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "leap-second",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-105",
+      "text": "Unix time is seconds since 1970-01-01T00:00:00Z, ignoring leap seconds.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "unix"
+      ]
+    },
+    {
+      "id": "cal-106",
+      "text": "32-bit signed Unix time overflows on 2038-01-19T03:14:07Z (the Y2038 problem).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "unix"
+      ]
+    },
+    {
+      "id": "cal-107",
+      "text": "New Year's Day is celebrated on January 1 in Gregorian calendar.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-108",
+      "text": "Valentine's Day is February 14.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-109",
+      "text": "International Women's Day is March 8.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-110",
+      "text": "Earth Day is observed on April 22.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-111",
+      "text": "Labour Day (International Workers' Day) is May 1.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-112",
+      "text": "United Nations Day is October 24.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-113",
+      "text": "Halloween is October 31, originating from Celtic Samhain.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "western"
+      ]
+    },
+    {
+      "id": "cal-114",
+      "text": "All Saints' Day is November 1; All Souls' Day November 2.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "christian"
+      ]
+    },
+    {
+      "id": "cal-115",
+      "text": "Christmas Day is December 25 in Western traditions; January 7 in Eastern Orthodox using Julian calendar.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "christian"
+      ]
+    },
+    {
+      "id": "cal-116",
+      "text": "Christmas Eve is December 24; Boxing Day December 26 (UK, Commonwealth).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "christian"
+      ]
+    },
+    {
+      "id": "cal-117",
+      "text": "Easter is the first Sunday after the first ecclesiastical full moon on/after March 21; can fall March 22–April 25.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "christian"
+      ]
+    },
+    {
+      "id": "cal-118",
+      "text": "Good Friday is the Friday before Easter Sunday; Easter Monday is the day after.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "christian"
+      ]
+    },
+    {
+      "id": "cal-119",
+      "text": "Lent is the 40-day period (excluding Sundays) from Ash Wednesday to Holy Saturday.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "lent"
+      ]
+    },
+    {
+      "id": "cal-120",
+      "text": "Advent begins the fourth Sunday before Christmas Day.",
+      "confidence": 0.97,
+      "tags": [
+        "christian"
+      ]
+    },
+    {
+      "id": "cal-121",
+      "text": "US Independence Day is July 4 (1776).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-122",
+      "text": "US Thanksgiving is the fourth Thursday of November.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-123",
+      "text": "US Memorial Day is the last Monday of May; Labor Day is first Monday of September.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-124",
+      "text": "US Martin Luther King Jr. Day is the third Monday of January.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-125",
+      "text": "US Presidents' Day is the third Monday of February.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-126",
+      "text": "US Juneteenth (Emancipation Day) is June 19; federal holiday since 2021.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-127",
+      "text": "Canada Day is July 1.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "canada"
+      ]
+    },
+    {
+      "id": "cal-128",
+      "text": "Canadian Thanksgiving is the second Monday of October.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "canada"
+      ]
+    },
+    {
+      "id": "cal-129",
+      "text": "Mexican Independence Day is September 16; Cinco de Mayo (May 5) commemorates the 1862 Battle of Puebla.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "mexico"
+      ]
+    },
+    {
+      "id": "cal-130",
+      "text": "Brazil Independence Day is September 7 (1822).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "brazil"
+      ]
+    },
+    {
+      "id": "cal-131",
+      "text": "Bastille Day (French National Day) is July 14.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "france"
+      ]
+    },
+    {
+      "id": "cal-132",
+      "text": "Germany Unity Day is October 3 (1990).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "germany"
+      ]
+    },
+    {
+      "id": "cal-133",
+      "text": "UK St. George's Day is April 23; St. Andrew's Day November 30 (Scotland); St. Patrick's Day March 17 (Ireland).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "uk"
+      ]
+    },
+    {
+      "id": "cal-134",
+      "text": "Australia Day is January 26; ANZAC Day April 25.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "australia"
+      ]
+    },
+    {
+      "id": "cal-135",
+      "text": "New Zealand Waitangi Day is February 6.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "newzealand"
+      ]
+    },
+    {
+      "id": "cal-136",
+      "text": "South Africa Freedom Day is April 27 (1994).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "cal-137",
+      "text": "India Republic Day is January 26; Independence Day August 15 (1947); Gandhi Jayanti October 2.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "india"
+      ]
+    },
+    {
+      "id": "cal-138",
+      "text": "Pakistan Independence Day is August 14 (1947).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "pakistan"
+      ]
+    },
+    {
+      "id": "cal-139",
+      "text": "China National Day is October 1 (1949).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "china"
+      ]
+    },
+    {
+      "id": "cal-140",
+      "text": "Japan Constitution Memorial Day is May 3; Showa Day April 29; Children's Day May 5; Marine Day third Monday of July.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "japan"
+      ]
+    },
+    {
+      "id": "cal-141",
+      "text": "Korea Liberation Day is August 15 (1945, both Koreas).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "korea"
+      ]
+    },
+    {
+      "id": "cal-142",
+      "text": "Russia Day is June 12.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "russia"
+      ]
+    },
+    {
+      "id": "cal-143",
+      "text": "Israel Independence Day (Yom Ha'atzmaut) is on 5 Iyar (Hebrew calendar).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "israel"
+      ]
+    },
+    {
+      "id": "cal-144",
+      "text": "Saudi Arabia National Day is September 23.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "cal-145",
+      "text": "UAE National Day is December 2 (1971).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "uae"
+      ]
+    },
+    {
+      "id": "cal-146",
+      "text": "Singapore National Day is August 9 (1965).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "singapore"
+      ]
+    },
+    {
+      "id": "cal-147",
+      "text": "Malaysia Day is September 16; Hari Merdeka August 31.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "malaysia"
+      ]
+    },
+    {
+      "id": "cal-148",
+      "text": "Vietnam National Day is September 2 (1945).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "vietnam"
+      ]
+    },
+    {
+      "id": "cal-149",
+      "text": "Indonesia Independence Day is August 17 (1945).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "indonesia"
+      ]
+    },
+    {
+      "id": "cal-150",
+      "text": "Argentina Independence Day is July 9 (1816).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "argentina"
+      ]
+    },
+    {
+      "id": "cal-151",
+      "text": "Bicentennial Day examples: USA 1976, Argentina 2010, Australia 1988.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-152",
+      "text": "Lunar New Year is celebrated across East/Southeast Asia (China, Vietnam Tết, Korea Seollal).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "asia"
+      ]
+    },
+    {
+      "id": "cal-153",
+      "text": "Chuseok (Korean harvest festival) falls on 15th day of 8th lunar month.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "korea"
+      ]
+    },
+    {
+      "id": "cal-154",
+      "text": "Tihar/Deepawali in Nepal occurs in the lunar month of Kartik.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "nepal"
+      ]
+    },
+    {
+      "id": "cal-155",
+      "text": "Songkran (Thai New Year) is observed April 13–15.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "thailand"
+      ]
+    },
+    {
+      "id": "cal-156",
+      "text": "Cambodian Choul Chnam Thmey (New Year) is April 13–16.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "cambodia"
+      ]
+    },
+    {
+      "id": "cal-157",
+      "text": "Nowruz (Persian New Year) is observed at the vernal equinox, around March 20–21.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "iran"
+      ]
+    },
+    {
+      "id": "cal-158",
+      "text": "Day of the Dead (Día de los Muertos) is November 1–2 in Mexico.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "mexico"
+      ]
+    },
+    {
+      "id": "cal-159",
+      "text": "Saint Lucia's Day is December 13 (Sweden, Scandinavia).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "sweden"
+      ]
+    },
+    {
+      "id": "cal-160",
+      "text": "Noon (12:00) is solar midday at the local meridian; midnight is 00:00.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "fact"
+      ]
+    },
+    {
+      "id": "cal-161",
+      "text": "AM (ante meridiem) precedes noon; PM (post meridiem) follows noon.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "fact"
+      ]
+    },
+    {
+      "id": "cal-162",
+      "text": "Military / 24-hour clock: 00:00 to 23:59; 13:00 = 1 PM, 23:00 = 11 PM.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "fact"
+      ]
+    },
+    {
+      "id": "cal-163",
+      "text": "Equinoxes: vernal ~March 20, autumnal ~September 22 (Northern Hemisphere).",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-164",
+      "text": "Solstices: summer ~June 21, winter ~December 21 (Northern Hemisphere).",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-165",
+      "text": "Earth orbits the Sun in 365.256 days (sidereal year).",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-166",
+      "text": "Lunar synodic month (new moon to new moon) ≈ 29.530589 days.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-167",
+      "text": "Lunar sidereal month ≈ 27.321661 days.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-168",
+      "text": "Saros cycle (eclipse repeat) ≈ 18 years 11.3 days.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-169",
+      "text": "Metonic cycle (19 solar years ≈ 235 lunar months) reconciles lunar and solar calendars.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-170",
+      "text": "Easter date in Western Christianity uses Gregorian computus; Eastern uses Julian computus.",
+      "confidence": 0.97,
+      "tags": [
+        "religion",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-171",
+      "text": "Rosh Hashanah cannot fall on Sunday, Wednesday, or Friday (rule 'lo ADU rosh').",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-172",
+      "text": "Purim Katan occurs in 14 Adar I during Hebrew leap years.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-173",
+      "text": "Tropical year drift: ~25.79 minutes shorter than Julian year accumulates 1 day per 128 years.",
+      "confidence": 0.97,
+      "tags": [
+        "astronomy",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-174",
+      "text": "Gregorian calendar accuracy: 1 day error in ~3,030 years.",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "fact"
+      ]
+    },
+    {
+      "id": "cal-175",
+      "text": "Easter date computation uses Gauss's algorithm or Meeus' adaptation; depends on Paschal Full Moon.",
+      "confidence": 0.97,
+      "tags": [
+        "religion",
+        "easter"
+      ]
+    },
+    {
+      "id": "cal-176",
+      "text": "Western Easter dates 2026: April 5; Eastern Orthodox Easter 2026: April 12.",
+      "confidence": 0.97,
+      "tags": [
+        "religion",
+        "easter"
+      ]
+    },
+    {
+      "id": "cal-177",
+      "text": "Ramadan 2026 begins approximately February 18 (subject to moon sighting).",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "ramadan"
+      ]
+    },
+    {
+      "id": "cal-178",
+      "text": "Eid al-Fitr 2026: ~March 20 (subject to local moon sighting).",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-179",
+      "text": "Eid al-Adha 2026: ~May 27.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-180",
+      "text": "Hajj 2026: ~May 24–29.",
+      "confidence": 0.97,
+      "tags": [
+        "islamic",
+        "pilgrimage"
+      ]
+    },
+    {
+      "id": "cal-181",
+      "text": "Diwali 2026 falls on November 8.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-182",
+      "text": "Holi 2026: March 4 (Holika Dahan March 3).",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-183",
+      "text": "Chinese New Year 2026: February 17 (Year of the Horse).",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-184",
+      "text": "Chinese New Year 2027: February 6 (Year of the Goat).",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-185",
+      "text": "Lunar New Year (Vietnamese Tết) 2026: February 17.",
+      "confidence": 0.97,
+      "tags": [
+        "vietnamese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-186",
+      "text": "Korean Lunar New Year (Seollal) 2026: February 17.",
+      "confidence": 0.97,
+      "tags": [
+        "korean",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-187",
+      "text": "Mid-Autumn Festival 2026: September 25.",
+      "confidence": 0.97,
+      "tags": [
+        "chinese",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-188",
+      "text": "Yom Kippur 2026 begins at sunset September 20.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-189",
+      "text": "Hanukkah 2026 begins at sunset December 4.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-190",
+      "text": "Passover 2026 begins at sunset April 1.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-191",
+      "text": "Rosh Hashanah 2026 begins at sunset September 11.",
+      "confidence": 0.97,
+      "tags": [
+        "hebrew",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-192",
+      "text": "Hindu Navratri (Sharad) 2026: October 11–20.",
+      "confidence": 0.97,
+      "tags": [
+        "hindu",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-193",
+      "text": "BST stands for both British Summer Time (UTC+1) and Bangladesh Standard Time (UTC+6); context disambiguates.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "abbreviation"
+      ]
+    },
+    {
+      "id": "cal-194",
+      "text": "CST is ambiguous: US Central (UTC−6), China (UTC+8), Cuba (UTC−5).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "abbreviation"
+      ]
+    },
+    {
+      "id": "cal-195",
+      "text": "IST: India (UTC+5:30), Israel (UTC+2/+3 with DST), Irish (UTC+0/+1).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "abbreviation"
+      ]
+    },
+    {
+      "id": "cal-196",
+      "text": "ISO week starts on Monday; week 1 contains the first Thursday of the year.",
+      "confidence": 0.97,
+      "tags": [
+        "iso",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-197",
+      "text": "ISO 8601 ordinal date: YYYY-DDD where DDD is day of year.",
+      "confidence": 0.97,
+      "tags": [
+        "iso",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-198",
+      "text": "ISO duration format: P[n]Y[n]M[n]DT[n]H[n]M[n]S; e.g., P3Y6M4DT12H30M5S.",
+      "confidence": 0.97,
+      "tags": [
+        "iso",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-199",
+      "text": "RFC 3339 is a profile of ISO 8601 used in many APIs (e.g., 2026-04-18T15:00:00Z).",
+      "confidence": 0.97,
+      "tags": [
+        "iso",
+        "calendar"
+      ]
+    },
+    {
+      "id": "cal-200",
+      "text": "French Revolutionary Calendar (1793–1805) had 12 months of 30 days plus 5–6 complementary days.",
+      "confidence": 0.97,
+      "tags": [
+        "french",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-201",
+      "text": "Soviet calendar reform (1929–1940) experimented with 5- and 6-day weeks.",
+      "confidence": 0.97,
+      "tags": [
+        "soviet",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-202",
+      "text": "Roman calendar started on March; January and February were added by Numa Pompilius.",
+      "confidence": 0.97,
+      "tags": [
+        "roman",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-203",
+      "text": "Julian calendar reform (45 BCE) added the leap day every 4 years.",
+      "confidence": 0.97,
+      "tags": [
+        "roman",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-204",
+      "text": "Pope Gregory XIII removed 10 days in October 1582 (Oct 4 was followed by Oct 15).",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-205",
+      "text": "UK adopted Gregorian September 1752, removing 11 days (Sep 2 followed by Sep 14).",
+      "confidence": 0.97,
+      "tags": [
+        "gregorian",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-206",
+      "text": "Indian Standard Time (IST) = UTC+5:30 spans entire country though geographically wide.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "india"
+      ]
+    },
+    {
+      "id": "cal-207",
+      "text": "China uses single time zone (CST = UTC+8) despite spanning 5 geographical zones.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "china"
+      ]
+    },
+    {
+      "id": "cal-208",
+      "text": "Russia spans 11 time zones from UTC+2 (Kaliningrad) to UTC+12 (Kamchatka).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "russia"
+      ]
+    },
+    {
+      "id": "cal-209",
+      "text": "USA and dependencies span 11 time zones including UTC−12 (Baker Island, uninhabited) to UTC+12 (Wake Island).",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-210",
+      "text": "Australia has three main time zones: AWST UTC+8, ACST UTC+9:30, AEST UTC+10.",
+      "confidence": 0.97,
+      "tags": [
+        "time-zone",
+        "australia"
+      ]
+    },
+    {
+      "id": "cal-211",
+      "text": "DST first widely adopted during WWI (Germany 1916).",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "history"
+      ]
+    },
+    {
+      "id": "cal-212",
+      "text": "US Uniform Time Act of 1966 standardized DST nationally.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-213",
+      "text": "Energy Policy Act of 2005 extended US DST starting 2007 (March to November).",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "us"
+      ]
+    },
+    {
+      "id": "cal-214",
+      "text": "EU agreed in 2019 to abolish DST but implementation deferred indefinitely.",
+      "confidence": 0.97,
+      "tags": [
+        "dst",
+        "eu"
+      ]
+    },
+    {
+      "id": "cal-215",
+      "text": "Mother's Day (US, AU, Canada, etc.) is second Sunday of May; UK Mothering Sunday is fourth Sunday of Lent.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-216",
+      "text": "Father's Day (US, UK, Canada, etc.) is third Sunday of June.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-217",
+      "text": "World Pride Month is June (commemorating Stonewall 1969).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-218",
+      "text": "World Press Freedom Day is May 3.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-219",
+      "text": "World Health Day is April 7.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-220",
+      "text": "International Day of Peace is September 21.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-221",
+      "text": "World Wildlife Day is March 3.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-222",
+      "text": "World Water Day is March 22.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-223",
+      "text": "International Day of the Girl is October 11; Boys is November 19.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "global"
+      ]
+    },
+    {
+      "id": "cal-224",
+      "text": "Vesak (Buddha's Day) is observed on full-moon day of Vesakha (April–May).",
+      "confidence": 0.97,
+      "tags": [
+        "buddhist",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-225",
+      "text": "Bodhi Day (Buddha's enlightenment) is December 8 (Mahayana traditions).",
+      "confidence": 0.97,
+      "tags": [
+        "buddhist",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-226",
+      "text": "Pentecost (Christian) is 50 days after Easter Sunday.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-227",
+      "text": "Advent has 4 Sundays leading up to Christmas.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-228",
+      "text": "Epiphany (Three Kings Day) is January 6.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-229",
+      "text": "Mardi Gras / Shrove Tuesday precedes Ash Wednesday.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-230",
+      "text": "Palm Sunday is the Sunday before Easter.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-231",
+      "text": "Maundy Thursday is the Thursday before Easter.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-232",
+      "text": "Candlemas (Presentation of Jesus) is February 2.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-233",
+      "text": "Annunciation is March 25 (Lady Day).",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-234",
+      "text": "Assumption of Mary is August 15.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-235",
+      "text": "Feast of the Immaculate Conception is December 8.",
+      "confidence": 0.97,
+      "tags": [
+        "christian",
+        "holiday"
+      ]
+    },
+    {
+      "id": "cal-236",
+      "text": "UNIX epoch = 1970-01-01T00:00:00Z; widely used base for time computations.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "unix"
+      ]
+    },
+    {
+      "id": "cal-237",
+      "text": "NTP timestamp epoch = 1900-01-01T00:00:00Z.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "ntp"
+      ]
+    },
+    {
+      "id": "cal-238",
+      "text": "Windows file time is 100-ns intervals since 1601-01-01.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "windows"
+      ]
+    },
+    {
+      "id": "cal-239",
+      "text": "Excel serial date 1 = 1900-01-01 (with leap-year bug treating 1900 as leap).",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "excel"
+      ]
+    },
+    {
+      "id": "cal-240",
+      "text": "MJD 0 corresponds to 1858-11-17.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "cal-241",
+      "text": "Switzerland National Day is August 1; Norway Constitution Day is May 17 (1814); Sweden National Day is June 6.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "scandinavia"
+      ]
+    },
+    {
+      "id": "cal-242",
+      "text": "Belgium National Day is July 21; Netherlands King's Day April 27; Luxembourg June 23.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "benelux"
+      ]
+    },
+    {
+      "id": "cal-243",
+      "text": "Finland Independence Day is December 6 (1917).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "finland"
+      ]
+    },
+    {
+      "id": "cal-244",
+      "text": "Greece Independence Day is March 25; Ohi Day October 28.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "greece"
+      ]
+    },
+    {
+      "id": "cal-245",
+      "text": "Italy Republic Day is June 2 (1946).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "italy"
+      ]
+    },
+    {
+      "id": "cal-246",
+      "text": "Spain National Day (Hispanic Day) is October 12.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "spain"
+      ]
+    },
+    {
+      "id": "cal-247",
+      "text": "Portugal Day is June 10.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "portugal"
+      ]
+    },
+    {
+      "id": "cal-248",
+      "text": "Czech Republic Independent State Day is October 28; Slovakia September 1.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "central-europe"
+      ]
+    },
+    {
+      "id": "cal-249",
+      "text": "Estonia Independence Day is February 24; Latvia November 18; Lithuania February 16.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "baltics"
+      ]
+    },
+    {
+      "id": "cal-250",
+      "text": "Iceland National Day is June 17 (1944).",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "iceland"
+      ]
+    },
+    {
+      "id": "cal-251",
+      "text": "Ireland St. Patrick's Day is March 17; Bloomsday June 16.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "ireland"
+      ]
+    },
+    {
+      "id": "cal-252",
+      "text": "Switzerland celebrates 1 Aug; UK Trooping the Colour Sovereign's Birthday in June.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "europe"
+      ]
+    },
+    {
+      "id": "cal-253",
+      "text": "Thailand King's Birthday: July 28 (King Vajiralongkorn); previous King's: December 5.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "thailand"
+      ]
+    },
+    {
+      "id": "cal-254",
+      "text": "Taiwan National Day (Double Ten) is October 10.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "taiwan"
+      ]
+    },
+    {
+      "id": "cal-255",
+      "text": "Iran Nowruz holidays span March 20–April 2.",
+      "confidence": 0.97,
+      "tags": [
+        "holiday",
+        "iran"
+      ]
+    }
+  ]
+}

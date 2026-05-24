@@ -1,0 +1,2006 @@
+{
+  "domain": "engineering",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "eng-001",
+      "text": "Long-span bridge design and aerodynamics illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "long-span"
+      ]
+    },
+    {
+      "id": "eng-002",
+      "text": "Long-span bridge design and aerodynamics rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "long-span"
+      ]
+    },
+    {
+      "id": "eng-003",
+      "text": "Long-span bridge design and aerodynamics intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "long-span"
+      ]
+    },
+    {
+      "id": "eng-004",
+      "text": "Long-span bridge design and aerodynamics demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "long-span"
+      ]
+    },
+    {
+      "id": "eng-005",
+      "text": "Long-span bridge design and aerodynamics connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "long-span"
+      ]
+    },
+    {
+      "id": "eng-006",
+      "text": "Concrete creep, shrinkage, and durability in infrastructure illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "concrete"
+      ]
+    },
+    {
+      "id": "eng-007",
+      "text": "Concrete creep, shrinkage, and durability in infrastructure rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "concrete"
+      ]
+    },
+    {
+      "id": "eng-008",
+      "text": "Concrete creep, shrinkage, and durability in infrastructure intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "concrete"
+      ]
+    },
+    {
+      "id": "eng-009",
+      "text": "Concrete creep, shrinkage, and durability in infrastructure demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "concrete"
+      ]
+    },
+    {
+      "id": "eng-010",
+      "text": "Concrete creep, shrinkage, and durability in infrastructure connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "concrete"
+      ]
+    },
+    {
+      "id": "eng-011",
+      "text": "Steel fracture mechanics and fatigue in structures illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "steel"
+      ]
+    },
+    {
+      "id": "eng-012",
+      "text": "Steel fracture mechanics and fatigue in structures rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "steel"
+      ]
+    },
+    {
+      "id": "eng-013",
+      "text": "Steel fracture mechanics and fatigue in structures intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "steel"
+      ]
+    },
+    {
+      "id": "eng-014",
+      "text": "Steel fracture mechanics and fatigue in structures demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "steel"
+      ]
+    },
+    {
+      "id": "eng-015",
+      "text": "Steel fracture mechanics and fatigue in structures connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "steel"
+      ]
+    },
+    {
+      "id": "eng-016",
+      "text": "Dam hydrology, spillways, and sediment management illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "dam"
+      ]
+    },
+    {
+      "id": "eng-017",
+      "text": "Dam hydrology, spillways, and sediment management rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "dam"
+      ]
+    },
+    {
+      "id": "eng-018",
+      "text": "Dam hydrology, spillways, and sediment management intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "dam"
+      ]
+    },
+    {
+      "id": "eng-019",
+      "text": "Dam hydrology, spillways, and sediment management demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "dam"
+      ]
+    },
+    {
+      "id": "eng-020",
+      "text": "Dam hydrology, spillways, and sediment management connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "dam"
+      ]
+    },
+    {
+      "id": "eng-021",
+      "text": "Tunnel boring and ground support in urban geology illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "eng-022",
+      "text": "Tunnel boring and ground support in urban geology rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "eng-023",
+      "text": "Tunnel boring and ground support in urban geology intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "eng-024",
+      "text": "Tunnel boring and ground support in urban geology demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "eng-025",
+      "text": "Tunnel boring and ground support in urban geology connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "eng-026",
+      "text": "Hoover Dam mass concrete cooling, spillways, and hydroelectric output illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "hoover"
+      ]
+    },
+    {
+      "id": "eng-027",
+      "text": "Hoover Dam mass concrete cooling, spillways, and hydroelectric output rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "hoover"
+      ]
+    },
+    {
+      "id": "eng-028",
+      "text": "Hoover Dam mass concrete cooling, spillways, and hydroelectric output intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "hoover"
+      ]
+    },
+    {
+      "id": "eng-029",
+      "text": "Hoover Dam mass concrete cooling, spillways, and hydroelectric output demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "hoover"
+      ]
+    },
+    {
+      "id": "eng-030",
+      "text": "Hoover Dam mass concrete cooling, spillways, and hydroelectric output connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "hoover"
+      ]
+    },
+    {
+      "id": "eng-031",
+      "text": "Deep foundations and soil–structure interaction illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "deep"
+      ]
+    },
+    {
+      "id": "eng-032",
+      "text": "Deep foundations and soil–structure interaction rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "deep"
+      ]
+    },
+    {
+      "id": "eng-033",
+      "text": "Deep foundations and soil–structure interaction intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "deep"
+      ]
+    },
+    {
+      "id": "eng-034",
+      "text": "Deep foundations and soil–structure interaction demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "deep"
+      ]
+    },
+    {
+      "id": "eng-035",
+      "text": "Deep foundations and soil–structure interaction connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "deep"
+      ]
+    },
+    {
+      "id": "eng-036",
+      "text": "Classical thermodynamics in heat engines illustrates how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "classical"
+      ]
+    },
+    {
+      "id": "eng-037",
+      "text": "Classical thermodynamics in heat engines relies on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "classical"
+      ]
+    },
+    {
+      "id": "eng-038",
+      "text": "Classical thermodynamics in heat engines intersects sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "classical"
+      ]
+    },
+    {
+      "id": "eng-039",
+      "text": "Classical thermodynamics in heat engines demands interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "classical"
+      ]
+    },
+    {
+      "id": "eng-040",
+      "text": "Classical thermodynamics in heat engines connects to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "classical"
+      ]
+    },
+    {
+      "id": "eng-041",
+      "text": "Fluid mechanics in pumps, turbines, and piping networks illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "fluid"
+      ]
+    },
+    {
+      "id": "eng-042",
+      "text": "Fluid mechanics in pumps, turbines, and piping networks rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "fluid"
+      ]
+    },
+    {
+      "id": "eng-043",
+      "text": "Fluid mechanics in pumps, turbines, and piping networks intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "fluid"
+      ]
+    },
+    {
+      "id": "eng-044",
+      "text": "Fluid mechanics in pumps, turbines, and piping networks demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "fluid"
+      ]
+    },
+    {
+      "id": "eng-045",
+      "text": "Fluid mechanics in pumps, turbines, and piping networks connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "fluid"
+      ]
+    },
+    {
+      "id": "eng-046",
+      "text": "HVAC psychrometrics and building energy performance illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "hvac"
+      ]
+    },
+    {
+      "id": "eng-047",
+      "text": "HVAC psychrometrics and building energy performance rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "hvac"
+      ]
+    },
+    {
+      "id": "eng-048",
+      "text": "HVAC psychrometrics and building energy performance intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "hvac"
+      ]
+    },
+    {
+      "id": "eng-049",
+      "text": "HVAC psychrometrics and building energy performance demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "hvac"
+      ]
+    },
+    {
+      "id": "eng-050",
+      "text": "HVAC psychrometrics and building energy performance connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "hvac"
+      ]
+    },
+    {
+      "id": "eng-051",
+      "text": "Industrial robotics kinematics and safety integration illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "industrial"
+      ]
+    },
+    {
+      "id": "eng-052",
+      "text": "Industrial robotics kinematics and safety integration rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "industrial"
+      ]
+    },
+    {
+      "id": "eng-053",
+      "text": "Industrial robotics kinematics and safety integration intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "industrial"
+      ]
+    },
+    {
+      "id": "eng-054",
+      "text": "Industrial robotics kinematics and safety integration demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "industrial"
+      ]
+    },
+    {
+      "id": "eng-055",
+      "text": "Industrial robotics kinematics and safety integration connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "industrial"
+      ]
+    },
+    {
+      "id": "eng-056",
+      "text": "Circuit analysis, transients, and power electronics illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "circuit"
+      ]
+    },
+    {
+      "id": "eng-057",
+      "text": "Circuit analysis, transients, and power electronics rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "circuit"
+      ]
+    },
+    {
+      "id": "eng-058",
+      "text": "Circuit analysis, transients, and power electronics intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "circuit"
+      ]
+    },
+    {
+      "id": "eng-059",
+      "text": "Circuit analysis, transients, and power electronics demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "circuit"
+      ]
+    },
+    {
+      "id": "eng-060",
+      "text": "Circuit analysis, transients, and power electronics connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "circuit"
+      ]
+    },
+    {
+      "id": "eng-061",
+      "text": "Three-phase power systems and grid stability illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "three-phase"
+      ]
+    },
+    {
+      "id": "eng-062",
+      "text": "Three-phase power systems and grid stability rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "three-phase"
+      ]
+    },
+    {
+      "id": "eng-063",
+      "text": "Three-phase power systems and grid stability intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "three-phase"
+      ]
+    },
+    {
+      "id": "eng-064",
+      "text": "Three-phase power systems and grid stability demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "three-phase"
+      ]
+    },
+    {
+      "id": "eng-065",
+      "text": "Three-phase power systems and grid stability connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "three-phase"
+      ]
+    },
+    {
+      "id": "eng-066",
+      "text": "Electric motors, generators, and efficiency standards illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "electric"
+      ]
+    },
+    {
+      "id": "eng-067",
+      "text": "Electric motors, generators, and efficiency standards rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "electric"
+      ]
+    },
+    {
+      "id": "eng-068",
+      "text": "Electric motors, generators, and efficiency standards intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "electric"
+      ]
+    },
+    {
+      "id": "eng-069",
+      "text": "Electric motors, generators, and efficiency standards demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "electric"
+      ]
+    },
+    {
+      "id": "eng-070",
+      "text": "Electric motors, generators, and efficiency standards connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "electric"
+      ]
+    },
+    {
+      "id": "eng-071",
+      "text": "Transformer design, cooling, and insulation aging illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "transformer"
+      ]
+    },
+    {
+      "id": "eng-072",
+      "text": "Transformer design, cooling, and insulation aging rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "transformer"
+      ]
+    },
+    {
+      "id": "eng-073",
+      "text": "Transformer design, cooling, and insulation aging intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "transformer"
+      ]
+    },
+    {
+      "id": "eng-074",
+      "text": "Transformer design, cooling, and insulation aging demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "transformer"
+      ]
+    },
+    {
+      "id": "eng-075",
+      "text": "Transformer design, cooling, and insulation aging connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "transformer"
+      ]
+    },
+    {
+      "id": "eng-076",
+      "text": "Utility-scale solar PV and inverter controls illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "utility-scale"
+      ]
+    },
+    {
+      "id": "eng-077",
+      "text": "Utility-scale solar PV and inverter controls rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "utility-scale"
+      ]
+    },
+    {
+      "id": "eng-078",
+      "text": "Utility-scale solar PV and inverter controls intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "utility-scale"
+      ]
+    },
+    {
+      "id": "eng-079",
+      "text": "Utility-scale solar PV and inverter controls demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "utility-scale"
+      ]
+    },
+    {
+      "id": "eng-080",
+      "text": "Utility-scale solar PV and inverter controls connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "utility-scale"
+      ]
+    },
+    {
+      "id": "eng-081",
+      "text": "Wind turbine aerodynamics and grid integration illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "wind"
+      ]
+    },
+    {
+      "id": "eng-082",
+      "text": "Wind turbine aerodynamics and grid integration rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "wind"
+      ]
+    },
+    {
+      "id": "eng-083",
+      "text": "Wind turbine aerodynamics and grid integration intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "wind"
+      ]
+    },
+    {
+      "id": "eng-084",
+      "text": "Wind turbine aerodynamics and grid integration demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "wind"
+      ]
+    },
+    {
+      "id": "eng-085",
+      "text": "Wind turbine aerodynamics and grid integration connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "wind"
+      ]
+    },
+    {
+      "id": "eng-086",
+      "text": "Hydroelectric plants and environmental tradeoffs illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "hydroelectric"
+      ]
+    },
+    {
+      "id": "eng-087",
+      "text": "Hydroelectric plants and environmental tradeoffs rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "hydroelectric"
+      ]
+    },
+    {
+      "id": "eng-088",
+      "text": "Hydroelectric plants and environmental tradeoffs intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "hydroelectric"
+      ]
+    },
+    {
+      "id": "eng-089",
+      "text": "Hydroelectric plants and environmental tradeoffs demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "hydroelectric"
+      ]
+    },
+    {
+      "id": "eng-090",
+      "text": "Hydroelectric plants and environmental tradeoffs connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "hydroelectric"
+      ]
+    },
+    {
+      "id": "eng-091",
+      "text": "Geothermal heat exchange engineering illustrates how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "eng-092",
+      "text": "Geothermal heat exchange engineering relies on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "eng-093",
+      "text": "Geothermal heat exchange engineering intersects sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "eng-094",
+      "text": "Geothermal heat exchange engineering demands interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "eng-095",
+      "text": "Geothermal heat exchange engineering connects to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "eng-096",
+      "text": "Chemical reactors and residence-time distributions illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "chemical"
+      ]
+    },
+    {
+      "id": "eng-097",
+      "text": "Chemical reactors and residence-time distributions rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "chemical"
+      ]
+    },
+    {
+      "id": "eng-098",
+      "text": "Chemical reactors and residence-time distributions intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "chemical"
+      ]
+    },
+    {
+      "id": "eng-099",
+      "text": "Chemical reactors and residence-time distributions demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "chemical"
+      ]
+    },
+    {
+      "id": "eng-100",
+      "text": "Chemical reactors and residence-time distributions connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "chemical"
+      ]
+    },
+    {
+      "id": "eng-101",
+      "text": "Distillation and separation processes in plants illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "distillation"
+      ]
+    },
+    {
+      "id": "eng-102",
+      "text": "Distillation and separation processes in plants rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "distillation"
+      ]
+    },
+    {
+      "id": "eng-103",
+      "text": "Distillation and separation processes in plants intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "distillation"
+      ]
+    },
+    {
+      "id": "eng-104",
+      "text": "Distillation and separation processes in plants demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "distillation"
+      ]
+    },
+    {
+      "id": "eng-105",
+      "text": "Distillation and separation processes in plants connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "distillation"
+      ]
+    },
+    {
+      "id": "eng-106",
+      "text": "Process control loops and instrumentation calibration illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "process"
+      ]
+    },
+    {
+      "id": "eng-107",
+      "text": "Process control loops and instrumentation calibration rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "process"
+      ]
+    },
+    {
+      "id": "eng-108",
+      "text": "Process control loops and instrumentation calibration intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "process"
+      ]
+    },
+    {
+      "id": "eng-109",
+      "text": "Process control loops and instrumentation calibration demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "process"
+      ]
+    },
+    {
+      "id": "eng-110",
+      "text": "Process control loops and instrumentation calibration connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "process"
+      ]
+    },
+    {
+      "id": "eng-111",
+      "text": "Aerospace lift, drag, and stability fundamentals illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "eng-112",
+      "text": "Aerospace lift, drag, and stability fundamentals rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "eng-113",
+      "text": "Aerospace lift, drag, and stability fundamentals intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "eng-114",
+      "text": "Aerospace lift, drag, and stability fundamentals demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "eng-115",
+      "text": "Aerospace lift, drag, and stability fundamentals connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "eng-116",
+      "text": "Turbofan propulsion and emissions regulations illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "turbofan"
+      ]
+    },
+    {
+      "id": "eng-117",
+      "text": "Turbofan propulsion and emissions regulations rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "turbofan"
+      ]
+    },
+    {
+      "id": "eng-118",
+      "text": "Turbofan propulsion and emissions regulations intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "turbofan"
+      ]
+    },
+    {
+      "id": "eng-119",
+      "text": "Turbofan propulsion and emissions regulations demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "turbofan"
+      ]
+    },
+    {
+      "id": "eng-120",
+      "text": "Turbofan propulsion and emissions regulations connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "turbofan"
+      ]
+    },
+    {
+      "id": "eng-121",
+      "text": "Rocket staging, propellants, and orbital mechanics illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "rocket"
+      ]
+    },
+    {
+      "id": "eng-122",
+      "text": "Rocket staging, propellants, and orbital mechanics rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "rocket"
+      ]
+    },
+    {
+      "id": "eng-123",
+      "text": "Rocket staging, propellants, and orbital mechanics intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "rocket"
+      ]
+    },
+    {
+      "id": "eng-124",
+      "text": "Rocket staging, propellants, and orbital mechanics demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "rocket"
+      ]
+    },
+    {
+      "id": "eng-125",
+      "text": "Rocket staging, propellants, and orbital mechanics connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "rocket"
+      ]
+    },
+    {
+      "id": "eng-126",
+      "text": "Satellite subsystems, thermal control, and radiation illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "satellite"
+      ]
+    },
+    {
+      "id": "eng-127",
+      "text": "Satellite subsystems, thermal control, and radiation rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "satellite"
+      ]
+    },
+    {
+      "id": "eng-128",
+      "text": "Satellite subsystems, thermal control, and radiation intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "satellite"
+      ]
+    },
+    {
+      "id": "eng-129",
+      "text": "Satellite subsystems, thermal control, and radiation demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "satellite"
+      ]
+    },
+    {
+      "id": "eng-130",
+      "text": "Satellite subsystems, thermal control, and radiation connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "satellite"
+      ]
+    },
+    {
+      "id": "eng-131",
+      "text": "Metallurgy and alloy selection for extreme environments illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "eng-132",
+      "text": "Metallurgy and alloy selection for extreme environments rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "eng-133",
+      "text": "Metallurgy and alloy selection for extreme environments intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "eng-134",
+      "text": "Metallurgy and alloy selection for extreme environments demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "eng-135",
+      "text": "Metallurgy and alloy selection for extreme environments connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "eng-136",
+      "text": "Polymer processing and viscoelastic behavior illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "polymer"
+      ]
+    },
+    {
+      "id": "eng-137",
+      "text": "Polymer processing and viscoelastic behavior rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "polymer"
+      ]
+    },
+    {
+      "id": "eng-138",
+      "text": "Polymer processing and viscoelastic behavior intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "polymer"
+      ]
+    },
+    {
+      "id": "eng-139",
+      "text": "Polymer processing and viscoelastic behavior demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "polymer"
+      ]
+    },
+    {
+      "id": "eng-140",
+      "text": "Polymer processing and viscoelastic behavior connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "polymer"
+      ]
+    },
+    {
+      "id": "eng-141",
+      "text": "Ceramics and refractories in high-temperature service illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "eng-142",
+      "text": "Ceramics and refractories in high-temperature service rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "eng-143",
+      "text": "Ceramics and refractories in high-temperature service intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "eng-144",
+      "text": "Ceramics and refractories in high-temperature service demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "eng-145",
+      "text": "Ceramics and refractories in high-temperature service connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "eng-146",
+      "text": "Composite layups in aerospace and sporting goods illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "composite"
+      ]
+    },
+    {
+      "id": "eng-147",
+      "text": "Composite layups in aerospace and sporting goods rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "composite"
+      ]
+    },
+    {
+      "id": "eng-148",
+      "text": "Composite layups in aerospace and sporting goods intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "composite"
+      ]
+    },
+    {
+      "id": "eng-149",
+      "text": "Composite layups in aerospace and sporting goods demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "composite"
+      ]
+    },
+    {
+      "id": "eng-150",
+      "text": "Composite layups in aerospace and sporting goods connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "composite"
+      ]
+    },
+    {
+      "id": "eng-151",
+      "text": "Highway geometric design, pavement systems, and traffic loading illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "highway"
+      ]
+    },
+    {
+      "id": "eng-152",
+      "text": "Highway geometric design, pavement systems, and traffic loading rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "highway"
+      ]
+    },
+    {
+      "id": "eng-153",
+      "text": "Highway geometric design, pavement systems, and traffic loading intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "highway"
+      ]
+    },
+    {
+      "id": "eng-154",
+      "text": "Highway geometric design, pavement systems, and traffic loading demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "highway"
+      ]
+    },
+    {
+      "id": "eng-155",
+      "text": "Highway geometric design, pavement systems, and traffic loading connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "highway"
+      ]
+    },
+    {
+      "id": "eng-156",
+      "text": "Drinking water treatment trains and disinfection byproducts illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "drinking"
+      ]
+    },
+    {
+      "id": "eng-157",
+      "text": "Drinking water treatment trains and disinfection byproducts rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "drinking"
+      ]
+    },
+    {
+      "id": "eng-158",
+      "text": "Drinking water treatment trains and disinfection byproducts intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "drinking"
+      ]
+    },
+    {
+      "id": "eng-159",
+      "text": "Drinking water treatment trains and disinfection byproducts demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "drinking"
+      ]
+    },
+    {
+      "id": "eng-160",
+      "text": "Drinking water treatment trains and disinfection byproducts connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "drinking"
+      ]
+    },
+    {
+      "id": "eng-161",
+      "text": "Municipal solid waste sorting, energy recovery, and landfills illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "municipal"
+      ]
+    },
+    {
+      "id": "eng-162",
+      "text": "Municipal solid waste sorting, energy recovery, and landfills rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "municipal"
+      ]
+    },
+    {
+      "id": "eng-163",
+      "text": "Municipal solid waste sorting, energy recovery, and landfills intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "municipal"
+      ]
+    },
+    {
+      "id": "eng-164",
+      "text": "Municipal solid waste sorting, energy recovery, and landfills demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "municipal"
+      ]
+    },
+    {
+      "id": "eng-165",
+      "text": "Municipal solid waste sorting, energy recovery, and landfills connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "municipal"
+      ]
+    },
+    {
+      "id": "eng-166",
+      "text": "Biomedical imaging modalities and signal processing illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "eng-167",
+      "text": "Biomedical imaging modalities and signal processing rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "eng-168",
+      "text": "Biomedical imaging modalities and signal processing intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "eng-169",
+      "text": "Biomedical imaging modalities and signal processing demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "eng-170",
+      "text": "Biomedical imaging modalities and signal processing connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "eng-171",
+      "text": "Structural load paths and limit-state design codes illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "structural"
+      ]
+    },
+    {
+      "id": "eng-172",
+      "text": "Structural load paths and limit-state design codes rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "structural"
+      ]
+    },
+    {
+      "id": "eng-173",
+      "text": "Structural load paths and limit-state design codes intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "structural"
+      ]
+    },
+    {
+      "id": "eng-174",
+      "text": "Structural load paths and limit-state design codes demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "structural"
+      ]
+    },
+    {
+      "id": "eng-175",
+      "text": "Structural load paths and limit-state design codes connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "structural"
+      ]
+    },
+    {
+      "id": "eng-176",
+      "text": "Seismic isolation, damping, and resilient infrastructure illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "seismic"
+      ]
+    },
+    {
+      "id": "eng-177",
+      "text": "Seismic isolation, damping, and resilient infrastructure rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "seismic"
+      ]
+    },
+    {
+      "id": "eng-178",
+      "text": "Seismic isolation, damping, and resilient infrastructure intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "seismic"
+      ]
+    },
+    {
+      "id": "eng-179",
+      "text": "Seismic isolation, damping, and resilient infrastructure demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "seismic"
+      ]
+    },
+    {
+      "id": "eng-180",
+      "text": "Seismic isolation, damping, and resilient infrastructure connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "seismic"
+      ]
+    },
+    {
+      "id": "eng-181",
+      "text": "International Space Station assembly, radiation shielding, and life-support systems illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "international"
+      ]
+    },
+    {
+      "id": "eng-182",
+      "text": "International Space Station assembly, radiation shielding, and life-support systems rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "international"
+      ]
+    },
+    {
+      "id": "eng-183",
+      "text": "International Space Station assembly, radiation shielding, and life-support systems intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "international"
+      ]
+    },
+    {
+      "id": "eng-184",
+      "text": "International Space Station assembly, radiation shielding, and life-support systems demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "international"
+      ]
+    },
+    {
+      "id": "eng-185",
+      "text": "International Space Station assembly, radiation shielding, and life-support systems connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "international"
+      ]
+    },
+    {
+      "id": "eng-186",
+      "text": "Channel Tunnel geology, ventilation, fire safety, and cross-border operations illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.85,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "channel"
+      ]
+    },
+    {
+      "id": "eng-187",
+      "text": "Channel Tunnel geology, ventilation, fire safety, and cross-border operations rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.92,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "channel"
+      ]
+    },
+    {
+      "id": "eng-188",
+      "text": "Channel Tunnel geology, ventilation, fire safety, and cross-border operations intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.99,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "channel"
+      ]
+    },
+    {
+      "id": "eng-189",
+      "text": "Channel Tunnel geology, ventilation, fire safety, and cross-border operations demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.91,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "channel"
+      ]
+    },
+    {
+      "id": "eng-190",
+      "text": "Channel Tunnel geology, ventilation, fire safety, and cross-border operations connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.98,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "channel"
+      ]
+    },
+    {
+      "id": "eng-191",
+      "text": "Injection molding tooling, polymers, and cycle optimization illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.9,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "injection"
+      ]
+    },
+    {
+      "id": "eng-192",
+      "text": "Injection molding tooling, polymers, and cycle optimization rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.97,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "injection"
+      ]
+    },
+    {
+      "id": "eng-193",
+      "text": "Injection molding tooling, polymers, and cycle optimization intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.89,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "injection"
+      ]
+    },
+    {
+      "id": "eng-194",
+      "text": "Injection molding tooling, polymers, and cycle optimization demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.96,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "injection"
+      ]
+    },
+    {
+      "id": "eng-195",
+      "text": "Injection molding tooling, polymers, and cycle optimization connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.88,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "injection"
+      ]
+    },
+    {
+      "id": "eng-196",
+      "text": "Panama Canal locks, logistics, and maintenance engineering illustrate how engineers translate physics into codes, inspections, and lifecycle management, balancing safety factors with cost, climate exposure, and evolving materials science in large public works and industrial facilities.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "systems-safety",
+        "panama"
+      ]
+    },
+    {
+      "id": "eng-197",
+      "text": "Panama Canal locks, logistics, and maintenance engineering rely on measurement, modeling, and validation loops where sensors, simulations, and field tests must agree within tolerances, while standards bodies harmonize practices across countries for interoperable equipment and trade.",
+      "confidence": 0.87,
+      "tags": [
+        "engineering",
+        "measurement-standards",
+        "panama"
+      ]
+    },
+    {
+      "id": "eng-198",
+      "text": "Panama Canal locks, logistics, and maintenance engineering intersect sustainability goals through energy efficiency, emissions controls, and material circularity, prompting design choices that weigh capital expense against operating impacts and long-term maintenance burdens for owners.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "sustainability",
+        "panama"
+      ]
+    },
+    {
+      "id": "eng-199",
+      "text": "Panama Canal locks, logistics, and maintenance engineering demand interdisciplinary coordination among mechanical, electrical, civil, and software specialists, especially when automation, human factors, and cybersecurity must coexist in plants, vehicles, and critical infrastructure systems.",
+      "confidence": 0.86,
+      "tags": [
+        "engineering",
+        "interdisciplinary",
+        "panama"
+      ]
+    },
+    {
+      "id": "eng-200",
+      "text": "Panama Canal locks, logistics, and maintenance engineering connect to reliability engineering and risk analysis, using probabilistic methods, redundancy strategies, and maintenance scheduling to reduce failure likelihood where human safety and economic continuity are at stake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "reliability-risk",
+        "panama"
+      ]
+    }
+  ]
+}

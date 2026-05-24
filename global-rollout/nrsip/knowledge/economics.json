@@ -1,0 +1,2506 @@
+{
+  "domain": "economics",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "econ-001",
+      "text": "Supply and demand intersect at equilibrium price and quantity in competitive markets, with shifts in curves changing outcomes; ceteris paribus reasoning isolates single causal factors in partial equilibrium analysis.",
+      "confidence": 0.93,
+      "tags": [
+        "micro",
+        "supply-demand",
+        "equilibrium"
+      ]
+    },
+    {
+      "id": "econ-002",
+      "text": "Price elasticity of demand measures quantity responsiveness to price changes, determining whether revenue rises or falls with price cuts, and long-run elasticities often exceed short-run due to adjustment.",
+      "confidence": 0.92,
+      "tags": [
+        "micro",
+        "elasticity",
+        "price"
+      ]
+    },
+    {
+      "id": "econ-003",
+      "text": "Consumer surplus is the gap between willingness to pay and price, while producer surplus covers price minus marginal cost, used to evaluate deadweight loss from taxes and monopoly pricing.",
+      "confidence": 0.91,
+      "tags": [
+        "micro",
+        "consumer-surplus",
+        "welfare"
+      ]
+    },
+    {
+      "id": "econ-004",
+      "text": "Marginal utility theory explains downward-sloping demand as consumers equalize marginal utility per dollar across goods, generalized by ordinal utility and revealed preference without cardinal measurement.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "marginal-utility",
+        "choice"
+      ]
+    },
+    {
+      "id": "econ-005",
+      "text": "Opportunity cost is the value of the next-best foregone alternative, foundational to comparative advantage and to evaluating subsidies, education, and public projects beyond money outlays alone.",
+      "confidence": 0.92,
+      "tags": [
+        "micro",
+        "opportunity-cost",
+        "scarcity"
+      ]
+    },
+    {
+      "id": "econ-006",
+      "text": "Comparative advantage shows gains from trade depend on relative opportunity costs, not absolute productivity, explaining why countries export goods they are relatively efficient at producing.",
+      "confidence": 0.93,
+      "tags": [
+        "micro",
+        "comparative-advantage",
+        "trade"
+      ]
+    },
+    {
+      "id": "econ-007",
+      "text": "A Nash equilibrium occurs when each player’s strategy is a best response to others’ strategies, used to model oligopoly pricing, auctions, and coordination games with possible multiple equilibria.",
+      "confidence": 0.92,
+      "tags": [
+        "micro",
+        "game-theory",
+        "nash"
+      ]
+    },
+    {
+      "id": "econ-008",
+      "text": "The prisoner’s dilemma illustrates individual incentives to defect harming joint payoffs, motivating repeated-game cooperation, institutions, and punishment mechanisms in real markets.",
+      "confidence": 0.91,
+      "tags": [
+        "micro",
+        "prisoners-dilemma",
+        "cooperation"
+      ]
+    },
+    {
+      "id": "econ-009",
+      "text": "Monopolists set marginal revenue equal to marginal cost, producing less than competitive output and creating deadweight loss unless regulated or contestable by potential entry.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "monopoly",
+        "pricing"
+      ]
+    },
+    {
+      "id": "econ-010",
+      "text": "Price discrimination segments consumers by willingness to pay, increasing profits and sometimes expanding output, though it raises fairness concerns and requires market power and identifiable groups.",
+      "confidence": 0.91,
+      "tags": [
+        "micro",
+        "price-discrimination",
+        "markets"
+      ]
+    },
+    {
+      "id": "econ-011",
+      "text": "Oligopoly models include Cournot quantity competition and Bertrand price competition, with kinked demand stories explaining price stickiness though empirical support varies.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "oligopoly",
+        "kinked"
+      ]
+    },
+    {
+      "id": "econ-012",
+      "text": "General equilibrium analyzes simultaneous clearing across many markets, with existence proofs under convexity assumptions, though uniqueness and stability are not guaranteed in complex economies.",
+      "confidence": 0.89,
+      "tags": [
+        "micro",
+        "general-equilibrium",
+        "walras"
+      ]
+    },
+    {
+      "id": "econ-013",
+      "text": "Income elasticity classifies normal versus inferior goods, shaping consumption patterns as countries develop, with Engel curves describing food shares declining with income.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "elasticity",
+        "income"
+      ]
+    },
+    {
+      "id": "econ-014",
+      "text": "U-shaped average cost curves reflect spreading fixed costs then rising marginal costs, though many firms operate in regions of economies of scale with downward-sloping average costs.",
+      "confidence": 0.91,
+      "tags": [
+        "micro",
+        "cost",
+        "curves"
+      ]
+    },
+    {
+      "id": "econ-015",
+      "text": "Perfect competition assumes many price-taking firms, homogeneous products, free entry, and full information, serving as a benchmark though rare in literal form.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "perfect-competition",
+        "assumptions"
+      ]
+    },
+    {
+      "id": "econ-016",
+      "text": "The first welfare theorem links competitive equilibria to Pareto efficiency under ideal conditions, while the second concerns distributional goals achievable through lump-sum transfers.",
+      "confidence": 0.89,
+      "tags": [
+        "micro",
+        "welfare",
+        "theorems"
+      ]
+    },
+    {
+      "id": "econ-017",
+      "text": "Tax incidence depends on relative elasticities, not statutory assignment, so consumers and producers share burdens based on who can escape price changes more easily.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "subsidy",
+        "incidence"
+      ]
+    },
+    {
+      "id": "econ-018",
+      "text": "Indifference curves represent bundles yielding equal utility, convex to the origin due to diminishing marginal rate of substitution, underpinning consumer choice with budget lines.",
+      "confidence": 0.91,
+      "tags": [
+        "micro",
+        "utility",
+        "indifference"
+      ]
+    },
+    {
+      "id": "econ-019",
+      "text": "Cobb-Douglas production functions feature constant elasticity of substitution and convenient shares of income to capital and labor in competitive factor pricing.",
+      "confidence": 0.88,
+      "tags": [
+        "micro",
+        "production",
+        "cobb-douglas"
+      ]
+    },
+    {
+      "id": "econ-020",
+      "text": "Asymmetric information yields adverse selection and moral hazard, motivating warranties, signaling, and regulation in insurance and credit markets. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "market-failure",
+        "information"
+      ]
+    },
+    {
+      "id": "econ-021",
+      "text": "Auction formats like English, Dutch, and sealed-bid second-price have different strategic properties; Vickrey auctions incentivize truthful bidding under private values.",
+      "confidence": 0.89,
+      "tags": [
+        "micro",
+        "auction",
+        "theory"
+      ]
+    },
+    {
+      "id": "econ-022",
+      "text": "Network effects make a product’s value depend on user adoption, leading to tipping, lock-in, and competition policy concerns in digital platforms.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "network",
+        "effects"
+      ]
+    },
+    {
+      "id": "econ-023",
+      "text": "Bundling can extract surplus when willingness to pay is negatively correlated across goods, explaining software suites and media packages. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "micro",
+        "bundling",
+        "pricing"
+      ]
+    },
+    {
+      "id": "econ-024",
+      "text": "Convex preferences imply averages preferred to extremes, supporting diversified consumption baskets and well-behaved optimization with unique interior solutions under standard conditions.",
+      "confidence": 0.89,
+      "tags": [
+        "micro",
+        "convexity",
+        "preferences"
+      ]
+    },
+    {
+      "id": "econ-025",
+      "text": "For a linear demand monopolist, marginal revenue lies below price and declines twice as fast, explaining markup rules and Lerner index connections to elasticity.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "marginal-revenue",
+        "monopoly"
+      ]
+    },
+    {
+      "id": "econ-026",
+      "text": "Duality links utility maximization and expenditure minimization, with Shephard’s lemma connecting derivatives of expenditure functions to Hicksian demands. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "micro",
+        "duality",
+        "theory"
+      ]
+    },
+    {
+      "id": "econ-027",
+      "text": "Risk-averse agents prefer certain equivalents to fair gambles, modeled with concave utility over wealth, shaping insurance demand and portfolio choices.",
+      "confidence": 0.89,
+      "tags": [
+        "micro",
+        "risk",
+        "aversion"
+      ]
+    },
+    {
+      "id": "econ-028",
+      "text": "Principal-agent problems arise when incentives misalign due to hidden action, motivating performance pay, monitoring, and residual claimancy in firms. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "principal-agent",
+        "contracts"
+      ]
+    },
+    {
+      "id": "econ-029",
+      "text": "Cartels face cheating incentives lowering output agreements unless monitoring and punishment sustain collusion, informing antitrust enforcement against tacit coordination. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "micro",
+        "cartel",
+        "stability"
+      ]
+    },
+    {
+      "id": "econ-030",
+      "text": "Barriers to entry include economies of scale, patents, and sunk costs, affecting contestability and long-run profits even without overt collusion.",
+      "confidence": 0.9,
+      "tags": [
+        "micro",
+        "entry",
+        "barriers"
+      ]
+    },
+    {
+      "id": "econ-031",
+      "text": "GDP measures market value of final goods produced domestically in a period, with nominal versus real distinctions using price indexes, though it excludes household production and many externalities.",
+      "confidence": 0.93,
+      "tags": [
+        "macro",
+        "gdp",
+        "measurement"
+      ]
+    },
+    {
+      "id": "econ-032",
+      "text": "Inflation erodes purchasing power when the general price level rises, measured imperfectly by CPI with substitution bias and quality adjustment challenges, influencing indexed contracts.",
+      "confidence": 0.92,
+      "tags": [
+        "macro",
+        "inflation",
+        "cpi"
+      ]
+    },
+    {
+      "id": "econ-033",
+      "text": "Unemployment includes frictional job search, structural mismatch, and cyclical downturns, with natural rate hypotheses tying long-run unemployment to institutions and matching efficiency.",
+      "confidence": 0.91,
+      "tags": [
+        "macro",
+        "unemployment",
+        "types"
+      ]
+    },
+    {
+      "id": "econ-034",
+      "text": "Fiscal multipliers estimate GDP response to government spending or taxes, varying with monetary offset, openness, and slack, with larger multipliers often found in liquidity traps in some models.",
+      "confidence": 0.92,
+      "tags": [
+        "macro",
+        "fiscal-policy",
+        "multiplier"
+      ]
+    },
+    {
+      "id": "econ-035",
+      "text": "Central banks adjust policy rates to influence borrowing costs, transmission through banks, asset prices, and expectations, with unconventional tools at the zero lower bound.",
+      "confidence": 0.91,
+      "tags": [
+        "macro",
+        "monetary-policy",
+        "rates"
+      ]
+    },
+    {
+      "id": "econ-036",
+      "text": "Central bank independence aims to reduce political inflation bias, though accountability and dual mandates balancing inflation and employment remain contested design choices.",
+      "confidence": 0.93,
+      "tags": [
+        "macro",
+        "central-bank",
+        "independence"
+      ]
+    },
+    {
+      "id": "econ-037",
+      "text": "IS-LM synthesizes goods and money market equilibrium, illustrating interest rate and output interactions, though modern DSGE models replace it in central bank forecasting with richer microfoundations.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "aggregate-demand",
+        "is-lm"
+      ]
+    },
+    {
+      "id": "econ-038",
+      "text": "The Phillips curve links inflation to unemployment, with expectations-augmented versions explaining stagflation when expectations de-anchor and supply shocks hit. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "macro",
+        "aggregate-supply",
+        "phillips"
+      ]
+    },
+    {
+      "id": "econ-039",
+      "text": "Business cycles feature co-movement of consumption, investment, and hours, with investment more volatile and durable goods consumption procyclical, guiding real business cycle and New Keynesian models.",
+      "confidence": 0.91,
+      "tags": [
+        "macro",
+        "business-cycle",
+        "facts"
+      ]
+    },
+    {
+      "id": "econ-040",
+      "text": "Recessions are often dated by NBER business cycle committee using depth, duration, and diffusion across sectors, not solely two quarters of negative GDP growth.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "recession",
+        "definition"
+      ]
+    },
+    {
+      "id": "econ-041",
+      "text": "The quantity equation MV=PY links money, velocity, prices, and output, motivating monetarist emphasis on stable money growth, though velocity shifts complicate short-run control.",
+      "confidence": 0.89,
+      "tags": [
+        "macro",
+        "money",
+        "quantity"
+      ]
+    },
+    {
+      "id": "econ-042",
+      "text": "Debt sustainability compares interest rates to growth rates; if r>g, primary surpluses may be needed to stabilize debt-to-GDP ratios, shaping fiscal rules debates.",
+      "confidence": 0.92,
+      "tags": [
+        "macro",
+        "debt",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "econ-043",
+      "text": "Purchasing power parity ties exchange rates to relative price levels long run, though short-run deviations are large due to trade costs, nontradables, and capital flows.",
+      "confidence": 0.88,
+      "tags": [
+        "macro",
+        "exchange-rate",
+        "ppp"
+      ]
+    },
+    {
+      "id": "econ-044",
+      "text": "Mundell-Fleming shows monetary policy is more effective under floating rates with capital mobility, while fiscal policy is more effective under fixed rates, illustrating policy trilemma constraints.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "open-economy",
+        "mundell-fleming"
+      ]
+    },
+    {
+      "id": "econ-045",
+      "text": "New Keynesian models add sticky prices and wages to explain monetary non-neutrality in the short run, with Calvo pricing generating inflation inertia in DSGE frameworks.",
+      "confidence": 0.89,
+      "tags": [
+        "macro",
+        "labor",
+        "nk"
+      ]
+    },
+    {
+      "id": "econ-046",
+      "text": "Total factor productivity captures output growth not explained by measured inputs, reflecting technology, organization, and mismeasurement, central to explaining long-run living standards.",
+      "confidence": 0.91,
+      "tags": [
+        "macro",
+        "productivity",
+        "tfp"
+      ]
+    },
+    {
+      "id": "econ-047",
+      "text": "National savings-investment identities link domestic imbalances to current accounts, showing how fiscal deficits can interact with trade deficits under certain assumptions.",
+      "confidence": 0.88,
+      "tags": [
+        "macro",
+        "savings",
+        "identity"
+      ]
+    },
+    {
+      "id": "econ-048",
+      "text": "Financial crises often involve leverage, maturity mismatch, and fire sales amplifying shocks, motivating macroprudential regulation beyond individual bank soundness. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "financial",
+        "crisis"
+      ]
+    },
+    {
+      "id": "econ-049",
+      "text": "Rational expectations assume agents use models consistently with the economy, challenging adaptive expectations in policy analysis, though learning models relax full information.",
+      "confidence": 0.89,
+      "tags": [
+        "macro",
+        "expectations",
+        "rational"
+      ]
+    },
+    {
+      "id": "econ-050",
+      "text": "A liquidity trap occurs when interest rates are so low money demand becomes elastic, limiting conventional monetary stimulus and inviting QE and forward guidance.",
+      "confidence": 0.91,
+      "tags": [
+        "macro",
+        "liquidity",
+        "trap"
+      ]
+    },
+    {
+      "id": "econ-051",
+      "text": "Solow growth models show steady states where investment offsets depreciation, with savings rates affecting levels but not long-run growth without exogenous technological progress.",
+      "confidence": 0.88,
+      "tags": [
+        "macro",
+        "capital",
+        "accumulation"
+      ]
+    },
+    {
+      "id": "econ-052",
+      "text": "Endogenous growth models make innovation respond to incentives like R&D subsidies and human capital, attempting to explain persistent growth rates and policy effects.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "endogenous",
+        "growth"
+      ]
+    },
+    {
+      "id": "econ-053",
+      "text": "Inflation targeting anchors expectations with transparent central bank goals, though critics note employment omissions and zero lower bound challenges during crises.",
+      "confidence": 0.89,
+      "tags": [
+        "macro",
+        "inflation",
+        "targeting"
+      ]
+    },
+    {
+      "id": "econ-054",
+      "text": "Potential output estimates trend productive capacity, guiding policy stance, but real-time measurement errors can mislead stabilization efforts. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "output-gap",
+        "potential"
+      ]
+    },
+    {
+      "id": "econ-055",
+      "text": "Housing wealth effects influence consumption via collateral and expectations, linking macro cycles to mortgage markets and credit standards. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "macro",
+        "housing",
+        "wealth"
+      ]
+    },
+    {
+      "id": "econ-056",
+      "text": "The COVID-19 shock combined supply disruptions with demand shifts and health policy, producing unusual inflation and labor market dynamics compared with typical recessions.",
+      "confidence": 0.91,
+      "tags": [
+        "macro",
+        "covid",
+        "shock"
+      ]
+    },
+    {
+      "id": "econ-057",
+      "text": "Secular stagnation hypotheses cite aging populations, inequality, and safe asset shortages lowering equilibrium interest rates, complicating monetary policy normalization. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "macro",
+        "secular",
+        "stagnation"
+      ]
+    },
+    {
+      "id": "econ-058",
+      "text": "Balance sheet recessions feature household and bank deleveraging slowing recovery even after rate cuts, as in some post-2008 economies. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "balance",
+        "sheet"
+      ]
+    },
+    {
+      "id": "econ-059",
+      "text": "Commodity price shocks redistribute income across producers and consumers, affecting inflation and terms of trade, especially for resource-exporting nations. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "macro",
+        "commodity",
+        "shocks"
+      ]
+    },
+    {
+      "id": "econ-060",
+      "text": "Automatic stabilizers like progressive taxes and unemployment benefits dampen business cycles without new legislation, though their size varies by welfare state design.",
+      "confidence": 0.9,
+      "tags": [
+        "macro",
+        "fiscal",
+        "automatic"
+      ]
+    },
+    {
+      "id": "econ-061",
+      "text": "The WTO provides dispute settlement and negotiated tariff bindings, promoting nondiscrimination through MFN and national treatment principles, though enforcement and agricultural exceptions remain contentious.",
+      "confidence": 0.92,
+      "tags": [
+        "trade",
+        "wto",
+        "rules"
+      ]
+    },
+    {
+      "id": "econ-062",
+      "text": "NAFTA integrated North American supply chains; USMCA updated labor, automotive rules of origin, and intellectual property provisions, reflecting shifting political priorities.",
+      "confidence": 0.91,
+      "tags": [
+        "trade",
+        "nafta",
+        "usmca"
+      ]
+    },
+    {
+      "id": "econ-063",
+      "text": "Tariffs raise domestic prices and generate government revenue but create deadweight loss and invite retaliation, often hurting consumers and downstream industries using imports as inputs.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "tariffs",
+        "protection"
+      ]
+    },
+    {
+      "id": "econ-064",
+      "text": "The balance of payments records current account trade in goods, services, and income plus capital and financial account flows, with statistical discrepancies and reserve changes balancing entries.",
+      "confidence": 0.91,
+      "tags": [
+        "trade",
+        "balance",
+        "payments"
+      ]
+    },
+    {
+      "id": "econ-065",
+      "text": "Floating exchange rates adjust to clear currency markets, absorbing shocks but adding volatility; managed floats combine intervention with market forces.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "exchange-rate",
+        "floating"
+      ]
+    },
+    {
+      "id": "econ-066",
+      "text": "Global value chains split production across countries, complicating origin labeling and trade balance interpretation since exports embed imported intermediates. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "globalization",
+        "value-chains"
+      ]
+    },
+    {
+      "id": "econ-067",
+      "text": "Trade deficits reflect investment-savings imbalances and capital inflows as much as unfair trade, with bilateral deficits often misleading about overall welfare or competitiveness.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "deficit",
+        "meaning"
+      ]
+    },
+    {
+      "id": "econ-068",
+      "text": "Protectionism may shield specific industries temporarily but raises costs for users and risks trade wars, as seen in various steel and aluminum tariff episodes.",
+      "confidence": 0.88,
+      "tags": [
+        "trade",
+        "protectionism",
+        "steel"
+      ]
+    },
+    {
+      "id": "econ-069",
+      "text": "Empirical trade models estimate gravity relationships where trade rises with distance and falls with barriers, largely supporting comparative advantage patterns with frictions.",
+      "confidence": 0.91,
+      "tags": [
+        "trade",
+        "comparative",
+        "empirical"
+      ]
+    },
+    {
+      "id": "econ-070",
+      "text": "Services trade grows via digital delivery and foreign affiliates, challenging measurement and regulation, especially for data, privacy, and professional licensing.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "services",
+        "trade"
+      ]
+    },
+    {
+      "id": "econ-071",
+      "text": "Brexit illustrates trade-offs between sovereignty and deep integration, with non-tariff barriers and customs costs rising even with zero-tariff deals. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "brexit",
+        "integration"
+      ]
+    },
+    {
+      "id": "econ-072",
+      "text": "The China trade shock literature links import competition to local labor market declines in some manufacturing regions, informing adjustment policies.",
+      "confidence": 0.88,
+      "tags": [
+        "trade",
+        "china",
+        "shock"
+      ]
+    },
+    {
+      "id": "econ-073",
+      "text": "The EU single market reduces non-tariff barriers through harmonized standards and mutual recognition, deepening integration beyond free trade areas. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "trade",
+        "eu",
+        "single-market"
+      ]
+    },
+    {
+      "id": "econ-074",
+      "text": "Currency manipulation claims involve sustained one-sided intervention and macro policies; multilateral coordination through IMF surveillance aims to limit disorderly imbalances.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "currency",
+        "manipulation"
+      ]
+    },
+    {
+      "id": "econ-075",
+      "text": "Export subsidies distort markets and are generally WTO-disciplined, though enforcement and definition of subsidies vary across sectors like aircraft. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "export",
+        "subsidies"
+      ]
+    },
+    {
+      "id": "econ-076",
+      "text": "Migration complements trade in factor price equalization stories and affects labor markets with skill-specific wage effects, separate from goods trade alone.",
+      "confidence": 0.88,
+      "tags": [
+        "trade",
+        "immigration",
+        "labor"
+      ]
+    },
+    {
+      "id": "econ-077",
+      "text": "Economic sanctions aim to change behavior via trade and finance restrictions, with effectiveness depending on multilateral coordination and leakage. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "sanctions",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-078",
+      "text": "Terms of trade measure export prices relative to import prices, improving welfare for commodity exporters when prices rise, though volatility can destabilize budgets.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "terms",
+        "trade"
+      ]
+    },
+    {
+      "id": "econ-079",
+      "text": "Preferential trade agreements create trade diversion versus creation effects, with welfare ambiguous depending on substitution patterns and external tariffs. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "regional",
+        "agreements"
+      ]
+    },
+    {
+      "id": "econ-080",
+      "text": "Containerization lowered shipping costs dramatically, reshaping global trade volumes and industrial location near ports versus inland hubs. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "trade",
+        "ocean",
+        "shipping"
+      ]
+    },
+    {
+      "id": "econ-081",
+      "text": "Agricultural subsidies remain politically sensitive globally, distorting production and prices, with ongoing WTO negotiations seeking reductions. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "agriculture",
+        "subsidies"
+      ]
+    },
+    {
+      "id": "econ-082",
+      "text": "Digital trade policy addresses data localization, cross-border flows, and digital services taxes, pressing new rules beyond traditional goods tariffs. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "digital",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "econ-083",
+      "text": "Foreign direct investment reflects long-term stakes in enterprises, distinct from portfolio flows, and is influenced by policy stability and market access.",
+      "confidence": 0.88,
+      "tags": [
+        "trade",
+        "fdi",
+        "flows"
+      ]
+    },
+    {
+      "id": "econ-084",
+      "text": "The Smoot-Hawley tariff increases are often cited as worsening the Great Depression via retaliation, though monetary and banking factors were central too.",
+      "confidence": 0.91,
+      "tags": [
+        "trade",
+        "smoot-hawley",
+        "history"
+      ]
+    },
+    {
+      "id": "econ-085",
+      "text": "Dornbusch overshooting explains volatile exchange rates when prices are sticky, so monetary shocks move rates sharply before goods prices adjust.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "exchange",
+        "overshooting"
+      ]
+    },
+    {
+      "id": "econ-086",
+      "text": "Fractional reserve banking allows banks to create deposits through lending, expanding broad money when loans are made, constrained by capital, reserves, and central bank policy.",
+      "confidence": 0.92,
+      "tags": [
+        "money",
+        "creation",
+        "banks"
+      ]
+    },
+    {
+      "id": "econ-087",
+      "text": "Reserve requirements limit deposit creation relative to reserves historically, though many regimes now operate with ample reserves and interest on reserves steering rates.",
+      "confidence": 0.91,
+      "tags": [
+        "money",
+        "fractional",
+        "reserve"
+      ]
+    },
+    {
+      "id": "econ-088",
+      "text": "The Federal Reserve sets policy rates, conducts open market operations, and acts as lender of last resort, with dual mandate goals of maximum employment and stable prices.",
+      "confidence": 0.93,
+      "tags": [
+        "money",
+        "fed",
+        "policy"
+      ]
+    },
+    {
+      "id": "econ-089",
+      "text": "The ECB manages euro-area monetary policy with inflation targeting below but close to two percent over the medium term, navigating heterogeneous member economies.",
+      "confidence": 0.92,
+      "tags": [
+        "money",
+        "ecb",
+        "euro"
+      ]
+    },
+    {
+      "id": "econ-090",
+      "text": "Quantitative easing purchases assets to lower long-term yields and ease financial conditions when short rates are constrained, with exit and side effects debated.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "qe",
+        "balance-sheet"
+      ]
+    },
+    {
+      "id": "econ-091",
+      "text": "Bond yields reflect expected policy rates, term premia, and inflation compensation, with inverted yield curves often preceding recessions though not perfectly predictive.",
+      "confidence": 0.91,
+      "tags": [
+        "money",
+        "bonds",
+        "yields"
+      ]
+    },
+    {
+      "id": "econ-092",
+      "text": "M1 includes currency and checkable deposits; broader M2 adds savings and small time deposits, with payment innovation blurring traditional definitions.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "m1-m2",
+        "aggregates"
+      ]
+    },
+    {
+      "id": "econ-093",
+      "text": "Interbank markets redistribute reserves among banks; stress can freeze funding, prompting central bank facilities and liquidity regulation like LCR and NSFR.",
+      "confidence": 0.89,
+      "tags": [
+        "money",
+        "interbank",
+        "markets"
+      ]
+    },
+    {
+      "id": "econ-094",
+      "text": "Shadow banking performs credit intermediation outside traditional banks, raising runs risks in money market funds and securitization without deposit insurance.",
+      "confidence": 0.91,
+      "tags": [
+        "money",
+        "shadow",
+        "banking"
+      ]
+    },
+    {
+      "id": "econ-095",
+      "text": "Stablecoins aim to peg value to fiat assets but face reserve transparency and run risks, motivating regulatory frameworks for payment stability.",
+      "confidence": 0.88,
+      "tags": [
+        "money",
+        "crypto",
+        "stablecoins"
+      ]
+    },
+    {
+      "id": "econ-096",
+      "text": "Central bank digital currencies could change payment systems and bank disintermediation risks, with design choices on privacy and programmability crucial.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "cbdc",
+        "digital"
+      ]
+    },
+    {
+      "id": "econ-097",
+      "text": "Anchored inflation expectations reduce wage-price spirals, so central banks emphasize forward guidance and credibility through transparent forecasts. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "money",
+        "inflation",
+        "expectations"
+      ]
+    },
+    {
+      "id": "econ-098",
+      "text": "Lender of last resort lending can stop panics but creates moral hazard if banks expect bailouts, motivating resolution regimes and bail-in debt.",
+      "confidence": 0.91,
+      "tags": [
+        "money",
+        "lender",
+        "last-resort"
+      ]
+    },
+    {
+      "id": "econ-099",
+      "text": "Basel capital standards set risk-weighted capital ratios and leverage backstops, evolving after crises to include stress tests and countercyclical buffers.",
+      "confidence": 0.88,
+      "tags": [
+        "money",
+        "regulation",
+        "basel"
+      ]
+    },
+    {
+      "id": "econ-100",
+      "text": "Financial accelerator models link collateral values to borrowing capacity, amplifying business cycles through credit expansion and contraction. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "credit",
+        "cycles"
+      ]
+    },
+    {
+      "id": "econ-101",
+      "text": "Velocity dropped during COVID as savings rose and payment patterns shifted, complicating money growth interpretations during stimulus episodes. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "money",
+        "velocity",
+        "covid"
+      ]
+    },
+    {
+      "id": "econ-102",
+      "text": "Negative policy rates aim to stimulate banks’ lending in theory but can squeeze net interest margins and cash hoarding incentives.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "negative",
+        "rates"
+      ]
+    },
+    {
+      "id": "econ-103",
+      "text": "Repo markets provide short-term secured funding; spikes signal collateral scarcity or dealer balance sheet constraints, prompting central bank repo facilities.",
+      "confidence": 0.88,
+      "tags": [
+        "money",
+        "repo",
+        "markets"
+      ]
+    },
+    {
+      "id": "econ-104",
+      "text": "The yield curve slope reflects growth and inflation expectations plus term premia; central banks study term structure for forecasting and communication.",
+      "confidence": 0.91,
+      "tags": [
+        "money",
+        "yield",
+        "curve"
+      ]
+    },
+    {
+      "id": "econ-105",
+      "text": "Diamond-Dybvig models explain bank runs as coordination failures solvable by deposit insurance, though insurance creates risk-taking incentives needing supervision. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "money",
+        "bank",
+        "runs"
+      ]
+    },
+    {
+      "id": "econ-106",
+      "text": "Helicopter money metaphors describe direct transfers financed by central banks, blurring fiscal-monetary boundaries, rare in practice due to institutional norms.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "helicopter",
+        "money"
+      ]
+    },
+    {
+      "id": "econ-107",
+      "text": "Seigniorage is revenue from issuing money, small in advanced economies but relevant in inflationary finance debates. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "money",
+        "seigniorage",
+        "revenue"
+      ]
+    },
+    {
+      "id": "econ-108",
+      "text": "Real-time payment systems reduce settlement risk domestically; cross-border payments remain costly and slow, motivating SWIFT reforms and stablecoin experiments. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "payment",
+        "systems"
+      ]
+    },
+    {
+      "id": "econ-109",
+      "text": "Uncovered interest parity links expected exchange rate changes to interest differentials, with deviations reflecting risk premia and frictions. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "money",
+        "interest",
+        "parity"
+      ]
+    },
+    {
+      "id": "econ-110",
+      "text": "The 2008 crisis showed interconnectedness of mortgage markets, securitization, and wholesale funding, leading to Dodd-Frank and global stress testing. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "money",
+        "banking",
+        "crisis"
+      ]
+    },
+    {
+      "id": "econ-111",
+      "text": "Poverty traps can arise from low savings, low human capital, and weak institutions reinforcing each other, though empirical identification of single-equilibrium traps is debated.",
+      "confidence": 0.91,
+      "tags": [
+        "development",
+        "poverty",
+        "trap"
+      ]
+    },
+    {
+      "id": "econ-112",
+      "text": "The Human Development Index combines life expectancy, education, and GNI per capita, broadening welfare measurement beyond GDP alone. Details vary across contexts and empirical studies.",
+      "confidence": 0.92,
+      "tags": [
+        "development",
+        "hdi",
+        "wellbeing"
+      ]
+    },
+    {
+      "id": "econ-113",
+      "text": "Microfinance provides small loans to underserved borrowers, with mixed evidence on poverty impacts and concerns about over-indebtedness where regulation is weak.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "microfinance",
+        "credit"
+      ]
+    },
+    {
+      "id": "econ-114",
+      "text": "Foreign aid effectiveness debates weigh fungibility, governance, and conditionality, with randomized evaluations clarifying some interventions’ impacts while macro effects remain contested.",
+      "confidence": 0.89,
+      "tags": [
+        "development",
+        "aid",
+        "debate"
+      ]
+    },
+    {
+      "id": "econ-115",
+      "text": "East Asian development combined export orientation, human capital investment, and industrial policy, though replication debates highlight institutional prerequisites. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "industrialization",
+        "east-asia"
+      ]
+    },
+    {
+      "id": "econ-116",
+      "text": "Middle-income trap hypotheses suggest countries struggle to move from labor-intensive manufacturing to innovation-led growth, though cross-country evidence is mixed. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "development",
+        "middle-income",
+        "trap"
+      ]
+    },
+    {
+      "id": "econ-117",
+      "text": "Institutional economics emphasizes property rights, contract enforcement, and corruption control as foundations for investment and long-run growth. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "development",
+        "institutions",
+        "rules"
+      ]
+    },
+    {
+      "id": "econ-118",
+      "text": "A demographic dividend arises when falling dependency ratios raise savings and labor supply if jobs exist, but aging later reverses the effect.",
+      "confidence": 0.89,
+      "tags": [
+        "development",
+        "demographics",
+        "dividend"
+      ]
+    },
+    {
+      "id": "econ-119",
+      "text": "Health improvements raise productivity and schooling returns, with malaria control and vaccination campaigns showing measurable economic benefits in some contexts.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "health",
+        "productivity"
+      ]
+    },
+    {
+      "id": "econ-120",
+      "text": "Returns to schooling vary by quality and labor demand; mere enrollment gains may fail if learning outcomes remain low. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "development",
+        "education",
+        "returns"
+      ]
+    },
+    {
+      "id": "econ-121",
+      "text": "Urbanization generates agglomeration economies but also congestion and pollution, requiring infrastructure and land policy. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "development",
+        "urbanization",
+        "agglomeration"
+      ]
+    },
+    {
+      "id": "econ-122",
+      "text": "Secure land tenure encourages investment, while informal tenure can block credit access; titling programs show context-dependent benefits. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "development",
+        "land",
+        "tenure"
+      ]
+    },
+    {
+      "id": "econ-123",
+      "text": "Gender gaps in education and labor force participation reduce aggregate output; policies on childcare and legal rights matter for inclusion.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "gender",
+        "equality"
+      ]
+    },
+    {
+      "id": "econ-124",
+      "text": "Low-income countries face disproportionate climate risks despite small historical emissions, raising loss-and-damage finance debates. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "development",
+        "climate",
+        "vulnerability"
+      ]
+    },
+    {
+      "id": "econ-125",
+      "text": "Remittances support households and smooth consumption, exceeding aid volumes in many countries, though brain drain concerns persist. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "development",
+        "remittances",
+        "flows"
+      ]
+    },
+    {
+      "id": "econ-126",
+      "text": "Resource curse hypotheses link abundant commodities to poor governance and volatility, though strong institutions can mitigate negative outcomes. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "development",
+        "commodities",
+        "curse"
+      ]
+    },
+    {
+      "id": "econ-127",
+      "text": "Jeffrey Sachs’ clinical economics emphasizes diagnosis of binding constraints, though critics debate one-size-fits-all versus context-specific strategies. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "sachs",
+        "clinical"
+      ]
+    },
+    {
+      "id": "econ-128",
+      "text": "RCTs in development economics estimate program impacts on outcomes like attendance and earnings, informing NGOs and governments while facing external validity limits.",
+      "confidence": 0.88,
+      "tags": [
+        "development",
+        "randomized",
+        "trials"
+      ]
+    },
+    {
+      "id": "econ-129",
+      "text": "Infrastructure gaps in power and transport raise logistics costs; public-private partnerships and multilateral finance aim to close them with governance safeguards.",
+      "confidence": 0.91,
+      "tags": [
+        "development",
+        "infrastructure",
+        "gap"
+      ]
+    },
+    {
+      "id": "econ-130",
+      "text": "Large informal sectors reflect regulation burdens and weak social safety nets, limiting tax bases and worker protections. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "development",
+        "informal",
+        "economy"
+      ]
+    },
+    {
+      "id": "econ-131",
+      "text": "Leapfrogging via mobile money skipped traditional banking in some regions, illustrating technology’s role in financial inclusion. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "technology",
+        "leapfrog"
+      ]
+    },
+    {
+      "id": "econ-132",
+      "text": "Corruption distorts public investment and deters FDI; transparency initiatives and procurement reforms aim to reduce leakages. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "development",
+        "governance",
+        "corruption"
+      ]
+    },
+    {
+      "id": "econ-133",
+      "text": "UN Sustainable Development Goals set multidimensional targets for 2030, linking economic growth to social and environmental outcomes. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "development",
+        "sustainable",
+        "goals"
+      ]
+    },
+    {
+      "id": "econ-134",
+      "text": "Generalized System of Preferences offers lower tariffs for developing exports, though rules of origin and graduation clauses limit benefits. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "development",
+        "trade",
+        "preferences"
+      ]
+    },
+    {
+      "id": "econ-135",
+      "text": "Early childhood stunting from malnutrition harms cognitive development, with long-run earnings losses, motivating nutrition supplementation programs. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "development",
+        "nutrition",
+        "stunting"
+      ]
+    },
+    {
+      "id": "econ-136",
+      "text": "Prospect theory models loss aversion and probability weighting, explaining risk attitudes where people overweight small probabilities and dislike losses more than they like equivalent gains.",
+      "confidence": 0.93,
+      "tags": [
+        "behavioral",
+        "prospect",
+        "kahneman"
+      ]
+    },
+    {
+      "id": "econ-137",
+      "text": "Loss aversion underpins the endowment effect where owners demand more to sell than buyers offer, challenging standard consumer theory’s symmetry.",
+      "confidence": 0.92,
+      "tags": [
+        "behavioral",
+        "loss-aversion",
+        "endowment"
+      ]
+    },
+    {
+      "id": "econ-138",
+      "text": "Nudges alter choice architecture without forbidding options, using defaults and salience, raising ethical questions about manipulation versus welfare. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "behavioral",
+        "nudge",
+        "thaler"
+      ]
+    },
+    {
+      "id": "econ-139",
+      "text": "Anchoring insufficient adjustment explains biased numerical estimates after irrelevant anchors, affecting negotiations, sentencing, and forecasting. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "behavioral",
+        "anchoring",
+        "adjustment"
+      ]
+    },
+    {
+      "id": "econ-140",
+      "text": "The sunk cost fallacy continues investments because of past expenditures, though rational decisions should ignore irrecoverable costs and focus on forward marginal benefits.",
+      "confidence": 0.91,
+      "tags": [
+        "behavioral",
+        "sunk-cost",
+        "fallacy"
+      ]
+    },
+    {
+      "id": "econ-141",
+      "text": "Present-biased preferences via hyperbolic discounting explain procrastination and undersaving, motivating commitment devices and opt-out savings plans. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "behavioral",
+        "hyperbolic",
+        "discounting"
+      ]
+    },
+    {
+      "id": "econ-142",
+      "text": "Mental accounting segregates budgets non-fungibly, influencing spending and risk-taking in ways inconsistent with fungibility of money. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "behavioral",
+        "mental",
+        "accounting"
+      ]
+    },
+    {
+      "id": "econ-143",
+      "text": "Ultimatum game rejections of unfair splits show social preferences beyond pure self-interest, though stakes and culture modulate behavior. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "behavioral",
+        "fairness",
+        "ultimatum"
+      ]
+    },
+    {
+      "id": "econ-144",
+      "text": "Limited attention and salience bias consumption toward prominent prices or taxes, informing shrouded fees regulation debates. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "behavioral",
+        "limited",
+        "attention"
+      ]
+    },
+    {
+      "id": "econ-145",
+      "text": "Social proof nudges adoption via perceived popularity, used in energy use comparisons, but can backfire if norms are mis-specified. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "behavioral",
+        "social",
+        "proof"
+      ]
+    },
+    {
+      "id": "econ-146",
+      "text": "Overconfidence contributes to excessive trading and managerial risk-taking, linking behavioral biases to asset pricing puzzles. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "behavioral",
+        "overconfidence",
+        "finance"
+      ]
+    },
+    {
+      "id": "econ-147",
+      "text": "Automatic enrollment in retirement plans sharply increases participation, demonstrating inertia’s power, though low default contribution rates may be insufficient. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "behavioral",
+        "defaults",
+        "retirement"
+      ]
+    },
+    {
+      "id": "econ-148",
+      "text": "Framing medical outcomes as survival versus mortality rates alters choices even when mathematically equivalent, affecting informed consent quality. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "behavioral",
+        "framing",
+        "health"
+      ]
+    },
+    {
+      "id": "econ-149",
+      "text": "Reciprocal fairness appears in gift exchange games, influencing wage rigidity and incomplete contract theories. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "behavioral",
+        "reciprocity",
+        "gift"
+      ]
+    },
+    {
+      "id": "econ-150",
+      "text": "Time inconsistency leads present selves to undermine plans of past selves, motivating precommitment and policy sin taxes. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "behavioral",
+        "time",
+        "inconsistency"
+      ]
+    },
+    {
+      "id": "econ-151",
+      "text": "Reference-dependent preferences around kink points explain labor supply bunching and tax salience effects in empirical studies. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "behavioral",
+        "reference",
+        "dependent"
+      ]
+    },
+    {
+      "id": "econ-152",
+      "text": "Ambiguity aversion distinguishes unknown probabilities from risky known ones, relevant for insurance and climate tipping points. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "behavioral",
+        "ambiguity",
+        "aversion"
+      ]
+    },
+    {
+      "id": "econ-153",
+      "text": "Experienced versus remembered utility diverge due to peak-end rules, affecting welfare analysis of pain and duration neglect. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "behavioral",
+        "experienced",
+        "utility"
+      ]
+    },
+    {
+      "id": "econ-154",
+      "text": "Dictator games measure unilateral giving, informing altruism levels, though experimental demand effects and stakes matter. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "behavioral",
+        "dictator",
+        "games"
+      ]
+    },
+    {
+      "id": "econ-155",
+      "text": "Behaviorally informed tax compliance combines deterrence with social norms messaging, increasing payments in some field experiments. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "behavioral",
+        "policy",
+        "asymmetric"
+      ]
+    },
+    {
+      "id": "econ-156",
+      "text": "Empirical minimum wage studies find modest employment effects around historical increases, though estimates vary by region, time, and methodology, informing policy debates.",
+      "confidence": 0.9,
+      "tags": [
+        "labor",
+        "minimum-wage",
+        "empirical"
+      ]
+    },
+    {
+      "id": "econ-157",
+      "text": "Mincer equations relate wages to schooling and experience, estimating returns to education that differ by field, quality, and macro conditions.",
+      "confidence": 0.91,
+      "tags": [
+        "labor",
+        "human-capital",
+        "mincer"
+      ]
+    },
+    {
+      "id": "econ-158",
+      "text": "Wage gaps by gender and race persist after controls, suggesting discrimination, sorting, and occupational barriers, with audit and correspondence studies providing direct evidence in hiring.",
+      "confidence": 0.9,
+      "tags": [
+        "labor",
+        "wage-gap",
+        "discrimination"
+      ]
+    },
+    {
+      "id": "econ-159",
+      "text": "Unions raise wages and influence non-wage benefits through collective bargaining, with potential employment tradeoffs depending on market power and productivity channels.",
+      "confidence": 0.89,
+      "tags": [
+        "labor",
+        "unions",
+        "bargaining"
+      ]
+    },
+    {
+      "id": "econ-160",
+      "text": "Gig platforms match flexible work with demand but raise classification debates over employee benefits, scheduling control, and wage floors. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "labor",
+        "gig",
+        "economy"
+      ]
+    },
+    {
+      "id": "econ-161",
+      "text": "Automation displaces some tasks while complementing others, with historical job creation in new occupations; future AI impacts remain uncertain and policy-relevant.",
+      "confidence": 0.88,
+      "tags": [
+        "labor",
+        "automation",
+        "employment"
+      ]
+    },
+    {
+      "id": "econ-162",
+      "text": "Search and matching models explain unemployment duration via frictions and wage bargaining, guiding understanding of Beveridge curves in recessions. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "labor",
+        "search",
+        "matching"
+      ]
+    },
+    {
+      "id": "econ-163",
+      "text": "Immigration’s wage effects are small for native workers overall but can be localized by skill complementarities, while fiscal impacts depend on tax systems and eligibility.",
+      "confidence": 0.89,
+      "tags": [
+        "labor",
+        "immigration",
+        "wages"
+      ]
+    },
+    {
+      "id": "econ-164",
+      "text": "Employer monopsony power lowers wages below marginal product in concentrated labor markets, motivating minimum wage non-disemployment cases and antitrust scrutiny.",
+      "confidence": 0.9,
+      "tags": [
+        "labor",
+        "monopsony",
+        "power"
+      ]
+    },
+    {
+      "id": "econ-165",
+      "text": "Signaling theory interprets degrees as productivity signals, implying education can raise wages without raising skills proportionally, affecting policy toward credentials.",
+      "confidence": 0.88,
+      "tags": [
+        "labor",
+        "education",
+        "signaling"
+      ]
+    },
+    {
+      "id": "econ-166",
+      "text": "Remote work shifts agglomeration benefits and housing demand, with productivity effects mixed by tasks and management practices post-pandemic. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "labor",
+        "remote",
+        "work"
+      ]
+    },
+    {
+      "id": "econ-167",
+      "text": "Affordable childcare raises maternal labor supply, linking family policy to aggregate employment and gender gaps. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "labor",
+        "childcare",
+        "participation"
+      ]
+    },
+    {
+      "id": "econ-168",
+      "text": "Overtime pay rules aim to spread work and protect workers, though classification exemptions and salaried thresholds remain policy battlegrounds. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "labor",
+        "overtime",
+        "regulation"
+      ]
+    },
+    {
+      "id": "econ-169",
+      "text": "Taste-based versus statistical discrimination models yield different remedies, with training reducing statistical discrimination when signals are noisy. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "labor",
+        "discrimination",
+        "taste"
+      ]
+    },
+    {
+      "id": "econ-170",
+      "text": "Skill-biased technological change raises relative demand for educated workers, contributing to wage inequality since the 1980s alongside institutional factors. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "labor",
+        "skill",
+        "biased"
+      ]
+    },
+    {
+      "id": "econ-171",
+      "text": "Shorter workweek experiments show nuanced productivity effects, challenging linear hours-output assumptions in some settings. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "labor",
+        "hours",
+        "productivity"
+      ]
+    },
+    {
+      "id": "econ-172",
+      "text": "Rent-sharing models explain wages tied to firm profitability beyond marginal products, smoothing shocks but complicating competition policy links. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "labor",
+        "rent-sharing",
+        "firms"
+      ]
+    },
+    {
+      "id": "econ-173",
+      "text": "Entering the labor market in recessions scars earnings long-term via job match quality, relevant for youth unemployment policy. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "labor",
+        "cohort",
+        "effects"
+      ]
+    },
+    {
+      "id": "econ-174",
+      "text": "Noncompete clauses may protect trade secrets but can suppress wages and mobility, prompting state-level bans for low-wage workers. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "labor",
+        "noncompete",
+        "clauses"
+      ]
+    },
+    {
+      "id": "econ-175",
+      "text": "Workplace safety regulation trades off costs and lives saved, with OSHA standards setting exposure limits informed by risk evidence. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "labor",
+        "safety",
+        "osha"
+      ]
+    },
+    {
+      "id": "econ-176",
+      "text": "Progressive taxes rise as a share of income with income, aiming at vertical equity, though base erosion and avoidance complicate effective progressivity.",
+      "confidence": 0.92,
+      "tags": [
+        "public",
+        "tax",
+        "progressive"
+      ]
+    },
+    {
+      "id": "econ-177",
+      "text": "Regressive taxes take larger shares from lower incomes, as with some sales taxes unless offset by credits, raising equity concerns.",
+      "confidence": 0.9,
+      "tags": [
+        "public",
+        "tax",
+        "regressive"
+      ]
+    },
+    {
+      "id": "econ-178",
+      "text": "Pure public goods are nonrival and nonexcludable, leading to free-rider problems and government provision, though many goods are partially rival or excludable.",
+      "confidence": 0.91,
+      "tags": [
+        "public",
+        "goods",
+        "nonrivalry"
+      ]
+    },
+    {
+      "id": "econ-179",
+      "text": "Negative externalities like pollution create marginal social cost above private cost, motivating Pigouvian taxes equal to marginal damage at the efficient quantity.",
+      "confidence": 0.92,
+      "tags": [
+        "public",
+        "externality",
+        "pollution"
+      ]
+    },
+    {
+      "id": "econ-180",
+      "text": "Pigouvian tax revenue can be recycled as dividends or reduce distortionary taxes, improving overall efficiency in double dividend hypotheses under conditions.",
+      "confidence": 0.9,
+      "tags": [
+        "public",
+        "pigouvian",
+        "revenue"
+      ]
+    },
+    {
+      "id": "econ-181",
+      "text": "Debt burden debates ask whether future generations pay for current borrowing; overlapping generations models show redistribution across cohorts depending on use of funds and growth.",
+      "confidence": 0.89,
+      "tags": [
+        "public",
+        "debt",
+        "burden"
+      ]
+    },
+    {
+      "id": "econ-182",
+      "text": "Cyclical deficits rise automatically in recessions via lower tax receipts and higher transfers, while structural deficits persist at full employment, needing policy attention.",
+      "confidence": 0.91,
+      "tags": [
+        "public",
+        "deficit",
+        "cyclical"
+      ]
+    },
+    {
+      "id": "econ-183",
+      "text": "Ricardian equivalence claims rational households save tax cuts anticipating future taxes, offsetting stimulus, though incomplete markets and borrowing constraints limit relevance.",
+      "confidence": 0.88,
+      "tags": [
+        "public",
+        "ricardian",
+        "equivalence"
+      ]
+    },
+    {
+      "id": "econ-184",
+      "text": "Corporate tax incidence falls partly on workers and consumers depending on elasticities, so statutory assignment misleads about who truly bears burdens.",
+      "confidence": 0.9,
+      "tags": [
+        "public",
+        "tax",
+        "incidence"
+      ]
+    },
+    {
+      "id": "econ-185",
+      "text": "Optimal tax theory trades off efficiency and equity, with Ramsey rules for commodity taxation and Atkinson-Stiglitz insights on capital taxation under assumptions.",
+      "confidence": 0.89,
+      "tags": [
+        "public",
+        "optimal",
+        "taxation"
+      ]
+    },
+    {
+      "id": "econ-186",
+      "text": "Health insurance markets suffer adverse selection, motivating mandates, subsidies, and risk adjustment in systems like the ACA framework. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "public",
+        "health",
+        "insurance"
+      ]
+    },
+    {
+      "id": "econ-187",
+      "text": "Public education subsidies address positive externalities and credit constraints, though voucher debates concern selection and accountability. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "public",
+        "education",
+        "subsidy"
+      ]
+    },
+    {
+      "id": "econ-188",
+      "text": "Carbon pricing internalizes climate externalities via taxes or cap-and-trade, with border adjustments debated for competitiveness. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "public",
+        "carbon",
+        "pricing"
+      ]
+    },
+    {
+      "id": "econ-189",
+      "text": "Land value taxes target inelastic land supply, minimizing deadweight loss, though assessment accuracy and political acceptance vary. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "public",
+        "land",
+        "value"
+      ]
+    },
+    {
+      "id": "econ-190",
+      "text": "Pay-as-you-go pensions transfer from workers to retirees; aging populations strain sustainability, raising retirement age and contribution debates. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "public",
+        "social-security",
+        "paygo"
+      ]
+    },
+    {
+      "id": "econ-191",
+      "text": "Fiscal zoning can exclude low-tax-yield residents, entrenching segregation; Tiebout sorting models explain local public goods provision via mobility. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "public",
+        "zoning",
+        "fiscal"
+      ]
+    },
+    {
+      "id": "econ-192",
+      "text": "Sin taxes on tobacco and alcohol aim to reduce externalities and internalities, though regressivity and illicit markets complicate design. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "public",
+        "sin",
+        "taxes"
+      ]
+    },
+    {
+      "id": "econ-193",
+      "text": "User fees align financing with congestion and maintenance costs, common in toll roads and utilities, though equity concerns motivate cross-subsidies.",
+      "confidence": 0.89,
+      "tags": [
+        "public",
+        "infrastructure",
+        "user-fees"
+      ]
+    },
+    {
+      "id": "econ-194",
+      "text": "Tax evasion reduces revenue and fairness; audits, third-party reporting, and social norms improve compliance. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "public",
+        "evasion",
+        "compliance"
+      ]
+    },
+    {
+      "id": "econ-195",
+      "text": "Public debt and pension promises shift resources across generations; policy must weigh intergenerational equity with investment in future productivity. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "public",
+        "intergenerational",
+        "transfers"
+      ]
+    },
+    {
+      "id": "econ-196",
+      "text": "The Great Depression combined banking panics, gold standard constraints, and tariff shocks; New Deal programs and later monetary scholarship reframed policy lessons on stimulus and lender-of-last-resort duties.",
+      "confidence": 0.93,
+      "tags": [
+        "history",
+        "great-depression",
+        "policy"
+      ]
+    },
+    {
+      "id": "econ-197",
+      "text": "Bretton Woods established fixed exchange rates with dollar-gold convertibility and IMF/WB institutions, collapsing in 1971 amid imbalances and speculative pressure.",
+      "confidence": 0.92,
+      "tags": [
+        "history",
+        "bretton-woods",
+        "system"
+      ]
+    },
+    {
+      "id": "econ-198",
+      "text": "1970s oil shocks stagflated advanced economies, challenging Phillips curve expectations and motivating energy policy and central bank credibility reforms. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "history",
+        "oil",
+        "shocks"
+      ]
+    },
+    {
+      "id": "econ-199",
+      "text": "The 2008 financial crisis stemmed from housing leverage, securitization risks, and runnable wholesale funding, prompting bailouts, Dodd-Frank, and global bank capital hikes.",
+      "confidence": 0.93,
+      "tags": [
+        "history",
+        "2008",
+        "crisis"
+      ]
+    },
+    {
+      "id": "econ-200",
+      "text": "Weimar hyperinflation destroyed savings and social trust, often cited in monetary policy debates, though war reparations and fiscal deficits drove the spiral.",
+      "confidence": 0.9,
+      "tags": [
+        "history",
+        "hyperinflation",
+        "weimar"
+      ]
+    },
+    {
+      "id": "econ-201",
+      "text": "Zimbabwe’s hyperinflation illustrated fiscal dominance and loss of central bank independence, wiping out currency credibility until dollarization. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "history",
+        "zimbabwe",
+        "inflation"
+      ]
+    },
+    {
+      "id": "econ-202",
+      "text": "The classical gold standard constrained monetary policy, transmitting shocks internationally, with suspensions during wars showing flexibility under pressure. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "history",
+        "gold-standard",
+        "constraints"
+      ]
+    },
+    {
+      "id": "econ-203",
+      "text": "The Industrial Revolution raised productivity via factories, coal, and mechanization, beginning sustained per capita growth in Britain before spreading. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "history",
+        "industrial",
+        "revolution"
+      ]
+    },
+    {
+      "id": "econ-204",
+      "text": "The Great Moderation saw lower macro volatility until 2008, partly due to better policy and luck, revising confidence in financial stability.",
+      "confidence": 0.88,
+      "tags": [
+        "history",
+        "great-moderation",
+        "period"
+      ]
+    },
+    {
+      "id": "econ-205",
+      "text": "The 1997 Asian financial crisis combined fixed exchange rates, foreign currency debt, and sudden stops, leading to IMF programs and reserve accumulation strategies afterward.",
+      "confidence": 0.91,
+      "tags": [
+        "history",
+        "asian",
+        "crisis"
+      ]
+    },
+    {
+      "id": "econ-206",
+      "text": "1980s Latin American debt crises involved sovereign defaults and Brady bonds, shaping IMF conditionality and domestic reform agendas. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "history",
+        "latin",
+        "debt"
+      ]
+    },
+    {
+      "id": "econ-207",
+      "text": "The eurozone crisis exposed sovereign-bank doom loops and lack of fiscal union, prompting ECB interventions and austerity debates. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "history",
+        "euro",
+        "crisis"
+      ]
+    },
+    {
+      "id": "econ-208",
+      "text": "The Soviet collapse illustrated central planning’s information and incentive problems, though transition recessions varied by reform speed and institutions. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "history",
+        "soviet",
+        "collapse"
+      ]
+    },
+    {
+      "id": "econ-209",
+      "text": "China’s reform era moved from planned economy toward markets with special economic zones and gradual liberalization, lifting hundreds of millions from poverty.",
+      "confidence": 0.91,
+      "tags": [
+        "history",
+        "china",
+        "reform"
+      ]
+    },
+    {
+      "id": "econ-210",
+      "text": "The Marshall Plan aided Western European reconstruction post-WWII, blending aid with trade integration, though its growth attribution remains debated alongside domestic policies.",
+      "confidence": 0.89,
+      "tags": [
+        "history",
+        "marshall",
+        "plan"
+      ]
+    },
+    {
+      "id": "econ-211",
+      "text": "The 1929 stock crash preceded depression but was not sole cause; banking panics and monetary contraction played larger roles according to Friedman-Schwartz narratives.",
+      "confidence": 0.9,
+      "tags": [
+        "history",
+        "black",
+        "tuesday"
+      ]
+    },
+    {
+      "id": "econ-212",
+      "text": "The Long Depression of the 1870s featured price deflation and railroad booms and busts, illustrating financial cycles under gold standard regimes.",
+      "confidence": 0.88,
+      "tags": [
+        "history",
+        "long",
+        "depression"
+      ]
+    },
+    {
+      "id": "econ-213",
+      "text": "The dotcom bubble featured equity overvaluation and capital misallocation, correcting sharply in 2000-2002 with lasting tech sector restructuring. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "history",
+        "dotcom",
+        "bubble"
+      ]
+    },
+    {
+      "id": "econ-214",
+      "text": "The COVID recession was sharp but partly recovered quickly due to fiscal transfers and vaccines, unlike typical financial crises. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "history",
+        "covid",
+        "recession"
+      ]
+    },
+    {
+      "id": "econ-215",
+      "text": "Mercantilist policies sought bullion accumulation via trade surpluses, later critiqued by Smith and Ricardo for misunderstanding gains from trade. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "history",
+        "mercantilism",
+        "trade"
+      ]
+    },
+    {
+      "id": "econ-216",
+      "text": "Economic historians debate slavery’s profitability and industrialization links in the US, with ethical and measurement challenges central. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "history",
+        "slavery",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-217",
+      "text": "The Panic of 1907 led to the Federal Reserve’s creation after private J.P. Morgan-led rescues proved insufficient as a long-run solution.",
+      "confidence": 0.91,
+      "tags": [
+        "history",
+        "panic",
+        "1907"
+      ]
+    },
+    {
+      "id": "econ-218",
+      "text": "1970s stagflation undermined simple Phillips curve policy tradeoffs, motivating monetarist and rational expectations critiques and Volcker disinflation. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "history",
+        "stagflation",
+        "policy"
+      ]
+    },
+    {
+      "id": "econ-219",
+      "text": "The Irish famine combined potato blight with policy failures and land tenure, illustrating food security and colonial political economy intersections.",
+      "confidence": 0.9,
+      "tags": [
+        "history",
+        "irish",
+        "famine"
+      ]
+    },
+    {
+      "id": "econ-220",
+      "text": "Japan’s lost decades after asset bubbles featured balance sheet recessions and deflation risk, informing macro policy debates on zlb and structural reform.",
+      "confidence": 0.88,
+      "tags": [
+        "history",
+        "japan",
+        "lost-decade"
+      ]
+    },
+    {
+      "id": "econ-221",
+      "text": "Keynesian economics emphasizes aggregate demand shortfalls causing recessions, justifying countercyclical fiscal policy and challenging Say’s law assumptions during depressions. Details vary across contexts and empirical studies.",
+      "confidence": 0.92,
+      "tags": [
+        "schools",
+        "keynesian",
+        "demand"
+      ]
+    },
+    {
+      "id": "econ-222",
+      "text": "New Keynesian economics microfoundations justify sticky prices and wages, embedding nominal rigidities in DSGE models used by central banks. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "new-keynesian",
+        "sticky"
+      ]
+    },
+    {
+      "id": "econ-223",
+      "text": "Monetarism led by Milton Friedman stresses stable money growth rules and inflation as always monetary phenomena in the long run, influencing central bank independence.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "monetarism",
+        "friedman"
+      ]
+    },
+    {
+      "id": "econ-224",
+      "text": "Austrian economics highlights entrepreneurial judgment, business cycles from credit expansion, and skepticism of aggregate production functions, with methodological individualism central.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "austrian",
+        "mises"
+      ]
+    },
+    {
+      "id": "econ-225",
+      "text": "Classical economics from Smith and Ricardo focused on growth, division of labor, and comparative advantage, with wages tied to subsistence and capital accumulation in early models.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "classical",
+        "smith"
+      ]
+    },
+    {
+      "id": "econ-226",
+      "text": "Neoclassical economics generalized marginal analysis to consumption and production, shaping modern microeconomics with optimization and equilibrium concepts. Details vary across contexts and empirical studies.",
+      "confidence": 0.92,
+      "tags": [
+        "schools",
+        "neoclassical",
+        "marginalism"
+      ]
+    },
+    {
+      "id": "econ-227",
+      "text": "Modern Monetary Theory argues currency-issuing governments face inflation constraints not solvency constraints, sparking controversy over policy implications and institutional assumptions.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "mmt",
+        "debate"
+      ]
+    },
+    {
+      "id": "econ-228",
+      "text": "Supply-side economics emphasizes incentives from lower marginal tax rates to boost growth, with empirical revenue responses debated as context-dependent. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "supply-side",
+        "taxes"
+      ]
+    },
+    {
+      "id": "econ-229",
+      "text": "Institutional economics studies norms, laws, and organizations shaping markets, with Veblen analyzing conspicuous consumption and evolutionary change. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "institutional",
+        "veblen"
+      ]
+    },
+    {
+      "id": "econ-230",
+      "text": "Chicago law and economics applies price theory to legal rules, promoting efficiency interpretations of common law, though fairness critiques persist.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "chicago",
+        "law-econ"
+      ]
+    },
+    {
+      "id": "econ-231",
+      "text": "Post-Keynesians emphasize fundamental uncertainty, financial instability, and effective demand, often skeptical of representative agent microfoundations. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "post-keynesian",
+        "finance"
+      ]
+    },
+    {
+      "id": "econ-232",
+      "text": "Marxian economics analyzes exploitation via surplus value and dynamics of capital accumulation, informing heterodox growth and distribution theories. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "marxian",
+        "exploitation"
+      ]
+    },
+    {
+      "id": "econ-233",
+      "text": "New classical macro uses rational expectations and often real business cycle shocks, downplaying nominal rigidities, though modified by later empirical critiques.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "new-classical",
+        "rbc"
+      ]
+    },
+    {
+      "id": "econ-234",
+      "text": "Developmental state theories highlight East Asian industrial policy and bureaucratic autonomy, debating replication and rent-seeking risks. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "developmental",
+        "state"
+      ]
+    },
+    {
+      "id": "econ-235",
+      "text": "Ordoliberalism shaped German competition policy emphasizing rules-based markets and anti-cartel law as prerequisites for social market economy stability. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "ordoliberal",
+        "germany"
+      ]
+    },
+    {
+      "id": "econ-236",
+      "text": "Feminist economics critiques unpaid care omission from GDP and models biased toward male breadwinner norms, advocating care sector valuation. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "feminist",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-237",
+      "text": "Ecological economics treats the economy as a subsystem of the biosphere, emphasizing planetary boundaries and throughput limits beyond substitutability assumptions.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "ecological",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-238",
+      "text": "Behavioral economics integrates psychology into mainstream models via utility modifications, influencing policy while debating paternalism. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "behavioral",
+        "mainstream"
+      ]
+    },
+    {
+      "id": "econ-239",
+      "text": "Public choice applies economics to politics, modeling voters, bureaucrats, and legislators as self-interested, explaining rent-seeking and regulatory capture. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "public-choice",
+        "buchanan"
+      ]
+    },
+    {
+      "id": "econ-240",
+      "text": "Stratification economics models discrimination as rational for those benefiting from group-based advantages, complementing taste and statistical discrimination accounts. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "stratification",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-241",
+      "text": "Complexity economics uses agent-based models and non-equilibrium dynamics to study emergent macro patterns from micro interactions. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "complexity",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-242",
+      "text": "Older historical schools emphasized inductive institutional study versus abstract theory, influencing development economics’ early institutional focus. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "historical",
+        "german"
+      ]
+    },
+    {
+      "id": "econ-243",
+      "text": "Market socialism debates propose worker-managed firms or Lange models with simulated markets, addressing incentive and information problems differently than central planning.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "market",
+        "socialism"
+      ]
+    },
+    {
+      "id": "econ-244",
+      "text": "Ricardian trade theory formalizes comparative advantage in two-good models, still taught as core intuition despite many real-world frictions. Details vary across contexts and empirical studies.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "ricardian",
+        "trade"
+      ]
+    },
+    {
+      "id": "econ-245",
+      "text": "Schumpeterian growth highlights creative destruction where innovation drives cycles and firm turnover, informing endogenous growth and competition policy. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "schumpeterian",
+        "innovation"
+      ]
+    },
+    {
+      "id": "econ-246",
+      "text": "Neo-Ricardian and Sraffian models critique marginal productivity distribution, reviving classical surplus approaches to prices and wages. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "neo-ricardian",
+        "sraffa"
+      ]
+    },
+    {
+      "id": "econ-247",
+      "text": "Welfare economics evaluates allocations with Pareto and Kaldor-Hicks criteria, underpinning cost-benefit analysis though interpersonal comparisons remain contested. Details vary across contexts and empirical studies.",
+      "confidence": 0.91,
+      "tags": [
+        "schools",
+        "welfare",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-248",
+      "text": "Game theory became mainstream in IO and political economy, modeling strategic interaction with Nash equilibrium refinements and mechanism design applications.",
+      "confidence": 0.89,
+      "tags": [
+        "schools",
+        "game-theory",
+        "mainstream"
+      ]
+    },
+    {
+      "id": "econ-249",
+      "text": "Experimental economics tests theories in labs and field settings, informing auction design and behavioral insights with replication standards improving. Details vary across contexts and empirical studies.",
+      "confidence": 0.9,
+      "tags": [
+        "schools",
+        "experimental",
+        "economics"
+      ]
+    },
+    {
+      "id": "econ-250",
+      "text": "The credibility revolution emphasizes causal identification via IV, RD, and diff-in-diff designs, raising empirical standards in applied microeconomics. Details vary across contexts and empirical studies.",
+      "confidence": 0.88,
+      "tags": [
+        "schools",
+        "econometrics",
+        "credibility"
+      ]
+    }
+  ]
+}

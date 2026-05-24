@@ -1,0 +1,1887 @@
+{
+  "domain": "cooking_food",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "cook-001",
+      "text": "Water freezes at 0 °C / 32 °F and boils at 100 °C / 212 °F at sea level.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "cook-002",
+      "text": "Boiling point of water decreases ~1 °C per 285 m elevation gain.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "altitude"
+      ]
+    },
+    {
+      "id": "cook-003",
+      "text": "Common deep-frying temperature is 175–190 °C (350–375 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "frying"
+      ]
+    },
+    {
+      "id": "cook-004",
+      "text": "Maillard browning becomes pronounced above ~140 °C (285 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "maillard"
+      ]
+    },
+    {
+      "id": "cook-005",
+      "text": "Caramelization of sucrose begins around 160 °C (320 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "sugar"
+      ]
+    },
+    {
+      "id": "cook-006",
+      "text": "Standard oven baking ranges: 150 °C (300 °F) low, 175 °C (350 °F) moderate, 200 °C (400 °F) hot, 230 °C (450 °F) very hot.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "oven"
+      ]
+    },
+    {
+      "id": "cook-007",
+      "text": "Convection ovens generally cook ~25 °F (15 °C) lower than conventional at the same time.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "oven"
+      ]
+    },
+    {
+      "id": "cook-008",
+      "text": "Bread baking: lean breads 220–240 °C; enriched doughs 175–200 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "bread"
+      ]
+    },
+    {
+      "id": "cook-009",
+      "text": "Pizza Neapolitan ovens reach 430–480 °C (800–900 °F); home ovens cap at ~290 °C (550 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "pizza"
+      ]
+    },
+    {
+      "id": "cook-010",
+      "text": "Sous vide cooks vacuum-sealed food in temperature-controlled water bath, typically 50–85 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "sous-vide"
+      ]
+    },
+    {
+      "id": "cook-011",
+      "text": "Sous vide chicken breast: 60 °C (140 °F) for 1–4 hours; salmon: 50 °C (122 °F) for 30 min.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "sous-vide"
+      ]
+    },
+    {
+      "id": "cook-012",
+      "text": "Sugar thread stage: 110–112 °C (230–234 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-013",
+      "text": "Sugar soft-ball stage: 112–116 °C (234–240 °F); used for fudge, fondant.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-014",
+      "text": "Sugar firm-ball stage: 118–120 °C (244–248 °F); caramel candies.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-015",
+      "text": "Sugar hard-ball stage: 121–130 °C (250–266 °F); marshmallows, nougat.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-016",
+      "text": "Sugar soft-crack stage: 132–143 °C (270–290 °F); taffy.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-017",
+      "text": "Sugar hard-crack stage: 146–154 °C (295–310 °F); brittles, lollipops.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-018",
+      "text": "Sugar caramel stage: 160–170 °C (320–338 °F); golden caramel sauce.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "candy"
+      ]
+    },
+    {
+      "id": "cook-019",
+      "text": "USDA-safe minimum internal temperatures: poultry 74 °C (165 °F), ground meats 71 °C (160 °F), whole cuts 63 °C (145 °F) with 3-min rest.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "safety",
+        "meat"
+      ]
+    },
+    {
+      "id": "cook-020",
+      "text": "Beef steak doneness: rare 52 °C, medium-rare 57 °C, medium 63 °C, medium-well 68 °C, well-done 71 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "meat"
+      ]
+    },
+    {
+      "id": "cook-021",
+      "text": "Pork chop is typically cooked to 63 °C / 145 °F internal with rest.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "meat"
+      ]
+    },
+    {
+      "id": "cook-022",
+      "text": "Salmon medium-rare: 49–52 °C (120–125 °F); fully cooked 63 °C (145 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "meat",
+        "fish"
+      ]
+    },
+    {
+      "id": "cook-023",
+      "text": "Chicken breast moisture is preserved by cooking to 60 °C (140 °F) sous vide for ≥1 hour or 74 °C (165 °F) standard.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "meat"
+      ]
+    },
+    {
+      "id": "cook-024",
+      "text": "Egg white sets at ~62 °C; yolk at ~65 °C; sous-vide egg 63 °C (145 °F) yields creamy onsen-style yolks.",
+      "confidence": 0.97,
+      "tags": [
+        "temperature",
+        "eggs"
+      ]
+    },
+    {
+      "id": "cook-025",
+      "text": "1 cup (US) = 16 tbsp = 48 tsp = 240 mL (legal label) or 236.6 mL (customary).",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "volume"
+      ]
+    },
+    {
+      "id": "cook-026",
+      "text": "1 cup (metric) = 250 mL.",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "volume"
+      ]
+    },
+    {
+      "id": "cook-027",
+      "text": "1 stick of US butter = 113 g = 4 oz = 1/2 cup = 8 tbsp.",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "fat"
+      ]
+    },
+    {
+      "id": "cook-028",
+      "text": "1 tbsp = 3 tsp = 15 mL (metric) = 14.79 mL (US).",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "volume"
+      ]
+    },
+    {
+      "id": "cook-029",
+      "text": "1 cup all-purpose flour ≈ 125 g (sifted) or 130 g (spooned) or 150 g (scoop).",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "flour"
+      ]
+    },
+    {
+      "id": "cook-030",
+      "text": "1 cup granulated sugar ≈ 200 g; 1 cup brown sugar (packed) ≈ 220 g.",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "sugar"
+      ]
+    },
+    {
+      "id": "cook-031",
+      "text": "1 cup milk ≈ 240 g (water-equivalent).",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "dairy"
+      ]
+    },
+    {
+      "id": "cook-032",
+      "text": "Oven temperature conversion: 350 °F = 175 °C, 400 °F = 205 °C, 425 °F = 220 °C, 450 °F = 230 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "oven"
+      ]
+    },
+    {
+      "id": "cook-033",
+      "text": "Gas mark to °C: GM 1 = 140, GM 4 = 180, GM 7 = 220, GM 9 = 240.",
+      "confidence": 0.97,
+      "tags": [
+        "conversion",
+        "oven"
+      ]
+    },
+    {
+      "id": "cook-034",
+      "text": "Sauté: cooking food quickly over high heat in shallow oil with frequent agitation.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-035",
+      "text": "Sear: cook surface at very high heat to develop browned crust; precedes longer cooking.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-036",
+      "text": "Braise: brown food in fat then cook slowly in covered liquid (e.g., osso buco).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-037",
+      "text": "Stew: small pieces fully submerged and simmered in liquid (e.g., beef stew).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-038",
+      "text": "Roast: cook with dry heat in an oven; meats and vegetables develop browning.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-039",
+      "text": "Bake: similar to roast but typically refers to flour-based or covered preparations.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-040",
+      "text": "Broil/grill: cook by direct radiant heat from above (broil) or below (grill).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-041",
+      "text": "Poach: gently cook submerged in liquid 70–82 °C (160–180 °F).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-042",
+      "text": "Simmer: cook in liquid at 85–95 °C (185–205 °F) just below boiling.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-043",
+      "text": "Boil: cook in liquid at 100 °C / 212 °F (sea level).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-044",
+      "text": "Steam: cook with vapor above liquid, retaining nutrients.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-045",
+      "text": "Blanch: brief boil followed by ice bath to set color and stop cooking.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-046",
+      "text": "Confit: slow cook submerged in fat at low temperature (e.g., duck confit ~85 °C).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-047",
+      "text": "Sous vide: cook vacuum-sealed food in precisely temperature-controlled water bath.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-048",
+      "text": "Smoke: cook with low-temperature wood smoke for flavor and preservation.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-049",
+      "text": "Stir-fry: high-heat wok cooking with constant motion (Chinese chao).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-050",
+      "text": "Deep-fry: fully submerge in hot oil 175–190 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-051",
+      "text": "Pan-fry / shallow-fry: cook in 1/2–1/3 inch of oil until browned.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-052",
+      "text": "Reduce: simmer liquid uncovered to evaporate water and concentrate flavor.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-053",
+      "text": "Deglaze: add liquid to a hot pan to dissolve fond (browned residue).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-054",
+      "text": "Emulsify: combine immiscible liquids using emulsifier (e.g., lecithin in mayonnaise).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-055",
+      "text": "Fold: gently combine light mixture into denser one to retain volume.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "method"
+      ]
+    },
+    {
+      "id": "cook-056",
+      "text": "Knead: develop gluten in dough through stretching/folding (~8–10 min by hand).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "bread"
+      ]
+    },
+    {
+      "id": "cook-057",
+      "text": "Proof: allow yeast dough to rise (typically 1–2 h at room temp; long cold ferment for flavor).",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "bread"
+      ]
+    },
+    {
+      "id": "cook-058",
+      "text": "Temper chocolate: controlled crystallization (Form V) for shine and snap; melt to ~45 °C, cool to ~27 °C, warm to ~31 °C for dark.",
+      "confidence": 0.97,
+      "tags": [
+        "technique",
+        "chocolate"
+      ]
+    },
+    {
+      "id": "cook-059",
+      "text": "French cuisine: coq au vin, bouillabaisse, ratatouille, beef bourguignon, soufflé, croissant.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "french"
+      ]
+    },
+    {
+      "id": "cook-060",
+      "text": "Italian cuisine: pasta carbonara, pizza margherita, risotto Milanese, osso buco, tiramisù.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "italian"
+      ]
+    },
+    {
+      "id": "cook-061",
+      "text": "Spanish cuisine: paella, tortilla española, gazpacho, jamón ibérico, churros, tapas.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "spanish"
+      ]
+    },
+    {
+      "id": "cook-062",
+      "text": "Greek cuisine: moussaka, souvlaki, tzatziki, spanakopita, baklava.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "greek"
+      ]
+    },
+    {
+      "id": "cook-063",
+      "text": "Turkish cuisine: kebab, baklava, döner, manti, lahmacun, pide.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "turkish"
+      ]
+    },
+    {
+      "id": "cook-064",
+      "text": "Lebanese / Levantine: hummus, tabbouleh, kibbeh, falafel, shawarma, fattoush.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "levantine"
+      ]
+    },
+    {
+      "id": "cook-065",
+      "text": "Moroccan cuisine: tagine, couscous, harira, b'stilla, mint tea.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "moroccan"
+      ]
+    },
+    {
+      "id": "cook-066",
+      "text": "Ethiopian cuisine: injera with doro wat, tibs, kitfo, berbere spice.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "ethiopian"
+      ]
+    },
+    {
+      "id": "cook-067",
+      "text": "Mexican cuisine: tacos, mole poblano, pozole, chiles en nogada, tamales.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "mexican"
+      ]
+    },
+    {
+      "id": "cook-068",
+      "text": "Peruvian cuisine: ceviche, lomo saltado, ají de gallina, anticuchos.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "peruvian"
+      ]
+    },
+    {
+      "id": "cook-069",
+      "text": "Brazilian cuisine: feijoada, picanha, moqueca, pão de queijo, brigadeiro.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "cook-070",
+      "text": "Argentine cuisine: asado, empanadas, chimichurri, dulce de leche.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "argentine"
+      ]
+    },
+    {
+      "id": "cook-071",
+      "text": "US Southern: fried chicken, gumbo, jambalaya, BBQ ribs, biscuits and gravy.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "us"
+      ]
+    },
+    {
+      "id": "cook-072",
+      "text": "US Tex-Mex: chili con carne, fajitas, nachos.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "us"
+      ]
+    },
+    {
+      "id": "cook-073",
+      "text": "Chinese (Sichuan): mapo tofu, kung pao chicken, dan dan noodles; characterized by Sichuan peppercorn málà.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "chinese",
+        "sichuan"
+      ]
+    },
+    {
+      "id": "cook-074",
+      "text": "Chinese (Cantonese): dim sum, char siu, sweet and sour pork, wonton noodles.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "chinese",
+        "cantonese"
+      ]
+    },
+    {
+      "id": "cook-075",
+      "text": "Japanese cuisine: sushi, ramen, tempura, yakitori, miso soup, okonomiyaki.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "japanese"
+      ]
+    },
+    {
+      "id": "cook-076",
+      "text": "Korean cuisine: kimchi, bulgogi, bibimbap, japchae, samgyeopsal.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "korean"
+      ]
+    },
+    {
+      "id": "cook-077",
+      "text": "Thai cuisine: pad thai, tom yum goong, green curry, som tam, mango sticky rice.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "thai"
+      ]
+    },
+    {
+      "id": "cook-078",
+      "text": "Vietnamese cuisine: phở, bánh mì, bún chả, gỏi cuốn (summer rolls).",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "cook-079",
+      "text": "Indian (North): butter chicken, biryani, dal makhani, naan, paneer tikka.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "indian"
+      ]
+    },
+    {
+      "id": "cook-080",
+      "text": "Indian (South): dosa, idli, sambar, rasam, fish curry.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "indian"
+      ]
+    },
+    {
+      "id": "cook-081",
+      "text": "Indonesian cuisine: nasi goreng, rendang, satay, gado-gado.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "indonesian"
+      ]
+    },
+    {
+      "id": "cook-082",
+      "text": "Filipino cuisine: adobo, sinigang, lechon, lumpia, halo-halo.",
+      "confidence": 0.97,
+      "tags": [
+        "cuisine",
+        "filipino"
+      ]
+    },
+    {
+      "id": "cook-083",
+      "text": "Black pepper (Piper nigrum) is native to South India; piperine is its main pungent compound.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "pepper"
+      ]
+    },
+    {
+      "id": "cook-084",
+      "text": "Cinnamon comes from inner bark of Cinnamomum trees; Ceylon (true) vs Cassia varieties.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "cinnamon"
+      ]
+    },
+    {
+      "id": "cook-085",
+      "text": "Cumin seeds (Cuminum cyminum) are essential to Indian, Mexican, and Middle Eastern cooking.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "cumin"
+      ]
+    },
+    {
+      "id": "cook-086",
+      "text": "Turmeric (Curcuma longa) yields curcumin, an antioxidant pigment used in curries.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "turmeric"
+      ]
+    },
+    {
+      "id": "cook-087",
+      "text": "Saffron is the world's most expensive spice by weight (~$10/g); harvested from Crocus sativus stigmas.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "saffron"
+      ]
+    },
+    {
+      "id": "cook-088",
+      "text": "Cardamom comes in green (Elettaria cardamomum, India) and black (Amomum subulatum, Nepal) varieties.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "cardamom"
+      ]
+    },
+    {
+      "id": "cook-089",
+      "text": "Clove (Syzygium aromaticum) buds; eugenol is the active compound.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "clove"
+      ]
+    },
+    {
+      "id": "cook-090",
+      "text": "Nutmeg and mace come from the same Myristica fragrans seed (kernel and aril).",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "nutmeg"
+      ]
+    },
+    {
+      "id": "cook-091",
+      "text": "Star anise (Illicium verum) is a key Chinese five-spice ingredient and source of shikimic acid for Tamiflu.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "star-anise"
+      ]
+    },
+    {
+      "id": "cook-092",
+      "text": "Sichuan peppercorn (Zanthoxylum) provides numbing 'málà' sensation via hydroxy-α-sanshool.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "sichuan"
+      ]
+    },
+    {
+      "id": "cook-093",
+      "text": "Vanilla beans come from orchids of genus Vanilla; ~80% supply from Madagascar.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "vanilla"
+      ]
+    },
+    {
+      "id": "cook-094",
+      "text": "Paprika comes from dried Capsicum annuum peppers; Hungarian and Spanish (smoked, pimentón) types.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "paprika"
+      ]
+    },
+    {
+      "id": "cook-095",
+      "text": "Chili pepper heat measured on Scoville scale; Carolina Reaper averages ~1.6 million SHU.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "chili"
+      ]
+    },
+    {
+      "id": "cook-096",
+      "text": "Common pepper varieties: jalapeño 2,500–8,000 SHU; habanero 100,000–350,000 SHU; ghost (bhut jolokia) ~1M SHU.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "chili"
+      ]
+    },
+    {
+      "id": "cook-097",
+      "text": "Garam masala is an Indian spice blend; typical components include coriander, cumin, cardamom, cinnamon, clove, pepper.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "blend"
+      ]
+    },
+    {
+      "id": "cook-098",
+      "text": "Five-spice powder (Chinese) = star anise, cloves, cinnamon, Sichuan pepper, fennel.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "blend"
+      ]
+    },
+    {
+      "id": "cook-099",
+      "text": "Za'atar (Levant) = thyme, sumac, sesame seeds, salt.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "blend"
+      ]
+    },
+    {
+      "id": "cook-100",
+      "text": "Ras el hanout is a North African blend of 10–30 spices.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "blend"
+      ]
+    },
+    {
+      "id": "cook-101",
+      "text": "Berbere (Ethiopian) blends chili, garlic, ginger, ajwain, fenugreek, and basil.",
+      "confidence": 0.97,
+      "tags": [
+        "spice",
+        "blend"
+      ]
+    },
+    {
+      "id": "cook-102",
+      "text": "Brunoise: 3 mm (1/8 in) cubes — finest standard dice.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-103",
+      "text": "Small dice: 6 mm (1/4 in) cubes.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-104",
+      "text": "Medium dice: 12 mm (1/2 in) cubes.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-105",
+      "text": "Large dice: 20 mm (3/4 in) cubes.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-106",
+      "text": "Julienne: 3×3×40–50 mm matchsticks.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-107",
+      "text": "Fine julienne: 1.5×1.5×40 mm.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-108",
+      "text": "Bâtonnet: 6×6×50–60 mm sticks.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-109",
+      "text": "Chiffonade: thin ribbons of leafy herbs/greens, achieved by stacking, rolling, slicing crosswise.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-110",
+      "text": "Mince: chopped extremely fine, smaller than brunoise.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-111",
+      "text": "Tournée: 7-sided football-shaped vegetable cut, ~50 mm long.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-112",
+      "text": "Paysanne: thin square or triangular slices, typically 12×12×3 mm.",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-113",
+      "text": "Concassé: roughly chopped, usually for tomatoes (peeled, seeded, diced).",
+      "confidence": 0.97,
+      "tags": [
+        "knife-cut"
+      ]
+    },
+    {
+      "id": "cook-114",
+      "text": "Cabernet Sauvignon: dominant in Bordeaux and Napa; firm tannins, blackcurrant.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-115",
+      "text": "Merlot: softer red, often blended with Cabernet; plum and chocolate notes.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-116",
+      "text": "Pinot Noir: lighter-bodied red; signature of Burgundy, Oregon, NZ Central Otago.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-117",
+      "text": "Syrah/Shiraz: peppery, dark; Rhône Valley and Australia.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-118",
+      "text": "Sangiovese: backbone of Chianti and Brunello di Montalcino.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-119",
+      "text": "Tempranillo: Spanish red of Rioja and Ribera del Duero.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-120",
+      "text": "Malbec: Argentine flagship red, originally from Cahors, France.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-121",
+      "text": "Nebbiolo: noble grape of Barolo and Barbaresco in Piedmont.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-122",
+      "text": "Grenache/Garnacha: warm-climate red of Châteauneuf-du-Pape and Priorat.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-123",
+      "text": "Zinfandel: Californian; also known as Primitivo (Italy) and Crljenak Kaštelanski (Croatia).",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "red"
+      ]
+    },
+    {
+      "id": "cook-124",
+      "text": "Chardonnay: world's most planted white; expression varies from steely Chablis to oaky Napa.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "white"
+      ]
+    },
+    {
+      "id": "cook-125",
+      "text": "Sauvignon Blanc: grassy, crisp; Loire (Sancerre) and Marlborough NZ.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "white"
+      ]
+    },
+    {
+      "id": "cook-126",
+      "text": "Riesling: aromatic, racy acidity; Mosel, Alsace, Clare Valley.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "white"
+      ]
+    },
+    {
+      "id": "cook-127",
+      "text": "Pinot Grigio / Pinot Gris: northern Italy and Alsace; range from light-crisp to richer.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "white"
+      ]
+    },
+    {
+      "id": "cook-128",
+      "text": "Chenin Blanc: versatile white from Loire (Vouvray) and South Africa.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "white"
+      ]
+    },
+    {
+      "id": "cook-129",
+      "text": "Gewürztraminer: aromatic with lychee, rose, spice; Alsace specialty.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "grape",
+        "white"
+      ]
+    },
+    {
+      "id": "cook-130",
+      "text": "Champagne is sparkling wine from Champagne, France, made with Chardonnay, Pinot Noir, Pinot Meunier via méthode champenoise.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "sparkling"
+      ]
+    },
+    {
+      "id": "cook-131",
+      "text": "Prosecco (Italy) uses Glera grape via Charmat method.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "sparkling"
+      ]
+    },
+    {
+      "id": "cook-132",
+      "text": "Cava (Spain) follows traditional method with Macabeo, Xarel·lo, Parellada.",
+      "confidence": 0.97,
+      "tags": [
+        "wine",
+        "sparkling"
+      ]
+    },
+    {
+      "id": "cook-133",
+      "text": "Arabica (Coffea arabica) accounts for ~60–70% of global coffee production; smoother, lower caffeine.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "species"
+      ]
+    },
+    {
+      "id": "cook-134",
+      "text": "Robusta (Coffea canephora) is hardier, higher caffeine (~2× arabica), more bitter; espresso blends use it for crema.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "species"
+      ]
+    },
+    {
+      "id": "cook-135",
+      "text": "Liberica and Excelsa are minor coffee species (<2% global).",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "species"
+      ]
+    },
+    {
+      "id": "cook-136",
+      "text": "Espresso brews ~25–30 mL in 25–30 s under 9 bar pressure from 7–9 g of fine ground coffee.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-137",
+      "text": "Filter (drip) coffee uses 60 g coffee per liter water (1:16.6 ratio, Golden Cup standard).",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-138",
+      "text": "French press (immersion) brews 4 minutes at coarse grind; 1:15 ratio common.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-139",
+      "text": "Pour-over (V60, Chemex, Kalita) typically 1:15–1:17 ratio with medium-fine grind.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-140",
+      "text": "AeroPress is a hybrid immersion-pressure brewer invented in 2005.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-141",
+      "text": "Moka pot (stovetop) brews ~1.5 bar pressure; strong espresso-like coffee.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-142",
+      "text": "Cold brew steeps coarse grounds 12–24 h in cold water; lower acidity profile.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "brew"
+      ]
+    },
+    {
+      "id": "cook-143",
+      "text": "Coffee roast levels: light (~205 °C), medium (~210 °C), medium-dark (~225 °C), dark (~240 °C); first crack ~196 °C, second crack ~224 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "roast"
+      ]
+    },
+    {
+      "id": "cook-144",
+      "text": "Major coffee producers (2024): Brazil, Vietnam, Colombia, Indonesia, Ethiopia.",
+      "confidence": 0.97,
+      "tags": [
+        "coffee",
+        "geography"
+      ]
+    },
+    {
+      "id": "cook-145",
+      "text": "Yeast (Saccharomyces cerevisiae) ferments sugars to CO₂ and ethanol; optimum activity 27–32 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "bread",
+        "yeast"
+      ]
+    },
+    {
+      "id": "cook-146",
+      "text": "Sourdough uses wild yeast and lactobacilli; fermentation produces lactic and acetic acids.",
+      "confidence": 0.97,
+      "tags": [
+        "bread",
+        "sourdough"
+      ]
+    },
+    {
+      "id": "cook-147",
+      "text": "Gluten is a protein network from glutenin and gliadin in wheat; develops with hydration and kneading.",
+      "confidence": 0.97,
+      "tags": [
+        "bread",
+        "gluten"
+      ]
+    },
+    {
+      "id": "cook-148",
+      "text": "Bread flour ~12–14% protein; AP flour ~10–12%; cake flour ~7–9%; pastry flour ~8–10%.",
+      "confidence": 0.97,
+      "tags": [
+        "bread",
+        "flour"
+      ]
+    },
+    {
+      "id": "cook-149",
+      "text": "Hydration ratio = water weight / flour weight; baguette ~65%, ciabatta ~80%, focaccia ~75%.",
+      "confidence": 0.97,
+      "tags": [
+        "bread",
+        "ratio"
+      ]
+    },
+    {
+      "id": "cook-150",
+      "text": "Salt strengthens dough and slows yeast; typical 1.8–2.2% of flour weight.",
+      "confidence": 0.97,
+      "tags": [
+        "bread",
+        "salt"
+      ]
+    },
+    {
+      "id": "cook-151",
+      "text": "Butter composition: ~80% milk fat, ~16% water, ~4% milk solids.",
+      "confidence": 0.97,
+      "tags": [
+        "dairy",
+        "butter"
+      ]
+    },
+    {
+      "id": "cook-152",
+      "text": "European-style butter has ≥82% fat; American ≥80%.",
+      "confidence": 0.97,
+      "tags": [
+        "dairy",
+        "butter"
+      ]
+    },
+    {
+      "id": "cook-153",
+      "text": "Heavy cream ≥36% fat; whipping cream 30–35%; half-and-half 10.5–18%; light cream 18–30%.",
+      "confidence": 0.97,
+      "tags": [
+        "dairy",
+        "cream"
+      ]
+    },
+    {
+      "id": "cook-154",
+      "text": "Mother sauces (Escoffier): béchamel, velouté, espagnole, hollandaise, tomato.",
+      "confidence": 0.97,
+      "tags": [
+        "sauce",
+        "french"
+      ]
+    },
+    {
+      "id": "cook-155",
+      "text": "Béchamel: roux + milk; velouté: roux + light stock; espagnole: brown roux + brown stock.",
+      "confidence": 0.97,
+      "tags": [
+        "sauce",
+        "french"
+      ]
+    },
+    {
+      "id": "cook-156",
+      "text": "Hollandaise: egg yolks + clarified butter emulsion + lemon juice; serves with eggs Benedict.",
+      "confidence": 0.97,
+      "tags": [
+        "sauce",
+        "french"
+      ]
+    },
+    {
+      "id": "cook-157",
+      "text": "Mayonnaise is an emulsion of oil in egg yolk and acid, stabilized by lecithin.",
+      "confidence": 0.97,
+      "tags": [
+        "sauce",
+        "emulsion"
+      ]
+    },
+    {
+      "id": "cook-158",
+      "text": "Vinaigrette is a temporary emulsion of vinegar/lemon and oil (typical 1:3 ratio).",
+      "confidence": 0.97,
+      "tags": [
+        "sauce",
+        "vinaigrette"
+      ]
+    },
+    {
+      "id": "cook-159",
+      "text": "Stock is simmered bones; broth is simmered meat; both for 4–8 h (longer for beef bone).",
+      "confidence": 0.97,
+      "tags": [
+        "stock",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "cook-160",
+      "text": "Parmigiano-Reggiano DOP is aged ≥12 months; only from specific provinces of Italy.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "italian"
+      ]
+    },
+    {
+      "id": "cook-161",
+      "text": "Mozzarella di bufala is made from water buffalo milk; pasta filata stretched curd cheese.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "italian"
+      ]
+    },
+    {
+      "id": "cook-162",
+      "text": "Cheddar originates from Somerset, England; aged from mild (2 mo) to extra sharp (>2 yr).",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "english"
+      ]
+    },
+    {
+      "id": "cook-163",
+      "text": "Gruyère is Swiss alpine cheese, AOP-protected, aged 5–18 months.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "swiss"
+      ]
+    },
+    {
+      "id": "cook-164",
+      "text": "Brie and Camembert are bloomy-rind soft cheeses with Penicillium camemberti rind.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "french"
+      ]
+    },
+    {
+      "id": "cook-165",
+      "text": "Roquefort is blue cheese from sheep's milk aged in caves of Roquefort-sur-Soulzon with Penicillium roqueforti.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "french",
+        "blue"
+      ]
+    },
+    {
+      "id": "cook-166",
+      "text": "Feta is Greek brined sheep/goat curd cheese, PDO since 2002.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "greek"
+      ]
+    },
+    {
+      "id": "cook-167",
+      "text": "Halloumi (Cyprus) has high melting point due to brining; can be grilled.",
+      "confidence": 0.97,
+      "tags": [
+        "cheese",
+        "cyprus"
+      ]
+    },
+    {
+      "id": "cook-168",
+      "text": "Salt curing draws out water via osmosis; typical 2–3% by weight for short cures.",
+      "confidence": 0.97,
+      "tags": [
+        "preservation",
+        "salt"
+      ]
+    },
+    {
+      "id": "cook-169",
+      "text": "Pickling brine common ratio: 1 cup vinegar : 1 cup water : 1 tbsp salt.",
+      "confidence": 0.97,
+      "tags": [
+        "preservation",
+        "pickling"
+      ]
+    },
+    {
+      "id": "cook-170",
+      "text": "Lacto-fermentation uses 2–3% salt brine to favor Lactobacillus over spoilage organisms (sauerkraut, kimchi).",
+      "confidence": 0.97,
+      "tags": [
+        "preservation",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "cook-171",
+      "text": "Smoke point of oils: butter ~150 °C, olive (extra virgin) ~190 °C, canola ~205 °C, peanut ~230 °C, avocado ~270 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "oil",
+        "smoke-point"
+      ]
+    },
+    {
+      "id": "cook-172",
+      "text": "Refined oils have higher smoke points than unrefined.",
+      "confidence": 0.97,
+      "tags": [
+        "oil",
+        "smoke-point"
+      ]
+    },
+    {
+      "id": "cook-173",
+      "text": "Carryover cooking continues 5–10 °C after removing meat from heat; rest meat ≥5 min for redistribution of juices.",
+      "confidence": 0.97,
+      "tags": [
+        "meat",
+        "resting"
+      ]
+    },
+    {
+      "id": "cook-174",
+      "text": "Brining (5–8% salt solution) increases moisture retention in poultry by ~10–15%.",
+      "confidence": 0.97,
+      "tags": [
+        "meat",
+        "brining"
+      ]
+    },
+    {
+      "id": "cook-175",
+      "text": "Dry brine (salting in advance) seasons throughout and improves browning.",
+      "confidence": 0.97,
+      "tags": [
+        "meat",
+        "brining"
+      ]
+    },
+    {
+      "id": "cook-176",
+      "text": "Tempering chocolate yields glossy snap (Form V crystals); untempered chocolate blooms (white film).",
+      "confidence": 0.97,
+      "tags": [
+        "chocolate",
+        "technique"
+      ]
+    },
+    {
+      "id": "cook-177",
+      "text": "Pasta water is salted to ~1% (10 g per liter) — 'salty as the sea' is a culinary myth (sea is ~3.5%).",
+      "confidence": 0.97,
+      "tags": [
+        "pasta",
+        "salt"
+      ]
+    },
+    {
+      "id": "cook-178",
+      "text": "Al dente pasta: cooked through but firm; ~7–10 minutes for dry spaghetti.",
+      "confidence": 0.97,
+      "tags": [
+        "pasta",
+        "doneness"
+      ]
+    },
+    {
+      "id": "cook-179",
+      "text": "Ratio of pasta to water: ~1 L water per 100 g pasta.",
+      "confidence": 0.97,
+      "tags": [
+        "pasta",
+        "ratio"
+      ]
+    },
+    {
+      "id": "cook-180",
+      "text": "Risotto cooks ~18–20 min; uses high-starch rice (Arborio, Carnaroli, Vialone Nano) for creaminess.",
+      "confidence": 0.97,
+      "tags": [
+        "rice",
+        "risotto"
+      ]
+    },
+    {
+      "id": "cook-181",
+      "text": "Sushi rice is short-grain japonica seasoned with rice vinegar, sugar, salt mixture; served at body temperature.",
+      "confidence": 0.97,
+      "tags": [
+        "sushi",
+        "rice"
+      ]
+    },
+    {
+      "id": "cook-182",
+      "text": "Tea steep temperatures: green ~75 °C 1–2 min, oolong 85 °C 3 min, black 95–100 °C 3–5 min, herbal 100 °C 5–10 min.",
+      "confidence": 0.97,
+      "tags": [
+        "tea",
+        "brewing"
+      ]
+    },
+    {
+      "id": "cook-183",
+      "text": "Matcha is stone-ground shade-grown tencha tea; whisked with bamboo chasen.",
+      "confidence": 0.97,
+      "tags": [
+        "tea",
+        "matcha"
+      ]
+    },
+    {
+      "id": "cook-184",
+      "text": "Whiskey aging: bourbon ≥2 yr in new charred oak (US); Scotch ≥3 yr in oak; Irish ≥3 yr.",
+      "confidence": 0.97,
+      "tags": [
+        "spirits",
+        "whiskey"
+      ]
+    },
+    {
+      "id": "cook-185",
+      "text": "Beer uses water, malted barley, hops, yeast (Reinheitsgebot 1516, Bavaria).",
+      "confidence": 0.97,
+      "tags": [
+        "beer",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "cook-186",
+      "text": "Lagers ferment cool with bottom-fermenting yeast (S. pastorianus); ales warm with top-fermenting (S. cerevisiae).",
+      "confidence": 0.97,
+      "tags": [
+        "beer",
+        "yeast"
+      ]
+    },
+    {
+      "id": "cook-187",
+      "text": "IBU (International Bitterness Units) measure beer hop bitterness; lager ~10–20, IPA 40–80, double IPA 80–120.",
+      "confidence": 0.97,
+      "tags": [
+        "beer",
+        "ibu"
+      ]
+    },
+    {
+      "id": "cook-188",
+      "text": "Danger zone for bacterial growth: 4–60 °C (40–140 °F); minimize time in this range.",
+      "confidence": 0.97,
+      "tags": [
+        "safety",
+        "temperature"
+      ]
+    },
+    {
+      "id": "cook-189",
+      "text": "Refrigerator should be ≤4 °C; freezer ≤−18 °C.",
+      "confidence": 0.97,
+      "tags": [
+        "safety",
+        "temperature"
+      ]
+    },
+    {
+      "id": "cook-190",
+      "text": "Two-hour rule: discard perishable food left at room temperature >2 h (>1 h above 32 °C).",
+      "confidence": 0.97,
+      "tags": [
+        "safety",
+        "rule"
+      ]
+    },
+    {
+      "id": "cook-191",
+      "text": "Cross-contamination prevented by separate cutting boards for raw meat vs vegetables.",
+      "confidence": 0.97,
+      "tags": [
+        "safety",
+        "hygiene"
+      ]
+    },
+    {
+      "id": "cook-192",
+      "text": "Hand washing 20+ seconds with soap; sanitize surfaces after raw poultry.",
+      "confidence": 0.97,
+      "tags": [
+        "safety",
+        "hygiene"
+      ]
+    },
+    {
+      "id": "cook-193",
+      "text": "Umami is the fifth basic taste, identified by Kikunae Ikeda (1908) via glutamate.",
+      "confidence": 0.97,
+      "tags": [
+        "taste",
+        "umami"
+      ]
+    },
+    {
+      "id": "cook-194",
+      "text": "Five basic tastes: sweet, sour, salty, bitter, umami.",
+      "confidence": 0.97,
+      "tags": [
+        "taste",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "cook-195",
+      "text": "Capsaicin (chili heat) binds TRPV1 receptors; not detected by taste buds but pain receptors.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "spice"
+      ]
+    },
+    {
+      "id": "cook-196",
+      "text": "Allium vegetables (onion, garlic, shallot, leek) release alliinase enzymes when cut, generating sulfur compounds.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "vegetables"
+      ]
+    },
+    {
+      "id": "cook-197",
+      "text": "Browning bananas convert starch to sugar; produces ethylene, which ripens nearby fruit.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "fruit"
+      ]
+    },
+    {
+      "id": "cook-198",
+      "text": "Lemon juice (citric acid) prevents apple/pear browning by inhibiting polyphenol oxidase.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "fruit"
+      ]
+    },
+    {
+      "id": "cook-199",
+      "text": "Vegan diet excludes all animal products; vegetarian usually allows dairy/eggs (lacto-ovo).",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "vegan"
+      ]
+    },
+    {
+      "id": "cook-200",
+      "text": "Gluten-free diet excludes wheat, barley, rye; required for celiac disease patients.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "gluten"
+      ]
+    },
+    {
+      "id": "cook-201",
+      "text": "Kosher dietary law forbids mixing meat and dairy and requires shechita slaughter.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "kosher"
+      ]
+    },
+    {
+      "id": "cook-202",
+      "text": "Halal dietary law follows Islamic rules: zabiha slaughter, no pork, no alcohol.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "halal"
+      ]
+    },
+    {
+      "id": "cook-203",
+      "text": "Jain vegetarianism excludes root vegetables to avoid harming organisms.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "jain"
+      ]
+    },
+    {
+      "id": "cook-204",
+      "text": "Mediterranean diet emphasizes olive oil, vegetables, fish, whole grains; linked to lower cardiovascular risk.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "mediterranean"
+      ]
+    },
+    {
+      "id": "cook-205",
+      "text": "Ketogenic diet limits carbs to ~5–10%, fats 70–80%, induces ketosis.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "keto"
+      ]
+    },
+    {
+      "id": "cook-206",
+      "text": "Daily reference intake (US FDA): 2,000 kcal; 50 g protein; 78 g fat; 275 g carbohydrate; 28 g fiber.",
+      "confidence": 0.97,
+      "tags": [
+        "nutrition",
+        "daily-values"
+      ]
+    },
+    {
+      "id": "cook-207",
+      "text": "Recommended sodium ≤2,300 mg/day (US FDA).",
+      "confidence": 0.97,
+      "tags": [
+        "nutrition",
+        "sodium"
+      ]
+    },
+    {
+      "id": "cook-208",
+      "text": "Macronutrient energy: protein 4 kcal/g, carbs 4 kcal/g, fat 9 kcal/g, alcohol 7 kcal/g.",
+      "confidence": 0.97,
+      "tags": [
+        "nutrition",
+        "energy"
+      ]
+    }
+  ]
+}

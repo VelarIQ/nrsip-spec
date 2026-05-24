@@ -1,0 +1,5390 @@
+{
+  "domain": "engineering_disciplines",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "engd-001",
+      "text": "Kinematics describes motion without considering the forces that cause it, using position, velocity, and acceleration as primary variables.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-002",
+      "text": "Dynamics relates forces to motion via Newton's second law, F = ma, in inertial reference frames.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-003",
+      "text": "Newton's first law (inertia) states that an object remains at rest or in uniform motion unless acted upon by a net external force.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-004",
+      "text": "Newton's third law states that for every action force there is an equal and opposite reaction force.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-005",
+      "text": "Linear momentum p = mv is conserved in the absence of external forces; impulse equals change in momentum.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-006",
+      "text": "Angular momentum L = Iω is conserved when no external torque acts on the system.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-007",
+      "text": "Work-energy theorem states that the net work done on a particle equals the change in its kinetic energy.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-008",
+      "text": "Mechanical advantage of a simple machine is the ratio of output force to input force, ideally equal to the inverse ratio of distances moved.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-009",
+      "text": "The six classical simple machines are the lever, wheel and axle, pulley, inclined plane, wedge, and screw.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-010",
+      "text": "Friction force is approximately proportional to the normal force, with kinetic friction coefficient typically less than static friction coefficient.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-011",
+      "text": "Simple harmonic motion describes oscillation under a restoring force proportional to displacement, with angular frequency ω = √(k/m) for a mass-spring system.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-012",
+      "text": "The damped harmonic oscillator equation mẍ + cẋ + kx = 0 yields underdamped, critically damped, or overdamped responses depending on c relative to 2√(mk).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-013",
+      "text": "Resonance occurs when a forcing frequency matches a system's natural frequency, producing amplified oscillation amplitudes that may damage structures.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-014",
+      "text": "The first law of thermodynamics expresses conservation of energy: ΔU = Q − W, where ΔU is internal energy change, Q is heat added, and W is work done by the system.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-015",
+      "text": "The second law of thermodynamics implies that entropy of an isolated system never decreases and limits the efficiency of heat engines.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-016",
+      "text": "Carnot efficiency η = 1 − T_C / T_H sets an upper bound on heat engine efficiency between hot and cold reservoirs at absolute temperatures T_H and T_C.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-017",
+      "text": "An ideal Otto cycle (gasoline engine) consists of adiabatic compression, constant-volume heat addition, adiabatic expansion, and constant-volume heat rejection.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-018",
+      "text": "The Diesel cycle differs from Otto by adding heat at constant pressure rather than constant volume, allowing higher compression ratios.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-019",
+      "text": "The Brayton cycle (gas turbine) consists of adiabatic compression, isobaric combustion, adiabatic expansion in a turbine, and isobaric heat rejection.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-020",
+      "text": "The Rankine cycle (steam power plant) consists of pumping liquid, boiling at constant pressure, expanding through a turbine, and condensing back to liquid.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-021",
+      "text": "Refrigeration cycles use a working fluid that absorbs heat at low temperature/pressure and rejects it at higher temperature/pressure, driven by a compressor.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-022",
+      "text": "Coefficient of performance (COP) for a refrigerator equals Q_C / W and for a heat pump equals Q_H / W, both potentially greater than 1.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-023",
+      "text": "Ideal gas law pV = nRT relates pressure, volume, temperature, and moles of an ideal gas via the universal gas constant R = 8.314 J/(mol·K).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-024",
+      "text": "Specific heats c_p and c_v differ by R for ideal gases (Mayer's relation), with γ = c_p / c_v controlling adiabatic processes.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-025",
+      "text": "Bernoulli's equation, p + ½ρv² + ρgz = const, applies along a streamline in steady, incompressible, inviscid flow.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-026",
+      "text": "The continuity equation for incompressible flow, A₁v₁ = A₂v₂, expresses conservation of mass through a streamtube.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-027",
+      "text": "Reynolds number Re = ρvL/μ characterizes flow regime: laminar (Re < 2300 in pipes), transitional, or turbulent (Re > 4000 in pipes).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-028",
+      "text": "The Navier-Stokes equations describe Newtonian fluid motion by combining momentum conservation with stress proportional to strain rate.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-029",
+      "text": "Boundary layers form near solid surfaces where viscous effects dominate, characterized by thickness δ and skin-friction coefficient C_f.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-030",
+      "text": "Drag on a body in flow comprises pressure (form) drag and skin-friction drag; total drag coefficient C_D depends on Reynolds number and shape.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-031",
+      "text": "Lift on an airfoil arises from pressure differences associated with circulation per the Kutta-Joukowski theorem L' = ρV∞Γ.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-032",
+      "text": "Bernoulli's principle alone does not fully explain lift; flow turning and pressure-distribution analysis is required for accurate prediction.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-033",
+      "text": "Conduction heat transfer is governed by Fourier's law, q = −kA dT/dx, with thermal conductivity k characterizing the material.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-034",
+      "text": "Convection heat transfer combines conduction and fluid motion; Newton's law of cooling gives q = hA(T_s − T_∞) using convection coefficient h.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-035",
+      "text": "Radiation heat transfer follows the Stefan-Boltzmann law q = εσA(T_s⁴ − T_surr⁴), with emissivity ε and σ ≈ 5.67×10⁻⁸ W/(m²·K⁴).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-036",
+      "text": "Heat exchangers transfer thermal energy between fluids; common types include shell-and-tube, plate, and double-pipe configurations.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-037",
+      "text": "Effectiveness-NTU method analyzes heat exchangers without knowing exit temperatures, using ε = f(NTU, C_r) charts or formulas.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-038",
+      "text": "Spur gears transmit motion between parallel shafts with straight teeth, providing high efficiency but generating noise at high speeds.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-039",
+      "text": "Helical gears use angled teeth to provide smoother, quieter operation than spur gears at the cost of axial thrust loads.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-040",
+      "text": "Bevel gears transmit motion between intersecting shafts, typically at right angles, with straight, spiral, or hypoid tooth geometries.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-041",
+      "text": "Worm gears provide high reduction ratios in compact form with self-locking ability when lead angle is small enough.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-042",
+      "text": "Planetary (epicyclic) gear sets combine sun, planet, and ring gears for compact, high-ratio reductions used in automatic transmissions and turbines.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-043",
+      "text": "Ball bearings consist of inner and outer races separated by rolling balls held by a cage, supporting radial and limited axial loads.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-044",
+      "text": "Roller bearings use cylindrical, tapered, spherical, or needle rollers, generally supporting higher radial loads than ball bearings of similar size.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-045",
+      "text": "Tapered roller bearings support combined radial and axial loads and are commonly used in vehicle wheel hubs.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-046",
+      "text": "Bearing life L₁₀ is the number of revolutions 90 percent of bearings achieve before fatigue failure under a given load.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-047",
+      "text": "Hydrostatic bearings use externally pressurized fluid to support loads with very low friction, used in machine tools and large telescopes.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-048",
+      "text": "Hydrodynamic (sleeve) bearings rely on shaft rotation to develop a pressurized lubricant film separating the surfaces.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-049",
+      "text": "Power screws (lead screws and ball screws) convert rotary motion to linear motion; ball screws have lower friction and higher precision.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-050",
+      "text": "Belt drives include flat, V, timing (toothed), and ribbed belts, transmitting power between non-coaxial shafts with various slip and synchronization characteristics.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-051",
+      "text": "Chain drives provide positive engagement without slip and are common in motorcycles, bicycles, and industrial machinery.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-052",
+      "text": "Couplings connect rotating shafts to transmit torque while accommodating misalignment; types include rigid, flexible, and universal joints.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-053",
+      "text": "Casting processes shape metal by pouring liquid into a mold cavity and allowing solidification; sand casting and investment casting are common variants.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-054",
+      "text": "Investment casting (lost-wax) produces near-net-shape metal parts with fine surface finish and tight tolerances by pouring metal into a ceramic shell built around wax patterns.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-055",
+      "text": "Die casting injects molten metal under high pressure into reusable steel dies, producing high-volume parts in zinc, aluminum, and magnesium alloys.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-056",
+      "text": "Forging shapes metal by compressive loading using hammers or presses, refining grain structure and improving mechanical properties.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-057",
+      "text": "Open-die forging deforms heated billets between flat or simple-shaped dies, while closed-die forging uses impression dies to form complex shapes.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-058",
+      "text": "Sheet-metal forming processes include bending, drawing, stamping, and stretch forming, used in automotive body panels and appliance enclosures.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-059",
+      "text": "Machining removes material via cutting tools, including turning on lathes, milling on machining centers, drilling, grinding, and EDM (electrical discharge machining).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-060",
+      "text": "Computer numerical control (CNC) machines execute toolpaths from G-code programs, enabling repeatable production of complex geometries.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-061",
+      "text": "Additive manufacturing (3D printing) builds parts layer by layer; common processes include FDM (fused deposition modeling), SLA (stereolithography), and SLS (selective laser sintering).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-062",
+      "text": "Metal additive processes include selective laser melting (SLM) and electron-beam melting (EBM) for fully dense metallic parts.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-063",
+      "text": "Welding fuses metals via heat (and sometimes pressure); common arc-welding processes include SMAW, GMAW (MIG), GTAW (TIG), and FCAW.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-064",
+      "text": "Resistance welding (spot, seam, projection) joins metals by passing high current through faying surfaces under pressure, common in automotive body assembly.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-065",
+      "text": "Joining processes include welding, brazing (filler metal melts above 450 °C, base metal does not), soldering (below 450 °C), adhesive bonding, and mechanical fasteners.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-066",
+      "text": "Surface treatments include anodizing aluminum, electroplating, hot-dip galvanizing, powder coating, shot peening, and case hardening of steels.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-067",
+      "text": "Heat treatment of steels (annealing, normalizing, hardening, tempering) controls microstructure to achieve desired strength, hardness, and toughness.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-068",
+      "text": "Hardness scales include Rockwell, Brinell, Vickers, and Knoop, each with specific indenter geometries and load ranges.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-069",
+      "text": "Stress-strain curves for ductile metals show elastic, yield, plastic (strain hardening), ultimate strength, necking, and fracture regions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-070",
+      "text": "Young's modulus E is the slope of the elastic region of the stress-strain curve, typically about 200 GPa for steel and 70 GPa for aluminum alloys.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-071",
+      "text": "Poisson's ratio ν relates lateral to axial strain in elastic loading, typically about 0.3 for metals.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-072",
+      "text": "Fatigue failure occurs under repeated cyclic loading well below the static strength, characterized by S-N curves and endurance limit (for steels).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-073",
+      "text": "Stress concentration factor K_t multiplies nominal stress at geometric features such as holes, notches, and fillets, reducing fatigue life.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-074",
+      "text": "Fracture mechanics characterizes crack propagation using stress intensity factor K = σ√(πa) and material fracture toughness K_IC.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-075",
+      "text": "Creep is time-dependent plastic deformation under sustained load at high homologous temperature, important in turbine blades and pressure vessels.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-076",
+      "text": "Vibration analysis of mechanical systems identifies natural frequencies and mode shapes through eigenvalue analysis of mass and stiffness matrices.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-077",
+      "text": "FEA (finite element analysis) discretizes structures into small elements to numerically solve for stresses, strains, and displacements under loads.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-078",
+      "text": "Modal analysis decomposes structural vibration into mode shapes and natural frequencies for design against resonance and dynamic loading.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-079",
+      "text": "Internal combustion engines convert chemical energy to mechanical work via cyclic combustion of fuel inside cylinders; key efficiency metrics include BSFC and thermal efficiency.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-080",
+      "text": "Turbochargers use exhaust gas energy to drive a compressor that increases inlet air density, raising engine power for a given displacement.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-081",
+      "text": "Hybrid electric vehicles combine an internal combustion engine with one or more electric motors and a battery for improved fuel economy and emissions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "engd-082",
+      "text": "Statics analyzes bodies in equilibrium where ΣF = 0 and ΣM = 0, the foundation of structural analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-083",
+      "text": "A two-force member loaded only at its endpoints carries force along the line connecting those points, simplifying truss analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-084",
+      "text": "Method of joints solves truss member forces by writing equilibrium equations at each joint, working from joints with at most two unknown forces.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-085",
+      "text": "Method of sections cuts a truss with an imaginary section and uses three equilibrium equations to solve for forces in selected members.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-086",
+      "text": "Distributed loads on beams are characterized by load per unit length w(x); the resultant equals the area under w(x) acting at its centroid.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-087",
+      "text": "Shear force and bending moment diagrams plot internal V(x) and M(x) along beams, governing design for ultimate and serviceability limits.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-088",
+      "text": "Beam bending stress σ = My/I uses bending moment M, distance from neutral axis y, and second moment of area I.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-089",
+      "text": "Shear stress in beams is τ = VQ/(Ib), using first moment Q of the area above the point and beam width b.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-090",
+      "text": "Deflection of beams is computed by integration of M(x)/(EI), or via energy methods (Castigliano's theorem) and matrix structural analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-091",
+      "text": "Buckling of slender columns under axial load follows the Euler formula P_cr = π²EI/(KL)², with effective length factor K depending on end conditions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-092",
+      "text": "Mohr's circle graphically transforms stresses or strains between coordinate systems and identifies principal values and maximum shear.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-093",
+      "text": "Failure theories for ductile materials include Tresca (maximum shear stress) and von Mises (distortion energy), used for yield prediction.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-094",
+      "text": "Reinforced concrete design follows ACI 318 in the U.S., using strength design with load factors and capacity reduction factors φ.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-095",
+      "text": "Singly reinforced rectangular concrete beam design balances tensile force in steel with compressive force in concrete equivalent rectangular stress block.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-096",
+      "text": "Doubly reinforced beams add compression steel to increase moment capacity beyond the singly reinforced limit while controlling deflection.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-097",
+      "text": "Shear in concrete beams is resisted by concrete (V_c) and stirrups (V_s), with maximum spacing limits per code.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-098",
+      "text": "Development length anchors reinforcing bars in concrete to fully develop yield strength, with hooks reducing required straight length.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-099",
+      "text": "Two-way slabs carry loads in both directions and are designed using direct design or equivalent frame methods per ACI 318.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-100",
+      "text": "Prestressed concrete induces compressive stresses via tendons to offset tensile stresses from service loads, allowing thinner, longer-spanning members.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-101",
+      "text": "Steel design in the U.S. follows AISC 360 using LRFD (load and resistance factor design) or ASD (allowable stress design).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-102",
+      "text": "Steel beams are designed for flexure considering plastic capacity (compact sections), local buckling, and lateral-torsional buckling depending on unbraced length.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-103",
+      "text": "Steel columns are designed considering Euler buckling, inelastic buckling, and local buckling per AISC, using λ_c slenderness parameter.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-104",
+      "text": "Connections in steel structures include welded, bolted, and riveted; design considers tension, shear, bearing, slip, block shear, and prying.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-105",
+      "text": "High-strength bolts (A325 and A490) develop clamping force to create slip-critical or bearing-type connections.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-106",
+      "text": "Soil mechanics characterizes soil behavior through index properties (gradation, plasticity), strength (cohesion, friction angle), and stiffness parameters.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-107",
+      "text": "Soil classification systems include USCS (Unified Soil Classification System) and AASHTO, used for engineering and roadway applications.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-108",
+      "text": "Effective stress σ' = σ − u governs soil behavior, separating total stress σ from pore water pressure u (Terzaghi's principle).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-109",
+      "text": "Consolidation theory describes time-dependent settlement of saturated clays under load, with coefficient of consolidation c_v controlling rate.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-110",
+      "text": "Shear strength of soils follows τ = c + σ' tan φ' (Mohr-Coulomb), with c cohesion and φ' friction angle (effective stress).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-111",
+      "text": "Bearing capacity of shallow foundations is computed via Terzaghi or Meyerhof equations with bearing capacity factors N_c, N_q, N_γ.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-112",
+      "text": "Pile foundation capacity comprises end bearing and skin friction, with negative skin friction occurring in consolidating soils above the bearing layer.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-113",
+      "text": "Slope stability is evaluated by limit equilibrium methods such as Bishop's, Janbu's, and Spencer's, computing factor of safety against failure.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-114",
+      "text": "Retaining walls resist lateral earth pressure computed via Rankine or Coulomb theory; design considers overturning, sliding, and bearing.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-115",
+      "text": "Liquefaction of saturated cohesionless soils during earthquakes occurs when cyclic shear loading raises pore pressures to effective overburden, eliminating shear strength.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-116",
+      "text": "Transportation engineering includes highway, rail, transit, and airport planning, geometric design, pavement design, and traffic operations.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-117",
+      "text": "Stopping sight distance combines perception-reaction distance and braking distance; AASHTO design values use 2.5 s reaction and 3.4 m/s² deceleration.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-118",
+      "text": "Horizontal curves on highways are circular or spiral (clothoid), with superelevation tilting the roadway to reduce centripetal demand on tires.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-119",
+      "text": "Vertical curves are parabolic, with crest curves limited by sight distance and sag curves by headlight illumination, drainage, or driver comfort.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-120",
+      "text": "Highway capacity per the Highway Capacity Manual is expressed as maximum sustainable hourly vehicles per lane under prevailing roadway and traffic conditions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-121",
+      "text": "Pavement design (flexible vs. rigid) considers traffic loading (ESAL), subgrade strength (CBR or M_R), environment, and material properties.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-122",
+      "text": "Hydraulics deals with mechanical properties of fluids in motion, fundamental to water supply, sewerage, irrigation, and hydropower engineering.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-123",
+      "text": "Manning's equation Q = (1/n) A R^(2/3) S^(1/2) computes uniform open-channel flow with roughness coefficient n.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-124",
+      "text": "Hardy Cross method iteratively solves head losses in pipe networks for water distribution analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-125",
+      "text": "Specific energy E = y + V²/(2g) describes open-channel flow energy per unit weight; subcritical and supercritical regimes are separated by Froude number Fr = 1.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-126",
+      "text": "Hydrologic cycle includes precipitation, evaporation, transpiration, infiltration, runoff, percolation, and storage in surface and groundwater systems.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-127",
+      "text": "Rational method Q = CiA estimates peak runoff from small drainage areas using runoff coefficient C, intensity i, and area A.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-128",
+      "text": "Surveying establishes positions and elevations using theodolites, total stations, levels, GNSS receivers, and increasingly UAV photogrammetry and LiDAR.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-129",
+      "text": "Plane surveying neglects Earth's curvature for small areas, while geodetic surveying accounts for curvature for large regions and high precision.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-130",
+      "text": "Differential leveling uses a level instrument and graduated rod to determine elevation differences with millimeter accuracy.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-131",
+      "text": "Total stations integrate electronic distance measurement (EDM) with angle measurement to compute 3D coordinates of points.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-132",
+      "text": "GNSS positioning uses signals from satellites of GPS, GLONASS, Galileo, and BeiDou; RTK methods achieve centimeter-level accuracy.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-133",
+      "text": "Photogrammetry derives 3D coordinates from overlapping aerial or terrestrial images via collinearity equations and bundle adjustment.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-134",
+      "text": "LiDAR scanning measures distances by laser pulse time-of-flight, producing dense 3D point clouds for terrain and infrastructure modeling.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-135",
+      "text": "Construction surveying lays out structures from design drawings using control points, offsets, and elevation references.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-136",
+      "text": "Geographic Information Systems (GIS) integrate spatial data layers for analysis and decision support in civil and environmental engineering.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "civil"
+      ]
+    },
+    {
+      "id": "engd-137",
+      "text": "Ohm's law V = IR relates voltage across a resistor to the current through it via resistance R in ohms.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-138",
+      "text": "Kirchhoff's voltage law (KVL) states that the sum of voltage drops around any closed loop equals zero.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-139",
+      "text": "Kirchhoff's current law (KCL) states that the sum of currents entering any node equals the sum leaving.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-140",
+      "text": "Thevenin's theorem reduces any linear two-terminal network to an equivalent voltage source V_th in series with a resistance R_th.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-141",
+      "text": "Norton's theorem reduces any linear two-terminal network to an equivalent current source I_N in parallel with a resistance R_N (= R_th).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-142",
+      "text": "Source transformation converts between Thevenin and Norton equivalents using V_th = I_N R_th.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-143",
+      "text": "Superposition principle states that response of a linear circuit to multiple sources equals the sum of responses to each source acting alone.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-144",
+      "text": "Maximum power transfer to a resistive load occurs when load resistance equals the Thevenin source resistance.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-145",
+      "text": "Capacitor stores energy in an electric field with energy E = ½ CV², with current i = C dv/dt.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-146",
+      "text": "Inductor stores energy in a magnetic field with energy E = ½ LI², with voltage v = L di/dt.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-147",
+      "text": "First-order RC and RL circuits respond exponentially with time constants τ = RC and τ = L/R respectively.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-148",
+      "text": "Second-order RLC circuits exhibit underdamped, critically damped, or overdamped transient responses depending on R relative to 2√(L/C).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-149",
+      "text": "Sinusoidal AC sources have RMS value V_rms = V_peak / √2 for symmetric sinusoidal waveforms.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-150",
+      "text": "Phasors represent sinusoidal AC signals as complex numbers with magnitude (RMS) and phase, simplifying steady-state AC analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-151",
+      "text": "Impedance Z combines resistance R and reactance X (X_L = ωL for inductors, X_C = -1/(ωC) for capacitors) as Z = R + jX.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-152",
+      "text": "AC power decomposes into real (P, watts), reactive (Q, vars), and apparent (S = VI*, volt-amperes), with power factor PF = P/S.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-153",
+      "text": "Power factor correction adds capacitors to inductive loads to reduce reactive power, lowering line losses and demand charges.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-154",
+      "text": "Three-phase systems carry power on three sinusoids 120 degrees apart, providing constant total power and balanced loading.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-155",
+      "text": "Wye (star) and delta connections describe how three-phase loads or sources are interconnected, with V_line = √3 V_phase for wye and I_line = √3 I_phase for delta.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-156",
+      "text": "Transformers couple AC circuits magnetically with voltage ratio equal to turns ratio (V₁/V₂ = N₁/N₂) and inverse current ratio (ideal).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-157",
+      "text": "Real transformers exhibit copper losses in windings and iron (core) losses from hysteresis and eddy currents, plus leakage reactance.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-158",
+      "text": "DC motors convert electrical to mechanical energy via Lorentz force on current-carrying conductors in a magnetic field, with EMF feedback opposing applied voltage.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-159",
+      "text": "Brushless DC (BLDC) motors use electronic commutation, replacing mechanical brushes for higher efficiency and longer life.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-160",
+      "text": "Induction (asynchronous) AC motors operate on Faraday induction in a rotor, slipping behind synchronous speed proportional to load.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-161",
+      "text": "Synchronous AC motors run at synchronous speed n_s = 120 f / p (rpm) where f is frequency and p is the number of poles.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-162",
+      "text": "Stepper motors rotate in discrete steps and provide accurate position control without feedback in many applications.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-163",
+      "text": "Servo motors combine a motor, encoder, and controller for precise closed-loop position and speed control.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-164",
+      "text": "Power systems include generation, transmission, distribution, and end-use loads, operated to maintain frequency and voltage within tight bands.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-165",
+      "text": "Transmission lines operate at high voltages (e.g., 138 kV to 765 kV) to reduce I²R losses for long-distance bulk power transfer.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-166",
+      "text": "Per-unit (pu) system normalizes electrical quantities to chosen base values, simplifying multi-voltage power-system analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-167",
+      "text": "Symmetrical components (positive, negative, zero sequence) decompose unbalanced three-phase phasors for fault analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-168",
+      "text": "Protective relays detect faults (overcurrent, distance, differential) and trip circuit breakers within fractions of a second to limit damage and restore stability.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-169",
+      "text": "Power-electronic converters (rectifiers, inverters, choppers) interface AC and DC systems and enable variable-speed drives and renewable integration.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-170",
+      "text": "PWM (pulse-width modulation) controls average voltage delivered to a load by switching at high frequency with variable duty cycle.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-171",
+      "text": "Control theory analyzes systems via transfer functions G(s) and state-space representations, designing for stability and desired performance.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-172",
+      "text": "PID controllers combine proportional, integral, and derivative actions: u(t) = K_p e + K_i ∫e dt + K_d de/dt, widely used in process and motion control.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-173",
+      "text": "Bode plots display magnitude and phase of frequency response on log axes, used to assess gain margin, phase margin, and stability.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-174",
+      "text": "Nyquist criterion determines closed-loop stability from the encirclements of the −1 point by the open-loop frequency response.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-175",
+      "text": "Root locus plots how closed-loop pole locations vary with a scalar gain, supporting controller design for desired transient response.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-176",
+      "text": "State-space representation ẋ = Ax + Bu, y = Cx + Du describes linear systems via matrices A, B, C, D, supporting modern control techniques.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-177",
+      "text": "Observability and controllability are dual properties governing whether full state can be inferred from outputs and steered by inputs respectively.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-178",
+      "text": "Kalman filter optimally estimates state of a linear stochastic system with Gaussian noise, using a predict-update recursion.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-179",
+      "text": "Signal processing analyzes signals in time and frequency domains using Fourier series, Fourier transform, and discrete-time DFT/FFT.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-180",
+      "text": "Sampling theorem (Nyquist-Shannon) requires sampling rate at least twice the highest frequency to avoid aliasing in band-limited signals.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-181",
+      "text": "Digital filters include FIR (finite impulse response) and IIR (infinite impulse response) types, designed for desired magnitude/phase characteristics.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-182",
+      "text": "z-transform extends the Laplace transform to discrete-time signals and systems, enabling design of digital controllers and filters.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-183",
+      "text": "Modulation schemes encode information onto carriers; analog: AM, FM; digital: ASK, FSK, PSK, QAM, OFDM in modern wireless and DSL systems.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-184",
+      "text": "Antennas convert guided electromagnetic waves to radiated waves; key parameters include gain, directivity, polarization, and impedance.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-185",
+      "text": "Maxwell's equations unify electricity and magnetism in four equations describing how electric and magnetic fields are generated and altered by charges, currents, and time variation.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-186",
+      "text": "Semiconductor diodes conduct in one direction; the Shockley equation I = I_S (exp(V/(nV_T)) − 1) characterizes ideal diode current.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-187",
+      "text": "Bipolar junction transistors (BJTs) amplify or switch with current control, characterized by current gain β = I_C / I_B.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-188",
+      "text": "MOSFETs (metal-oxide-semiconductor field-effect transistors) use voltage on a gate to control conduction in a channel, dominating modern digital electronics.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-189",
+      "text": "Operational amplifiers in the ideal model have infinite gain, input impedance, and zero output impedance; real op-amps have GBW, slew rate, and offset limitations.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-190",
+      "text": "Logic gates (AND, OR, NOT, NAND, NOR, XOR) implement Boolean functions; CMOS technology dominates due to low static power.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-191",
+      "text": "Flip-flops (D, JK, T) provide single-bit memory used in registers, counters, and state machines.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-192",
+      "text": "FPGAs (field-programmable gate arrays) implement digital logic via programmable logic blocks and routing, offering flexibility between ASIC and microcontroller solutions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "electrical"
+      ]
+    },
+    {
+      "id": "engd-193",
+      "text": "Mass balance on a control volume states that accumulation = input − output + generation − consumption for each species.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-194",
+      "text": "Energy balance on a control volume accounts for enthalpy flows, heat transfer, work, and accumulation, often simplified for steady-state.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-195",
+      "text": "Degrees of freedom analysis equates unknowns and independent equations to confirm a problem is well posed before solving.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-196",
+      "text": "Continuous stirred-tank reactor (CSTR) operates at steady state with composition equal to outlet, modeled by V dC_A/dt = F(C_A0 − C_A) + r_A V.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-197",
+      "text": "Plug flow reactor (PFR) idealizes flow with no axial mixing; conversion is computed by integrating dV = F_A0 dX / (−r_A).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-198",
+      "text": "Batch reactor processes a fixed charge with no flow during reaction, integrating −dC_A/dt = −r_A from initial to final composition.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-199",
+      "text": "Reaction kinetics rate law r = k [A]^a [B]^b uses rate constant k (Arrhenius: k = A exp(−E_a/RT)) and reaction orders a, b.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-200",
+      "text": "Selectivity and yield govern multi-reaction processes; reactor design and conditions are tuned to maximize the desired product.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-201",
+      "text": "Equilibrium-limited reactions are described by K_eq(T) and Le Chatelier's principle; raising temperature shifts endothermic equilibria toward products.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-202",
+      "text": "Distillation separates components by relative volatility, with binary McCabe-Thiele method using equilibrium curve and operating lines on a y-x plot.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-203",
+      "text": "Reflux ratio in distillation columns trades off energy use against number of stages; minimum reflux gives infinite stages, total reflux gives minimum stages.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-204",
+      "text": "Continuous distillation columns are designed using the Fenske equation (minimum stages), Underwood equation (minimum reflux), and Gilliland correlation.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-205",
+      "text": "Tray columns include sieve, valve, and bubble-cap trays, each balancing capacity, pressure drop, and turndown ratio.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-206",
+      "text": "Packed columns use random or structured packing for mass transfer, often offering lower pressure drop than trayed columns.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-207",
+      "text": "Absorption transfers a solute from gas to liquid phase, designed via HTU-NTU or HETP approaches with equilibrium and operating lines.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-208",
+      "text": "Liquid-liquid extraction separates components based on differential solubility in two immiscible solvents, designed via ternary diagrams.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-209",
+      "text": "Crystallization separates solids from solution by reducing solubility (cooling, evaporation, antisolvent), governed by metastable zone width.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-210",
+      "text": "Heat exchangers in chemical plants commonly use shell-and-tube, plate, double-pipe, and air-cooled designs sized via LMTD or ε-NTU methods.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-211",
+      "text": "TEMA standards classify shell-and-tube heat exchanger geometries (front, shell, rear) for industry-wide consistency.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-212",
+      "text": "Pinch analysis identifies minimum heating and cooling utility requirements and optimal heat exchanger network through composite curves.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-213",
+      "text": "Process control uses sensors (T, P, F, level, composition) and final control elements (valves, pumps) coordinated by controllers in feedback loops.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-214",
+      "text": "Cascade control nests an inner loop (fast variable) within an outer loop (controlled variable) to reject disturbances faster than single-loop control.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-215",
+      "text": "Feedforward control measures disturbances and adjusts manipulated variables before the process is upset, improving dynamic performance.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-216",
+      "text": "Tuning methods include Ziegler-Nichols, Cohen-Coon, IMC, and lambda tuning, each balancing performance and robustness.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-217",
+      "text": "Process safety management (PSM) under OSHA 29 CFR 1910.119 covers process hazard analysis, MOC, mechanical integrity, and emergency planning for highly hazardous chemicals.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-218",
+      "text": "HAZOP (hazard and operability) studies systematically explore deviations from design intent using guide words (no, more, less, reverse, etc.).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-219",
+      "text": "Layer of protection analysis (LOPA) quantifies risk reduction provided by independent protection layers between initiating events and consequences.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-220",
+      "text": "Material safety: NFPA 704 'fire diamond' rates health, flammability, instability, and special hazards on a 0-4 scale.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-221",
+      "text": "Reactor types in industry include packed-bed, fluidized-bed, slurry, trickle-bed, membrane, and microreactors, each suited to specific reaction systems.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-222",
+      "text": "Catalysis lowers activation energy via heterogeneous (e.g., zeolites, metal oxides) or homogeneous (e.g., organometallic) species, enabling otherwise impractical reactions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-223",
+      "text": "Bioprocessing uses microorganisms or enzymes for chemical production; design considers sterilization, oxygen transfer (k_L a), and shear sensitivity.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-224",
+      "text": "Membrane separations include reverse osmosis, ultrafiltration, microfiltration, and nanofiltration, characterized by molecular weight cutoff and flux.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-225",
+      "text": "Drying separates liquids (often water) from solids by evaporation, using hot air, drum dryers, fluidized beds, or freeze drying.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-226",
+      "text": "Filtration separates suspended solids from fluids; cake filtration follows Darcy's law modified for compressible cakes.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-227",
+      "text": "Mixing in chemical reactors is characterized by impeller geometry, Reynolds number, power number, and mixing time correlations.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-228",
+      "text": "Pumping uses centrifugal, positive displacement (gear, lobe, diaphragm), or specialty pumps; NPSH required must be exceeded by NPSH available to avoid cavitation.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-229",
+      "text": "Compressors include centrifugal, axial, reciprocating, and screw types, sized for required pressure ratio and flow at specified gas conditions.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "chemical"
+      ]
+    },
+    {
+      "id": "engd-230",
+      "text": "Lift force on an aircraft equals L = ½ ρ V² S C_L, with air density ρ, true airspeed V, wing area S, and lift coefficient C_L.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-231",
+      "text": "Drag force equals D = ½ ρ V² S C_D; aircraft are designed to maximize lift-to-drag ratio L/D for efficient cruise.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-232",
+      "text": "Thrust must equal drag for steady level flight, and lift must equal weight; maneuvering changes these balances.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-233",
+      "text": "Airfoils generate lift via shape and angle of attack; key features include camber, thickness, leading edge, and trailing edge.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-234",
+      "text": "Stall occurs when angle of attack exceeds the critical value, causing flow separation and loss of lift, regardless of airspeed.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-235",
+      "text": "Wing aspect ratio AR = b²/S correlates with reduced induced drag; gliders use very high AR for best L/D.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-236",
+      "text": "Induced drag arises from wingtip vortices and is proportional to lift squared and inversely proportional to dynamic pressure and aspect ratio.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-237",
+      "text": "Mach number M = V/a relates true airspeed to the local speed of sound; transonic flight occurs roughly 0.8 < M < 1.2 with shock formation.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-238",
+      "text": "Compressibility effects significantly modify aerodynamic forces above ~M 0.3, requiring corrections to incompressible theory.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-239",
+      "text": "Subsonic, transonic, supersonic, and hypersonic regimes (M > 5) each require different design strategies for control surfaces and inlets.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-240",
+      "text": "Jet engines (turbojet, turbofan, turboprop, turboshaft) operate on the Brayton cycle using a compressor, combustor, and turbine.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-241",
+      "text": "Turbofan bypass ratio improves efficiency for subsonic flight; modern airliners use high-bypass turbofans with BPR up to ~12.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-242",
+      "text": "Specific impulse Isp measures rocket or jet engine efficiency in seconds, equal to thrust per unit weight-flow of propellant.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-243",
+      "text": "Tsiolkovsky rocket equation Δv = v_e ln(m_0/m_f) relates a rocket's velocity change to exhaust velocity and mass ratio.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-244",
+      "text": "Multistage rockets discard inert mass during ascent to achieve higher final Δv than a single stage of equivalent total mass.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-245",
+      "text": "Liquid rocket engines mix fuel and oxidizer in a combustion chamber; common pairs include RP-1/LOX, LH2/LOX, and methalox.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-246",
+      "text": "Solid rocket motors burn cast propellant in the casing; thrust profile is determined by grain geometry (e.g., star, BATES, finocyl).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-247",
+      "text": "Hybrid rockets use a solid fuel and liquid oxidizer (or vice versa), offering throttling and shutdown capability.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-248",
+      "text": "Orbital mechanics is governed by Newton's law of gravitation; bound orbits are conic sections (circles or ellipses) per Kepler's laws.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-249",
+      "text": "Hohmann transfer is the minimum-energy two-burn maneuver between two coplanar circular orbits via an elliptical transfer.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-250",
+      "text": "Bi-elliptic transfer can be more efficient than Hohmann for very large orbital ratios, at the cost of much longer transfer time.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-251",
+      "text": "Low Earth Orbit (LEO) lies roughly 200-2000 km altitude with periods of about 90 minutes, used by ISS and most Earth-observation satellites.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-252",
+      "text": "Medium Earth Orbit (MEO) at ~2000-35,786 km altitude hosts navigation constellations (GPS at ~20,200 km).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-253",
+      "text": "Geostationary Orbit (GEO) at 35,786 km altitude has 24-hour period over the equator, keeping satellites fixed relative to Earth.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-254",
+      "text": "Geosynchronous Transfer Orbit (GTO) is an elliptical transfer to GEO with apogee at GEO altitude and perigee in LEO.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-255",
+      "text": "Sun-synchronous orbits exploit Earth's oblateness to precess so that the orbital plane maintains a constant angle to the Sun, useful for Earth observation.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-256",
+      "text": "Lagrangian points L1-L5 are equilibrium points in the three-body problem; L2 hosts the James Webb Space Telescope ~1.5 million km from Earth.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-257",
+      "text": "Delta-v budgets enumerate maneuvers and their velocity costs; LEO insertion typically costs ~9-10 km/s, lunar transfer ~3.2 km/s additional.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-258",
+      "text": "Spacecraft attitude control uses reaction wheels, control moment gyros, magnetic torquers, or thrusters, often combined for redundancy.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-259",
+      "text": "Satellite communication uses uplink/downlink at allocated frequency bands (L, S, C, X, Ku, Ka) with link budgets accounting for losses and noise.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-260",
+      "text": "Reentry heating peaks at the stagnation point and is mitigated by ablative shields (Apollo, Soyuz) or reusable tiles (Space Shuttle, Starship).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-261",
+      "text": "Aircraft structures use semi-monocoque construction with stressed skin, longerons, frames, and stringers, often in aluminum alloys (2024, 7075) or composites (CFRP).",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-262",
+      "text": "Fly-by-wire flight controls replace mechanical linkages with electrical signals, enabling control law tailoring and envelope protection.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-263",
+      "text": "Avionics suites integrate navigation (GPS, INS), communications (VHF, satcom), and flight management computers in modern aircraft.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-264",
+      "text": "Helicopter rotors generate lift via rotation; cyclic and collective pitch controls modulate thrust direction and magnitude.",
+      "confidence": 0.95,
+      "tags": [
+        "engineering",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "engd-265",
+      "text": "Magnetic resonance imaging (MRI) uses strong magnetic fields and radiofrequency pulses to image hydrogen nuclei in tissue, providing excellent soft-tissue contrast without ionizing radiation.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-266",
+      "text": "MRI scanners typically operate at 1.5 T or 3 T for clinical use, with 7 T systems used in research and specialized clinical applications.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-267",
+      "text": "Computed tomography (CT) reconstructs cross-sectional images from rotating X-ray projections, with image reconstruction by filtered back projection or iterative methods.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-268",
+      "text": "CT dose is reported in CTDI (volume) and DLP (dose-length product), with effective dose for chest CT typically 5-7 mSv.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-269",
+      "text": "Positron emission tomography (PET) detects coincidence pairs of 511-keV gamma rays from positron annihilation, mapping glucose metabolism via FDG or other tracers.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-270",
+      "text": "PET-CT and PET-MRI hybrid scanners co-register functional and anatomic images for oncology, neurology, and cardiology.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-271",
+      "text": "Single-photon emission computed tomography (SPECT) uses gamma-emitting radiotracers and rotating gamma cameras for functional imaging.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-272",
+      "text": "Ultrasound imaging uses MHz-range sound pulses; B-mode displays anatomical cross sections, Doppler measures flow velocities.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-273",
+      "text": "X-ray radiography records attenuation differences as 2D projections; digital flat-panel detectors have largely replaced screen-film systems.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-274",
+      "text": "Mammography uses low-energy X-rays for breast tissue screening, with tomosynthesis providing pseudo-3D reconstructions.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-275",
+      "text": "Optical coherence tomography (OCT) uses near-infrared light interferometry to image tissue microstructure with micrometer resolution, widely used in ophthalmology.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-276",
+      "text": "Electrocardiography (ECG) records cardiac electrical activity from skin electrodes, with standard 12-lead configuration for diagnosis.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-277",
+      "text": "Electroencephalography (EEG) records cortical electrical activity from scalp electrodes; clinical applications include epilepsy and sleep studies.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-278",
+      "text": "Electromyography (EMG) records muscle electrical activity, used to diagnose neuromuscular disorders and guide rehabilitation.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-279",
+      "text": "Pulse oximetry estimates arterial oxygen saturation (SpO₂) noninvasively from differential absorption of red and infrared light.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-280",
+      "text": "Biomaterials are designed to interact with biological systems for therapeutic or diagnostic purposes; key requirements include biocompatibility and mechanical compatibility.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-281",
+      "text": "Common biomaterials include titanium and Co-Cr alloys for implants, UHMWPE for joint bearings, hydroxyapatite for bone interfaces, and PMMA for bone cement.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-282",
+      "text": "Polymeric biomaterials include PLGA (resorbable), PEEK, silicone, and polyurethane, used in sutures, scaffolds, and devices.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-283",
+      "text": "Tissue engineering combines cells, scaffolds, and signaling molecules to regenerate tissues such as skin, cartilage, bone, and blood vessels.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-284",
+      "text": "Decellularized matrices retain natural extracellular structure after removal of cellular components, providing scaffolds for tissue engineering.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-285",
+      "text": "3D bioprinting deposits cells, hydrogels, and growth factors layer by layer to fabricate tissue constructs and organ models.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-286",
+      "text": "Stem cells (embryonic, adult, induced pluripotent) provide cell sources for regenerative medicine, with iPSCs avoiding ethical concerns of embryonic origin.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-287",
+      "text": "Prosthetic limbs include passive (cosmetic), body-powered, and externally powered (myoelectric) types, with research-grade neuroprostheses achieving direct neural control.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-288",
+      "text": "Cochlear implants bypass damaged hair cells by directly stimulating the auditory nerve via an electrode array in the cochlea.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-289",
+      "text": "Cardiac pacemakers deliver timed electrical pulses to maintain adequate heart rate, with leadless and MRI-conditional designs in current use.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-290",
+      "text": "Implantable cardioverter defibrillators (ICDs) detect ventricular fibrillation and deliver shocks to restore normal rhythm.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-291",
+      "text": "Drug delivery systems include controlled-release tablets, transdermal patches, implantable pumps, and nanoparticle carriers for targeted therapy.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-292",
+      "text": "Biosensors transduce biological events into measurable signals, used in glucose monitoring, infectious disease testing, and environmental monitoring.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-293",
+      "text": "Continuous glucose monitors (CGMs) measure interstitial glucose every 1-5 minutes via subcutaneous sensors, often paired with insulin pumps for closed-loop control.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-294",
+      "text": "Hemodialysis uses semipermeable membranes to remove waste products from blood when kidneys fail, typically performed three times per week for 3-4 hours.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-295",
+      "text": "Mechanical ventilators support breathing via positive pressure, configurable for volume control, pressure control, and various assist modes.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-296",
+      "text": "ECMO (extracorporeal membrane oxygenation) provides cardiac and/or respiratory support by oxygenating blood outside the body, used as a bridge to recovery or transplant.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-297",
+      "text": "Surgical robots such as the da Vinci system enable minimally invasive surgery with enhanced dexterity and 3D vision.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-298",
+      "text": "Artificial heart valves include mechanical (durable but require anticoagulation) and bioprosthetic (less durable, no anticoagulation) types.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-299",
+      "text": "Drug-eluting stents are coronary stents coated with antiproliferative drugs to prevent restenosis after angioplasty.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "biomedical"
+      ]
+    },
+    {
+      "id": "engd-300",
+      "text": "Six Sigma is a data-driven methodology to reduce defects, targeting 3.4 defects per million opportunities (DPMO) using DMAIC for existing processes.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-301",
+      "text": "DMAIC stands for Define, Measure, Analyze, Improve, and Control, guiding Six Sigma projects through structured problem solving.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-302",
+      "text": "DMADV (Define, Measure, Analyze, Design, Verify) is used for Design for Six Sigma when creating new processes or products.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-303",
+      "text": "Lean manufacturing eliminates waste (muda) including overproduction, waiting, transport, overprocessing, inventory, motion, defects, and unused talent.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-304",
+      "text": "Toyota Production System integrates JIT (just-in-time) and jidoka (built-in quality), pioneered by Taiichi Ohno and Eiji Toyoda.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-305",
+      "text": "Value stream mapping visualizes material and information flows in a process, identifying value-added vs. non-value-added activities.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-306",
+      "text": "5S (Sort, Set in order, Shine, Standardize, Sustain) organizes the workplace for efficiency and safety.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-307",
+      "text": "Kaizen is a philosophy of continuous incremental improvement involving all employees and processes.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-308",
+      "text": "Kanban is a visual scheduling system that pulls production based on downstream demand, central to JIT manufacturing.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-309",
+      "text": "Andon systems empower workers to signal abnormalities and stop production lines to address quality issues immediately.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-310",
+      "text": "Poka-yoke ('mistake-proofing') designs fixtures, tools, or controls so that errors are difficult or impossible to make.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-311",
+      "text": "Statistical process control (SPC) monitors processes via control charts (X-bar, R, p, c, u) to distinguish common-cause from special-cause variation.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-312",
+      "text": "Process capability indices C_p and C_pk compare specification width to process spread; C_pk ≥ 1.33 is commonly required for capable processes.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-313",
+      "text": "Design of experiments (DOE) techniques include full factorial, fractional factorial, response surface methodology, and Taguchi designs.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-314",
+      "text": "FMEA (Failure Modes and Effects Analysis) systematically identifies potential failure modes, their effects, and risk priority numbers (RPN = severity × occurrence × detection).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-315",
+      "text": "Reliability engineering uses MTBF, MTTR, availability, and Weibull analysis to characterize and improve product/system dependability.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-316",
+      "text": "Supply chain management coordinates flows of materials, information, and finance across suppliers, manufacturers, distributors, and customers.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-317",
+      "text": "Bullwhip effect describes amplified demand variability upstream in supply chains caused by order batching, price fluctuations, and demand signaling.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-318",
+      "text": "Inventory models include EOQ (economic order quantity), Q,R (continuous review), and (s,S) policies, balancing ordering, holding, and shortage costs.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-319",
+      "text": "EOQ = √(2DS/H) computes optimal order quantity from annual demand D, ordering cost S, and holding cost H per unit per year.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-320",
+      "text": "Aggregate planning balances supply and demand over months to years using overtime, hiring/firing, inventory, backorders, and subcontracting.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-321",
+      "text": "MRP (Material Requirements Planning) computes time-phased orders for components from a master production schedule and bill of materials.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-322",
+      "text": "ERP (Enterprise Resource Planning) systems integrate finance, supply chain, manufacturing, HR, and CRM into unified data and processes.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-323",
+      "text": "Queueing theory models systems with arrivals and service; M/M/1 queue has Poisson arrivals, exponential service, one server, and utilization ρ = λ/μ.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-324",
+      "text": "Little's law relates average number in system L, average arrival rate λ, and average wait time W: L = λW, applicable to many queueing systems.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-325",
+      "text": "M/M/c queue with c parallel servers extends single-server analysis with closed-form formulas for waiting time and queue length.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-326",
+      "text": "Linear programming optimizes a linear objective subject to linear constraints, solved by the simplex method or interior-point algorithms.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-327",
+      "text": "Mixed-integer programming adds integer variables, enabling modeling of yes/no decisions and discrete quantities, often solved by branch-and-bound.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-328",
+      "text": "Network flow problems include shortest path (Dijkstra, Bellman-Ford), max flow (Ford-Fulkerson, Edmonds-Karp), and min cost flow algorithms.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-329",
+      "text": "Simulation modeling uses discrete-event or continuous techniques to evaluate complex systems where analytical solutions are intractable.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-330",
+      "text": "Human factors engineering applies knowledge of human capabilities and limitations to design of systems, tools, and environments for safety and productivity.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-331",
+      "text": "Anthropometric data informs workplace design dimensions to accommodate user populations from 5th to 95th percentile.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-332",
+      "text": "ISO 9001 specifies requirements for a quality management system, focusing on customer satisfaction and continual improvement.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-333",
+      "text": "Lean Six Sigma combines lean's waste elimination with Six Sigma's variation reduction, using belt rankings (yellow, green, black, master black).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "industrial"
+      ]
+    },
+    {
+      "id": "engd-334",
+      "text": "Robot kinematics relates joint variables to end-effector pose; forward kinematics maps joints to pose, inverse kinematics solves the reverse.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-335",
+      "text": "Denavit-Hartenberg (DH) parameters provide a standard convention for assigning coordinate frames and computing forward kinematics of serial manipulators.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-336",
+      "text": "Jacobian matrix relates joint velocities to end-effector linear and angular velocities; singular configurations occur where the Jacobian loses rank.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-337",
+      "text": "Robot dynamics describe joint torques as functions of joint positions, velocities, and accelerations, often via Newton-Euler or Lagrangian formulations.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-338",
+      "text": "Trajectory planning generates time-parameterized motion profiles for joints or end-effectors, considering velocity, acceleration, and jerk limits.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-339",
+      "text": "Cartesian path planning specifies end-effector trajectories in task space, requiring inverse kinematics and singularity avoidance.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-340",
+      "text": "Joint space planning interpolates between configurations in joint coordinates, simpler but less predictable in Cartesian space.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-341",
+      "text": "Common robot configurations include Cartesian (gantry), SCARA, articulated (6-DOF), delta (parallel), and collaborative (cobot) arms.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-342",
+      "text": "Cobots (collaborative robots) share workspaces with humans using force-limiting joints, soft surfaces, and safety-rated control.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-343",
+      "text": "End-effectors include grippers (parallel jaw, vacuum, magnetic), welding torches, dispensing nozzles, and process-specific tools.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-344",
+      "text": "LIDAR (light detection and ranging) sensors measure distances by laser pulse time-of-flight, building 3D point clouds for mapping and obstacle avoidance.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-345",
+      "text": "Inertial measurement units (IMUs) combine accelerometers, gyroscopes, and often magnetometers for attitude and motion estimation.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-346",
+      "text": "RGB-D cameras (e.g., Intel RealSense, Microsoft Kinect) provide color images plus per-pixel depth using stereo, structured light, or time-of-flight.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-347",
+      "text": "Stereo vision computes depth from disparity between two cameras with known baseline using calibration and feature matching.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-348",
+      "text": "Force-torque sensors at robot wrists enable compliant manipulation, polishing, assembly, and human-robot interaction.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-349",
+      "text": "Encoders provide joint position feedback; absolute encoders retain position through power loss, while incremental encoders need homing.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-350",
+      "text": "SLAM (simultaneous localization and mapping) builds a map of an unknown environment while estimating sensor pose within it, central to mobile robotics.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-351",
+      "text": "Particle filters approximate posterior distributions for nonlinear non-Gaussian estimation, used in Monte Carlo localization.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-352",
+      "text": "Extended Kalman filter (EKF) linearizes nonlinear models for use in Kalman-filter recursion, common in robotic state estimation.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-353",
+      "text": "Visual SLAM uses camera images as the primary sensor, often combining feature-based (ORB, SIFT) and direct methods.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-354",
+      "text": "ROS (Robot Operating System) is an open-source middleware providing message passing, drivers, libraries, and tools for robotics development.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-355",
+      "text": "ROS 2 introduces DDS-based communication for real-time, multi-robot, and embedded use cases, replacing ROS 1 master/slave architecture.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-356",
+      "text": "Behavior trees structure robot decision-making with hierarchical nodes (sequence, selector, parallel, condition, action), increasingly preferred over finite state machines.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-357",
+      "text": "PID control underlies most low-level joint controllers in industrial robots, often augmented with feedforward terms for known dynamics.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-358",
+      "text": "Impedance control regulates the dynamic relationship between motion and force at the end-effector, enabling safe contact with environments.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-359",
+      "text": "Path planning algorithms include A*, RRT (Rapidly-exploring Random Tree), PRM (Probabilistic Roadmap), and Dijkstra for grid- or graph-based environments.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-360",
+      "text": "RRT* improves on RRT by re-wiring nearby nodes to converge toward optimal paths in continuous configuration spaces.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-361",
+      "text": "Motion planning libraries include OMPL, MoveIt, and CHOMP for sampling-based and optimization-based planning.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-362",
+      "text": "Mobile robot drives include differential, Ackermann (car-like), omnidirectional (mecanum, omni wheels), and tracked configurations.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-363",
+      "text": "Robot operating envelopes are defined by reach (maximum end-effector distance), payload, repeatability, and accuracy specifications.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-364",
+      "text": "Industrial safety standards include ISO 10218 for industrial robots and ISO/TS 15066 for collaborative robot operations.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-365",
+      "text": "Reinforcement learning trains robots via trial-and-error interaction; sim-to-real transfer addresses the gap between simulation and physical deployment.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-366",
+      "text": "Model predictive control (MPC) computes control inputs by solving a finite-horizon optimization at each time step, accommodating constraints explicitly.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-367",
+      "text": "Whole-body control coordinates many degrees of freedom in humanoid or quadruped robots to achieve task and posture objectives simultaneously.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-368",
+      "text": "Quadruped robots (Spot, ANYmal) use legged locomotion with leg length adaptation for traversing rough terrain.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "robotics"
+      ]
+    },
+    {
+      "id": "engd-369",
+      "text": "The petroleum industry is divided into upstream (exploration and production), midstream (transport and storage), and downstream (refining and marketing) segments.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-370",
+      "text": "Upstream activities include geological surveying, seismic acquisition and processing, drilling exploratory and development wells, and hydrocarbon production.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-371",
+      "text": "Reserve categories per SEC and SPE include proved (1P), proved+probable (2P), and proved+probable+possible (3P), classified by certainty.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-372",
+      "text": "Reservoir rocks are typically porous, permeable sandstones or carbonates, with hydrocarbons trapped beneath impermeable cap rocks (e.g., shale, salt).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-373",
+      "text": "Trap types include structural (anticlines, fault traps, salt domes) and stratigraphic (pinchouts, unconformities, reefs).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-374",
+      "text": "Drilling rigs use a rotating drill bit driven by a top drive or kelly with weight applied via drill collars; drilling mud lubricates, cools, and removes cuttings.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-375",
+      "text": "Drilling mud (drilling fluid) functions to lift cuttings, control formation pressure, cool the bit, stabilize the wellbore, and form a low-permeability filter cake.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-376",
+      "text": "Wells are cased and cemented in stages from surface casing through production casing to isolate formations and protect aquifers.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-377",
+      "text": "Blowout preventers (BOPs) are stack-mounted valves at the wellhead that seal annular and pipe rams to prevent uncontrolled flow during a kick.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-378",
+      "text": "Well completion installs production tubing, packers, and downhole equipment to enable controlled flow from the reservoir to surface.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-379",
+      "text": "Hydraulic fracturing ('fracking') injects high-pressure fluids with proppants (typically sand or ceramic) to create fractures in low-permeability formations such as shale.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-380",
+      "text": "Horizontal drilling extends laterals thousands of meters within thin reservoir zones, often combined with multistage hydraulic fracturing in tight shales.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-381",
+      "text": "Enhanced oil recovery (EOR) techniques include water flooding, gas injection (CO₂, N₂), thermal (steam injection), and chemical (polymer, surfactant) methods.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-382",
+      "text": "Production tubing carries fluids from the reservoir to surface; artificial lift methods include rod pumps, ESPs, gas lift, and PCPs when natural flow is insufficient.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-383",
+      "text": "Midstream pipelines transport crude oil, natural gas, and refined products via gathering, transmission, and distribution networks with intermediate compressor or pump stations.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-384",
+      "text": "LNG (liquefied natural gas) supercools natural gas to about −162 °C, reducing volume by ~600× for ocean transport in cryogenic ships.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-385",
+      "text": "Refineries convert crude oil into fuels and petrochemical feedstocks via distillation, conversion (cracking, reforming), and treating (hydrotreating, sweetening).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-386",
+      "text": "Atmospheric distillation separates crude into fractions by boiling point: gas, naphtha, kerosene, diesel, atmospheric gas oil, and atmospheric residue.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-387",
+      "text": "Vacuum distillation processes atmospheric residue under reduced pressure to recover heavier gas oils without thermal cracking.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-388",
+      "text": "Fluid catalytic cracking (FCC) breaks heavier hydrocarbons into lighter, more valuable products (especially gasoline) using zeolite catalysts.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-389",
+      "text": "Catalytic reforming converts low-octane naphthas into high-octane reformate with hydrogen byproduct, used as gasoline blendstock.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-390",
+      "text": "Hydrocracking and hydrotreating use hydrogen and catalysts to crack heavy molecules and remove sulfur, nitrogen, and metals.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-391",
+      "text": "Alkylation combines light isobutane with olefins to produce high-octane alkylate gasoline blendstock with low vapor pressure.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-392",
+      "text": "Octane rating measures gasoline knock resistance; RON, MON, and (R+M)/2 (anti-knock index) are common scales.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-393",
+      "text": "Cetane number measures diesel ignition quality; higher cetane indicates shorter ignition delay and smoother combustion.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-394",
+      "text": "Sulfur in fuels is regulated for emissions; ULSD (ultra-low-sulfur diesel) caps sulfur at 15 ppm in the U.S. and EU.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-395",
+      "text": "Petrochemicals derived from refinery streams and natural gas liquids include ethylene, propylene, benzene, toluene, and xylenes (BTX), feeding plastics and chemicals.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-396",
+      "text": "Steam crackers convert ethane, propane, naphtha, or gas oil into ethylene and propylene at ~800-850 °C, forming the base for polymer industries.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-397",
+      "text": "Natural gas processing removes water, CO₂, H₂S (sweetening), and recovers natural gas liquids (ethane, propane, butane, pentanes) before pipeline delivery.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "engd-398",
+      "text": "Nuclear fission splits a heavy nucleus (typically U-235 or Pu-239) when it absorbs a neutron, releasing 2-3 neutrons and ~200 MeV per event.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-399",
+      "text": "Nuclear fusion combines light nuclei (typically D and T) to form heavier nuclei, releasing energy via mass defect; D-T fusion releases 17.6 MeV per event.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-400",
+      "text": "Pressurized water reactors (PWR) use pressurized (~155 bar) light water as both coolant and moderator, with steam generated in secondary loops.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-401",
+      "text": "Boiling water reactors (BWR) generate steam directly in the reactor vessel at ~75 bar, simplifying the cycle but contaminating turbines with primary water.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-402",
+      "text": "CANDU reactors (Canadian Deuterium-Uranium) use heavy water (D₂O) as moderator and natural uranium fuel, refuelable on-line.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-403",
+      "text": "Small modular reactors (SMRs) target ≤300 MWe per unit with factory fabrication, simplified safety systems, and shorter construction schedules.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-404",
+      "text": "Generation IV reactor concepts include sodium-cooled fast reactors (SFR), lead-cooled fast reactors (LFR), molten salt reactors (MSR), supercritical water reactors (SCWR), and very-high-temperature reactors (VHTR).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-405",
+      "text": "Light water reactors typically use uranium fuel enriched to 3-5% U-235 in ceramic UO₂ pellets stacked in zirconium-alloy cladding.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-406",
+      "text": "Decay heat from fission products requires cooling for years after shutdown; loss of cooling can lead to fuel damage as in Three Mile Island and Fukushima.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-407",
+      "text": "Half-life T_½ is the time required for half of a radioactive sample to decay; activity follows exponential A(t) = A₀ exp(−λt) with λ = ln 2 / T_½.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-408",
+      "text": "Common radioisotope half-lives: U-235 ~704 million years, U-238 ~4.5 billion years, Cs-137 ~30 years, I-131 ~8 days, Tc-99m ~6 hours.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-409",
+      "text": "Radiation types include alpha (α, He nuclei, low penetration), beta (β, electrons or positrons), gamma (γ, photons), and neutron radiation.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-410",
+      "text": "Radiation dosimetry uses absorbed dose (gray, Gy), equivalent dose (sievert, Sv), and effective dose (Sv) accounting for tissue and radiation weighting factors.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-411",
+      "text": "Annual occupational dose limit in the U.S. (10 CFR 20) is 50 mSv whole body; public limit is 1 mSv/year above background.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-412",
+      "text": "Background radiation in the U.S. averages ~3.1 mSv/year from natural sources (radon ~2 mSv) plus ~3 mSv/year from medical procedures.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-413",
+      "text": "ALARA principle (As Low As Reasonably Achievable) governs radiation protection through time, distance, and shielding.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-414",
+      "text": "Spent nuclear fuel is initially stored in pools for cooling, then often transferred to dry casks for interim storage; long-term geologic disposal remains policy-debated.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-415",
+      "text": "Reprocessing recovers uranium and plutonium from spent fuel for reuse in MOX fuel; commercial PUREX is used in France, Russia, UK (now ended), and Japan.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-416",
+      "text": "Nuclear waste classifications include high-level waste (HLW), intermediate-level (ILW), low-level (LLW), and very-low-level (VLLW), differing in handling and disposal.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-417",
+      "text": "Inertial confinement fusion uses high-power lasers (e.g., NIF) to compress D-T fuel pellets, with NIF achieving fusion energy gain in 2022.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-418",
+      "text": "Magnetic confinement fusion (tokamaks, stellarators) confines hot plasma in toroidal magnetic fields; ITER, under construction in France, targets Q ≥ 10.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-419",
+      "text": "Plasma in fusion reactors must achieve the Lawson criterion (n × T × τ_E sufficient) to sustain net energy production.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "engd-420",
+      "text": "Surface mining methods include open-pit, strip, mountaintop removal, and quarrying for shallow ore bodies.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-421",
+      "text": "Underground mining methods include room-and-pillar, longwall, cut-and-fill, sublevel stoping, and block caving, chosen by ore geometry and rock conditions.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-422",
+      "text": "Block caving collapses ore under its own weight after undercutting, suitable for large, low-grade orebodies.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-423",
+      "text": "Hydraulic mining uses high-pressure water jets to dislodge ore, historically common but largely banned for environmental reasons.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-424",
+      "text": "In-situ leaching dissolves minerals (e.g., uranium, copper) directly in the ore body and pumps the solution to surface for processing.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-425",
+      "text": "Comminution reduces ore particle size via crushers (jaw, gyratory, cone) and mills (ball, rod, SAG, AG) to liberate valuable minerals from gangue.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-426",
+      "text": "Mineral concentration methods include gravity (jigs, spirals, tables), magnetic, electrostatic, and froth flotation, exploiting differing physical properties.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-427",
+      "text": "Froth flotation uses chemical reagents to selectively render mineral surfaces hydrophobic, allowing them to attach to air bubbles in a slurry cell.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-428",
+      "text": "Heap leaching percolates dilute cyanide or acid solutions through ore piles to extract precious or base metals, recovering metal from pregnant solution.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-429",
+      "text": "Cyanide leaching dissolves gold and silver as cyanide complexes, with metal recovered by carbon adsorption (CIP, CIL) or zinc cementation (Merrill-Crowe).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-430",
+      "text": "Pyrometallurgy uses high-temperature processes (smelting, roasting, refining) to extract and purify metals from ores.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-431",
+      "text": "Hydrometallurgy uses aqueous chemistry (leaching, solvent extraction, electrowinning) to extract and refine metals at lower temperatures.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-432",
+      "text": "Electrometallurgy uses electrolysis for primary extraction (e.g., aluminum from alumina via Hall-Héroult) and refining (copper, zinc, nickel).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-433",
+      "text": "The Bayer process refines bauxite to alumina (Al₂O₃) by digestion in NaOH, precipitation, and calcination, prior to electrolytic reduction.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-434",
+      "text": "Hall-Héroult process electrolyzes alumina dissolved in molten cryolite at ~960 °C to produce primary aluminum at carbon cathodes.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-435",
+      "text": "Iron ore is reduced to pig iron in blast furnaces using coke, then refined to steel in BOF (basic oxygen furnace) or EAF (electric arc furnace) processes.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-436",
+      "text": "Steelmaking removes excess carbon and impurities from pig iron, alloying as needed; secondary metallurgy in ladle refines composition further.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-437",
+      "text": "Continuous casting solidifies molten steel into slabs, blooms, or billets, replacing ingot casting in most modern steel mills.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-438",
+      "text": "Rolling reduces cross-section of metal by passing through paired rolls; hot rolling above recrystallization temperature, cold rolling below for tighter tolerance.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-439",
+      "text": "Phase diagrams (e.g., Fe-C) chart equilibrium phases as a function of composition and temperature; eutectic, eutectoid, and peritectic transformations are key features.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-440",
+      "text": "Iron-carbon eutectoid at 0.77 wt% C and 727 °C separates austenite into pearlite (alternating ferrite and cementite lamellae).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-441",
+      "text": "Quenching austenitic steels traps carbon in body-centered tetragonal martensite, producing high hardness; tempering reduces brittleness while retaining strength.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-442",
+      "text": "Hardenability of steels (depth of through-hardening) is increased by alloying elements such as Mn, Cr, Mo, and Ni and assessed via Jominy end-quench test.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-443",
+      "text": "Common nonferrous alloys include brass (Cu-Zn), bronze (Cu-Sn), Monel (Ni-Cu), Inconel (Ni-Cr-Fe), and titanium alloys (e.g., Ti-6Al-4V).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-444",
+      "text": "Powder metallurgy compacts metal powders and sinters them below melting to form near-net-shape parts, ideal for high-melting refractory metals and porous bearings.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining-metallurgy"
+      ]
+    },
+    {
+      "id": "engd-445",
+      "text": "Drinking water treatment commonly involves coagulation, flocculation, sedimentation, filtration, and disinfection (chlorine, UV, or ozone).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-446",
+      "text": "Coagulants such as alum or ferric chloride destabilize colloidal particles, allowing aggregation into removable flocs.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-447",
+      "text": "Sedimentation tanks (settlers) remove flocs by gravity; lamellar plates increase effective surface area in compact designs.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-448",
+      "text": "Filtration through sand, anthracite, or mixed-media beds removes residual particles and microorganisms.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-449",
+      "text": "Disinfection with chlorine maintains a residual in distribution; chloramines provide longer-lasting residuals but produce different DBPs.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-450",
+      "text": "Disinfection byproducts (DBPs) such as trihalomethanes and haloacetic acids are regulated for chronic health risk.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-451",
+      "text": "Membrane processes for drinking water include microfiltration, ultrafiltration, nanofiltration, and reverse osmosis (especially for desalination).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-452",
+      "text": "Activated carbon adsorption removes organic micropollutants, taste, and odor compounds from drinking water.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-453",
+      "text": "Wastewater treatment uses primary (sedimentation), secondary (biological), and tertiary (nutrient removal, disinfection) stages before discharge or reuse.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-454",
+      "text": "Activated sludge treats wastewater biologically by aerating mixed liquor with suspended microorganisms that consume organic matter.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-455",
+      "text": "Nitrification converts ammonia to nitrate via Nitrosomonas and Nitrobacter bacteria; denitrification reduces nitrate to N₂ gas in anoxic conditions.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-456",
+      "text": "Biological phosphorus removal exploits PAO bacteria that take up phosphorus in excess under alternating anaerobic and aerobic conditions.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-457",
+      "text": "Membrane bioreactors (MBRs) integrate activated sludge with membrane filtration to produce high-quality effluent in a compact footprint.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-458",
+      "text": "Anaerobic digestion stabilizes sludge while producing biogas (CH₄ + CO₂) usable for heat and power.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-459",
+      "text": "BOD (biochemical oxygen demand) measures oxygen consumed by microbes degrading organics; typical 5-day BOD₅ at 20 °C is reported.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-460",
+      "text": "COD (chemical oxygen demand) measures oxidizable organic and inorganic content via dichromate titration, faster but less specific than BOD.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-461",
+      "text": "TSS (total suspended solids) and TDS (total dissolved solids) characterize particulate and dissolved water content via gravimetric analysis.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-462",
+      "text": "Air pollution control devices include cyclones (inertial), baghouses (fabric filters), electrostatic precipitators (ESPs), and wet scrubbers.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-463",
+      "text": "ESPs charge particulate via corona discharge and collect them on grounded plates, common for fly ash from coal-fired boilers.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-464",
+      "text": "Selective catalytic reduction (SCR) reduces NOx to N₂ using ammonia or urea over vanadium-titanium catalysts at 300-400 °C.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-465",
+      "text": "Flue-gas desulfurization (FGD) removes SO₂ via wet limestone scrubbers, producing gypsum byproduct.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-466",
+      "text": "Greenhouse gas emissions are reported in CO₂-equivalents using global warming potentials (GWPs); methane GWP100 ≈ 28-30, N₂O ≈ 273.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-467",
+      "text": "Carbon capture and storage (CCS) separates CO₂ from flue gas, transports it, and stores it in deep geological formations (depleted reservoirs, saline aquifers).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-468",
+      "text": "Solid waste hierarchy (EPA): reduce, reuse, recycle, recover (energy), and dispose, prioritizing prevention over end-of-life management.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-469",
+      "text": "Sanitary landfills isolate waste with liners, leachate collection, gas collection (flaring or beneficial use), and final cap.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-470",
+      "text": "Waste-to-energy plants combust municipal waste in mass-burn or fluidized-bed boilers to generate electricity, with rigorous emissions controls.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-471",
+      "text": "Composting biologically decomposes organic waste in the presence of oxygen, producing humus-like material with reduced volume and stabilized nutrients.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-472",
+      "text": "Hazardous waste in the U.S. is regulated under RCRA (Resource Conservation and Recovery Act) with cradle-to-grave manifest requirements.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-473",
+      "text": "Superfund (CERCLA) addresses cleanup of contaminated sites with cost recovery from potentially responsible parties.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-474",
+      "text": "Environmental impact assessment (EIA) evaluates project effects on natural and human environments before approval, codified by NEPA in the U.S.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-475",
+      "text": "Stormwater management controls runoff quantity and quality with detention basins, bioswales, rain gardens, and pervious pavements (LID/GI).",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-476",
+      "text": "Indoor air quality (IAQ) considers VOCs, CO₂, particulates, mold, and radon; ASHRAE 62.1 specifies minimum ventilation rates.",
+      "confidence": 0.94,
+      "tags": [
+        "engineering",
+        "environmental"
+      ]
+    },
+    {
+      "id": "engd-477",
+      "text": "Composite materials combine two or more constituents (matrix and reinforcement) to achieve properties unattainable by either alone, e.g., fiberglass and CFRP.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "composite"
+      ]
+    },
+    {
+      "id": "engd-478",
+      "text": "Carbon fiber reinforced polymer (CFRP) offers high specific strength and stiffness, used in aerospace, sporting goods, and high-performance vehicles.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "cfrp"
+      ]
+    },
+    {
+      "id": "engd-479",
+      "text": "Glass fiber reinforced polymer (GFRP) is more economical than CFRP and is widely used in boats, wind turbine blades, and automotive panels.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "gfrp"
+      ]
+    },
+    {
+      "id": "engd-480",
+      "text": "Ceramic matrix composites (CMCs) such as SiC/SiC are used in turbine engines for higher operating temperatures than nickel superalloys.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "cmc"
+      ]
+    },
+    {
+      "id": "engd-481",
+      "text": "Shape memory alloys (e.g., Nitinol) recover original shapes after deformation when heated above transition temperature, used in stents and actuators.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "sma"
+      ]
+    },
+    {
+      "id": "engd-482",
+      "text": "Metallic glasses (amorphous metals) lack crystalline order, exhibiting unusual combinations of strength, elasticity, and corrosion resistance.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "metallic-glass"
+      ]
+    },
+    {
+      "id": "engd-483",
+      "text": "High-entropy alloys contain five or more principal elements in roughly equiatomic ratios, often exhibiting exceptional strength and ductility.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "hea"
+      ]
+    },
+    {
+      "id": "engd-484",
+      "text": "Graphene, a single layer of carbon atoms in hexagonal lattice, has remarkable electrical, thermal, and mechanical properties first isolated in 2004.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "graphene"
+      ]
+    },
+    {
+      "id": "engd-485",
+      "text": "Carbon nanotubes (CNTs) are cylindrical graphene structures with extraordinary tensile strength and electrical conductivity.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "cnt"
+      ]
+    },
+    {
+      "id": "engd-486",
+      "text": "Piezoelectric materials such as PZT generate voltage under mechanical strain and vice versa, used in sensors, transducers, and actuators.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "materials",
+        "piezoelectric"
+      ]
+    },
+    {
+      "id": "engd-487",
+      "text": "Wind turbine power output P = ½ ρ A v³ C_p with Betz limit C_p,max = 16/27 ≈ 0.593 capping efficiency.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "wind"
+      ]
+    },
+    {
+      "id": "engd-488",
+      "text": "Modern utility-scale wind turbines have rotor diameters often exceeding 150 meters and rated capacities of 4-15 MW per unit.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "wind"
+      ]
+    },
+    {
+      "id": "engd-489",
+      "text": "Photovoltaic cells convert sunlight to electricity via the photovoltaic effect; common types include monocrystalline, polycrystalline, thin-film (CdTe, CIGS), and emerging perovskite cells.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "solar"
+      ]
+    },
+    {
+      "id": "engd-490",
+      "text": "Concentrated solar power (CSP) uses mirrors to focus sunlight on a receiver, often with thermal storage in molten salt for dispatchable generation.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "csp"
+      ]
+    },
+    {
+      "id": "engd-491",
+      "text": "Hydroelectric power harnesses gravitational energy of water, with conventional dams, run-of-river, and pumped-storage configurations.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "hydro"
+      ]
+    },
+    {
+      "id": "engd-492",
+      "text": "Pumped-storage hydropower is the dominant grid-scale energy storage today, with global capacity over 160 GW.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "storage"
+      ]
+    },
+    {
+      "id": "engd-493",
+      "text": "Lithium-ion batteries dominate consumer electronics and electric vehicles; chemistries include NMC, NCA, LFP (LiFePO₄), and LTO with different trade-offs.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "battery"
+      ]
+    },
+    {
+      "id": "engd-494",
+      "text": "Solid-state batteries replace liquid electrolyte with solid ionic conductor, promising higher energy density and improved safety, though scaling remains challenging.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "battery"
+      ]
+    },
+    {
+      "id": "engd-495",
+      "text": "Hydrogen can be produced via steam methane reforming (gray), with carbon capture (blue), or by water electrolysis using renewables (green), each with distinct cost and emissions profiles.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "hydrogen"
+      ]
+    },
+    {
+      "id": "engd-496",
+      "text": "Fuel cells convert hydrogen and oxygen to electricity and water with high efficiency; PEM cells dominate transportation, SOFCs are used for stationary power.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "fuel-cell"
+      ]
+    },
+    {
+      "id": "engd-497",
+      "text": "Geothermal energy taps Earth's internal heat for power (in volcanic regions) or direct heating; ground-source heat pumps use shallow stable temperatures for HVAC.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "engd-498",
+      "text": "Smart grids integrate sensors, communications, and advanced controls to balance distributed generation, storage, and flexible demand on the electric system.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "grid"
+      ]
+    },
+    {
+      "id": "engd-499",
+      "text": "Microgrids are localized energy systems that can disconnect from the main grid (island mode) for resilience, often combining solar, batteries, and backup generators.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "microgrid"
+      ]
+    },
+    {
+      "id": "engd-500",
+      "text": "Sound intensity level in decibels is L = 10 log10(I/I_0), with reference I_0 = 10⁻¹² W/m², the threshold of human hearing.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "acoustics",
+        "decibel"
+      ]
+    },
+    {
+      "id": "engd-501",
+      "text": "Reverberation time T_60 is the time required for sound pressure level to decay by 60 dB after a sound source stops.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "acoustics",
+        "reverb"
+      ]
+    },
+    {
+      "id": "engd-502",
+      "text": "Sabine equation T_60 = 0.161 V/A relates reverberation time to room volume V (m³) and total absorption A (m² sabins).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "acoustics",
+        "sabine"
+      ]
+    },
+    {
+      "id": "engd-503",
+      "text": "Noise reduction coefficient (NRC) averages sound absorption coefficients at 250, 500, 1000, and 2000 Hz, used to compare absorptive materials.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "acoustics",
+        "nrc"
+      ]
+    },
+    {
+      "id": "engd-504",
+      "text": "Snell's law n₁ sin θ₁ = n₂ sin θ₂ relates incident and refracted angles at a boundary between media of different refractive indices.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "optics",
+        "snell"
+      ]
+    },
+    {
+      "id": "engd-505",
+      "text": "Total internal reflection occurs when light traveling in a denser medium hits a less dense medium at angles above the critical angle, fundamental to optical fibers.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "optics",
+        "tir"
+      ]
+    },
+    {
+      "id": "engd-506",
+      "text": "Diffraction limits resolution of optical systems; the Rayleigh criterion gives minimum resolvable angle θ ≈ 1.22 λ/D for a circular aperture of diameter D.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "optics",
+        "diffraction"
+      ]
+    },
+    {
+      "id": "engd-507",
+      "text": "Lasers (Light Amplification by Stimulated Emission of Radiation) produce coherent monochromatic beams via population inversion in a gain medium.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "optics",
+        "laser"
+      ]
+    },
+    {
+      "id": "engd-508",
+      "text": "CNC machining centers automate metal cutting via programmed toolpaths; 5-axis centers enable simultaneous multi-axis motion for complex parts.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "cnc"
+      ]
+    },
+    {
+      "id": "engd-509",
+      "text": "Injection molding produces high-volume plastic parts by injecting molten polymer into steel molds under pressure; cycle times of seconds enable mass production.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "injection"
+      ]
+    },
+    {
+      "id": "engd-510",
+      "text": "Stamping presses form sheet metal at high rates using progressive dies; common in automotive body panel production.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "stamping"
+      ]
+    },
+    {
+      "id": "engd-511",
+      "text": "Additive metal manufacturing (DMLS, EBM) enables internal lattice structures and topology-optimized parts impossible with subtractive methods.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "additive"
+      ]
+    },
+    {
+      "id": "engd-512",
+      "text": "ISO/IEC 17025 specifies general requirements for the competence of testing and calibration laboratories.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "quality",
+        "iso17025"
+      ]
+    },
+    {
+      "id": "engd-513",
+      "text": "Geometric Dimensioning and Tolerancing (GD&T) per ASME Y14.5 conveys functional tolerances on engineering drawings.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "quality",
+        "gdt"
+      ]
+    },
+    {
+      "id": "engd-514",
+      "text": "Surface roughness Ra (arithmetic average) is a common metric for surface finish; mirror-finish surfaces have Ra ≤ 0.025 µm.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "surface-finish"
+      ]
+    },
+    {
+      "id": "engd-515",
+      "text": "Smith chart graphically represents complex impedances and is used in RF circuit design and transmission-line matching.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "electrical",
+        "smith-chart"
+      ]
+    },
+    {
+      "id": "engd-516",
+      "text": "S-parameters characterize linear electrical networks at high frequencies in terms of reflected and transmitted waves at each port.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "electrical",
+        "s-parameters"
+      ]
+    },
+    {
+      "id": "engd-517",
+      "text": "Power-over-Ethernet (PoE) delivers up to 90 W to devices via Cat5e/Cat6 cabling per IEEE 802.3bt, eliminating separate power runs.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "electrical",
+        "poe"
+      ]
+    },
+    {
+      "id": "engd-518",
+      "text": "Switch-mode power supplies (SMPS) regulate DC voltage with high efficiency via PWM switching, including buck, boost, buck-boost, and flyback topologies.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "electrical",
+        "smps"
+      ]
+    },
+    {
+      "id": "engd-519",
+      "text": "Air-quality index (AQI) communicates daily air pollution; categories range from Good (0-50) to Hazardous (>300).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "environmental",
+        "aqi"
+      ]
+    },
+    {
+      "id": "engd-520",
+      "text": "PM2.5 (particulate matter ≤2.5 µm) penetrates deep into lungs and bloodstream, with WHO 2021 guideline annual mean ≤5 µg/m³.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "environmental",
+        "pm25"
+      ]
+    },
+    {
+      "id": "engd-521",
+      "text": "Ozone-depleting substances regulated by the Montreal Protocol (1987) include CFCs, HCFCs, halons, and methyl bromide.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "environmental",
+        "ozone"
+      ]
+    },
+    {
+      "id": "engd-522",
+      "text": "The Paris Agreement (2015) targets limiting global warming to well below 2 °C above pre-industrial levels with efforts to limit to 1.5 °C.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "environmental",
+        "paris"
+      ]
+    },
+    {
+      "id": "engd-523",
+      "text": "Pour point and cloud point of crude oils characterize cold-flow behavior important for pipeline transport.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum",
+        "properties"
+      ]
+    },
+    {
+      "id": "engd-524",
+      "text": "API gravity inversely tracks specific gravity of crude oils; values >31.1° API are 'light,' 22.3-31.1° 'medium,' <22.3° 'heavy.'",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum",
+        "api"
+      ]
+    },
+    {
+      "id": "engd-525",
+      "text": "Sour crudes contain >0.5% sulfur and require more processing; sweet crudes have <0.5% sulfur.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "petroleum",
+        "sweet-sour"
+      ]
+    },
+    {
+      "id": "engd-526",
+      "text": "Robot grippers include parallel-jaw, three-finger, suction (vacuum), magnetic, and soft (silicone) types selected by part geometry and surface.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "robotics",
+        "gripper"
+      ]
+    },
+    {
+      "id": "engd-527",
+      "text": "Visual servoing controls robot motion using camera feedback in image-based or position-based formulations.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "robotics",
+        "visual-servoing"
+      ]
+    },
+    {
+      "id": "engd-528",
+      "text": "Tele-operation allows human operators to control robots remotely via haptic interfaces, used in surgery, EOD, and undersea exploration.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "robotics",
+        "teleoperation"
+      ]
+    },
+    {
+      "id": "engd-529",
+      "text": "Specific impulse for chemical rockets ranges from ~250 s (solid) to ~450 s (LH2/LOX); ion thrusters reach 3,000+ s but with very low thrust.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "aerospace",
+        "isp"
+      ]
+    },
+    {
+      "id": "engd-530",
+      "text": "Reusable launch vehicles such as SpaceX Falcon 9 land first stages on droneships or land pads, dramatically reducing per-launch cost.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "aerospace",
+        "reusable"
+      ]
+    },
+    {
+      "id": "engd-531",
+      "text": "Mars entry, descent, and landing must shed ~6 km/s of velocity in minutes through aerodynamic braking, parachutes, and powered descent.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "aerospace",
+        "edl"
+      ]
+    },
+    {
+      "id": "engd-532",
+      "text": "Space debris in LEO poses collision risk; the Kessler syndrome describes runaway cascades of fragmenting collisions.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "aerospace",
+        "debris"
+      ]
+    },
+    {
+      "id": "engd-533",
+      "text": "Reinforced concrete shrinkage and creep cause time-dependent deformations that affect serviceability of long-span and prestressed structures.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "civil",
+        "concrete"
+      ]
+    },
+    {
+      "id": "engd-534",
+      "text": "Earthquake response spectra plot peak structural response (acceleration, velocity, displacement) versus period for a given damping ratio.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "civil",
+        "seismic"
+      ]
+    },
+    {
+      "id": "engd-535",
+      "text": "Time-history analysis applies recorded or synthetic ground motions to a structural model to predict nonlinear seismic response directly.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "civil",
+        "seismic"
+      ]
+    },
+    {
+      "id": "engd-536",
+      "text": "Fatigue category in steel bridge design (AASHTO) groups details by stress concentration and service life; weld details typically govern.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "civil",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "engd-537",
+      "text": "Asphalt mix design (Marshall, Superpave) selects aggregate gradation and binder content for stability, durability, and rutting resistance.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "civil",
+        "asphalt"
+      ]
+    },
+    {
+      "id": "engd-538",
+      "text": "Ackermann steering geometry causes inner and outer wheels to turn at different angles to follow concentric arcs without slip.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mechanical",
+        "steering"
+      ]
+    },
+    {
+      "id": "engd-539",
+      "text": "Differential gears in vehicle drivetrains allow drive wheels to rotate at different speeds during turns while delivering torque.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mechanical",
+        "differential"
+      ]
+    },
+    {
+      "id": "engd-540",
+      "text": "Internal combustion engine valvetrains include OHV (overhead valve), SOHC (single overhead cam), and DOHC (double overhead cam) configurations.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mechanical",
+        "engine"
+      ]
+    },
+    {
+      "id": "engd-541",
+      "text": "Turbocharger lag describes delay between throttle input and boost response; twin-scroll, variable-geometry (VGT), and electric assist mitigate it.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mechanical",
+        "turbo"
+      ]
+    },
+    {
+      "id": "engd-542",
+      "text": "Direct injection in gasoline engines (GDI) enables stratified charge combustion and higher compression ratios than port fuel injection.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mechanical",
+        "engine"
+      ]
+    },
+    {
+      "id": "engd-543",
+      "text": "Reactor scale-up considers similarity in mixing, heat transfer, mass transfer, and residence time; pilot plants bridge lab and full-scale operations.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "scaleup"
+      ]
+    },
+    {
+      "id": "engd-544",
+      "text": "Process simulation tools such as Aspen Plus and HYSYS use rigorous thermodynamic models (NRTL, Peng-Robinson, UNIQUAC) to design and analyze processes.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "simulation"
+      ]
+    },
+    {
+      "id": "engd-545",
+      "text": "Distillation column boil-up rate and reflux ratio are key operating variables affecting separation efficiency and energy use.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "distillation"
+      ]
+    },
+    {
+      "id": "engd-546",
+      "text": "CRISPR-Cas9 gene editing enables precise modification of DNA sequences; first clinical successes include treatments for sickle cell disease and beta thalassemia (Casgevy, 2023).",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "biomedical",
+        "crispr"
+      ]
+    },
+    {
+      "id": "engd-547",
+      "text": "Telemedicine integrates remote consultations, remote monitoring, and store-and-forward workflows, expanded greatly during the COVID-19 pandemic.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "biomedical",
+        "telemedicine"
+      ]
+    },
+    {
+      "id": "engd-548",
+      "text": "Wearable health devices (Apple Watch, Fitbit, WHOOP) measure heart rate, ECG, SpO₂, sleep, and movement, generating large datasets for population health.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "biomedical",
+        "wearable"
+      ]
+    },
+    {
+      "id": "engd-549",
+      "text": "Theory of Constraints (TOC) by Eliyahu Goldratt focuses improvement on the system's bottleneck through the five focusing steps.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "industrial",
+        "toc"
+      ]
+    },
+    {
+      "id": "engd-550",
+      "text": "OEE (Overall Equipment Effectiveness) = Availability × Performance × Quality, with world-class targets above 85%.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "industrial",
+        "oee"
+      ]
+    },
+    {
+      "id": "engd-551",
+      "text": "ABC inventory analysis classifies items by annual usage value: A items (~70% value, ~10% items) get tightest control.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "industrial",
+        "abc"
+      ]
+    },
+    {
+      "id": "engd-552",
+      "text": "Heavy-media (dense-media) separation uses suspensions of magnetite or ferrosilicon to separate ores by density.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining",
+        "separation"
+      ]
+    },
+    {
+      "id": "engd-553",
+      "text": "SX-EW (solvent extraction-electrowinning) recovers copper from leach solutions via organic extractant and electrolytic deposition on starter sheets.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining",
+        "sx-ew"
+      ]
+    },
+    {
+      "id": "engd-554",
+      "text": "Tailings storage facilities (TSFs) impound mining waste; failures (Brumadinho 2019, Mariana 2015) have driven reforms in design and monitoring.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mining",
+        "tailings"
+      ]
+    },
+    {
+      "id": "engd-555",
+      "text": "Tokamak plasma current is induced by a central solenoid acting as the primary of a transformer, creating a poloidal magnetic field.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "nuclear",
+        "tokamak"
+      ]
+    },
+    {
+      "id": "engd-556",
+      "text": "Spent fuel pools store fuel under at least 20 feet of water for shielding and cooling for several years post-discharge.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "nuclear",
+        "spent-fuel"
+      ]
+    },
+    {
+      "id": "engd-557",
+      "text": "Friction stir welding uses a rotating non-consumable tool to plasticize and join metals below their melting point, common for aluminum aerospace structures.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "fsw"
+      ]
+    },
+    {
+      "id": "engd-558",
+      "text": "Laser welding offers high precision and low heat input; remote laser welding with scanners speeds automotive body assembly.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "manufacturing",
+        "laser-welding"
+      ]
+    },
+    {
+      "id": "engd-559",
+      "text": "Quadruped robots (Spot, ANYmal, Unitree) use legged locomotion with leg length adaptation for traversing rough terrain and stairs.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "robotics",
+        "quadruped"
+      ]
+    },
+    {
+      "id": "engd-560",
+      "text": "Soft robotics uses compliant materials such as silicones and pneumatic actuators for safe interaction with humans and delicate objects.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "robotics",
+        "soft"
+      ]
+    },
+    {
+      "id": "engd-561",
+      "text": "Swarm robotics coordinates many simple robots to achieve complex collective behaviors via local rules, inspired by social insects.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "robotics",
+        "swarm"
+      ]
+    },
+    {
+      "id": "engd-562",
+      "text": "Aircraft stability is decomposed into longitudinal (pitch) and lateral-directional (roll, yaw) modes; Dutch roll is a coupled lateral-directional oscillation.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "aerospace",
+        "stability"
+      ]
+    },
+    {
+      "id": "engd-563",
+      "text": "Wing flaps and slats increase lift and drag at low speeds for takeoff and landing by changing camber and increasing chord.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "aerospace",
+        "flaps"
+      ]
+    },
+    {
+      "id": "engd-564",
+      "text": "Engineering economics applies time value of money via NPV, IRR, payback period, and LCC analyses for project decisions.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "economics"
+      ]
+    },
+    {
+      "id": "engd-565",
+      "text": "Engineering ethics codes (NSPE, ASCE, ASME, IEEE) require holding paramount the safety, health, and welfare of the public.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "ethics"
+      ]
+    },
+    {
+      "id": "engd-566",
+      "text": "Professional Engineer (PE) licensure in the U.S. requires an ABET-accredited degree, FE exam, four years of experience, and PE exam in many states.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "licensure"
+      ]
+    },
+    {
+      "id": "engd-567",
+      "text": "CAD/CAM/CAE integration enables design, manufacturing, and analysis to share digital models with version control and configuration management.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "cad"
+      ]
+    },
+    {
+      "id": "engd-568",
+      "text": "PLM (Product Lifecycle Management) systems coordinate engineering data across design, manufacturing, supply chain, and service phases.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "plm"
+      ]
+    },
+    {
+      "id": "engd-569",
+      "text": "Digital twins are virtual representations of physical assets fed by real-time sensor data, used for monitoring, simulation, and predictive maintenance.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "digital-twin"
+      ]
+    },
+    {
+      "id": "engd-570",
+      "text": "Reliability-Centered Maintenance (RCM) selects maintenance strategies (run-to-failure, preventive, predictive, condition-based) based on failure modes and consequences.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "rcm"
+      ]
+    },
+    {
+      "id": "engd-571",
+      "text": "Vibration analysis monitors rotating equipment via accelerometers; signatures (1x, 2x running speed, bearing frequencies) indicate imbalance, misalignment, or bearing wear.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "vibration"
+      ]
+    },
+    {
+      "id": "engd-572",
+      "text": "Infrared thermography detects hot spots in electrical equipment and building envelopes for predictive maintenance and energy audits.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "thermography"
+      ]
+    },
+    {
+      "id": "engd-573",
+      "text": "Ultrasonic NDT uses high-frequency sound waves to detect internal flaws in welds, castings, and composites without damaging the part.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "ndt"
+      ]
+    },
+    {
+      "id": "engd-574",
+      "text": "Radiographic NDT (X-ray, gamma) reveals internal defects via differential attenuation of penetrating radiation; digital radiography speeds inspection.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "ndt"
+      ]
+    },
+    {
+      "id": "engd-575",
+      "text": "Magnetic particle testing reveals surface and near-surface defects in ferromagnetic materials via collected magnetic particles at flux leakage.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "ndt"
+      ]
+    },
+    {
+      "id": "engd-576",
+      "text": "Liquid penetrant testing reveals surface-breaking defects in non-porous materials via dye drawn into the flaw and developed for visibility.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "ndt"
+      ]
+    },
+    {
+      "id": "engd-577",
+      "text": "Eddy current NDT detects surface and near-surface flaws and measures conductivity and coating thickness via induced eddy currents.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "engineering",
+        "ndt"
+      ]
+    },
+    {
+      "id": "engd-578",
+      "text": "HVAC chiller efficiency is measured by IPLV (integrated part-load value) accounting for typical seasonal load profile.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "mechanical",
+        "hvac"
+      ]
+    },
+    {
+      "id": "engd-579",
+      "text": "Cogeneration (CHP) uses prime mover (turbine, engine) waste heat for thermal loads, achieving overall efficiencies of 65-90%.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "chp"
+      ]
+    },
+    {
+      "id": "engd-580",
+      "text": "Trigeneration (CCHP) extends CHP with absorption chillers driven by waste heat, providing electricity, heating, and cooling from one system.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "energy",
+        "ccchp"
+      ]
+    },
+    {
+      "id": "engd-581",
+      "text": "Air separation units (ASU) cryogenically distill air to produce industrial nitrogen, oxygen, and argon at large scales.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "asu"
+      ]
+    },
+    {
+      "id": "engd-582",
+      "text": "Steam reforming converts methane and steam to syngas (CO + H₂) at ~800-900 °C over nickel catalysts; primary route for industrial hydrogen production.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "reforming"
+      ]
+    },
+    {
+      "id": "engd-583",
+      "text": "Haber-Bosch process synthesizes ammonia from N₂ and H₂ at high pressure (150-300 bar) and ~450 °C over iron catalysts; foundational to modern fertilizers.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "haber-bosch"
+      ]
+    },
+    {
+      "id": "engd-584",
+      "text": "Contact process produces sulfuric acid by oxidizing SO₂ to SO₃ over V₂O₅ catalyst, then absorbing in concentrated H₂SO₄.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "sulfuric-acid"
+      ]
+    },
+    {
+      "id": "engd-585",
+      "text": "Chlor-alkali process electrolyzes brine to produce chlorine, hydrogen, and sodium hydroxide simultaneously, using diaphragm or membrane cells.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "chlor-alkali"
+      ]
+    },
+    {
+      "id": "engd-586",
+      "text": "Solvay process produces sodium carbonate (soda ash) from brine, ammonia, and limestone, with ammonia recovered for reuse.",
+      "confidence": 0.93,
+      "tags": [
+        "engineering",
+        "chemical",
+        "solvay"
+      ]
+    }
+  ]
+}

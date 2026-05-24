@@ -1,0 +1,2006 @@
+{
+  "domain": "music",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "mus-001",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of A440 relates to concert pitch, a building block in analysis and rehearsal across orchestras.",
+      "confidence": 0.99,
+      "tags": [
+        "theory",
+        "basics",
+        "orchestras"
+      ]
+    },
+    {
+      "id": "mus-002",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of equal temperament relates to twelve-tone division, a building block in analysis and rehearsal across keyboard.",
+      "confidence": 0.98,
+      "tags": [
+        "theory",
+        "basics",
+        "keyboard"
+      ]
+    },
+    {
+      "id": "mus-003",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of clef relates to treble and bass, a building block in analysis and rehearsal across notation.",
+      "confidence": 0.97,
+      "tags": [
+        "theory",
+        "basics",
+        "notation"
+      ]
+    },
+    {
+      "id": "mus-004",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of ledger lines relates to extend the staff, a building block in analysis and rehearsal across range.",
+      "confidence": 0.87,
+      "tags": [
+        "theory",
+        "basics",
+        "range"
+      ]
+    },
+    {
+      "id": "mus-005",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of accidental relates to sharp and flat, a building block in analysis and rehearsal across chromatic.",
+      "confidence": 0.92,
+      "tags": [
+        "theory",
+        "basics",
+        "chromatic"
+      ]
+    },
+    {
+      "id": "mus-006",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of interval relates to distance between pitches, a building block in analysis and rehearsal across harmony.",
+      "confidence": 0.88,
+      "tags": [
+        "theory",
+        "basics",
+        "harmony"
+      ]
+    },
+    {
+      "id": "mus-007",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of triad relates to three-note chord, a building block in analysis and rehearsal across tonality.",
+      "confidence": 0.91,
+      "tags": [
+        "theory",
+        "basics",
+        "tonality"
+      ]
+    },
+    {
+      "id": "mus-008",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of seventh chord relates to four-note stack, a building block in analysis and rehearsal across jazz.",
+      "confidence": 0.86,
+      "tags": [
+        "theory",
+        "basics",
+        "jazz"
+      ]
+    },
+    {
+      "id": "mus-009",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of cadence relates to harmonic punctuation, a building block in analysis and rehearsal across phrase endings.",
+      "confidence": 0.9,
+      "tags": [
+        "theory",
+        "basics",
+        "phrase-endings"
+      ]
+    },
+    {
+      "id": "mus-010",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of counterpoint relates to independent melodic lines, a building block in analysis and rehearsal across polyphony.",
+      "confidence": 0.99,
+      "tags": [
+        "theory",
+        "basics",
+        "polyphony"
+      ]
+    },
+    {
+      "id": "mus-011",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of voice leading relates to smooth motion between chords, a building block in analysis and rehearsal across part writing.",
+      "confidence": 0.89,
+      "tags": [
+        "theory",
+        "basics",
+        "part-writing"
+      ]
+    },
+    {
+      "id": "mus-012",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of circle of fifths relates to key relationships, a building block in analysis and rehearsal across modulation.",
+      "confidence": 0.96,
+      "tags": [
+        "theory",
+        "basics",
+        "modulation"
+      ]
+    },
+    {
+      "id": "mus-013",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of transposition relates to moving a passage, a building block in analysis and rehearsal across instruments.",
+      "confidence": 0.91,
+      "tags": [
+        "theory",
+        "basics",
+        "instruments"
+      ]
+    },
+    {
+      "id": "mus-014",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of octave equivalence relates to pitch class, a building block in analysis and rehearsal across analysis.",
+      "confidence": 0.91,
+      "tags": [
+        "theory",
+        "basics",
+        "analysis"
+      ]
+    },
+    {
+      "id": "mus-015",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of harmonic series relates to overtone structure, a building block in analysis and rehearsal across timbre.",
+      "confidence": 0.98,
+      "tags": [
+        "theory",
+        "basics",
+        "timbre"
+      ]
+    },
+    {
+      "id": "mus-016",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of syncopation relates to accent displacement, a building block in analysis and rehearsal across rhythm.",
+      "confidence": 0.99,
+      "tags": [
+        "theory",
+        "basics",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-017",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of polyrhythm relates to layered meters, a building block in analysis and rehearsal across complexity.",
+      "confidence": 0.93,
+      "tags": [
+        "theory",
+        "basics",
+        "complexity"
+      ]
+    },
+    {
+      "id": "mus-018",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of swing feel relates to unequal eighths, a building block in analysis and rehearsal across jazz.",
+      "confidence": 0.95,
+      "tags": [
+        "theory",
+        "basics",
+        "jazz"
+      ]
+    },
+    {
+      "id": "mus-019",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of tempo marking relates to andante to presto, a building block in analysis and rehearsal across interpretation.",
+      "confidence": 0.87,
+      "tags": [
+        "theory",
+        "basics",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "mus-020",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of dynamics relates to piano to forte, a building block in analysis and rehearsal across expression.",
+      "confidence": 0.89,
+      "tags": [
+        "theory",
+        "basics",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-021",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of articulation relates to staccato and legato, a building block in analysis and rehearsal across performance.",
+      "confidence": 0.99,
+      "tags": [
+        "theory",
+        "basics",
+        "performance"
+      ]
+    },
+    {
+      "id": "mus-022",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of phrase relates to musical sentence, a building block in analysis and rehearsal across melody.",
+      "confidence": 0.93,
+      "tags": [
+        "theory",
+        "basics",
+        "melody"
+      ]
+    },
+    {
+      "id": "mus-023",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of motif relates to short idea, a building block in analysis and rehearsal across development.",
+      "confidence": 0.93,
+      "tags": [
+        "theory",
+        "basics",
+        "development"
+      ]
+    },
+    {
+      "id": "mus-024",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of sequence relates to repeated pattern at new pitch, a building block in analysis and rehearsal across classical forms.",
+      "confidence": 0.95,
+      "tags": [
+        "theory",
+        "basics",
+        "classical-forms"
+      ]
+    },
+    {
+      "id": "mus-025",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of sonata form relates to exposition development recapitulation, a building block in analysis and rehearsal across symphony.",
+      "confidence": 0.86,
+      "tags": [
+        "theory",
+        "basics",
+        "symphony"
+      ]
+    },
+    {
+      "id": "mus-026",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of rondo relates to recurring refrain, a building block in analysis and rehearsal across finale.",
+      "confidence": 0.93,
+      "tags": [
+        "theory",
+        "basics",
+        "finale"
+      ]
+    },
+    {
+      "id": "mus-027",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of twelve-bar blues relates to harmonic template, a building block in analysis and rehearsal across blues.",
+      "confidence": 0.92,
+      "tags": [
+        "theory",
+        "basics",
+        "blues"
+      ]
+    },
+    {
+      "id": "mus-028",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of ii-V-I relates to jazz turnaround, a building block in analysis and rehearsal across bebop.",
+      "confidence": 0.97,
+      "tags": [
+        "theory",
+        "basics",
+        "bebop"
+      ]
+    },
+    {
+      "id": "mus-029",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of metric modulation relates to tempo ratio shift, a building block in analysis and rehearsal across contemporary.",
+      "confidence": 0.87,
+      "tags": [
+        "theory",
+        "basics",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "mus-030",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of microtonality relates to divisions smaller than semitone, a building block in analysis and rehearsal across world and experimental.",
+      "confidence": 0.98,
+      "tags": [
+        "theory",
+        "basics",
+        "world-and-experimental"
+      ]
+    },
+    {
+      "id": "mus-031",
+      "text": "Music theory vocabulary helps musicians communicate efficiently; the concept of spectral music relates to focus on timbre partials, a building block in analysis and rehearsal across contemporary.",
+      "confidence": 0.86,
+      "tags": [
+        "theory",
+        "basics",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "mus-032",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; Johann Sebastian Bach is widely studied through Brandenburg Concertos, illustrating contrapuntal mastery in historical performance practice.",
+      "confidence": 0.88,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-033",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; George Frideric Handel is widely studied through Messiah, illustrating oratorio and opera in historical performance practice.",
+      "confidence": 0.93,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-034",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; Antonio Vivaldi is widely studied through The Four Seasons, illustrating concerto ritornello in historical performance practice.",
+      "confidence": 0.94,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-035",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; Henry Purcell is widely studied through Dido and Aeneas, illustrating English Baroque theater in historical performance practice.",
+      "confidence": 0.88,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-036",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; Domenico Scarlatti is widely studied through keyboard sonatas, illustrating Iberian color in historical performance practice.",
+      "confidence": 0.87,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-037",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; Jean-Philippe Rameau is widely studied through tragédie en musique, illustrating French Baroque theory in historical performance practice.",
+      "confidence": 0.97,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-038",
+      "text": "Baroque music (roughly 1600–1750) favors basso continuo and ornate melodic lines; Arcangelo Corelli is widely studied through concerto grosso, illustrating string ensemble in historical performance practice.",
+      "confidence": 0.88,
+      "tags": [
+        "baroque",
+        "classical",
+        "period"
+      ]
+    },
+    {
+      "id": "mus-039",
+      "text": "The Classical period emphasizes balanced phrases and sonata processes; Wolfgang Amadeus Mozart contributed extensively to symphonies and operas, showing Classical clarity within evolving public concert life.",
+      "confidence": 0.93,
+      "tags": [
+        "classical-era",
+        "form",
+        "symphony"
+      ]
+    },
+    {
+      "id": "mus-040",
+      "text": "The Classical period emphasizes balanced phrases and sonata processes; Franz Joseph Haydn contributed extensively to string quartets, showing father of the symphony within evolving public concert life.",
+      "confidence": 0.94,
+      "tags": [
+        "classical-era",
+        "form",
+        "symphony"
+      ]
+    },
+    {
+      "id": "mus-041",
+      "text": "The Classical period emphasizes balanced phrases and sonata processes; Ludwig van Beethoven contributed extensively to nine symphonies, showing transition to Romanticism within evolving public concert life.",
+      "confidence": 0.91,
+      "tags": [
+        "classical-era",
+        "form",
+        "symphony"
+      ]
+    },
+    {
+      "id": "mus-042",
+      "text": "The Classical period emphasizes balanced phrases and sonata processes; Christoph Willibald Gluck contributed extensively to reform opera, showing dramatic simplicity within evolving public concert life.",
+      "confidence": 0.93,
+      "tags": [
+        "classical-era",
+        "form",
+        "symphony"
+      ]
+    },
+    {
+      "id": "mus-043",
+      "text": "The Classical period emphasizes balanced phrases and sonata processes; Luigi Boccherini contributed extensively to cello quintets, showing Italian court style within evolving public concert life.",
+      "confidence": 0.92,
+      "tags": [
+        "classical-era",
+        "form",
+        "symphony"
+      ]
+    },
+    {
+      "id": "mus-044",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Frédéric Chopin is especially associated with nocturnes and études, exemplifying piano poetry in concert and stage repertoire.",
+      "confidence": 0.98,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-045",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Pyotr Ilyich Tchaikovsky is especially associated with ballets and symphonies, exemplifying Russian orchestral color in concert and stage repertoire.",
+      "confidence": 0.88,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-046",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Johannes Brahms is especially associated with symphonic tradition, exemplifying thematic density in concert and stage repertoire.",
+      "confidence": 0.95,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-047",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Richard Wagner is especially associated with music drama, exemplifying leitmotif networks in concert and stage repertoire.",
+      "confidence": 0.88,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-048",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Giuseppe Verdi is especially associated with Italian opera, exemplifying melodic drama in concert and stage repertoire.",
+      "confidence": 0.91,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-049",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Richard Strauss is especially associated with tone poems, exemplifying late Romantic orchestration in concert and stage repertoire.",
+      "confidence": 0.94,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-050",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Gustav Mahler is especially associated with symphonic song cycles, exemplifying expanded forces in concert and stage repertoire.",
+      "confidence": 0.89,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-051",
+      "text": "Romantic and fin-de-siècle composers stretched harmony and orchestration; Claude Debussy is especially associated with impressionist harmony, exemplifying color over function in concert and stage repertoire.",
+      "confidence": 0.89,
+      "tags": [
+        "romantic",
+        "orchestra",
+        "expression"
+      ]
+    },
+    {
+      "id": "mus-052",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Igor Stravinsky's work such as The Rite of Spring illustrates rhythmic revolution, expanding pedagogy and programming debates.",
+      "confidence": 0.96,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-053",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Arnold Schoenberg's work such as twelve-tone method illustrates atonality, expanding pedagogy and programming debates.",
+      "confidence": 0.86,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-054",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Béla Bartók's work such as folk-inspired rhythms illustrates ethnomusicology, expanding pedagogy and programming debates.",
+      "confidence": 0.91,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-055",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Dmitri Shostakovich's work such as symphonies under Stalin illustrates political ambiguity, expanding pedagogy and programming debates.",
+      "confidence": 0.99,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-056",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Olivier Messiaen's work such as modes of limited transposition illustrates color and birdsong, expanding pedagogy and programming debates.",
+      "confidence": 0.99,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-057",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; John Cage's work such as chance operations illustrates experimentalism, expanding pedagogy and programming debates.",
+      "confidence": 0.86,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-058",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Steve Reich's work such as minimalism phasing illustrates pulse and process, expanding pedagogy and programming debates.",
+      "confidence": 0.88,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-059",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Philip Glass's work such as additive patterns illustrates minimal opera, expanding pedagogy and programming debates.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-060",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Arvo Pärt's work such as tintinnabuli illustrates spiritual simplicity, expanding pedagogy and programming debates.",
+      "confidence": 0.98,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-061",
+      "text": "Twentieth- and twenty-first-century concert music diversified aesthetics sharply; Kaija Saariaho's work such as spectral textures illustrates contemporary opera, expanding pedagogy and programming debates.",
+      "confidence": 0.97,
+      "tags": [
+        "modern",
+        "composition",
+        "concert"
+      ]
+    },
+    {
+      "id": "mus-062",
+      "text": "Opera unites voice, orchestra, and drama; Italian bel canto often pairs with figures like Rossini and Bellini, highlighting coloratura display in how audiences experience narrative through music.",
+      "confidence": 0.97,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-063",
+      "text": "Opera unites voice, orchestra, and drama; German Romantic opera often pairs with figures like Weber and Wagner, highlighting orchestral continuity in how audiences experience narrative through music.",
+      "confidence": 0.9,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-064",
+      "text": "Opera unites voice, orchestra, and drama; French grand opera often pairs with figures like Meyerbeer and Halévy, highlighting spectacle and ballet in how audiences experience narrative through music.",
+      "confidence": 0.87,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-065",
+      "text": "Opera unites voice, orchestra, and drama; Verismo often pairs with figures like Puccini and Leoncavallo, highlighting gritty emotion in how audiences experience narrative through music.",
+      "confidence": 0.97,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-066",
+      "text": "Opera unites voice, orchestra, and drama; Mozart opera buffa often pairs with figures like ensembles and wit, highlighting social satire in how audiences experience narrative through music.",
+      "confidence": 0.95,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-067",
+      "text": "Opera unites voice, orchestra, and drama; Benjamin Britten often pairs with figures like English opera, highlighting chamber forces in how audiences experience narrative through music.",
+      "confidence": 0.94,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-068",
+      "text": "Opera unites voice, orchestra, and drama; John Adams often pairs with figures like minimalist opera, highlighting recent history on stage in how audiences experience narrative through music.",
+      "confidence": 0.99,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-069",
+      "text": "Opera unites voice, orchestra, and drama; contemporary directors often pairs with figures like Regietheater, highlighting conceptual staging debates in how audiences experience narrative through music.",
+      "confidence": 0.94,
+      "tags": [
+        "opera",
+        "voice",
+        "stage"
+      ]
+    },
+    {
+      "id": "mus-070",
+      "text": "Jazz history intertwines regional scenes with recording technology; Louis Armstrong is linked to Hot Five recordings, showcasing swing phrasing and scat within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.85,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-071",
+      "text": "Jazz history intertwines regional scenes with recording technology; Duke Ellington is linked to jungle style and suites, showcasing orchestral jazz within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.96,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-072",
+      "text": "Jazz history intertwines regional scenes with recording technology; Charlie Parker is linked to bebop alto sax, showcasing harmonic substitution within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.89,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-073",
+      "text": "Jazz history intertwines regional scenes with recording technology; Miles Davis is linked to Kind of Blue, showcasing modal jazz within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.94,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-074",
+      "text": "Jazz history intertwines regional scenes with recording technology; John Coltrane is linked to Giant Steps, showcasing sheets of sound within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.98,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-075",
+      "text": "Jazz history intertwines regional scenes with recording technology; Thelonious Monk is linked to angular melodies, showcasing bebop piano within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.87,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-076",
+      "text": "Jazz history intertwines regional scenes with recording technology; Billie Holiday is linked to intimate phrasing, showcasing song interpretation within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.87,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-077",
+      "text": "Jazz history intertwines regional scenes with recording technology; Ella Fitzgerald is linked to scat virtuosity, showcasing Great American Songbook within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.86,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-078",
+      "text": "Jazz history intertwines regional scenes with recording technology; Count Basie is linked to swing rhythm sections, showcasing Kansas City within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.93,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-079",
+      "text": "Jazz history intertwines regional scenes with recording technology; Charles Mingus is linked to composition and bass, showcasing post-bop intensity within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.89,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-080",
+      "text": "Jazz history intertwines regional scenes with recording technology; Herbie Hancock is linked to electric fusion, showcasing Head Hunters within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.93,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-081",
+      "text": "Jazz history intertwines regional scenes with recording technology; Wayne Shorter is linked to soprano sax compositions, showcasing Weather Report within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.95,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-082",
+      "text": "Jazz history intertwines regional scenes with recording technology; Ornette Coleman is linked to harmolodic freedom, showcasing free jazz within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.88,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-083",
+      "text": "Jazz history intertwines regional scenes with recording technology; Cecil Taylor is linked to piano density, showcasing avant-garde improvisation within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.94,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-084",
+      "text": "Jazz history intertwines regional scenes with recording technology; Mary Lou Williams is linked to arranging and mentoring, showcasing swing to modern within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.89,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-085",
+      "text": "Jazz history intertwines regional scenes with recording technology; Sarah Vaughan is linked to range and color, showcasing vocal jazz within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.92,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-086",
+      "text": "Jazz history intertwines regional scenes with recording technology; Art Blakey is linked to Jazz Messengers, showcasing hard bop mentorship within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.98,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-087",
+      "text": "Jazz history intertwines regional scenes with recording technology; Wynton Marsalis is linked to neo-bop revival, showcasing institutional jazz education within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.97,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-088",
+      "text": "Jazz history intertwines regional scenes with recording technology; Kamasi Washington is linked to large ensemble, showcasing contemporary Los Angeles within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.86,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-089",
+      "text": "Jazz history intertwines regional scenes with recording technology; Esperanza Spalding is linked to bass and vocals, showcasing genre-crossing composition within evolving ensemble traditions and improvisation pedagogy.",
+      "confidence": 0.91,
+      "tags": [
+        "jazz",
+        "improvisation",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-090",
+      "text": "Big band jazz relies on sectional balance, shout choruses, and arranged backgrounds that leave space for soloists to navigate chord changes at high tempos.",
+      "confidence": 0.89,
+      "tags": [
+        "jazz",
+        "big-band",
+        "arranging"
+      ]
+    },
+    {
+      "id": "mus-091",
+      "text": "Cool jazz in the 1950s explored softer attacks and lighter textures as a contrast to the heat of bebop, influencing West Coast scene recordings and film scoring tastes.",
+      "confidence": 0.85,
+      "tags": [
+        "jazz",
+        "cool",
+        "history"
+      ]
+    },
+    {
+      "id": "mus-092",
+      "text": "African American blues traditions shaped rock and soul; Delta blues connects with Robert Johnson mythology, illustrating slide guitar in both oral history and modern electric band formats.",
+      "confidence": 0.96,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-093",
+      "text": "African American blues traditions shaped rock and soul; Chicago blues connects with Muddy Waters amplification, illustrating urban migration in both oral history and modern electric band formats.",
+      "confidence": 0.94,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-094",
+      "text": "African American blues traditions shaped rock and soul; Memphis soul-blues connects with B.B. King vibrato, illustrating Lucille tone in both oral history and modern electric band formats.",
+      "confidence": 0.89,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-095",
+      "text": "African American blues traditions shaped rock and soul; Texas blues connects with T-Bone Walker leads, illustrating jump blues links in both oral history and modern electric band formats.",
+      "confidence": 0.95,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-096",
+      "text": "African American blues traditions shaped rock and soul; twelve-bar form connects with I-IV-V harmony, illustrating improvisation scaffold in both oral history and modern electric band formats.",
+      "confidence": 0.93,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-097",
+      "text": "African American blues traditions shaped rock and soul; call-and-response connects with vocal and guitar, illustrating work song roots in both oral history and modern electric band formats.",
+      "confidence": 0.91,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-098",
+      "text": "African American blues traditions shaped rock and soul; women in blues connects with Ma Rainey and Bessie Smith, illustrating early recording stars in both oral history and modern electric band formats.",
+      "confidence": 0.85,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-099",
+      "text": "African American blues traditions shaped rock and soul; blues scale connects with blue thirds and sevenths, illustrating rock borrowings in both oral history and modern electric band formats.",
+      "confidence": 0.86,
+      "tags": [
+        "blues",
+        "roots",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mus-100",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Elvis Presley exemplifies Sun Sessions, underscoring rockabilly crossover in recording, touring, and fan communities worldwide.",
+      "confidence": 0.97,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-101",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; The Beatles exemplifies studio experimentation, underscoring album-oriented revolution in recording, touring, and fan communities worldwide.",
+      "confidence": 0.98,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-102",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; The Rolling Stones exemplifies Chicago blues covers, underscoring British Invasion in recording, touring, and fan communities worldwide.",
+      "confidence": 0.93,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-103",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Led Zeppelin exemplifies riff-driven hard rock, underscoring album rock touring in recording, touring, and fan communities worldwide.",
+      "confidence": 0.97,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-104",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Pink Floyd exemplifies concept albums, underscoring stadium spectacle in recording, touring, and fan communities worldwide.",
+      "confidence": 0.93,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-105",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; The Who exemplifies power chords and opera, underscoring rock instrumentation in recording, touring, and fan communities worldwide.",
+      "confidence": 0.87,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-106",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Nirvana exemplifies Nevermind dynamics, underscoring grunge mainstreaming in recording, touring, and fan communities worldwide.",
+      "confidence": 0.87,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-107",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Radiohead exemplifies electronic integration, underscoring art-rock continuity in recording, touring, and fan communities worldwide.",
+      "confidence": 0.89,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-108",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Fleetwood Mac exemplifies pop craftsmanship, underscoring studio mythology in recording, touring, and fan communities worldwide.",
+      "confidence": 0.98,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-109",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; David Bowie exemplifies persona shifts, underscoring glam and art rock in recording, touring, and fan communities worldwide.",
+      "confidence": 0.96,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-110",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Prince exemplifies Minneapolis funk-rock, underscoring multi-instrumental production in recording, touring, and fan communities worldwide.",
+      "confidence": 0.97,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-111",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Bruce Springsteen exemplifies heartland rock narratives, underscoring live endurance in recording, touring, and fan communities worldwide.",
+      "confidence": 0.98,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-112",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Metallica exemplifies thrash metal precision, underscoring global metal culture in recording, touring, and fan communities worldwide.",
+      "confidence": 0.88,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-113",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Black Sabbath exemplifies heavy riffs, underscoring metal template in recording, touring, and fan communities worldwide.",
+      "confidence": 0.88,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-114",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; U2 exemplifies delay guitar anthems, underscoring arena rock activism in recording, touring, and fan communities worldwide.",
+      "confidence": 0.86,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-115",
+      "text": "Rock and roll merged blues, country, and R&B into amplified band formats; Queen exemplifies layered vocals, underscoring stadium anthems in recording, touring, and fan communities worldwide.",
+      "confidence": 0.96,
+      "tags": [
+        "rock",
+        "popular",
+        "bands"
+      ]
+    },
+    {
+      "id": "mus-116",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; DJ Kool Herc is tied to breakbeats in the Bronx, reflecting party origins as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.97,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-117",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Grandmaster Flash is tied to cutting and mixing, reflecting technique innovation as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.91,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-118",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Run-D.M.C. is tied to rock crossover, reflecting 1980s rap hits as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.94,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-119",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Public Enemy is tied to dense samples, reflecting political rap as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.87,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-120",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; N.W.A is tied to gangsta rap controversy, reflecting Compton storytelling as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.98,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-121",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Tupac Shakur is tied to confessional lyricism, reflecting West Coast iconography as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.97,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-122",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; The Notorious B.I.G. is tied to flow and narrative, reflecting East Coast classicism as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.99,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-123",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Jay-Z is tied to business and longevity, reflecting mainstream entrepreneurship as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.96,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-124",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Missy Elliott is tied to production and video, reflecting feminist creativity as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.97,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-125",
+      "text": "Hip-hop culture spans DJing, MCing, breaking, and graffiti; Kendrick Lamar is tied to concept albums, reflecting Pulitzer recognition as the genre moved from block parties to global streaming charts.",
+      "confidence": 0.85,
+      "tags": [
+        "hip-hop",
+        "culture",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mus-126",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; Kraftwerk highlights sequenced motorik, showing how electro roots shaped listening habits and hardware markets.",
+      "confidence": 0.95,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-127",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; Detroit techno highlights underground clubs, showing how TR-808 kicks shaped listening habits and hardware markets.",
+      "confidence": 0.9,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-128",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; Chicago house highlights four-on-the-floor, showing how dancefloor liberation shaped listening habits and hardware markets.",
+      "confidence": 0.98,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-129",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; UK garage highlights syncopated shuffles, showing how radio edits shaped listening habits and hardware markets.",
+      "confidence": 0.96,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-130",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; dubstep highlights bass weight and wobble, showing how sound system culture shaped listening habits and hardware markets.",
+      "confidence": 0.97,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-131",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; EDM festivals highlights mainstage drops, showing how laser production shaped listening habits and hardware markets.",
+      "confidence": 0.96,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-132",
+      "text": "Electronic music spans dance clubs, art installations, and pop production; modular synthesis highlights patching and CV, showing how studio exploration shaped listening habits and hardware markets.",
+      "confidence": 0.89,
+      "tags": [
+        "electronic",
+        "production",
+        "dance"
+      ]
+    },
+    {
+      "id": "mus-133",
+      "text": "Pop music prioritizes hooks, distribution, and persona; Michael Jackson illustrates Thriller-era videos, illuminating global pop choreography in how singles circulate through radio, playlists, and social video.",
+      "confidence": 0.96,
+      "tags": [
+        "pop",
+        "charts",
+        "media"
+      ]
+    },
+    {
+      "id": "mus-134",
+      "text": "Pop music prioritizes hooks, distribution, and persona; Madonna illustrates reinvention cycles, illuminating MTV era in how singles circulate through radio, playlists, and social video.",
+      "confidence": 0.87,
+      "tags": [
+        "pop",
+        "charts",
+        "media"
+      ]
+    },
+    {
+      "id": "mus-135",
+      "text": "Pop music prioritizes hooks, distribution, and persona; Taylor Swift illustrates songwriting ownership debates, illuminating streaming era in how singles circulate through radio, playlists, and social video.",
+      "confidence": 0.97,
+      "tags": [
+        "pop",
+        "charts",
+        "media"
+      ]
+    },
+    {
+      "id": "mus-136",
+      "text": "Pop music prioritizes hooks, distribution, and persona; BTS illustrates K-pop fandom logistics, illuminating transnational industry in how singles circulate through radio, playlists, and social video.",
+      "confidence": 0.97,
+      "tags": [
+        "pop",
+        "charts",
+        "media"
+      ]
+    },
+    {
+      "id": "mus-137",
+      "text": "Pop music prioritizes hooks, distribution, and persona; Bad Bunny illustrates reggaeton crossover, illuminating Latin pop charts in how singles circulate through radio, playlists, and social video.",
+      "confidence": 0.88,
+      "tags": [
+        "pop",
+        "charts",
+        "media"
+      ]
+    },
+    {
+      "id": "mus-138",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Ray Charles connects through gospel-blues fusion, demonstrating soul foundations in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.96,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-139",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Aretha Franklin connects through vocal authority, demonstrating Atlantic soul in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.91,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-140",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Stevie Wonder connects through keyboard and songwriting, demonstrating 1970s classics in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.89,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-141",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Marvin Gaye connects through What's Going On, demonstrating concept soul in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.96,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-142",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Whitney Houston connects through vocal power ballads, demonstrating 1980s blockbuster in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.88,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-143",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Beyoncé connects through visual albums, demonstrating live production scale in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.85,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-144",
+      "text": "Rhythm and blues lineage feeds soul, funk, and modern R&B; Frank Ocean connects through intimate songwriting, demonstrating streaming-era R&B in vocal style, groove science, and crossover appeal.",
+      "confidence": 0.88,
+      "tags": [
+        "rnb",
+        "soul",
+        "vocals"
+      ]
+    },
+    {
+      "id": "mus-145",
+      "text": "Country music blends folk storytelling with steel guitar and fiddle color; Hank Williams exemplifies honky-tonk heartbreak, revealing song economy in how rural and suburban audiences identify with narrative songs.",
+      "confidence": 0.9,
+      "tags": [
+        "country",
+        "songwriting",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-146",
+      "text": "Country music blends folk storytelling with steel guitar and fiddle color; Johnny Cash exemplifies train-beat stories, revealing American mythology in how rural and suburban audiences identify with narrative songs.",
+      "confidence": 0.97,
+      "tags": [
+        "country",
+        "songwriting",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-147",
+      "text": "Country music blends folk storytelling with steel guitar and fiddle color; Dolly Parton exemplifies songwriting catalog, revealing cross-media career in how rural and suburban audiences identify with narrative songs.",
+      "confidence": 0.99,
+      "tags": [
+        "country",
+        "songwriting",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-148",
+      "text": "Country music blends folk storytelling with steel guitar and fiddle color; Garth Brooks exemplifies arena country, revealing 1990s commercial peak in how rural and suburban audiences identify with narrative songs.",
+      "confidence": 0.89,
+      "tags": [
+        "country",
+        "songwriting",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-149",
+      "text": "Country music blends folk storytelling with steel guitar and fiddle color; contemporary Nashville exemplifies songwriting camps, revealing streaming playlists in how rural and suburban audiences identify with narrative songs.",
+      "confidence": 0.94,
+      "tags": [
+        "country",
+        "songwriting",
+        "america"
+      ]
+    },
+    {
+      "id": "mus-150",
+      "text": "Jamaican popular music traveled globally through sound systems and migration; Bob Marley underscores internationalization of reggae, linking Rastafarian themes to studio craft and diasporic identity in reggae derivatives.",
+      "confidence": 0.91,
+      "tags": [
+        "reggae",
+        "jamaica",
+        "bass"
+      ]
+    },
+    {
+      "id": "mus-151",
+      "text": "Jamaican popular music traveled globally through sound systems and migration; ska precursors underscores upstroke guitar, linking Jamaican independence era to studio craft and diasporic identity in reggae derivatives.",
+      "confidence": 0.99,
+      "tags": [
+        "reggae",
+        "jamaica",
+        "bass"
+      ]
+    },
+    {
+      "id": "mus-152",
+      "text": "Jamaican popular music traveled globally through sound systems and migration; dub underscores echo and bass science, linking sound system innovation to studio craft and diasporic identity in reggae derivatives.",
+      "confidence": 0.93,
+      "tags": [
+        "reggae",
+        "jamaica",
+        "bass"
+      ]
+    },
+    {
+      "id": "mus-153",
+      "text": "Jamaican popular music traveled globally through sound systems and migration; dancehall underscores digital riddims, linking DJ-led performance to studio craft and diasporic identity in reggae derivatives.",
+      "confidence": 0.98,
+      "tags": [
+        "reggae",
+        "jamaica",
+        "bass"
+      ]
+    },
+    {
+      "id": "mus-154",
+      "text": "World music categories simplify diverse practices yet aid discovery; Hindustani classical involves ragas and talas, showing improvisation frameworks when traditions meet recording, touring, and education systems.",
+      "confidence": 0.87,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-155",
+      "text": "World music categories simplify diverse practices yet aid discovery; Carnatic music involves kriti compositions, showing South Indian virtuosity when traditions meet recording, touring, and education systems.",
+      "confidence": 0.99,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-156",
+      "text": "World music categories simplify diverse practices yet aid discovery; Afrobeat involves Fela Kuti polyrhythm, showing horn sections when traditions meet recording, touring, and education systems.",
+      "confidence": 0.87,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-157",
+      "text": "World music categories simplify diverse practices yet aid discovery; Highlife involves Ghanaian guitar dance, showing colonial-era fusion when traditions meet recording, touring, and education systems.",
+      "confidence": 0.98,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-158",
+      "text": "World music categories simplify diverse practices yet aid discovery; Cuban son involves clave patterns, showing Latin dance roots when traditions meet recording, touring, and education systems.",
+      "confidence": 0.89,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-159",
+      "text": "World music categories simplify diverse practices yet aid discovery; Brazilian bossa nova involves quiet guitar syncopation, showing Jobim standards when traditions meet recording, touring, and education systems.",
+      "confidence": 0.87,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-160",
+      "text": "World music categories simplify diverse practices yet aid discovery; Argentine tango involves bandoneon melancholy, showing dance partnership when traditions meet recording, touring, and education systems.",
+      "confidence": 0.91,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-161",
+      "text": "World music categories simplify diverse practices yet aid discovery; Andean panpipes involves pentatonic melodies, showing regional festivals when traditions meet recording, touring, and education systems.",
+      "confidence": 0.95,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-162",
+      "text": "World music categories simplify diverse practices yet aid discovery; Gamelan involves bronze percussion choirs, showing Balinese interlocking when traditions meet recording, touring, and education systems.",
+      "confidence": 0.89,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-163",
+      "text": "World music categories simplify diverse practices yet aid discovery; Middle Eastern maqam involves microtonal inflection, showing modal improvisation when traditions meet recording, touring, and education systems.",
+      "confidence": 0.93,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-164",
+      "text": "World music categories simplify diverse practices yet aid discovery; West African griots involves oral history with kora, showing lineage transmission when traditions meet recording, touring, and education systems.",
+      "confidence": 0.92,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-165",
+      "text": "World music categories simplify diverse practices yet aid discovery; Flamenco involves compás and palos, showing Andalusian guitar culture when traditions meet recording, touring, and education systems.",
+      "confidence": 0.9,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-166",
+      "text": "World music categories simplify diverse practices yet aid discovery; Bulgarian vocal polyphony involves Shoppe close intervals, showing folk choirs when traditions meet recording, touring, and education systems.",
+      "confidence": 0.93,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-167",
+      "text": "World music categories simplify diverse practices yet aid discovery; Irish traditional involves session tunes, showing ornamentation when traditions meet recording, touring, and education systems.",
+      "confidence": 0.89,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-168",
+      "text": "World music categories simplify diverse practices yet aid discovery; Polish mazurka rhythms involves Chopin piano stylization, showing national dance when traditions meet recording, touring, and education systems.",
+      "confidence": 0.95,
+      "tags": [
+        "world-music",
+        "tradition",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "mus-169",
+      "text": "Instrument design shapes idiomatic writing; the violin family relies on bowing and vibrato, affecting orchestra sections in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.85,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-170",
+      "text": "Instrument design shapes idiomatic writing; the woodwinds relies on reed and key mechanisms, affecting color contrasts in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.98,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-171",
+      "text": "Instrument design shapes idiomatic writing; the brass relies on valves and slides, affecting overtone series in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.93,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-172",
+      "text": "Instrument design shapes idiomatic writing; the percussion relies on tuned and untuned, affecting rhythm engine in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.95,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-173",
+      "text": "Instrument design shapes idiomatic writing; the piano relies on hammer action, affecting polyphonic practice in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.95,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-174",
+      "text": "Instrument design shapes idiomatic writing; the guitar relies on fretted harmony, affecting global vernacular in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.94,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-175",
+      "text": "Instrument design shapes idiomatic writing; the harp relies on pedals and glissandi, affecting orchestral and folk in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.9,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-176",
+      "text": "Instrument design shapes idiomatic writing; the organ relies on pipes and stops, affecting sacred and classical in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.86,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-177",
+      "text": "Instrument design shapes idiomatic writing; the synthesizer relies on oscillators and filters, affecting electronic palettes in ensembles from chamber groups to amplified touring bands.",
+      "confidence": 0.94,
+      "tags": [
+        "instruments",
+        "orchestration",
+        "technique"
+      ]
+    },
+    {
+      "id": "mus-178",
+      "text": "Orchestration decisions translate piano sketches into timbral drama; doubling often involves woodwinds reinforce strings, illustrating color blending when conductors balance sections in rehearsal and recording.",
+      "confidence": 0.9,
+      "tags": [
+        "orchestration",
+        "ensemble",
+        "classical"
+      ]
+    },
+    {
+      "id": "mus-179",
+      "text": "Orchestration decisions translate piano sketches into timbral drama; string writing often involves divisi versus unison, illustrating balance choices when conductors balance sections in rehearsal and recording.",
+      "confidence": 0.89,
+      "tags": [
+        "orchestration",
+        "ensemble",
+        "classical"
+      ]
+    },
+    {
+      "id": "mus-180",
+      "text": "Orchestration decisions translate piano sketches into timbral drama; brass chorales often involves chorale voicings, illustrating weight and spacing when conductors balance sections in rehearsal and recording.",
+      "confidence": 0.97,
+      "tags": [
+        "orchestration",
+        "ensemble",
+        "classical"
+      ]
+    },
+    {
+      "id": "mus-181",
+      "text": "Orchestration decisions translate piano sketches into timbral drama; percussion color often involves auxiliary instruments, illustrating film scoring when conductors balance sections in rehearsal and recording.",
+      "confidence": 0.95,
+      "tags": [
+        "orchestration",
+        "ensemble",
+        "classical"
+      ]
+    },
+    {
+      "id": "mus-182",
+      "text": "Orchestration decisions translate piano sketches into timbral drama; choir and orchestra often involves massed sonority, illustrating oratorio when conductors balance sections in rehearsal and recording.",
+      "confidence": 0.89,
+      "tags": [
+        "orchestration",
+        "ensemble",
+        "classical"
+      ]
+    },
+    {
+      "id": "mus-183",
+      "text": "Music production technology reshapes creativity and labor; multitrack tape enables overdubbing culture, influencing studio as instrument as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.89,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-184",
+      "text": "Music production technology reshapes creativity and labor; digital audio workstations enables editing precision, influencing home production as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.91,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-185",
+      "text": "Music production technology reshapes creativity and labor; compression enables dynamic control, influencing loudness debates as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.91,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-186",
+      "text": "Music production technology reshapes creativity and labor; reverb and delay enables spatial depth, influencing mix aesthetics as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.89,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-187",
+      "text": "Music production technology reshapes creativity and labor; sampling clearance enables copyright law, influencing hip-hop production as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.87,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-188",
+      "text": "Music production technology reshapes creativity and labor; live versus studio enables click tracks, influencing performance feel as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.91,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-189",
+      "text": "Music production technology reshapes creativity and labor; immersive audio enables spatial formats, influencing headphone mixes as artists balance authenticity, polish, and budget on releases.",
+      "confidence": 0.98,
+      "tags": [
+        "production",
+        "studio",
+        "technology"
+      ]
+    },
+    {
+      "id": "mus-190",
+      "text": "The recording industry reorganized around streaming platforms; subscription models highlights catalog access, underscoring artist payouts for independent musicians navigating analytics and rights administration.",
+      "confidence": 0.94,
+      "tags": [
+        "streaming",
+        "industry",
+        "business"
+      ]
+    },
+    {
+      "id": "mus-191",
+      "text": "The recording industry reorganized around streaming platforms; playlist placement highlights algorithmic discovery, underscoring career volatility for independent musicians navigating analytics and rights administration.",
+      "confidence": 0.98,
+      "tags": [
+        "streaming",
+        "industry",
+        "business"
+      ]
+    },
+    {
+      "id": "mus-192",
+      "text": "The recording industry reorganized around streaming platforms; vinyl revival highlights physical rituals, underscoring collector markets for independent musicians navigating analytics and rights administration.",
+      "confidence": 0.94,
+      "tags": [
+        "streaming",
+        "industry",
+        "business"
+      ]
+    },
+    {
+      "id": "mus-193",
+      "text": "The recording industry reorganized around streaming platforms; social short video highlights viral hooks, underscoring marketing cycles for independent musicians navigating analytics and rights administration.",
+      "confidence": 0.89,
+      "tags": [
+        "streaming",
+        "industry",
+        "business"
+      ]
+    },
+    {
+      "id": "mus-194",
+      "text": "The recording industry reorganized around streaming platforms; metadata standards highlights credits and splits, underscoring industry plumbing for independent musicians navigating analytics and rights administration.",
+      "confidence": 0.93,
+      "tags": [
+        "streaming",
+        "industry",
+        "business"
+      ]
+    },
+    {
+      "id": "mus-195",
+      "text": "Music psychology links sound perception with emotion and social behavior; research on entrainment examines rhythm and movement, informing dance floors for performers, educators, and health practitioners.",
+      "confidence": 0.85,
+      "tags": [
+        "psychology",
+        "listening",
+        "research"
+      ]
+    },
+    {
+      "id": "mus-196",
+      "text": "Music psychology links sound perception with emotion and social behavior; research on earworms examines involuntary musical imagery, informing memory loops for performers, educators, and health practitioners.",
+      "confidence": 0.89,
+      "tags": [
+        "psychology",
+        "listening",
+        "research"
+      ]
+    },
+    {
+      "id": "mus-197",
+      "text": "Music psychology links sound perception with emotion and social behavior; research on music therapy examines clinical applications, informing rehabilitation for performers, educators, and health practitioners.",
+      "confidence": 0.91,
+      "tags": [
+        "psychology",
+        "listening",
+        "research"
+      ]
+    },
+    {
+      "id": "mus-198",
+      "text": "Music psychology links sound perception with emotion and social behavior; research on absolute pitch examines rare ability, informing training debates for performers, educators, and health practitioners.",
+      "confidence": 0.93,
+      "tags": [
+        "psychology",
+        "listening",
+        "research"
+      ]
+    },
+    {
+      "id": "mus-199",
+      "text": "Music psychology links sound perception with emotion and social behavior; research on concert anxiety examines performance psychology, informing education for performers, educators, and health practitioners.",
+      "confidence": 0.94,
+      "tags": [
+        "psychology",
+        "listening",
+        "research"
+      ]
+    },
+    {
+      "id": "mus-200",
+      "text": "Community music education programs emphasize ensemble participation and literacy basics, arguing that early access to instruments and choral singing yields social and cognitive benefits beyond elite conservatory tracks.",
+      "confidence": 0.92,
+      "tags": [
+        "education",
+        "community",
+        "pedagogy"
+      ]
+    }
+  ]
+}

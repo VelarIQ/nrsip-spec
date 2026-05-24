@@ -1,0 +1,5006 @@
+{
+  "domain": "science",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "sci-001",
+      "text": "The speed of light in vacuum is defined as exactly 299,792,458 meters per second; the meter is derived from this constant.",
+      "confidence": 0.99,
+      "tags": [
+        "physics",
+        "light",
+        "constants"
+      ]
+    },
+    {
+      "id": "sci-002",
+      "text": "A water molecule has a bent geometry because oxygen's lone pairs repel the O–H bonds, giving H2O a dipole moment important for solvation and hydrogen bonding.",
+      "confidence": 0.96,
+      "tags": [
+        "chemistry",
+        "water",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-003",
+      "text": "The human reference genome is on the order of three billion DNA base pairs, though exact counts vary slightly with assembly version and individual.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "genetics",
+        "genome"
+      ]
+    },
+    {
+      "id": "sci-004",
+      "text": "Einstein's relation E = mc² states that mass and energy are equivalent up to the square of the speed of light; small mass changes can release enormous energy.",
+      "confidence": 0.98,
+      "tags": [
+        "physics",
+        "relativity",
+        "energy"
+      ]
+    },
+    {
+      "id": "sci-005",
+      "text": "Dry air near Earth's surface is roughly 78% nitrogen, 21% oxygen, and about 1% argon, with trace gases including carbon dioxide and water vapor.",
+      "confidence": 0.97,
+      "tags": [
+        "earth",
+        "atmosphere",
+        "composition"
+      ]
+    },
+    {
+      "id": "sci-006",
+      "text": "Newton's first law (inertia) says that without a net external force, an object's velocity stays constant; this defines inertial reference frames in classical mechanics.",
+      "confidence": 0.98,
+      "tags": [
+        "physics",
+        "mechanics",
+        "newton"
+      ]
+    },
+    {
+      "id": "sci-007",
+      "text": "The Higgs mechanism gives fundamental particles mass through interaction with the Higgs field; the Higgs boson was discovered at the LHC around 2012.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "particle",
+        "higgs"
+      ]
+    },
+    {
+      "id": "sci-008",
+      "text": "Mitochondria carry their own small circular DNA and likely originated as endosymbiotic bacteria; they produce most cellular ATP via the electron transport chain.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "cell",
+        "mitochondria"
+      ]
+    },
+    {
+      "id": "sci-009",
+      "text": "The periodic table currently lists elements up to atomic number 118; superheavy elements are often synthesized in accelerators and may have very short half-lives.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "elements",
+        "periodic-table"
+      ]
+    },
+    {
+      "id": "sci-010",
+      "text": "A black hole's event horizon marks the boundary beyond which causal influence cannot return outward; the region is characterized by extreme gravitational redshift.",
+      "confidence": 0.96,
+      "tags": [
+        "astronomy",
+        "black-hole",
+        "relativity"
+      ]
+    },
+    {
+      "id": "sci-011",
+      "text": "Plate tectonics explains seafloor spreading, subduction, and continental drift; mantle convection and slab pull are major drivers of plate motion.",
+      "confidence": 0.97,
+      "tags": [
+        "geology",
+        "tectonics",
+        "earth"
+      ]
+    },
+    {
+      "id": "sci-012",
+      "text": "Oxygenic photosynthesis in plants and cyanobacteria splits water using light energy, releasing O2 and fixing carbon into sugars via the Calvin cycle.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "plants"
+      ]
+    },
+    {
+      "id": "sci-013",
+      "text": "The observable universe has a particle horizon set by the age of the universe and expansion; the diameter is often quoted in tens of billions of light-years.",
+      "confidence": 0.88,
+      "tags": [
+        "astronomy",
+        "cosmology",
+        "scale"
+      ]
+    },
+    {
+      "id": "sci-014",
+      "text": "Antibiotics target bacterial machinery such as ribosomes or cell walls; viruses lack these structures, so antibiotics do not treat typical viral infections.",
+      "confidence": 0.97,
+      "tags": [
+        "biology",
+        "medicine",
+        "antibiotics"
+      ]
+    },
+    {
+      "id": "sci-015",
+      "text": "Heisenberg's uncertainty principle sets a lower bound on the product of uncertainties in complementary variables like position and momentum for quantum states.",
+      "confidence": 0.98,
+      "tags": [
+        "physics",
+        "quantum",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "sci-016",
+      "text": "Natural selection acts on heritable variation: traits that improve survival and reproduction become more common across generations.",
+      "confidence": 0.97,
+      "tags": [
+        "biology",
+        "evolution",
+        "selection"
+      ]
+    },
+    {
+      "id": "sci-017",
+      "text": "Absolute zero is 0 K (−273.15 °C); the third law implies a perfect crystal at 0 K would have zero entropy, though real systems cannot reach it in finite steps.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "thermodynamics",
+        "temperature"
+      ]
+    },
+    {
+      "id": "sci-018",
+      "text": "Carbon-14 decays with a half-life near 5,730 years; comparing 14C to stable carbon in organic remains enables radiocarbon dating within limits.",
+      "confidence": 0.96,
+      "tags": [
+        "chemistry",
+        "isotopes",
+        "dating"
+      ]
+    },
+    {
+      "id": "sci-019",
+      "text": "Gravitational waves are ripples in spacetime curvature; LIGO and Virgo detect mergers of compact objects by measuring subatomic-scale arm length changes.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "gravity",
+        "ligo"
+      ]
+    },
+    {
+      "id": "sci-020",
+      "text": "CRISPR-Cas9 uses a guide RNA to direct a nuclease to a complementary DNA sequence, enabling targeted edits with widespread lab and clinical research.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "genetics",
+        "crispr"
+      ]
+    },
+    {
+      "id": "sci-021",
+      "text": "Planck's constant h relates a photon's energy to its frequency via E = hf and underpins quantization in quantum mechanics.",
+      "confidence": 0.98,
+      "tags": [
+        "physics",
+        "quantum",
+        "photon"
+      ]
+    },
+    {
+      "id": "sci-022",
+      "text": "In a superconductor below its critical temperature, Cooper pairs condense and electrical resistance can drop to zero, enabling persistent currents.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "superconductor",
+        "condensed-matter"
+      ]
+    },
+    {
+      "id": "sci-023",
+      "text": "The Doppler effect shifts wave frequency when source and observer move relative to each other; it applies to sound, light, and radar.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "waves",
+        "doppler"
+      ]
+    },
+    {
+      "id": "sci-024",
+      "text": "Dark matter gravitates like ordinary matter but does not interact electromagnetically; it is inferred from galaxy rotation curves and gravitational lensing.",
+      "confidence": 0.91,
+      "tags": [
+        "astronomy",
+        "dark-matter",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-025",
+      "text": "Quantum chromodynamics describes the strong force via color charge; gluons mediate interactions between quarks inside hadrons.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "quarks",
+        "qcd"
+      ]
+    },
+    {
+      "id": "sci-026",
+      "text": "Adult humans are estimated to contain on the order of 30–40 trillion cells, though published estimates vary by counting method.",
+      "confidence": 0.87,
+      "tags": [
+        "biology",
+        "human",
+        "cells"
+      ]
+    },
+    {
+      "id": "sci-027",
+      "text": "The Bohr model quantized electron angular momentum to explain hydrogen spectral lines, though a full treatment requires quantum mechanics.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "chemistry",
+        "atomic-structure"
+      ]
+    },
+    {
+      "id": "sci-028",
+      "text": "The second law of thermodynamics implies entropy of an isolated system tends to increase; it sets the arrow of time for many macroscopic processes.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "entropy",
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "sci-029",
+      "text": "RNA uses ribose and uracil instead of deoxyribose and thymine; mRNA carries genetic messages, while tRNA and rRNA help translate proteins.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "rna",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-030",
+      "text": "Avogadro's constant (~6.022×10²³ mol⁻¹) links macroscopic moles to particle counts and appears throughout stoichiometry and kinetics.",
+      "confidence": 0.98,
+      "tags": [
+        "chemistry",
+        "stoichiometry",
+        "mole"
+      ]
+    },
+    {
+      "id": "sci-031",
+      "text": "The Sun is a population I G-type main-sequence star; fusion in its core converts hydrogen to helium on timescales of billions of years.",
+      "confidence": 0.95,
+      "tags": [
+        "astronomy",
+        "sun",
+        "stellar"
+      ]
+    },
+    {
+      "id": "sci-032",
+      "text": "General relativity models gravity as curvature of four-dimensional spacetime; testable predictions include light bending and Mercury's perihelion precession.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "relativity",
+        "gravity"
+      ]
+    },
+    {
+      "id": "sci-033",
+      "text": "Entangled quantum states cannot be factored as independent subsystems; correlations violate certain classical inequalities (Bell-type tests).",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "quantum",
+        "entanglement"
+      ]
+    },
+    {
+      "id": "sci-034",
+      "text": "pH is −log10[H⁺] in dilute aqueous solutions; pH 7 is neutral at standard conditions, with lower values more acidic and higher more basic.",
+      "confidence": 0.96,
+      "tags": [
+        "chemistry",
+        "acids",
+        "bases"
+      ]
+    },
+    {
+      "id": "sci-035",
+      "text": "Neurons generate action potentials via voltage-gated ion channels; neurotransmitters bridge the synaptic cleft to excite or inhibit postsynaptic cells.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "neuroscience",
+        "synapse"
+      ]
+    },
+    {
+      "id": "sci-036",
+      "text": "White dwarfs are supported by electron degeneracy pressure; above roughly 1.4 solar masses (Chandrasekhar limit), they cannot remain stable as such.",
+      "confidence": 0.94,
+      "tags": [
+        "astronomy",
+        "white-dwarf",
+        "stellar"
+      ]
+    },
+    {
+      "id": "sci-037",
+      "text": "Archimedes' principle gives buoyant force equal to the weight of displaced fluid; it explains floating, sinking, and hot-air balloon lift.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "fluids",
+        "buoyancy"
+      ]
+    },
+    {
+      "id": "sci-038",
+      "text": "The cosmic microwave background is nearly blackbody radiation at ~2.7 K, a relic from recombination when the universe became transparent to photons.",
+      "confidence": 0.96,
+      "tags": [
+        "astronomy",
+        "cmb",
+        "big-bang"
+      ]
+    },
+    {
+      "id": "sci-039",
+      "text": "Ohm's law V = IR describes many conductors at fixed temperature; semiconductors and superconductors require more general models.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "electricity",
+        "circuits"
+      ]
+    },
+    {
+      "id": "sci-040",
+      "text": "Modern estimates place the human brain near 86 billion neurons and comparable numbers of glial cells; exact totals remain research topics.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "brain",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "sci-041",
+      "text": "Hubble's law relates a galaxy's recession velocity to distance via H0, underpinning the expansion history probed by supernovae and the CMB.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "cosmology",
+        "expansion"
+      ]
+    },
+    {
+      "id": "sci-042",
+      "text": "ATP hydrolysis to ADP and phosphate releases free energy that powers pumps, motors, and biosynthesis across cells.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "biochemistry",
+        "atp"
+      ]
+    },
+    {
+      "id": "sci-043",
+      "text": "Electromagnetic waves span radio through gamma rays; photon energy increases with frequency, explaining why ionizing radiation starts in UV and X-rays.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "spectrum"
+      ]
+    },
+    {
+      "id": "sci-044",
+      "text": "Penicillin and related β-lactams inhibit bacterial cell-wall synthesis; resistance often involves β-lactamase enzymes or altered targets.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "antibiotics",
+        "medicine"
+      ]
+    },
+    {
+      "id": "sci-045",
+      "text": "The Standard Model groups matter into quarks and leptons and forces into gauge bosons, with the Higgs field generating mass terms.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "particle",
+        "standard-model"
+      ]
+    },
+    {
+      "id": "sci-046",
+      "text": "Coulomb's law gives the electrostatic force between point charges as proportional to q1q2/r² in vacuum, with ε0 setting the scale.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "electrostatics",
+        "force"
+      ]
+    },
+    {
+      "id": "sci-047",
+      "text": "Solids have fixed shape due to strong intermolecular forces; liquids flow but stay dense, while gases expand to fill containers at low density.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "matter",
+        "states"
+      ]
+    },
+    {
+      "id": "sci-048",
+      "text": "Pluripotent stem cells can differentiate into many lineages; protocols guide them toward tissues for research and potential therapies.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "stem-cells",
+        "development"
+      ]
+    },
+    {
+      "id": "sci-049",
+      "text": "Quantum uncertainty is not only instrumental: non-commuting observables cannot have simultaneous definite values in standard quantum theory.",
+      "confidence": 0.93,
+      "tags": [
+        "physics",
+        "quantum",
+        "foundations"
+      ]
+    },
+    {
+      "id": "sci-050",
+      "text": "The proton–proton chain dominates hydrogen fusion in Sun-like stars, releasing energy as positrons, neutrinos, and gamma rays.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "fusion",
+        "astrophysics"
+      ]
+    },
+    {
+      "id": "sci-051",
+      "text": "Newton's second law F = ma connects net force, inertial mass, and acceleration; it underlies orbital mechanics when paired with universal gravitation.",
+      "confidence": 0.97,
+      "tags": [
+        "physics",
+        "mechanics",
+        "force"
+      ]
+    },
+    {
+      "id": "sci-052",
+      "text": "Maxwell's equations unify electricity and magnetism and predict electromagnetic waves propagating at c in vacuum.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "maxwell"
+      ]
+    },
+    {
+      "id": "sci-053",
+      "text": "Special relativity implies time dilation and length contraction between inertial frames; no massive object reaches c.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "relativity",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "sci-054",
+      "text": "The Schrödinger equation governs non-relativistic quantum evolution; its solutions are probability amplitudes whose squared magnitudes give Born-rule probabilities.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "quantum",
+        "schrodinger"
+      ]
+    },
+    {
+      "id": "sci-055",
+      "text": "Carnot efficiency sets an upper bound on heat-engine work between two reservoirs; real engines fall short due to irreversibility.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "thermodynamics",
+        "engines"
+      ]
+    },
+    {
+      "id": "sci-056",
+      "text": "Friction converts kinetic energy to heat; static friction can exceed kinetic friction, which matters for objects starting to slide.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "mechanics",
+        "friction"
+      ]
+    },
+    {
+      "id": "sci-057",
+      "text": "Angular momentum is conserved in isolated systems, explaining ice skater spin-up and gyroscopic stabilization.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "rotation",
+        "conservation"
+      ]
+    },
+    {
+      "id": "sci-058",
+      "text": "Standing waves on strings or in cavities occur when boundary conditions select discrete resonant frequencies.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "waves",
+        "resonance"
+      ]
+    },
+    {
+      "id": "sci-059",
+      "text": "Faraday's law links changing magnetic flux to induced electric fields, the principle behind generators and transformers.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "induction"
+      ]
+    },
+    {
+      "id": "sci-060",
+      "text": "Pauli exclusion forbids two identical fermions from occupying the same quantum state, explaining atomic shell structure and white-dwarf stability.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "quantum",
+        "pauli"
+      ]
+    },
+    {
+      "id": "sci-061",
+      "text": "Wave–particle duality means quantum objects show interference like waves yet arrive as discrete detection events like particles.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "quantum",
+        "duality"
+      ]
+    },
+    {
+      "id": "sci-062",
+      "text": "The photoelectric effect shows electron ejection depends on light frequency, supporting photon quantization; Einstein explained it in 1905.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "light",
+        "photoelectric"
+      ]
+    },
+    {
+      "id": "sci-063",
+      "text": "Lorentz force F = q(E + v×B) describes charged particle motion in electromagnetic fields and guides accelerator design.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "particles"
+      ]
+    },
+    {
+      "id": "sci-064",
+      "text": "Simple harmonic motion follows x = A cos(ωt + φ); energy swaps between kinetic and potential in ideal springs and small pendulums.",
+      "confidence": 0.95,
+      "tags": [
+        "physics",
+        "oscillations",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "sci-065",
+      "text": "Bernoulli's principle relates fluid speed and pressure along streamlines under ideal conditions; it helps explain lift alongside circulation.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "fluids",
+        "aerodynamics"
+      ]
+    },
+    {
+      "id": "sci-066",
+      "text": "Entropy can be defined statistically as proportional to the logarithm of microstate count, linking thermodynamics to probability.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "statistical-mechanics",
+        "entropy"
+      ]
+    },
+    {
+      "id": "sci-067",
+      "text": "Nuclear binding energy per nucleon peaks near iron; fusion releases energy for lighter nuclei, while fission can release energy for very heavy nuclei.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "nuclear",
+        "binding"
+      ]
+    },
+    {
+      "id": "sci-068",
+      "text": "The weak interaction mediates beta decay and changes quark flavor; W and Z bosons are massive gauge bosons of the electroweak theory.",
+      "confidence": 0.93,
+      "tags": [
+        "physics",
+        "particle",
+        "weak-force"
+      ]
+    },
+    {
+      "id": "sci-069",
+      "text": "Quantum tunneling allows particles to pass classically forbidden barriers; it enables alpha decay and tunnel diodes.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "quantum",
+        "tunneling"
+      ]
+    },
+    {
+      "id": "sci-070",
+      "text": "Kepler's laws describe elliptical planetary orbits, equal areas in equal times, and a period–semimajor axis relation from Newtonian gravity.",
+      "confidence": 0.96,
+      "tags": [
+        "physics",
+        "orbits",
+        "gravitation"
+      ]
+    },
+    {
+      "id": "sci-071",
+      "text": "Covalent bonds share electron pairs between atoms; bond order and length correlate with bond energy in many diatomics.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "bonding",
+        "covalent"
+      ]
+    },
+    {
+      "id": "sci-072",
+      "text": "Ionic crystals like NaCl arise from electrostatic attraction between cations and anions arranged in lattices with high melting points.",
+      "confidence": 0.96,
+      "tags": [
+        "chemistry",
+        "ionic",
+        "crystals"
+      ]
+    },
+    {
+      "id": "sci-073",
+      "text": "Electronegativity trends increase toward the upper right of the periodic table (with exceptions), guiding polar bond predictions.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "periodic-trends",
+        "bonding"
+      ]
+    },
+    {
+      "id": "sci-074",
+      "text": "Le Chatelier's principle says equilibria shift to oppose imposed changes in concentration, pressure, or temperature.",
+      "confidence": 0.96,
+      "tags": [
+        "chemistry",
+        "equilibrium",
+        "kinetics"
+      ]
+    },
+    {
+      "id": "sci-075",
+      "text": "Catalysts lower activation energy by providing alternative pathways without being consumed in the net reaction.",
+      "confidence": 0.97,
+      "tags": [
+        "chemistry",
+        "catalysis",
+        "kinetics"
+      ]
+    },
+    {
+      "id": "sci-076",
+      "text": "Oxidation is loss of electrons; reduction is gain. Redox reactions power batteries, corrosion, and metabolism.",
+      "confidence": 0.96,
+      "tags": [
+        "chemistry",
+        "redox",
+        "electrochemistry"
+      ]
+    },
+    {
+      "id": "sci-077",
+      "text": "The Nernst equation relates cell potential to concentrations and standard potentials, central to electrochemical sensors.",
+      "confidence": 0.93,
+      "tags": [
+        "chemistry",
+        "electrochemistry",
+        "nernst"
+      ]
+    },
+    {
+      "id": "sci-078",
+      "text": "Hybridization (sp, sp², sp³) rationalizes molecular geometries in valence bond theory, though modern computations use molecular orbitals.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "orbitals",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-079",
+      "text": "Enantiomers are mirror-image molecules that can differ in biological activity because proteins are chiral environments.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "organic",
+        "stereochemistry"
+      ]
+    },
+    {
+      "id": "sci-080",
+      "text": "Benzene's stability comes from delocalized π electrons across six carbons; resonance lowers energy relative to alternating single/double formulas.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "aromatic",
+        "organic"
+      ]
+    },
+    {
+      "id": "sci-081",
+      "text": "Polymers form by addition or condensation reactions; their properties depend on molecular weight, branching, and crystallinity.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "polymers",
+        "materials"
+      ]
+    },
+    {
+      "id": "sci-082",
+      "text": "Enzymes bind substrates at active sites, stabilizing transition states; competitive inhibitors mimic substrates.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "biochemistry",
+        "enzymes"
+      ]
+    },
+    {
+      "id": "sci-083",
+      "text": "Gibbs free energy ΔG = ΔH − TΔS determines spontaneity at constant temperature and pressure for many chemical processes.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "thermodynamics",
+        "gibbs"
+      ]
+    },
+    {
+      "id": "sci-084",
+      "text": "Titrations locate equivalence points where moles of acid and base stoichiometrically match; indicators change near the endpoint.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "analytical",
+        "acids-bases"
+      ]
+    },
+    {
+      "id": "sci-085",
+      "text": "Transition metals often form colored complexes due to d-orbital splitting in ligand fields; they serve as catalysts in industry.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "inorganic",
+        "coordination"
+      ]
+    },
+    {
+      "id": "sci-086",
+      "text": "SN1 and SN2 mechanisms differ in order and stereochemistry: SN2 inverts configuration at the electrophilic carbon in one step.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "organic",
+        "reactions"
+      ]
+    },
+    {
+      "id": "sci-087",
+      "text": "Chromatography separates mixtures by partitioning between stationary and mobile phases; HPLC and GC are workhorses of analysis.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "analytical",
+        "separation"
+      ]
+    },
+    {
+      "id": "sci-088",
+      "text": "NMR exploits nuclear spin precession in magnetic fields; chemical shifts fingerprint molecular environments.",
+      "confidence": 0.93,
+      "tags": [
+        "chemistry",
+        "spectroscopy",
+        "nmr"
+      ]
+    },
+    {
+      "id": "sci-089",
+      "text": "The citric acid cycle oxidizes acetyl-CoA to CO2 while generating NADH and FADH2 for oxidative phosphorylation.",
+      "confidence": 0.95,
+      "tags": [
+        "chemistry",
+        "metabolism",
+        "biochemistry"
+      ]
+    },
+    {
+      "id": "sci-090",
+      "text": "Photosystems I and II work in series in oxygenic photosynthesis to move electrons from water to NADP+ via electron transport.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "biochemistry"
+      ]
+    },
+    {
+      "id": "sci-091",
+      "text": "DNA replication is semiconservative: each daughter duplex contains one parental strand and one newly synthesized strand.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "dna",
+        "replication"
+      ]
+    },
+    {
+      "id": "sci-092",
+      "text": "Central dogma describes DNA → RNA → protein; reverse transcriptase can copy RNA into DNA in retroviruses.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "genetics",
+        "expression"
+      ]
+    },
+    {
+      "id": "sci-093",
+      "text": "The genetic code is nearly universal, with triplets mapping to amino acids; start and stop codons delimit translation.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "genetics",
+        "code"
+      ]
+    },
+    {
+      "id": "sci-094",
+      "text": "Mutations include substitutions, insertions, and deletions; frameshifts alter downstream reading unless lengths are multiples of three.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "mutation",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-095",
+      "text": "Meiosis halves chromosome number and shuffles alleles via crossing over and independent assortment, generating genetic diversity.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "meiosis",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-096",
+      "text": "Natural populations harbor genetic drift, especially in small populations, which can fix neutral or mildly deleterious alleles by chance.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "evolution",
+        "population-genetics"
+      ]
+    },
+    {
+      "id": "sci-097",
+      "text": "Homology indicates shared ancestry: vertebrate forelimb bones vary in function but align developmentally.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "evolution",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "sci-098",
+      "text": "The modern evolutionary synthesis connects Mendelian inheritance with selection, drift, gene flow, and mutation in populations.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "evolution",
+        "synthesis"
+      ]
+    },
+    {
+      "id": "sci-099",
+      "text": "Ecosystem energy flows as sunlight to producers to consumers; matter cycles while energy dissipates as heat.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "ecology",
+        "energy"
+      ]
+    },
+    {
+      "id": "sci-100",
+      "text": "Trophic levels lose energy between transfers, often near 10% efficiency to the next level, limiting food-chain length.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "ecology",
+        "food-web"
+      ]
+    },
+    {
+      "id": "sci-101",
+      "text": "Carrying capacity is the population size an environment can sustain; logistic growth models approach this limit.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "ecology",
+        "population"
+      ]
+    },
+    {
+      "id": "sci-102",
+      "text": "Keystone species disproportionately affect community structure; their removal can collapse biodiversity.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "ecology",
+        "community"
+      ]
+    },
+    {
+      "id": "sci-103",
+      "text": "The Hardy–Weinberg principle gives allele-frequency expectations without evolutionary forces; departures signal evolution or non-random mating.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "population-genetics",
+        "evolution"
+      ]
+    },
+    {
+      "id": "sci-104",
+      "text": "Prokaryotes lack nuclei and membrane-bound organelles; archaea differ from bacteria in membrane lipids and RNA polymerase details.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "microbiology",
+        "prokaryotes"
+      ]
+    },
+    {
+      "id": "sci-105",
+      "text": "Eukaryotes package DNA in nucleosomes with histones; chromatin remodeling regulates access for transcription.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "chromatin",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-106",
+      "text": "The endoplasmic reticulum synthesizes lipids and many proteins; the Golgi modifies and sorts secretory cargo.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "cell",
+        "organelles"
+      ]
+    },
+    {
+      "id": "sci-107",
+      "text": "Lysosomes degrade macromolecules with acidic hydrolases; defects can cause storage diseases.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "cell",
+        "degradation"
+      ]
+    },
+    {
+      "id": "sci-108",
+      "text": "The cytoskeleton includes actin microfilaments, intermediate filaments, and microtubules; motor proteins move organelles along tracks.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "cytoskeleton",
+        "cell"
+      ]
+    },
+    {
+      "id": "sci-109",
+      "text": "Osmosis moves water across semipermeable membranes toward higher solute concentration; cells regulate volume with ion channels.",
+      "confidence": 0.96,
+      "tags": [
+        "biology",
+        "physiology",
+        "osmosis"
+      ]
+    },
+    {
+      "id": "sci-110",
+      "text": "The cardiac cycle includes systole and diastole; electrical signals from the sinoatrial node coordinate atrial and ventricular contraction.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "anatomy",
+        "circulation"
+      ]
+    },
+    {
+      "id": "sci-111",
+      "text": "Alveoli provide huge surface area for gas exchange; surfactant reduces surface tension to keep alveoli open.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "anatomy",
+        "respiration"
+      ]
+    },
+    {
+      "id": "sci-112",
+      "text": "Nephrons filter blood and reabsorb water and solutes; ADH increases water permeability in collecting ducts.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "anatomy",
+        "kidney"
+      ]
+    },
+    {
+      "id": "sci-113",
+      "text": "Insulin lowers blood glucose by promoting uptake and storage; glucagon opposes it during fasting.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "endocrine",
+        "metabolism"
+      ]
+    },
+    {
+      "id": "sci-114",
+      "text": "B cells produce antibodies; T cells mediate cell-mediated immunity and help B cells after antigen presentation.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "immunology",
+        "lymphocytes"
+      ]
+    },
+    {
+      "id": "sci-115",
+      "text": "Vaccines train adaptive immunity with antigens without causing disease, generating memory cells for faster future responses.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "immunology",
+        "vaccines"
+      ]
+    },
+    {
+      "id": "sci-116",
+      "text": "Apoptosis is programmed cell death via caspases; it shapes development and eliminates damaged cells.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "cell-death",
+        "development"
+      ]
+    },
+    {
+      "id": "sci-117",
+      "text": "Homeotic genes specify body segment identity; Hox gene clusters are famously conserved across bilaterians.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "development",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-118",
+      "text": "Horizontal gene transfer moves DNA between unrelated bacteria via conjugation, transformation, or transduction.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "microbiology",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-119",
+      "text": "The ribosome is a ribozyme-rich machine that translates mRNA codons into polypeptides using tRNA adaptors.",
+      "confidence": 0.95,
+      "tags": [
+        "biology",
+        "translation",
+        "protein"
+      ]
+    },
+    {
+      "id": "sci-120",
+      "text": "Epigenetic marks like DNA methylation and histone modifications regulate gene expression without changing DNA sequence.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "epigenetics",
+        "regulation"
+      ]
+    },
+    {
+      "id": "sci-121",
+      "text": "Jupiter is the most massive planet in the Solar System; the Great Red Spot is a long-lived anticyclonic storm.",
+      "confidence": 0.95,
+      "tags": [
+        "astronomy",
+        "jupiter",
+        "planets"
+      ]
+    },
+    {
+      "id": "sci-122",
+      "text": "Mars has the largest volcano (Olympus Mons) and a thin CO2 atmosphere; evidence points to ancient liquid water.",
+      "confidence": 0.94,
+      "tags": [
+        "astronomy",
+        "mars",
+        "planetary"
+      ]
+    },
+    {
+      "id": "sci-123",
+      "text": "Venus has a thick CO2 atmosphere with a runaway greenhouse effect; surface temperatures exceed 450 °C.",
+      "confidence": 0.95,
+      "tags": [
+        "astronomy",
+        "venus",
+        "climate"
+      ]
+    },
+    {
+      "id": "sci-124",
+      "text": "Saturn's rings are mostly ice particles in many bands shepherded by moons and resonances.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "saturn",
+        "rings"
+      ]
+    },
+    {
+      "id": "sci-125",
+      "text": "Titan has a dense nitrogen atmosphere and methane lakes; it is a high-interest target for prebiotic chemistry.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "titan",
+        "astrobiology"
+      ]
+    },
+    {
+      "id": "sci-126",
+      "text": "The Moon likely formed from a giant impact on early Earth; its tidally locked face explains stable librations.",
+      "confidence": 0.88,
+      "tags": [
+        "astronomy",
+        "moon",
+        "formation"
+      ]
+    },
+    {
+      "id": "sci-127",
+      "text": "Main-sequence stars fuse hydrogen in cores; mass determines luminosity, lifetime, and eventual fate.",
+      "confidence": 0.94,
+      "tags": [
+        "astronomy",
+        "stars",
+        "fusion"
+      ]
+    },
+    {
+      "id": "sci-128",
+      "text": "Neutron stars can spin hundreds of times per second as pulsars, emitting beams misaligned with rotation axes.",
+      "confidence": 0.94,
+      "tags": [
+        "astronomy",
+        "neutron-star",
+        "pulsar"
+      ]
+    },
+    {
+      "id": "sci-129",
+      "text": "Stellar nucleosynthesis forged elements up to iron in massive stars; heavier elements mainly arise in supernovae and neutron-star mergers.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "nucleosynthesis",
+        "elements"
+      ]
+    },
+    {
+      "id": "sci-130",
+      "text": "Type Ia supernovae arise from carbon detonation in white dwarfs near the Chandrasekhar limit, standardizable for distance measurements.",
+      "confidence": 0.91,
+      "tags": [
+        "astronomy",
+        "supernova",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-131",
+      "text": "Spiral galaxies have disks and arms triggered by density waves; ellipticals are more spheroidal with older stellar populations.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "galaxies",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-132",
+      "text": "Supermassive black holes lurk in most large galaxy nuclei; Milky Way's Sgr A* was imaged by the Event Horizon Telescope collaboration.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "black-hole",
+        "galaxy"
+      ]
+    },
+    {
+      "id": "sci-133",
+      "text": "Gravitational lensing bends light around mass concentrations, producing arcs and multiple images of background galaxies.",
+      "confidence": 0.94,
+      "tags": [
+        "astronomy",
+        "lensing",
+        "relativity"
+      ]
+    },
+    {
+      "id": "sci-134",
+      "text": "Dark energy, inferred from accelerated expansion, constitutes about two-thirds of the cosmic energy budget in ΛCDM cosmology.",
+      "confidence": 0.89,
+      "tags": [
+        "astronomy",
+        "dark-energy",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-135",
+      "text": "Exoplanets are detected by transits, radial velocities, direct imaging, and microlensing; thousands are now cataloged.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "methods"
+      ]
+    },
+    {
+      "id": "sci-136",
+      "text": "The habitable zone is the orbital range where liquid water could exist on a rocky planet given stellar luminosity.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "habitability"
+      ]
+    },
+    {
+      "id": "sci-137",
+      "text": "Earth's magnetic field arises from dynamo action in the liquid outer core; it shields the atmosphere from some solar wind erosion.",
+      "confidence": 0.92,
+      "tags": [
+        "earth",
+        "magnetosphere",
+        "geophysics"
+      ]
+    },
+    {
+      "id": "sci-138",
+      "text": "Seismic waves refract and reflect through Earth's interior; S-waves do not traverse the outer core, revealing its liquid state.",
+      "confidence": 0.94,
+      "tags": [
+        "geology",
+        "seismology",
+        "interior"
+      ]
+    },
+    {
+      "id": "sci-139",
+      "text": "The Moho boundary separates crust from mantle; crustal thickness varies from kilometers under oceans to tens under continents.",
+      "confidence": 0.93,
+      "tags": [
+        "geology",
+        "crust",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-140",
+      "text": "Mid-ocean ridges mark divergent boundaries where new basaltic crust forms; magnetic stripes record geomagnetic reversals.",
+      "confidence": 0.94,
+      "tags": [
+        "geology",
+        "tectonics",
+        "ocean"
+      ]
+    },
+    {
+      "id": "sci-141",
+      "text": "Subduction zones generate deep earthquakes and volcanism as oceanic lithosphere sinks into the mantle.",
+      "confidence": 0.94,
+      "tags": [
+        "geology",
+        "subduction",
+        "hazards"
+      ]
+    },
+    {
+      "id": "sci-142",
+      "text": "Rock cycle processes include igneous intrusion and extrusion, weathering, sedimentation, lithification, and metamorphism.",
+      "confidence": 0.95,
+      "tags": [
+        "geology",
+        "rocks",
+        "cycle"
+      ]
+    },
+    {
+      "id": "sci-143",
+      "text": "Radioactive decay of isotopes like U-Pb systems dates zircons and rocks, calibrating Earth's age near 4.5 billion years.",
+      "confidence": 0.92,
+      "tags": [
+        "geology",
+        "geochronology",
+        "dating"
+      ]
+    },
+    {
+      "id": "sci-144",
+      "text": "Weather describes short-term atmosphere state; climate is statistics of weather over decades, including means and variability.",
+      "confidence": 0.95,
+      "tags": [
+        "earth",
+        "climate",
+        "meteorology"
+      ]
+    },
+    {
+      "id": "sci-145",
+      "text": "Coriolis deflection influences large-scale winds and ocean currents; it is negligible in household drains but important globally.",
+      "confidence": 0.93,
+      "tags": [
+        "earth",
+        "meteorology",
+        "rotation"
+      ]
+    },
+    {
+      "id": "sci-146",
+      "text": "Hurricanes gain energy from warm ocean surfaces; wind shear and dry air can disrupt organization.",
+      "confidence": 0.92,
+      "tags": [
+        "earth",
+        "weather",
+        "hurricanes"
+      ]
+    },
+    {
+      "id": "sci-147",
+      "text": "The greenhouse effect traps infrared radiation via gases like CO2 and H2O; without it Earth would be far colder.",
+      "confidence": 0.94,
+      "tags": [
+        "earth",
+        "climate",
+        "radiation"
+      ]
+    },
+    {
+      "id": "sci-148",
+      "text": "Ice cores trap ancient air bubbles, revealing past CO2 levels and isotopic temperatures over glacial cycles.",
+      "confidence": 0.93,
+      "tags": [
+        "earth",
+        "paleoclimate",
+        "ice-cores"
+      ]
+    },
+    {
+      "id": "sci-149",
+      "text": "Ocean acidification follows increased dissolved CO2 forming carbonic acid, stressing calcifying organisms.",
+      "confidence": 0.92,
+      "tags": [
+        "earth",
+        "ocean",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-150",
+      "text": "El Niño–Southern Oscillation shifts Pacific sea surface temperatures and rainfall patterns with global teleconnections.",
+      "confidence": 0.91,
+      "tags": [
+        "earth",
+        "climate",
+        "enso"
+      ]
+    },
+    {
+      "id": "sci-151",
+      "text": "Karst landscapes form where soluble limestone dissolves, producing caves, sinkholes, and aquifers.",
+      "confidence": 0.94,
+      "tags": [
+        "geology",
+        "hydrology",
+        "karst"
+      ]
+    },
+    {
+      "id": "sci-152",
+      "text": "Soil horizons (O, A, B, C) reflect organic accumulation, leaching, and parent material weathering over time.",
+      "confidence": 0.92,
+      "tags": [
+        "earth",
+        "soil",
+        "pedology"
+      ]
+    },
+    {
+      "id": "sci-153",
+      "text": "Metallic bonding features delocalized electrons in electron seas, explaining conductivity and malleability in many metals.",
+      "confidence": 0.95,
+      "tags": [
+        "materials",
+        "metals",
+        "bonding"
+      ]
+    },
+    {
+      "id": "sci-154",
+      "text": "Ceramics are often ionic or covalent solids; they can be hard and heat-resistant but brittle due to limited slip systems.",
+      "confidence": 0.94,
+      "tags": [
+        "materials",
+        "ceramics",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-155",
+      "text": "Dislocations explain why real metals yield at stresses far below ideal strengths; slip occurs on close-packed planes.",
+      "confidence": 0.92,
+      "tags": [
+        "materials",
+        "metals",
+        "dislocations"
+      ]
+    },
+    {
+      "id": "sci-156",
+      "text": "Steel properties depend on carbon content and heat treatment; martensite forms from rapid quenching of austenite.",
+      "confidence": 0.93,
+      "tags": [
+        "materials",
+        "steel",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "sci-157",
+      "text": "Semiconductors have band gaps enabling controlled conduction; doping with donors or acceptors creates n-type or p-type material.",
+      "confidence": 0.95,
+      "tags": [
+        "materials",
+        "semiconductors",
+        "electronics"
+      ]
+    },
+    {
+      "id": "sci-158",
+      "text": "Silicon dominates microelectronics due to its abundance and excellent SiO2 insulator; compound semiconductors excel at high frequency or optoelectronics.",
+      "confidence": 0.93,
+      "tags": [
+        "materials",
+        "silicon",
+        "chips"
+      ]
+    },
+    {
+      "id": "sci-159",
+      "text": "Graphene is a single layer of carbon with high electron mobility and strength; stacking twists can yield correlated states.",
+      "confidence": 0.9,
+      "tags": [
+        "materials",
+        "graphene",
+        "nanomaterials"
+      ]
+    },
+    {
+      "id": "sci-160",
+      "text": "Shape-memory alloys like nitinol revert to a trained shape upon heating due to martensitic phase transformations.",
+      "confidence": 0.91,
+      "tags": [
+        "materials",
+        "alloys",
+        "smart-materials"
+      ]
+    },
+    {
+      "id": "sci-161",
+      "text": "Fatigue failure in metals accumulates microcracks under cyclic stress below ultimate tensile strength.",
+      "confidence": 0.94,
+      "tags": [
+        "materials",
+        "fatigue",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sci-162",
+      "text": "Glass is an amorphous solid lacking long-range order; it transitions through a glass transition rather than a sharp melting point.",
+      "confidence": 0.93,
+      "tags": [
+        "materials",
+        "glass",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-163",
+      "text": "Composite materials combine fibers and matrix for tailored stiffness and strength-to-weight, common in aerospace.",
+      "confidence": 0.94,
+      "tags": [
+        "materials",
+        "composites",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sci-164",
+      "text": "Photovoltaics convert photons to electron-hole pairs separated by junction fields; bandgap sets efficiency trade-offs.",
+      "confidence": 0.92,
+      "tags": [
+        "materials",
+        "solar",
+        "semiconductors"
+      ]
+    },
+    {
+      "id": "sci-165",
+      "text": "Hardness tests (Mohs, Vickers) probe resistance to indentation or scratching, useful for minerals and coatings.",
+      "confidence": 0.92,
+      "tags": [
+        "materials",
+        "hardness",
+        "testing"
+      ]
+    },
+    {
+      "id": "sci-166",
+      "text": "Diffusion in solids follows Arrhenius kinetics; it governs doping profiles and creep at elevated temperatures.",
+      "confidence": 0.91,
+      "tags": [
+        "materials",
+        "diffusion",
+        "kinetics"
+      ]
+    },
+    {
+      "id": "sci-167",
+      "text": "Corrosion is electrochemical oxidation of metals; passivation layers like chromium oxide protect stainless steels.",
+      "confidence": 0.94,
+      "tags": [
+        "materials",
+        "corrosion",
+        "electrochemistry"
+      ]
+    },
+    {
+      "id": "sci-168",
+      "text": "X-ray diffraction measures crystal lattice spacings via Bragg peaks, identifying phases and strains.",
+      "confidence": 0.93,
+      "tags": [
+        "materials",
+        "crystallography",
+        "xrd"
+      ]
+    },
+    {
+      "id": "sci-169",
+      "text": "Biomaterials like titanium alloys integrate with bone via osseointegration; surface roughness and chemistry matter.",
+      "confidence": 0.9,
+      "tags": [
+        "materials",
+        "biomaterials",
+        "implants"
+      ]
+    },
+    {
+      "id": "sci-170",
+      "text": "Nanoparticles exhibit size-dependent optical and catalytic properties due to high surface area and quantum confinement.",
+      "confidence": 0.91,
+      "tags": [
+        "materials",
+        "nanotechnology",
+        "surface"
+      ]
+    },
+    {
+      "id": "sci-171",
+      "text": "Viruses require host machinery to replicate; they are not classified as cells but evolve under selection.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "virology",
+        "microbes"
+      ]
+    },
+    {
+      "id": "sci-172",
+      "text": "Antibiotic resistance spreads via plasmids and mutations; stewardship slows emergence of multidrug-resistant strains.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "microbiology",
+        "resistance"
+      ]
+    },
+    {
+      "id": "sci-173",
+      "text": "The lac operon in E. coli illustrates inducible gene regulation: lactose removes repressor from operator DNA.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "genetics",
+        "regulation"
+      ]
+    },
+    {
+      "id": "sci-174",
+      "text": "Operon structures differ in eukaryotes, which use complex promoters, enhancers, and chromatin context for transcription control.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "transcription",
+        "eukaryotes"
+      ]
+    },
+    {
+      "id": "sci-175",
+      "text": "Spliceosomes remove introns from pre-mRNA; alternative splicing expands proteomic diversity from single genes.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "rna",
+        "splicing"
+      ]
+    },
+    {
+      "id": "sci-176",
+      "text": "Telomeres cap chromosome ends; telomerase extends them in some cells, linking to aging and cancer biology.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "chromosomes",
+        "aging"
+      ]
+    },
+    {
+      "id": "sci-177",
+      "text": "Protein folding is driven by hydrophobic collapse and hydrogen bonding; chaperones prevent misfolding aggregates.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "protein",
+        "folding"
+      ]
+    },
+    {
+      "id": "sci-178",
+      "text": "Enzyme kinetics often follow Michaelis–Menten curves; Vmax and Km characterize saturation and affinity.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "enzymes",
+        "kinetics"
+      ]
+    },
+    {
+      "id": "sci-179",
+      "text": "Allosteric regulation changes enzyme activity via effector binding at sites distant from the active site.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "biochemistry",
+        "regulation"
+      ]
+    },
+    {
+      "id": "sci-180",
+      "text": "Glycolysis in cytosol converts glucose to pyruvate anaerobically, yielding a net of two ATP per glucose under typical conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "metabolism",
+        "glycolysis"
+      ]
+    },
+    {
+      "id": "sci-181",
+      "text": "The blood–brain barrier limits paracellular diffusion; transporters move nutrients while excluding many toxins.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "neuroscience",
+        "physiology"
+      ]
+    },
+    {
+      "id": "sci-182",
+      "text": "Sarcomeres repeat actin and myosin arrays; calcium triggers contraction by exposing myosin-binding sites on actin.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "muscle",
+        "physiology"
+      ]
+    },
+    {
+      "id": "sci-183",
+      "text": "Hemoglobin exhibits cooperative oxygen binding with sigmoid curves; 2,3-BPG modulates affinity in red cells.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "hemoglobin",
+        "respiration"
+      ]
+    },
+    {
+      "id": "sci-184",
+      "text": "Clonal selection explains adaptive immunity: lymphocytes with matching receptors proliferate upon antigen encounter.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "immunology",
+        "clonal-selection"
+      ]
+    },
+    {
+      "id": "sci-185",
+      "text": "MHC molecules present peptides to T cells; class I targets intracellular pathogens, class II extracellular.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "immunology",
+        "mhc"
+      ]
+    },
+    {
+      "id": "sci-186",
+      "text": "Photosynthetic efficiency in crops is far below theoretical limits due to photorespiration, light saturation, and canopy structure.",
+      "confidence": 0.88,
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "sci-187",
+      "text": "C4 and CAM plants concentrate CO2 to reduce photorespiration in hot or dry environments.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "plants",
+        "metabolism"
+      ]
+    },
+    {
+      "id": "sci-188",
+      "text": "Nitrogen fixation converts N2 to ammonia via nitrogenase; legumes house rhizobia in root nodules.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "ecology",
+        "nitrogen"
+      ]
+    },
+    {
+      "id": "sci-189",
+      "text": "Mycorrhizal fungi trade minerals for plant sugars, linking plant nutrition to soil fungal networks.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "ecology",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "sci-190",
+      "text": "Invasive species can outcompete natives lacking coevolved defenses; ballast water and trade accelerate spread.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "ecology",
+        "invasion"
+      ]
+    },
+    {
+      "id": "sci-191",
+      "text": "Biodiversity hotspots combine high endemism with habitat threat; conservation prioritizes these regions.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "conservation",
+        "ecology"
+      ]
+    },
+    {
+      "id": "sci-192",
+      "text": "Speciation can be allopatric after geographic isolation or sympatric via ecological or polyploid mechanisms.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "speciation",
+        "evolution"
+      ]
+    },
+    {
+      "id": "sci-193",
+      "text": "Polyploidy is common in plants and can instantly reproductively isolate lineages.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "genetics",
+        "plants"
+      ]
+    },
+    {
+      "id": "sci-194",
+      "text": "The RNA world hypothesis posits self-replicating RNA preceded DNA-based life; ribozymes support plausibility.",
+      "confidence": 0.87,
+      "tags": [
+        "biology",
+        "origins",
+        "rna"
+      ]
+    },
+    {
+      "id": "sci-195",
+      "text": "Endosymbiotic theory explains mitochondria and chloroplasts as formerly free-living bacteria integrated into eukaryotes.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "evolution",
+        "endosymbiosis"
+      ]
+    },
+    {
+      "id": "sci-196",
+      "text": "CRISPR arrays in bacteria store viral DNA snippets to guide immunity; lab tools repurpose this bacterial defense.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "crispr",
+        "immunity"
+      ]
+    },
+    {
+      "id": "sci-197",
+      "text": "Prions are misfolded proteins that templated conversion of native proteins, causing transmissible spongiform encephalopathies.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "prions",
+        "protein"
+      ]
+    },
+    {
+      "id": "sci-198",
+      "text": "Quasars are luminous active galactic nuclei powered by accretion onto supermassive black holes, visible across cosmic time.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "quasars",
+        "agn"
+      ]
+    },
+    {
+      "id": "sci-199",
+      "text": "The anthropic principle notes selection effects: observers find constants compatible with complexity, but it is not a substitute for dynamical explanations.",
+      "confidence": 0.86,
+      "tags": [
+        "cosmology",
+        "philosophy",
+        "observation"
+      ]
+    },
+    {
+      "id": "sci-200",
+      "text": "Scientific knowledge advances by iterative hypothesis testing, replication, and revision; uncertainty quantification strengthens claims rather than weakening science.",
+      "confidence": 0.94,
+      "tags": [
+        "science",
+        "method",
+        "epistemology"
+      ]
+    },
+    {
+      "id": "sci-201",
+      "text": "A qubit can be represented as a superposition of computational basis states |0⟩ and |1⟩; the state is a unit vector on the Bloch sphere until measurement collapses it.",
+      "confidence": 0.95,
+      "tags": [
+        "quantum-computing",
+        "qubit",
+        "superposition"
+      ]
+    },
+    {
+      "id": "sci-202",
+      "text": "Quantum entanglement links two or more qubits so their joint state cannot be written as independent product states; measurements can show correlations stronger than any local hidden-variable model.",
+      "confidence": 0.94,
+      "tags": [
+        "quantum-computing",
+        "entanglement",
+        "quantum"
+      ]
+    },
+    {
+      "id": "sci-203",
+      "text": "Single-qubit gates correspond to rotations on the Bloch sphere; Pauli X, Y, and Z gates flip or phase states about the corresponding axes.",
+      "confidence": 0.94,
+      "tags": [
+        "quantum-computing",
+        "gates",
+        "bloch-sphere"
+      ]
+    },
+    {
+      "id": "sci-204",
+      "text": "The Hadamard gate maps |0⟩ to an equal superposition of |0⟩ and |1⟩, and is a common first step in many quantum algorithms.",
+      "confidence": 0.96,
+      "tags": [
+        "quantum-computing",
+        "gates",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "sci-205",
+      "text": "Quantum decoherence arises when a qubit loses phase information through interaction with its environment, turning superpositions into classical mixtures over time.",
+      "confidence": 0.93,
+      "tags": [
+        "quantum-computing",
+        "decoherence",
+        "noise"
+      ]
+    },
+    {
+      "id": "sci-206",
+      "text": "Quantum error correction encodes logical qubits into entangled multi-qubit states so certain errors can be detected and corrected without directly measuring the logical information.",
+      "confidence": 0.92,
+      "tags": [
+        "quantum-computing",
+        "error-correction",
+        "fault-tolerance"
+      ]
+    },
+    {
+      "id": "sci-207",
+      "text": "Quantum supremacy refers to a demonstrated quantum device performing a task infeasible for classical supercomputers in practice; the benchmark task is often contrived but tests hardware scale.",
+      "confidence": 0.88,
+      "tags": [
+        "quantum-computing",
+        "benchmarks",
+        "complexity"
+      ]
+    },
+    {
+      "id": "sci-208",
+      "text": "Shor's algorithm factors integers in polynomial time on a fault-tolerant quantum computer by using quantum Fourier transforms to find periodicities relevant to factoring.",
+      "confidence": 0.91,
+      "tags": [
+        "quantum-computing",
+        "shor",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "sci-209",
+      "text": "Grover's algorithm searches an unstructured database of N items with O(√N) oracle queries, providing a quadratic speedup over classical brute-force search.",
+      "confidence": 0.93,
+      "tags": [
+        "quantum-computing",
+        "grover",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "sci-210",
+      "text": "Quantum annealing solves optimization problems by slowly evolving a quantum Hamiltonian from an easy initial ground state toward a problem Hamiltonian whose ground state encodes answers.",
+      "confidence": 0.9,
+      "tags": [
+        "quantum-computing",
+        "annealing",
+        "optimization"
+      ]
+    },
+    {
+      "id": "sci-211",
+      "text": "Topological qubits aim to store information in global nonlocal degrees of freedom protected against local noise, such as Majorana zero modes in certain condensed-matter proposals.",
+      "confidence": 0.87,
+      "tags": [
+        "quantum-computing",
+        "topological",
+        "qubits"
+      ]
+    },
+    {
+      "id": "sci-212",
+      "text": "Quantum teleportation transfers an unknown quantum state between distant parties using shared entanglement and classical communication; it does not transmit matter faster than light.",
+      "confidence": 0.94,
+      "tags": [
+        "quantum-computing",
+        "teleportation",
+        "entanglement"
+      ]
+    },
+    {
+      "id": "sci-213",
+      "text": "Quantum circuits are composed of gates and measurements; universality is achieved with a small discrete set such as Clifford gates plus a non-Clifford gate like T.",
+      "confidence": 0.91,
+      "tags": [
+        "quantum-computing",
+        "circuits",
+        "gates"
+      ]
+    },
+    {
+      "id": "sci-214",
+      "text": "The no-cloning theorem states that an unknown quantum state cannot be copied perfectly, which underlies quantum cryptography and constrains error-correction designs.",
+      "confidence": 0.95,
+      "tags": [
+        "quantum-computing",
+        "foundations",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "sci-215",
+      "text": "Quantum phase estimation estimates eigenphases of a unitary operator and is a subroutine inside Shor's algorithm and many chemistry simulations.",
+      "confidence": 0.9,
+      "tags": [
+        "quantum-computing",
+        "algorithms",
+        "phase-estimation"
+      ]
+    },
+    {
+      "id": "sci-216",
+      "text": "Variational quantum eigensolvers use shallow quantum circuits with classical optimization to approximate ground states of molecules, trading depth for noise resilience.",
+      "confidence": 0.89,
+      "tags": [
+        "quantum-computing",
+        "chemistry",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "sci-217",
+      "text": "Surface codes encode logical qubits in a two-dimensional lattice of physical qubits and have become a leading blueprint for scalable fault-tolerant quantum computing.",
+      "confidence": 0.9,
+      "tags": [
+        "quantum-computing",
+        "error-correction",
+        "surface-code"
+      ]
+    },
+    {
+      "id": "sci-218",
+      "text": "Quantum entanglement entropy quantifies how much one subsystem is correlated with the rest of a composite quantum state, linking information theory to many-body physics.",
+      "confidence": 0.88,
+      "tags": [
+        "quantum-computing",
+        "information",
+        "entanglement"
+      ]
+    },
+    {
+      "id": "sci-219",
+      "text": "Quantum Fourier transforms underpin many quantum algorithms by revealing periodic structure in amplitudes, analogous to classical discrete Fourier transforms. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "quantum-computing",
+        "qft",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "sci-220",
+      "text": "Two-qubit gates like CNOT are essential for entanglement generation; many hardware platforms implement them slower and with higher error than single-qubit gates.",
+      "confidence": 0.93,
+      "tags": [
+        "quantum-computing",
+        "gates",
+        "hardware"
+      ]
+    },
+    {
+      "id": "sci-221",
+      "text": "Quantum volume is a hardware-agnostic metric combining qubit count and gate fidelity to summarize how complex a random circuit a device can reliably execute.",
+      "confidence": 0.88,
+      "tags": [
+        "quantum-computing",
+        "benchmarks",
+        "hardware"
+      ]
+    },
+    {
+      "id": "sci-222",
+      "text": "Adiabatic quantum computation relies on staying near the ground state of a slowly changing Hamiltonian; it connects to quantum annealing and requires careful gap analysis.",
+      "confidence": 0.87,
+      "tags": [
+        "quantum-computing",
+        "adiabatic",
+        "computing"
+      ]
+    },
+    {
+      "id": "sci-223",
+      "text": "Quantum key distribution uses quantum states to detect eavesdropping; security proofs rely on assumptions about devices and channel noise in practical implementations.",
+      "confidence": 0.9,
+      "tags": [
+        "quantum-computing",
+        "cryptography",
+        "communication"
+      ]
+    },
+    {
+      "id": "sci-224",
+      "text": "Transmon qubits in superconducting circuits behave as weakly anharmonic oscillators; microwave pulses implement gates while cryogenic temperatures reduce thermal noise.",
+      "confidence": 0.91,
+      "tags": [
+        "quantum-computing",
+        "superconducting",
+        "hardware"
+      ]
+    },
+    {
+      "id": "sci-225",
+      "text": "Trapped-ion qubits use electromagnetic fields to confine ions and laser pulses to implement gates; they often achieve high gate fidelities but face scaling challenges.",
+      "confidence": 0.91,
+      "tags": [
+        "quantum-computing",
+        "ions",
+        "hardware"
+      ]
+    },
+    {
+      "id": "sci-226",
+      "text": "Quantum parallelism is often described as evaluating many amplitudes in superposition, but extracting useful answers still requires interference and measurement strategies.",
+      "confidence": 0.89,
+      "tags": [
+        "quantum-computing",
+        "algorithms",
+        "foundations"
+      ]
+    },
+    {
+      "id": "sci-227",
+      "text": "Quantum error syndromes are measured on ancilla qubits to infer error types without destroying encoded logical information, analogous to classical parity checks.",
+      "confidence": 0.9,
+      "tags": [
+        "quantum-computing",
+        "error-correction",
+        "measurement"
+      ]
+    },
+    {
+      "id": "sci-228",
+      "text": "The Toffoli gate is a universal reversible gate for classical computation; in quantum computing it is a three-qubit gate that is often decomposed into one- and two-qubit operations.",
+      "confidence": 0.92,
+      "tags": [
+        "quantum-computing",
+        "gates",
+        "reversible"
+      ]
+    },
+    {
+      "id": "sci-229",
+      "text": "Quantum random walks can spread faster than classical walks on some graphs, influencing algorithm design for search and simulation problems.",
+      "confidence": 0.88,
+      "tags": [
+        "quantum-computing",
+        "random-walk",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "sci-230",
+      "text": "Quantum advantage is a broader term for any quantum speedup on a useful or well-defined task; it is not synonymous with proof of exponential scaling for all problems.",
+      "confidence": 0.86,
+      "tags": [
+        "quantum-computing",
+        "complexity",
+        "terminology"
+      ]
+    },
+    {
+      "id": "sci-231",
+      "text": "Artificial neural networks stack layers of weighted sums and nonlinear activations; learning adjusts weights to minimize a loss on labeled or self-supervised targets.",
+      "confidence": 0.94,
+      "tags": [
+        "machine-learning",
+        "neural-networks",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "sci-232",
+      "text": "Backpropagation computes gradients of a loss with respect to weights by applying the chain rule through the network graph, enabling efficient training of deep models.",
+      "confidence": 0.95,
+      "tags": [
+        "machine-learning",
+        "backpropagation",
+        "optimization"
+      ]
+    },
+    {
+      "id": "sci-233",
+      "text": "Stochastic gradient descent updates parameters using small batches of data, trading noise for speed and memory; momentum and adaptive methods improve convergence.",
+      "confidence": 0.94,
+      "tags": [
+        "machine-learning",
+        "gradient-descent",
+        "optimization"
+      ]
+    },
+    {
+      "id": "sci-234",
+      "text": "Transformers replace recurrence with self-attention, letting each token attend to others in parallel; attention scores are softmax-normalized compatibility functions. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.92,
+      "tags": [
+        "machine-learning",
+        "transformers",
+        "attention"
+      ]
+    },
+    {
+      "id": "sci-235",
+      "text": "Convolutional neural networks use shared filters across spatial locations to learn translation-equivariant features, dominating image recognition in the 2010s. Standard references and survey articles routinely present this material.",
+      "confidence": 0.93,
+      "tags": [
+        "machine-learning",
+        "cnn",
+        "vision"
+      ]
+    },
+    {
+      "id": "sci-236",
+      "text": "Recurrent neural networks maintain hidden states across sequences; LSTMs and GRUs mitigate vanishing gradients with gating mechanisms. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.91,
+      "tags": [
+        "machine-learning",
+        "rnn",
+        "sequences"
+      ]
+    },
+    {
+      "id": "sci-237",
+      "text": "Reinforcement learning optimizes policies to maximize expected reward from environment interactions; exploration and credit assignment remain central challenges. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "machine-learning",
+        "reinforcement-learning",
+        "rl"
+      ]
+    },
+    {
+      "id": "sci-238",
+      "text": "Generative adversarial networks pit a generator against a discriminator trained to distinguish real from synthetic samples, often producing sharp images in vision domains.",
+      "confidence": 0.89,
+      "tags": [
+        "machine-learning",
+        "gan",
+        "generative"
+      ]
+    },
+    {
+      "id": "sci-239",
+      "text": "Diffusion models learn to reverse a noise corruption process, enabling high-quality image and audio generation from learned score functions. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.88,
+      "tags": [
+        "machine-learning",
+        "diffusion",
+        "generative"
+      ]
+    },
+    {
+      "id": "sci-240",
+      "text": "Transfer learning reuses representations trained on large datasets and adapts them to small downstream tasks with fine-tuning or lightweight heads.",
+      "confidence": 0.93,
+      "tags": [
+        "machine-learning",
+        "transfer-learning",
+        "fine-tuning"
+      ]
+    },
+    {
+      "id": "sci-241",
+      "text": "Fine-tuning updates pretrained large models on task-specific data; it can cause catastrophic forgetting or bias amplification if not carefully controlled.",
+      "confidence": 0.88,
+      "tags": [
+        "machine-learning",
+        "fine-tuning",
+        "nlp"
+      ]
+    },
+    {
+      "id": "sci-242",
+      "text": "Regularization methods like weight decay, dropout, and data augmentation reduce overfitting by constraining capacity or improving robustness to variations. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.93,
+      "tags": [
+        "machine-learning",
+        "regularization",
+        "generalization"
+      ]
+    },
+    {
+      "id": "sci-243",
+      "text": "Attention mechanisms compute query–key–value interactions; multi-head attention runs several attention functions in parallel to capture diverse patterns. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "machine-learning",
+        "attention",
+        "transformers"
+      ]
+    },
+    {
+      "id": "sci-244",
+      "text": "Batch normalization standardizes layer inputs within mini-batches to stabilize training and allow higher learning rates in deep networks. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "machine-learning",
+        "training",
+        "optimization"
+      ]
+    },
+    {
+      "id": "sci-245",
+      "text": "The universal approximation theorem shows sufficiently wide shallow networks can approximate continuous functions on compact domains, though depth and width trade off efficiency.",
+      "confidence": 0.89,
+      "tags": [
+        "machine-learning",
+        "theory",
+        "neural-networks"
+      ]
+    },
+    {
+      "id": "sci-246",
+      "text": "Gradient clipping limits update magnitudes in recurrent training and deep networks, reducing exploding-gradient instability. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.92,
+      "tags": [
+        "machine-learning",
+        "training",
+        "rnn"
+      ]
+    },
+    {
+      "id": "sci-247",
+      "text": "Self-supervised learning creates supervisory signals from data structure, such as predicting masked tokens or augmentations, improving representation learning without labels.",
+      "confidence": 0.9,
+      "tags": [
+        "machine-learning",
+        "self-supervised",
+        "representation"
+      ]
+    },
+    {
+      "id": "sci-248",
+      "text": "Cross-entropy loss is standard for multi-class classification with softmax outputs; it measures divergence between predicted probabilities and one-hot targets. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.94,
+      "tags": [
+        "machine-learning",
+        "loss",
+        "classification"
+      ]
+    },
+    {
+      "id": "sci-249",
+      "text": "Adam-style optimizers combine momentum and adaptive per-parameter learning rates using estimates of first and second moments of gradients. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "machine-learning",
+        "optimization",
+        "adam"
+      ]
+    },
+    {
+      "id": "sci-250",
+      "text": "Data leakage occurs when test information influences training pipelines; rigorous validation requires holdout sets and careful preprocessing isolation. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.92,
+      "tags": [
+        "machine-learning",
+        "evaluation",
+        "methodology"
+      ]
+    },
+    {
+      "id": "sci-251",
+      "text": "Layer normalization stabilizes activations across features within each sample, often used in transformers where batch statistics are less reliable than in CNNs.",
+      "confidence": 0.9,
+      "tags": [
+        "machine-learning",
+        "normalization",
+        "transformers"
+      ]
+    },
+    {
+      "id": "sci-252",
+      "text": "Residual connections add shortcut paths that ease optimization in very deep networks by mitigating vanishing gradients and enabling identity-like initial behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "machine-learning",
+        "resnet",
+        "training"
+      ]
+    },
+    {
+      "id": "sci-253",
+      "text": "The softmax function maps logits to a probability distribution; temperature scaling sharpens or flattens distributions and is used for calibration analysis.",
+      "confidence": 0.91,
+      "tags": [
+        "machine-learning",
+        "softmax",
+        "calibration"
+      ]
+    },
+    {
+      "id": "sci-254",
+      "text": "Dropout randomly zeros activations during training to reduce co-adaptation of features; at inference, weights are scaled or dropout is averaged for consistency.",
+      "confidence": 0.92,
+      "tags": [
+        "machine-learning",
+        "dropout",
+        "regularization"
+      ]
+    },
+    {
+      "id": "sci-255",
+      "text": "Precision, recall, and F1 summarize classification performance on imbalanced datasets better than accuracy alone, especially when false negatives are costly.",
+      "confidence": 0.93,
+      "tags": [
+        "machine-learning",
+        "metrics",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "sci-256",
+      "text": "The bias–variance tradeoff describes how model complexity affects underfitting versus sensitivity to training noise; cross-validation helps estimate generalization. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "machine-learning",
+        "theory",
+        "generalization"
+      ]
+    },
+    {
+      "id": "sci-257",
+      "text": "Word embeddings map tokens to dense vectors capturing semantic similarity; contextual embeddings from large language models change meaning with surrounding text.",
+      "confidence": 0.9,
+      "tags": [
+        "machine-learning",
+        "nlp",
+        "embeddings"
+      ]
+    },
+    {
+      "id": "sci-258",
+      "text": "Object detection models predict bounding boxes and class labels jointly; anchor-based and anchor-free designs trade off speed and accuracy. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.89,
+      "tags": [
+        "machine-learning",
+        "vision",
+        "detection"
+      ]
+    },
+    {
+      "id": "sci-259",
+      "text": "Graph neural networks propagate information along edges in relational data; applications include molecules, social networks, and recommendation systems. Standard references and survey articles routinely present this material.",
+      "confidence": 0.88,
+      "tags": [
+        "machine-learning",
+        "gnn",
+        "graphs"
+      ]
+    },
+    {
+      "id": "sci-260",
+      "text": "Curriculum learning presents easier examples first to stabilize training; analogous ideas appear in reinforcement learning with shaped reward schedules. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.87,
+      "tags": [
+        "machine-learning",
+        "curriculum",
+        "training"
+      ]
+    },
+    {
+      "id": "sci-261",
+      "text": "Neurons are electrically excitable cells with dendrites integrating inputs, a soma integrating signals, and an axon carrying action potentials to synapses.",
+      "confidence": 0.94,
+      "tags": [
+        "neuroscience",
+        "neurons",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "sci-262",
+      "text": "Chemical synapses release neurotransmitters into the cleft between neurons; receptors on the postsynaptic membrane determine excitatory or inhibitory postsynaptic potentials.",
+      "confidence": 0.93,
+      "tags": [
+        "neuroscience",
+        "synapse",
+        "neurotransmitters"
+      ]
+    },
+    {
+      "id": "sci-263",
+      "text": "Glutamate is the primary excitatory neurotransmitter in the mammalian brain; GABA is the main inhibitory neurotransmitter balancing network activity. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.93,
+      "tags": [
+        "neuroscience",
+        "neurotransmitters",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-264",
+      "text": "Dopamine pathways modulate reward learning, motor control, and motivation; dysfunction is implicated in Parkinson's disease and addiction. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "dopamine",
+        "systems"
+      ]
+    },
+    {
+      "id": "sci-265",
+      "text": "The hippocampus supports episodic memory formation and spatial navigation; bilateral damage can cause profound anterograde amnesia in classic cases. Standard references and survey articles routinely present this material.",
+      "confidence": 0.91,
+      "tags": [
+        "neuroscience",
+        "memory",
+        "brain-regions"
+      ]
+    },
+    {
+      "id": "sci-266",
+      "text": "The cerebellum fine-tunes motor coordination and learns internal models; it contains more neurons than the rest of the brain combined.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "cerebellum",
+        "motor"
+      ]
+    },
+    {
+      "id": "sci-267",
+      "text": "The prefrontal cortex supports planning, working memory, and executive control; it is highly connected with association cortices. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "cortex",
+        "cognition"
+      ]
+    },
+    {
+      "id": "sci-268",
+      "text": "Neuroplasticity refers to activity-dependent synaptic strengthening or weakening; long-term potentiation and depression are major cellular mechanisms. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.92,
+      "tags": [
+        "neuroscience",
+        "plasticity",
+        "synapse"
+      ]
+    },
+    {
+      "id": "sci-269",
+      "text": "Long-term potentiation (LTP) is a persistent increase in synaptic strength after high-frequency stimulation; it is widely studied as a memory substrate.",
+      "confidence": 0.89,
+      "tags": [
+        "neuroscience",
+        "ltp",
+        "memory"
+      ]
+    },
+    {
+      "id": "sci-270",
+      "text": "Action potentials are all-or-nothing depolarizations driven by voltage-gated sodium and potassium channels; myelination increases conduction speed. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.94,
+      "tags": [
+        "neuroscience",
+        "action-potential",
+        "physiology"
+      ]
+    },
+    {
+      "id": "sci-271",
+      "text": "The resting membrane potential near −70 mV in many neurons arises from ion gradients and selective permeability maintained by pumps like Na⁺/K⁺-ATPase.",
+      "confidence": 0.93,
+      "tags": [
+        "neuroscience",
+        "physiology",
+        "ions"
+      ]
+    },
+    {
+      "id": "sci-272",
+      "text": "The blood–brain barrier limits passive diffusion of many molecules; endothelial tight junctions and transporters control nutrient and drug access. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.91,
+      "tags": [
+        "neuroscience",
+        "barrier",
+        "physiology"
+      ]
+    },
+    {
+      "id": "sci-273",
+      "text": "Global workspace theories propose consciousness arises when information is broadcast widely across cortical networks for integration and report. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.85,
+      "tags": [
+        "neuroscience",
+        "consciousness",
+        "theory"
+      ]
+    },
+    {
+      "id": "sci-274",
+      "text": "Integrated information theory attempts to quantify consciousness from causal structure in networks; it remains controversial and is not universally accepted.",
+      "confidence": 0.85,
+      "tags": [
+        "neuroscience",
+        "consciousness",
+        "theory"
+      ]
+    },
+    {
+      "id": "sci-275",
+      "text": "The visual pathway routes signals from retina through lateral geniculate nucleus to primary visual cortex with hierarchical feature extraction. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.91,
+      "tags": [
+        "neuroscience",
+        "vision",
+        "pathways"
+      ]
+    },
+    {
+      "id": "sci-276",
+      "text": "Mirror neurons in motor cortex fire during both action execution and observation in some studies; their role in empathy and imitation remains debated.",
+      "confidence": 0.86,
+      "tags": [
+        "neuroscience",
+        "motor",
+        "debate"
+      ]
+    },
+    {
+      "id": "sci-277",
+      "text": "Neurogenesis in adult humans occurs in limited regions such as the dentate gyrus; its functional significance for cognition is an active research area.",
+      "confidence": 0.87,
+      "tags": [
+        "neuroscience",
+        "neurogenesis",
+        "plasticity"
+      ]
+    },
+    {
+      "id": "sci-278",
+      "text": "The basal ganglia participate in action selection and habit learning; loops through cortex and thalamus shape motor and cognitive routines.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "basal-ganglia",
+        "motor"
+      ]
+    },
+    {
+      "id": "sci-279",
+      "text": "Astrocytes support synaptic signaling, ion homeostasis, and metabolic coupling; they are increasingly recognized as active participants in circuit function. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.89,
+      "tags": [
+        "neuroscience",
+        "glia",
+        "synapse"
+      ]
+    },
+    {
+      "id": "sci-280",
+      "text": "Electroencephalography captures summed postsynaptic potentials from cortex; frequency bands like alpha and gamma correlate with states and tasks. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "eeg",
+        "methods"
+      ]
+    },
+    {
+      "id": "sci-281",
+      "text": "Functional MRI measures blood-oxygen-level-dependent signals as indirect proxies for neural activity; temporal resolution is limited compared to electrophysiology. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.91,
+      "tags": [
+        "neuroscience",
+        "fmri",
+        "methods"
+      ]
+    },
+    {
+      "id": "sci-282",
+      "text": "The somatosensory cortex maps body surfaces somatotopically, producing homunculi with enlarged representations for high-acuity regions like fingers and lips. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "somatosensory",
+        "cortex"
+      ]
+    },
+    {
+      "id": "sci-283",
+      "text": "The amygdala participates in threat detection and emotional learning; it interacts closely with hippocampus during memory consolidation of arousing events.",
+      "confidence": 0.89,
+      "tags": [
+        "neuroscience",
+        "amygdala",
+        "emotion"
+      ]
+    },
+    {
+      "id": "sci-284",
+      "text": "Serotonin modulates mood, sleep, and appetite; many antidepressants increase synaptic serotonin availability, though depression mechanisms are multifactorial. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.88,
+      "tags": [
+        "neuroscience",
+        "serotonin",
+        "psychiatry"
+      ]
+    },
+    {
+      "id": "sci-285",
+      "text": "Norepinephrine from the locus coeruleus adjusts arousal and attention; it helps prioritize salient stimuli across cortical targets. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.88,
+      "tags": [
+        "neuroscience",
+        "norepinephrine",
+        "attention"
+      ]
+    },
+    {
+      "id": "sci-286",
+      "text": "Synaptic vesicles release neurotransmitter quanta; synaptic delay and probability shape temporal coding and short-term plasticity at connections. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "neuroscience",
+        "synapse",
+        "vesicles"
+      ]
+    },
+    {
+      "id": "sci-287",
+      "text": "Myelination by oligodendrocytes in the central nervous system increases action potential speed via saltatory conduction between nodes of Ranvier. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.92,
+      "tags": [
+        "neuroscience",
+        "myelin",
+        "conduction"
+      ]
+    },
+    {
+      "id": "sci-288",
+      "text": "The thalamus acts as a relay and gating hub for sensory information to cortex; intralaminar nuclei also support arousal and consciousness-related dynamics.",
+      "confidence": 0.88,
+      "tags": [
+        "neuroscience",
+        "thalamus",
+        "relay"
+      ]
+    },
+    {
+      "id": "sci-289",
+      "text": "Neuromodulators like acetylcholine change circuit gain and plasticity rules; cholinergic inputs from basal forebrain affect attention and learning. Standard references and survey articles routinely present this material.",
+      "confidence": 0.88,
+      "tags": [
+        "neuroscience",
+        "neuromodulation",
+        "acetylcholine"
+      ]
+    },
+    {
+      "id": "sci-290",
+      "text": "The enteric nervous system contains extensive neuron networks in the gut; it can operate somewhat independently but is influenced by autonomic and immune signals.",
+      "confidence": 0.87,
+      "tags": [
+        "neuroscience",
+        "enteric",
+        "physiology"
+      ]
+    },
+    {
+      "id": "sci-291",
+      "text": "The transit method detects exoplanets when a planet crosses its star, dimming light periodically; stellar activity and stellar spots can mimic false positives.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "methods"
+      ]
+    },
+    {
+      "id": "sci-292",
+      "text": "Radial velocity measurements detect exoplanets by stellar wobble from mutual gravitation; massive close-in planets produce the largest Doppler signals. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "methods"
+      ]
+    },
+    {
+      "id": "sci-293",
+      "text": "Hot Jupiters are gas giants orbiting close to their stars; their discovery challenged assumptions that planetary systems resemble the Solar System.",
+      "confidence": 0.91,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "planets"
+      ]
+    },
+    {
+      "id": "sci-294",
+      "text": "The habitable zone depends on stellar luminosity and planetary albedo; tidal locking and atmospheric retention also matter for surface habitability.",
+      "confidence": 0.88,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "habitability"
+      ]
+    },
+    {
+      "id": "sci-295",
+      "text": "Dark energy, inferred from distant supernovae and large-scale structure, drives accelerated cosmic expansion in the standard ΛCDM cosmological model. Standard references and survey articles routinely present this material.",
+      "confidence": 0.89,
+      "tags": [
+        "astronomy",
+        "dark-energy",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-296",
+      "text": "The cosmic microwave background is a near-uniform 2.7 K thermal relic with tiny anisotropies that constrain early-universe parameters and initial density fluctuations.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "cmb",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-297",
+      "text": "The acoustic peaks in the CMB power spectrum arise from sound waves in the primordial plasma before recombination; their scale anchors the cosmic distance ladder.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "cmb",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-298",
+      "text": "Neutron stars can exceed nuclear density; their equation of state is constrained by mass–radius measurements and gravitational-wave events. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "neutron-star",
+        "dense-matter"
+      ]
+    },
+    {
+      "id": "sci-299",
+      "text": "Pulsars are rotating neutron stars emitting beams of radio or X-rays; timing precision rivals atomic clocks and enables tests of gravity.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "pulsar",
+        "neutron-star"
+      ]
+    },
+    {
+      "id": "sci-300",
+      "text": "Magnetars are neutron stars with extreme magnetic fields; starquakes can produce bright X-ray and gamma-ray bursts. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "magnetar",
+        "neutron-star"
+      ]
+    },
+    {
+      "id": "sci-301",
+      "text": "Mercury's orbit precesses more than Newtonian gravity predicts; general relativity explains the excess via the Sun's gravitational field curvature. Standard references and survey articles routinely present this material.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "solar-system",
+        "relativity"
+      ]
+    },
+    {
+      "id": "sci-302",
+      "text": "Jupiter's moon Europa likely harbors a subsurface ocean beneath an ice shell; tidal heating keeps water liquid and motivates astrobiology missions.",
+      "confidence": 0.88,
+      "tags": [
+        "astronomy",
+        "europa",
+        "ocean-worlds"
+      ]
+    },
+    {
+      "id": "sci-303",
+      "text": "Direct imaging of exoplanets uses coronagraphs and adaptive optics to suppress starlight; it favors wide-separation, young, luminous planets. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "imaging"
+      ]
+    },
+    {
+      "id": "sci-304",
+      "text": "Gravitational microlensing briefly magnifies background stars when a foreground star or planet crosses the line of sight, revealing planets down to Earth masses.",
+      "confidence": 0.89,
+      "tags": [
+        "astronomy",
+        "exoplanets",
+        "microlensing"
+      ]
+    },
+    {
+      "id": "sci-305",
+      "text": "Roche limits set how close a fluid satellite can orbit before tidal forces disrupt it; planetary rings often form near such boundaries.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "orbital-mechanics",
+        "rings"
+      ]
+    },
+    {
+      "id": "sci-306",
+      "text": "Red giants expand after core hydrogen exhaustion; the Sun will eventually engulf inner planets as it ascends the giant branch.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "stellar-evolution",
+        "sun"
+      ]
+    },
+    {
+      "id": "sci-307",
+      "text": "Core-collapse supernovae mark the deaths of massive stars; neutrino bursts and explosive nucleosynthesis forge elements beyond iron. Standard references and survey articles routinely present this material.",
+      "confidence": 0.91,
+      "tags": [
+        "astronomy",
+        "supernova",
+        "stellar-death"
+      ]
+    },
+    {
+      "id": "sci-308",
+      "text": "Type II supernovae show hydrogen in spectra; Type Ib/c lack hydrogen, reflecting different progenitor envelopes stripped by winds or companions.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "supernova",
+        "classification"
+      ]
+    },
+    {
+      "id": "sci-309",
+      "text": "Binary neutron star mergers produce kilonovae and heavy elements via rapid neutron capture; GW170817 matched multi-messenger observations. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "astronomy",
+        "gravitational-waves",
+        "nucleosynthesis"
+      ]
+    },
+    {
+      "id": "sci-310",
+      "text": "The interstellar medium contains gas, dust, and magnetic fields; extinction reddens starlight and enables star formation in molecular clouds. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "ism",
+        "dust"
+      ]
+    },
+    {
+      "id": "sci-311",
+      "text": "Jeans mass sets when self-gravity overcomes thermal pressure in a cloud, guiding the scale of initial collapse toward star formation.",
+      "confidence": 0.89,
+      "tags": [
+        "astronomy",
+        "star-formation",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-312",
+      "text": "The Oort cloud is a distant spherical reservoir of comets; long-period comets often have isotropic inclinations consistent with a nearly isotropic cloud.",
+      "confidence": 0.88,
+      "tags": [
+        "astronomy",
+        "solar-system",
+        "comets"
+      ]
+    },
+    {
+      "id": "sci-313",
+      "text": "The Kuiper belt hosts icy bodies beyond Neptune; Pluto is a large dwarf planet in a resonant population with other Kuiper belt objects.",
+      "confidence": 0.92,
+      "tags": [
+        "astronomy",
+        "kuiper-belt",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "sci-314",
+      "text": "Stellar parallax measures nearby star distances via Earth's orbit baseline; Gaia refined parallaxes for over a billion stars. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.93,
+      "tags": [
+        "astronomy",
+        "distance",
+        "astrometry"
+      ]
+    },
+    {
+      "id": "sci-315",
+      "text": "Standard candles like Cepheid variables link galactic and extragalactic distance ladders; their period–luminosity relation underpins Hubble constant measurements. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "astronomy",
+        "cepheids",
+        "distance"
+      ]
+    },
+    {
+      "id": "sci-316",
+      "text": "Quasar absorption spectra probe intergalactic hydrogen and metals along lines of sight, mapping the cosmic web and reionization-era gas. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.88,
+      "tags": [
+        "astronomy",
+        "quasars",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-317",
+      "text": "Baryon acoustic oscillations are relic scales imprinted in galaxy clustering from early-universe sound waves, serving as a cosmological ruler. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.89,
+      "tags": [
+        "astronomy",
+        "bao",
+        "cosmology"
+      ]
+    },
+    {
+      "id": "sci-318",
+      "text": "Fast radio bursts are millisecond radio transients of extragalactic origin; magnetars are implicated in at least some repeaters. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.87,
+      "tags": [
+        "astronomy",
+        "frb",
+        "transients"
+      ]
+    },
+    {
+      "id": "sci-319",
+      "text": "Gamma-ray bursts include long bursts linked to massive-star collapse and short bursts linked to compact-object mergers; jets explain beamed emission.",
+      "confidence": 0.89,
+      "tags": [
+        "astronomy",
+        "grb",
+        "relativistic-jets"
+      ]
+    },
+    {
+      "id": "sci-320",
+      "text": "Cosmic rays are high-energy particles from astrophysical accelerators; interactions produce atmospheric showers detectable on Earth. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.91,
+      "tags": [
+        "astronomy",
+        "cosmic-rays",
+        "particles"
+      ]
+    },
+    {
+      "id": "sci-321",
+      "text": "Organic chemistry studies carbon-based molecules; functional groups like alcohols, aldehydes, and carboxylic acids determine reactivity patterns. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "organic",
+        "functional-groups"
+      ]
+    },
+    {
+      "id": "sci-322",
+      "text": "Substitution reactions replace leaving groups; SN2 mechanisms show second-order kinetics and stereochemical inversion at the electrophilic carbon. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "organic",
+        "reactions"
+      ]
+    },
+    {
+      "id": "sci-323",
+      "text": "Elimination reactions form π bonds from saturated precursors; Zaitsev's rule often favors the more substituted alkene when bases are involved.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "organic",
+        "elimination"
+      ]
+    },
+    {
+      "id": "sci-324",
+      "text": "Aromatic substitution directs incoming electrophiles via activating or deactivating substituents; ortho–para versus meta patterns follow resonance arguments. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "organic",
+        "aromatic"
+      ]
+    },
+    {
+      "id": "sci-325",
+      "text": "Polymers are macromolecules built from repeating monomers; degree of polymerization and polydispersity influence melt viscosity and mechanical properties. Standard references and survey articles routinely present this material.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "polymers",
+        "materials"
+      ]
+    },
+    {
+      "id": "sci-326",
+      "text": "Thermoplastics soften on heating and can be reshaped; thermosets form crosslinked networks that do not melt without decomposition. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.93,
+      "tags": [
+        "chemistry",
+        "polymers",
+        "materials"
+      ]
+    },
+    {
+      "id": "sci-327",
+      "text": "Heterogeneous catalysis occurs on surfaces where adsorption weakens bonds; catalyst poisons block active sites and deactivate industrial reactors. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "catalysis",
+        "surface"
+      ]
+    },
+    {
+      "id": "sci-328",
+      "text": "Homogeneous catalysts share the same phase as reactants; organometallic complexes enable selective transformations in solution-phase synthesis. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "catalysis",
+        "organometallic"
+      ]
+    },
+    {
+      "id": "sci-329",
+      "text": "Electrolysis drives nonspontaneous redox reactions with external voltage; Faraday's laws relate charge passed to moles of substance transformed. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.93,
+      "tags": [
+        "chemistry",
+        "electrochemistry",
+        "electrolysis"
+      ]
+    },
+    {
+      "id": "sci-330",
+      "text": "Galvanic cells separate oxidation and reduction to produce electrical work; cell potentials combine via standard reduction potentials. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "electrochemistry",
+        "batteries"
+      ]
+    },
+    {
+      "id": "sci-331",
+      "text": "Overpotential is extra voltage beyond thermodynamic requirements for electrolysis kinetics; it limits efficiency in water splitting and metal plating. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "electrochemistry",
+        "kinetics"
+      ]
+    },
+    {
+      "id": "sci-332",
+      "text": "Molecular orbital theory builds bonding and antibonding combinations; bond order correlates with stability in diatomics like N2 and O2. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "bonding",
+        "orbitals"
+      ]
+    },
+    {
+      "id": "sci-333",
+      "text": "Hydrogen bonding raises boiling points of water and HF; it shapes DNA base pairing and protein secondary structure. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.94,
+      "tags": [
+        "chemistry",
+        "bonding",
+        "intermolecular"
+      ]
+    },
+    {
+      "id": "sci-334",
+      "text": "Entropy increases for processes that spread energy among more microstates; spontaneous reactions often have positive total entropy change for isolated systems combined with surroundings.",
+      "confidence": 0.89,
+      "tags": [
+        "chemistry",
+        "thermodynamics",
+        "entropy"
+      ]
+    },
+    {
+      "id": "sci-335",
+      "text": "Activation energy is the barrier height along a reaction coordinate; transition-state theory relates rates to activation enthalpies and entropies. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "kinetics",
+        "transition-state"
+      ]
+    },
+    {
+      "id": "sci-336",
+      "text": "Reaction order is determined experimentally from rate laws; elementary steps have integer orders matching molecularity in simple mechanisms. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "kinetics",
+        "rate-laws"
+      ]
+    },
+    {
+      "id": "sci-337",
+      "text": "Arrhenius kinetics describe temperature dependence of rate constants with an exponential factor involving activation energy and thermal energy RT. Standard references and survey articles routinely present this material.",
+      "confidence": 0.93,
+      "tags": [
+        "chemistry",
+        "kinetics",
+        "arrhenius"
+      ]
+    },
+    {
+      "id": "sci-338",
+      "text": "Equilibrium constants relate forward and reverse rate constants; van 't Hoff links temperature shifts in K to reaction enthalpy. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "equilibrium",
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "sci-339",
+      "text": "Buffer solutions resist pH change by combining weak acids with conjugate bases; Henderson–Hasselbalch approximations describe pH near pKa. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "acids-bases",
+        "buffers"
+      ]
+    },
+    {
+      "id": "sci-340",
+      "text": "Coordination complexes exhibit ligand field splitting of d orbitals; color and magnetism follow electron configurations in octahedral fields. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "inorganic",
+        "coordination"
+      ]
+    },
+    {
+      "id": "sci-341",
+      "text": "Mass spectrometry ionizes molecules and sorts fragments by mass-to-charge; tandem MS enables structural elucidation of complex analytes. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "analytical",
+        "spectrometry"
+      ]
+    },
+    {
+      "id": "sci-342",
+      "text": "Infrared spectroscopy probes vibrational modes; characteristic stretches fingerprint functional groups like carbonyls and alcohols. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "spectroscopy",
+        "ir"
+      ]
+    },
+    {
+      "id": "sci-343",
+      "text": "Chromatographic retention depends on partitioning between stationary and mobile phases; reverse-phase HPLC favors nonpolar analytes on hydrophobic columns. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "chromatography",
+        "analytical"
+      ]
+    },
+    {
+      "id": "sci-344",
+      "text": "Radical chain reactions propagate via radical intermediates; halogenation of alkanes under light illustrates initiation, propagation, and termination steps. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.89,
+      "tags": [
+        "chemistry",
+        "organic",
+        "radicals"
+      ]
+    },
+    {
+      "id": "sci-345",
+      "text": "Protecting groups temporarily mask reactive sites in multistep synthesis; orthogonal deprotection strategies enable complex molecule assembly. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.88,
+      "tags": [
+        "chemistry",
+        "organic",
+        "synthesis"
+      ]
+    },
+    {
+      "id": "sci-346",
+      "text": "Green chemistry principles aim to reduce waste, hazard, and energy in synthesis; atom economy measures how much feedstock ends in the product.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "green-chemistry",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "sci-347",
+      "text": "Electrophilic aromatic substitution nitrates benzene with mixed acid; nitronium ion acts as the electrophile attacking the aromatic π system. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.9,
+      "tags": [
+        "chemistry",
+        "organic",
+        "reactions"
+      ]
+    },
+    {
+      "id": "sci-348",
+      "text": "Wittig reactions convert carbonyls to alkenes using phosphonium ylides; they often give predictable stereochemistry in constrained cases. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.88,
+      "tags": [
+        "chemistry",
+        "organic",
+        "synthesis"
+      ]
+    },
+    {
+      "id": "sci-349",
+      "text": "Phase diagrams map stable phases versus temperature and composition; eutectic points mark lowest melting mixtures in binary systems. Standard references and survey articles routinely present this material.",
+      "confidence": 0.91,
+      "tags": [
+        "chemistry",
+        "thermodynamics",
+        "phases"
+      ]
+    },
+    {
+      "id": "sci-350",
+      "text": "Colligative properties depend on solute particle concentration: freezing point depression and boiling point elevation scale with molality in ideal dilute solutions.",
+      "confidence": 0.92,
+      "tags": [
+        "chemistry",
+        "physical",
+        "solutions"
+      ]
+    },
+    {
+      "id": "sci-351",
+      "text": "The adaptive immune system uses lymphocytes with diverse antigen receptors generated by V(D)J recombination and refined by selection. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "immunology",
+        "adaptive"
+      ]
+    },
+    {
+      "id": "sci-352",
+      "text": "Innate immunity provides rapid, nonspecific defenses including barriers, complement proteins, and phagocytes that recognize common pathogen patterns. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "immunology",
+        "innate"
+      ]
+    },
+    {
+      "id": "sci-353",
+      "text": "Antibodies are Y-shaped immunoglobulins with variable regions binding antigens and Fc regions engaging effector cells and complement. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "immunology",
+        "antibodies"
+      ]
+    },
+    {
+      "id": "sci-354",
+      "text": "Class switch recombination changes antibody isotype while preserving antigen specificity, tuning effector functions for different pathogens. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.89,
+      "tags": [
+        "biology",
+        "immunology",
+        "b-cells"
+      ]
+    },
+    {
+      "id": "sci-355",
+      "text": "Somatic hypermutation diversifies antibody genes in germinal centers; affinity maturation selects B cells with tighter antigen binding. Standard references and survey articles routinely present this material.",
+      "confidence": 0.89,
+      "tags": [
+        "biology",
+        "immunology",
+        "affinity"
+      ]
+    },
+    {
+      "id": "sci-356",
+      "text": "Cytotoxic T cells kill infected cells presenting antigen on MHC class I; perforin and granzyme pathways induce target apoptosis. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "immunology",
+        "t-cells"
+      ]
+    },
+    {
+      "id": "sci-357",
+      "text": "Regulatory T cells suppress excessive immune responses; defects can cause autoimmunity, while overactivity may impair pathogen clearance. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.88,
+      "tags": [
+        "biology",
+        "immunology",
+        "tolerance"
+      ]
+    },
+    {
+      "id": "sci-358",
+      "text": "Mitosis produces genetically identical daughter cells for growth and repair; it includes prophase, metaphase, anaphase, and telophase with cytokinesis. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.94,
+      "tags": [
+        "biology",
+        "cell-cycle",
+        "mitosis"
+      ]
+    },
+    {
+      "id": "sci-359",
+      "text": "Meiosis includes two divisions halving chromosome number; crossing over in prophase I creates recombinant chromatids. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "meiosis",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-360",
+      "text": "Checkpoints delay cell cycle progression if DNA damage or spindle defects are detected; p53 can trigger arrest or apoptosis after severe damage.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "cell-cycle",
+        "cancer"
+      ]
+    },
+    {
+      "id": "sci-361",
+      "text": "Oncogenes arise from mutated growth-promoting genes; tumor suppressors like RB and p53 restrain proliferation when functioning normally. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "cancer",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-362",
+      "text": "Metastasis involves invasion, intravasation, circulation, extravasation, and colonization; epithelial–mesenchymal transition aids motility in some cancers. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.88,
+      "tags": [
+        "biology",
+        "cancer",
+        "metastasis"
+      ]
+    },
+    {
+      "id": "sci-363",
+      "text": "Angiogenesis supplies tumors with blood vessels; anti-angiogenic drugs target VEGF pathways but can cause wound-healing and hypertension side effects. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.87,
+      "tags": [
+        "biology",
+        "cancer",
+        "angiogenesis"
+      ]
+    },
+    {
+      "id": "sci-364",
+      "text": "Photosystem II oxidizes water to O2 in oxygenic photosynthesis; it extracts electrons that ultimately reduce NADP+ via photosystem I. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "plants"
+      ]
+    },
+    {
+      "id": "sci-365",
+      "text": "Rubisco fixes CO2 in the Calvin cycle but also reacts with O2, causing photorespiration that wastes energy unless suppressed by C4 or CAM pathways.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "metabolism"
+      ]
+    },
+    {
+      "id": "sci-366",
+      "text": "Chloroplasts contain thylakoid membranes hosting light reactions; stroma hosts carbon fixation enzymes including Rubisco. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "chloroplast"
+      ]
+    },
+    {
+      "id": "sci-367",
+      "text": "Protein folding follows energy landscapes toward native structures; chaperonins provide isolated cavities that reduce misfolding aggregation. Standard references and survey articles routinely present this material.",
+      "confidence": 0.89,
+      "tags": [
+        "biology",
+        "protein",
+        "folding"
+      ]
+    },
+    {
+      "id": "sci-368",
+      "text": "Prion diseases involve templated misfolding of PrP; species barriers and strain variation complicate transmission dynamics. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.88,
+      "tags": [
+        "biology",
+        "prions",
+        "protein"
+      ]
+    },
+    {
+      "id": "sci-369",
+      "text": "Viruses package genomes in capsids; enveloped viruses fuse with host membranes using glycoproteins while naked viruses enter by endocytosis or pore formation.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "virology",
+        "entry"
+      ]
+    },
+    {
+      "id": "sci-370",
+      "text": "Retroviruses integrate proviral DNA into host genomes using reverse transcriptase and integrase; HIV is a well-studied example. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.92,
+      "tags": [
+        "biology",
+        "virology",
+        "retrovirus"
+      ]
+    },
+    {
+      "id": "sci-371",
+      "text": "Bacterial cell walls contain peptidoglycan crosslinks; Gram staining reflects thick versus thin walls and outer membranes. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "bacteria",
+        "microbiology"
+      ]
+    },
+    {
+      "id": "sci-372",
+      "text": "Horizontal gene transfer spreads antibiotic resistance via plasmids; conjugative pili mediate DNA transfer between bacteria. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.91,
+      "tags": [
+        "biology",
+        "bacteria",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-373",
+      "text": "Ecological niches describe roles organisms play in communities; competitive exclusion suggests similar niches are hard to sustain indefinitely in one habitat.",
+      "confidence": 0.89,
+      "tags": [
+        "biology",
+        "ecology",
+        "niche"
+      ]
+    },
+    {
+      "id": "sci-374",
+      "text": "Biogeochemical cycles move carbon, nitrogen, and phosphorus through atmosphere, lithosphere, and biosphere; human activity perturbs carbon and nitrogen fluxes. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "ecology",
+        "biogeochemistry"
+      ]
+    },
+    {
+      "id": "sci-375",
+      "text": "Primary productivity measures carbon fixation by autotrophs; net primary productivity subtracts autotrophic respiration from gross fixation. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.89,
+      "tags": [
+        "biology",
+        "ecology",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sci-376",
+      "text": "Succession describes how communities replace one another after disturbance; primary succession begins on bare rock while secondary succession follows cleared soil.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "ecology",
+        "succession"
+      ]
+    },
+    {
+      "id": "sci-377",
+      "text": "The microbiome includes commensal bacteria on skin and gut; diet, antibiotics, and host genetics shape community composition and immune training.",
+      "confidence": 0.88,
+      "tags": [
+        "biology",
+        "microbiome",
+        "immunology"
+      ]
+    },
+    {
+      "id": "sci-378",
+      "text": "Apoptosis during development removes interdigital tissue and shapes organs; caspase cascades execute ordered dismantling without inflammation. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "development",
+        "apoptosis"
+      ]
+    },
+    {
+      "id": "sci-379",
+      "text": "Endocrine signaling uses hormones in blood; negative feedback loops stabilize thyroid hormone levels via hypothalamic–pituitary–thyroid axes. Standard references and survey articles routinely present this material.",
+      "confidence": 0.89,
+      "tags": [
+        "biology",
+        "endocrine",
+        "homeostasis"
+      ]
+    },
+    {
+      "id": "sci-380",
+      "text": "Faraday's law of induction quantifies induced EMF from changing magnetic flux through a loop; Lenz's law gives the opposing sign of induced currents.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "induction"
+      ]
+    },
+    {
+      "id": "sci-381",
+      "text": "Gauss's law for electricity relates electric flux through a closed surface to enclosed charge divided by ε0; it yields Coulomb fields for spherically symmetric cases.",
+      "confidence": 0.93,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "maxwell"
+      ]
+    },
+    {
+      "id": "sci-382",
+      "text": "Ampère's law with Maxwell's displacement current completes the coupling between currents and magnetic fields, enabling electromagnetic wave solutions. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "maxwell"
+      ]
+    },
+    {
+      "id": "sci-383",
+      "text": "Polarization of light describes electric field orientation; birefringent crystals split beams into orthogonal polarizations with different phase speeds. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "optics",
+        "polarization"
+      ]
+    },
+    {
+      "id": "sci-384",
+      "text": "Diffraction limits resolving power of lenses and apertures; Rayleigh criterion ties minimum angular separation to wavelength and aperture diameter. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.92,
+      "tags": [
+        "physics",
+        "optics",
+        "diffraction"
+      ]
+    },
+    {
+      "id": "sci-385",
+      "text": "Thin-lens and mirror equations relate object and image distances to focal length; sign conventions track real versus virtual images. Standard references and survey articles routinely present this material.",
+      "confidence": 0.93,
+      "tags": [
+        "physics",
+        "optics",
+        "geometric"
+      ]
+    },
+    {
+      "id": "sci-386",
+      "text": "Snell's law governs refraction at interfaces; total internal reflection enables fiber-optic guidance when incidence exceeds the critical angle. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.94,
+      "tags": [
+        "physics",
+        "optics",
+        "refraction"
+      ]
+    },
+    {
+      "id": "sci-387",
+      "text": "Sound intensity level uses decibels on a logarithmic scale; doubling perceived loudness corresponds to multiplicative pressure changes, not simple linear steps.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "acoustics",
+        "decibels"
+      ]
+    },
+    {
+      "id": "sci-388",
+      "text": "Standing sound waves in tubes have pressure nodes and antinodes at boundaries depending on open versus closed ends, selecting resonant frequencies.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "acoustics",
+        "resonance"
+      ]
+    },
+    {
+      "id": "sci-389",
+      "text": "The Doppler shift for sound depends on motion of source and observer relative to the medium; shock fronts form when sources exceed sound speed.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "acoustics",
+        "doppler"
+      ]
+    },
+    {
+      "id": "sci-390",
+      "text": "Navier–Stokes equations describe viscous fluid motion; turbulence remains analytically intractable in general despite enormous engineering progress. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.89,
+      "tags": [
+        "physics",
+        "fluids",
+        "turbulence"
+      ]
+    },
+    {
+      "id": "sci-391",
+      "text": "Reynolds number compares inertial to viscous forces; low Reynolds flows are laminar while high Reynolds flows often become turbulent. Standard references and survey articles routinely present this material.",
+      "confidence": 0.92,
+      "tags": [
+        "physics",
+        "fluids",
+        "dimensionless"
+      ]
+    },
+    {
+      "id": "sci-392",
+      "text": "Poiseuille flow gives pressure-driven laminar velocity profiles in circular pipes; flow rate scales with radius to the fourth power. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "fluids",
+        "viscosity"
+      ]
+    },
+    {
+      "id": "sci-393",
+      "text": "Nuclear binding energy arises from strong interactions; the semi-empirical mass model captures volume, surface, asymmetry, and pairing terms. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.88,
+      "tags": [
+        "physics",
+        "nuclear",
+        "binding"
+      ]
+    },
+    {
+      "id": "sci-394",
+      "text": "Alpha decay emits helium nuclei due to quantum tunneling through Coulomb barriers; Geiger–Nuttall laws relate half-lives to decay energies. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.89,
+      "tags": [
+        "physics",
+        "nuclear",
+        "decay"
+      ]
+    },
+    {
+      "id": "sci-395",
+      "text": "Beta decay changes nuclear charge via weak interactions; electron capture competes with positron emission depending on Q-values and atomic environments.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "nuclear",
+        "weak-force"
+      ]
+    },
+    {
+      "id": "sci-396",
+      "text": "Nuclear fission splits heavy nuclei, releasing neutrons that can sustain chain reactions; moderators thermalize neutrons in many reactors. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "nuclear",
+        "fission"
+      ]
+    },
+    {
+      "id": "sci-397",
+      "text": "Magnetic confinement fusion uses tokamaks or stellarators to trap hot plasmas; bremsstrahlung and instabilities complicate achieving net energy gain. Standard references and survey articles routinely present this material.",
+      "confidence": 0.88,
+      "tags": [
+        "physics",
+        "plasma",
+        "fusion"
+      ]
+    },
+    {
+      "id": "sci-398",
+      "text": "Quark confinement prevents isolated color charges at low energies; hadrons are color singlets composed of quarks and gluons. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "particle",
+        "qcd"
+      ]
+    },
+    {
+      "id": "sci-399",
+      "text": "Neutrinos interact only weakly and gravitationally, making them hard to detect; oscillations show they have mass and mix flavor eigenstates.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "particle",
+        "neutrinos"
+      ]
+    },
+    {
+      "id": "sci-400",
+      "text": "The top quark is heavy and decays before hadronizing, allowing direct study of bare quark properties at colliders. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.89,
+      "tags": [
+        "physics",
+        "particle",
+        "standard-model"
+      ]
+    },
+    {
+      "id": "sci-401",
+      "text": "Electromagnetic waves in vacuum satisfy E = cB in magnitude for plane waves; Poynting vector S = E×H describes power flow per unit area.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "waves"
+      ]
+    },
+    {
+      "id": "sci-402",
+      "text": "The photoelectric effect's stopping voltage depends linearly on light frequency with a material-dependent threshold, inconsistent with classical wave intensity models.",
+      "confidence": 0.93,
+      "tags": [
+        "physics",
+        "optics",
+        "quantum"
+      ]
+    },
+    {
+      "id": "sci-403",
+      "text": "Compton scattering transfers momentum to electrons, shifting X-ray wavelength by an amount independent of material and proportional to 1−cosθ. Standard references and survey articles routinely present this material.",
+      "confidence": 0.92,
+      "tags": [
+        "physics",
+        "x-rays",
+        "quantum"
+      ]
+    },
+    {
+      "id": "sci-404",
+      "text": "Capacitors store energy in electric fields; series and parallel combinations follow reciprocal and sum rules analogous to resistor networks inverted.",
+      "confidence": 0.92,
+      "tags": [
+        "physics",
+        "electricity",
+        "circuits"
+      ]
+    },
+    {
+      "id": "sci-405",
+      "text": "RLC circuits exhibit resonance when inductive and capacitive reactances cancel; quality factor describes sharpness of resonance peaks. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "circuits",
+        "resonance"
+      ]
+    },
+    {
+      "id": "sci-406",
+      "text": "Hall effect transverse voltage arises when magnetic fields deflect charge carriers; sign reveals dominant carrier type in semiconductors. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "semiconductors"
+      ]
+    },
+    {
+      "id": "sci-407",
+      "text": "Bremsstrahlung radiation is emitted when charged particles accelerate, important in X-ray tubes where electrons decelerate in metal targets. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "electromagnetism",
+        "radiation"
+      ]
+    },
+    {
+      "id": "sci-408",
+      "text": "Cherenkov radiation occurs when charged particles move faster than light speed in a medium, analogous to a sonic boom for electromagnetic shock fronts.",
+      "confidence": 0.91,
+      "tags": [
+        "physics",
+        "optics",
+        "particles"
+      ]
+    },
+    {
+      "id": "sci-409",
+      "text": "Zeeman splitting lifts atomic energy levels in magnetic fields; selection rules determine which transitions appear in spectra. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "physics",
+        "atomic",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "sci-410",
+      "text": "Stokes' theorem relates circulation of a vector field around a loop to flux of its curl through any bounded surface, unifying vector calculus identities.",
+      "confidence": 0.89,
+      "tags": [
+        "physics",
+        "math",
+        "fields"
+      ]
+    },
+    {
+      "id": "sci-411",
+      "text": "Stratovolcanoes form from viscous andesitic lavas that can trap gases; explosive eruptions produce ash columns and pyroclastic flows. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "volcanism",
+        "hazards"
+      ]
+    },
+    {
+      "id": "sci-412",
+      "text": "Shield volcanoes built from fluid basaltic lava can grow broad gentle slopes; Hawaii exemplifies hotspot-related construction over moving plates. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "earth",
+        "volcanism",
+        "hotspots"
+      ]
+    },
+    {
+      "id": "sci-413",
+      "text": "Volcanic explosivity index ranks eruption size using ejecta volume, plume height, and qualitative descriptions from Hawaiian to ultra-Plinian events. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.88,
+      "tags": [
+        "earth",
+        "volcanism",
+        "scale"
+      ]
+    },
+    {
+      "id": "sci-414",
+      "text": "Earthquake magnitude scales logarithmically; moment magnitude relates to fault slip area and rock rigidity for large events. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.91,
+      "tags": [
+        "earth",
+        "seismology",
+        "earthquakes"
+      ]
+    },
+    {
+      "id": "sci-415",
+      "text": "P-waves are compressional and travel through solids and liquids; S-waves are shear and cannot propagate through the outer core, revealing its liquid state.",
+      "confidence": 0.93,
+      "tags": [
+        "earth",
+        "seismology",
+        "waves"
+      ]
+    },
+    {
+      "id": "sci-416",
+      "text": "The Richter scale is magnitude type historically used locally; modern global seismology prefers moment magnitude for consistency across large earthquakes.",
+      "confidence": 0.88,
+      "tags": [
+        "earth",
+        "seismology",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "sci-417",
+      "text": "Tsunamis are long-wavelength shallow-water waves in oceans; coastal amplification and run-up depend on bathymetry and harbor resonance. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "ocean",
+        "tsunami"
+      ]
+    },
+    {
+      "id": "sci-418",
+      "text": "Thermohaline circulation transports heat via differences in temperature and salinity; North Atlantic Deep Water formation affects global climate. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.89,
+      "tags": [
+        "earth",
+        "ocean",
+        "circulation"
+      ]
+    },
+    {
+      "id": "sci-419",
+      "text": "Ekman transport deflects surface currents due to Coriolis and wind stress; net transport is perpendicular to wind in the classical Ekman spiral.",
+      "confidence": 0.87,
+      "tags": [
+        "earth",
+        "ocean",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-420",
+      "text": "Upwelling brings nutrient-rich deep water to sunlit surfaces, fueling fisheries productivity along equatorial and eastern boundary currents. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "ocean",
+        "ecology"
+      ]
+    },
+    {
+      "id": "sci-421",
+      "text": "Jet streams are fast upper-level winds driven by meridional temperature gradients and Earth's rotation; they steer weather systems and aviation routes.",
+      "confidence": 0.91,
+      "tags": [
+        "earth",
+        "climate",
+        "meteorology"
+      ]
+    },
+    {
+      "id": "sci-422",
+      "text": "Fronts separate air masses with different temperature and humidity; warm fronts produce stratiform clouds while cold fronts often trigger convection.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "weather",
+        "fronts"
+      ]
+    },
+    {
+      "id": "sci-423",
+      "text": "Convective available potential energy (CAPE) measures potential buoyancy for rising parcels; wind shear and CAPE jointly shape severe thunderstorm risk.",
+      "confidence": 0.88,
+      "tags": [
+        "earth",
+        "meteorology",
+        "storms"
+      ]
+    },
+    {
+      "id": "sci-424",
+      "text": "The water cycle couples evaporation, condensation, precipitation, and runoff; latent heat transport redistributes energy across latitudes and altitudes. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.92,
+      "tags": [
+        "earth",
+        "hydrology",
+        "climate"
+      ]
+    },
+    {
+      "id": "sci-425",
+      "text": "Albedo describes reflected fraction of incoming sunlight; sea ice decline reduces Arctic albedo and can accelerate warming via feedback. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "climate",
+        "radiation"
+      ]
+    },
+    {
+      "id": "sci-426",
+      "text": "Climate sensitivity is the equilibrium warming from doubled CO2; feedbacks involving water vapor, clouds, and ice amplify or damp the baseline Planck response.",
+      "confidence": 0.87,
+      "tags": [
+        "earth",
+        "climate",
+        "feedbacks"
+      ]
+    },
+    {
+      "id": "sci-427",
+      "text": "Milankovitch cycles include orbital eccentricity, obliquity, and precession; they pace Pleistocene glacial cycles by altering high-latitude summer insolation. Standard references and survey articles routinely present this material.",
+      "confidence": 0.88,
+      "tags": [
+        "earth",
+        "paleoclimate",
+        "orbital"
+      ]
+    },
+    {
+      "id": "sci-428",
+      "text": "Permafrost thaw releases methane and carbon dioxide from stored organic matter; abrupt thermokarst changes can destabilize infrastructure. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.87,
+      "tags": [
+        "earth",
+        "climate",
+        "permafrost"
+      ]
+    },
+    {
+      "id": "sci-429",
+      "text": "Rock foliation develops under differential stress during metamorphism; aligned micas and minerals record deformation history. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "geology",
+        "metamorphism",
+        "structure"
+      ]
+    },
+    {
+      "id": "sci-430",
+      "text": "Fault types include normal, reverse, and strike-slip; San Andreas exemplifies a transform boundary with large cumulative offset. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "geology",
+        "tectonics",
+        "faults"
+      ]
+    },
+    {
+      "id": "sci-431",
+      "text": "Sedimentary basins accumulate strata that record sea-level changes; sequence stratigraphy interprets depositional systems tracts. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.88,
+      "tags": [
+        "geology",
+        "sediment",
+        "stratigraphy"
+      ]
+    },
+    {
+      "id": "sci-432",
+      "text": "Isostasy explains elevation of crustal blocks floating on denser mantle; thick crustal roots support high mountains like the Himalayas. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "geology",
+        "geophysics",
+        "isostasy"
+      ]
+    },
+    {
+      "id": "sci-433",
+      "text": "Mass extinctions in the fossil record include end-Permian and end-Cretaceous events; volcanic and impact hypotheses compete with multi-causal stressors. Standard references and survey articles routinely present this material.",
+      "confidence": 0.86,
+      "tags": [
+        "geology",
+        "paleontology",
+        "extinction"
+      ]
+    },
+    {
+      "id": "sci-434",
+      "text": "Lahar mudflows mobilize volcanic ash and debris with water; they can bury valleys far from vents and pose major volcanic hazards to communities.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "volcanism",
+        "hazards"
+      ]
+    },
+    {
+      "id": "sci-435",
+      "text": "Calderas form when large magma chambers empty and roofs collapse; resurgent domes sometimes uplift after caldera-forming eruptions. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.89,
+      "tags": [
+        "earth",
+        "volcanism",
+        "geology"
+      ]
+    },
+    {
+      "id": "sci-436",
+      "text": "Liquefaction during shaking can fluidize saturated sands, damaging foundations; mapping susceptibility guides earthquake engineering codes. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "seismology",
+        "engineering"
+      ]
+    },
+    {
+      "id": "sci-437",
+      "text": "The Beaufort Gyre circulates freshwater and sea ice in the Arctic Ocean; freshwater export influences North Atlantic salinity and convection.",
+      "confidence": 0.87,
+      "tags": [
+        "earth",
+        "ocean",
+        "arctic"
+      ]
+    },
+    {
+      "id": "sci-438",
+      "text": "Monsoon circulations reverse seasonally as land heats faster than ocean; South Asian agriculture depends on predictable summer monsoon rainfall. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "climate",
+        "monsoon"
+      ]
+    },
+    {
+      "id": "sci-439",
+      "text": "Hadley cells drive trade winds and subtropical deserts; ascending branches near the equator and descending branches near subtropical highs shape rainfall belts.",
+      "confidence": 0.89,
+      "tags": [
+        "earth",
+        "climate",
+        "circulation"
+      ]
+    },
+    {
+      "id": "sci-440",
+      "text": "Orographic lifting cools moist air on windward slopes, enhancing precipitation; rain shadows create arid leeward regions on many mountain ranges.",
+      "confidence": 0.91,
+      "tags": [
+        "earth",
+        "weather",
+        "orography"
+      ]
+    },
+    {
+      "id": "sci-441",
+      "text": "Vaccines train adaptive immunity using antigens, mRNA, or attenuated pathogens; herd immunity reduces transmission when many individuals are immune. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "medicine",
+        "vaccines",
+        "immunology"
+      ]
+    },
+    {
+      "id": "sci-442",
+      "text": "Adjuvants enhance vaccine responses by boosting innate activation and antigen presentation; alum and lipid formulations are common platforms. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.89,
+      "tags": [
+        "medicine",
+        "vaccines",
+        "immunology"
+      ]
+    },
+    {
+      "id": "sci-443",
+      "text": "Monoclonal antibodies are engineered to bind single epitopes; they treat cancers and autoimmune diseases by blocking receptors or recruiting immune effectors.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "antibodies",
+        "therapy"
+      ]
+    },
+    {
+      "id": "sci-444",
+      "text": "DNA mismatch repair corrects replication errors; Lynch syndrome mutations increase colorectal cancer risk by impairing repair fidelity. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.89,
+      "tags": [
+        "medicine",
+        "dna-repair",
+        "cancer"
+      ]
+    },
+    {
+      "id": "sci-445",
+      "text": "Homologous recombination repairs double-strand breaks using sister chromatid templates; BRCA mutations impair repair and sensitize to certain therapies. Standard references and survey articles routinely present this material.",
+      "confidence": 0.88,
+      "tags": [
+        "medicine",
+        "genetics",
+        "cancer"
+      ]
+    },
+    {
+      "id": "sci-446",
+      "text": "Nucleotide excision repair removes bulky DNA lesions caused by UV light; xeroderma pigmentosum patients suffer sun sensitivity and cancer risk.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "dna-repair",
+        "dermatology"
+      ]
+    },
+    {
+      "id": "sci-447",
+      "text": "Base excision repair handles small damaged bases; DNA glycosylases initiate removal before gap filling by polymerases. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.89,
+      "tags": [
+        "medicine",
+        "dna-repair",
+        "biochemistry"
+      ]
+    },
+    {
+      "id": "sci-448",
+      "text": "Hallmarks of cancer include sustained proliferation, evading growth suppressors, resisting cell death, replicative immortality, angiogenesis, invasion, genome instability, and inflammation.",
+      "confidence": 0.88,
+      "tags": [
+        "medicine",
+        "cancer",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-449",
+      "text": "Immune checkpoint inhibitors block PD-1/PD-L1 or CTLA-4 to unleash T cells against tumors; immune-related adverse events can affect many organs.",
+      "confidence": 0.87,
+      "tags": [
+        "medicine",
+        "oncology",
+        "immunotherapy"
+      ]
+    },
+    {
+      "id": "sci-450",
+      "text": "Pharmacokinetics describes absorption, distribution, metabolism, and excretion; half-life and clearance determine dosing intervals. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.92,
+      "tags": [
+        "medicine",
+        "pharmacology",
+        "pk"
+      ]
+    },
+    {
+      "id": "sci-451",
+      "text": "Pharmacodynamics studies drug effects on receptors and pathways; efficacy and potency differ in dose–response relationships. Standard references and survey articles routinely present this material.",
+      "confidence": 0.91,
+      "tags": [
+        "medicine",
+        "pharmacology",
+        "pd"
+      ]
+    },
+    {
+      "id": "sci-452",
+      "text": "Cytochrome P450 enzymes oxidize many drugs in the liver; genetic polymorphisms and inhibitors cause clinically important interactions. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "pharmacology",
+        "metabolism"
+      ]
+    },
+    {
+      "id": "sci-453",
+      "text": "Therapeutic index compares toxic dose to effective dose; narrow-index drugs like digoxin require careful monitoring. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "medicine",
+        "pharmacology",
+        "safety"
+      ]
+    },
+    {
+      "id": "sci-454",
+      "text": "Randomized controlled trials reduce confounding via random allocation; blinding and placebo controls reduce bias in outcome assessment. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.93,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "methods"
+      ]
+    },
+    {
+      "id": "sci-455",
+      "text": "Basic reproduction number R0 is average secondary cases in a fully susceptible population; effective Re depends on immunity and behavior.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "infection"
+      ]
+    },
+    {
+      "id": "sci-456",
+      "text": "Herd immunity threshold depends on R0; higher transmissibility requires larger immune fractions to interrupt sustained transmission. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.88,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "immunity"
+      ]
+    },
+    {
+      "id": "sci-457",
+      "text": "Case fatality rate differs from infection fatality rate; undercounting mild cases biases apparent fatality estimates. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "statistics"
+      ]
+    },
+    {
+      "id": "sci-458",
+      "text": "Contact tracing identifies exposed individuals to interrupt transmission; digital tools raise privacy trade-offs during outbreaks. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.87,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "public-health"
+      ]
+    },
+    {
+      "id": "sci-459",
+      "text": "Antibiotic stewardship promotes appropriate prescribing to reduce resistance; resistance genes spread via plasmids and environmental reservoirs. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "microbiology",
+        "stewardship"
+      ]
+    },
+    {
+      "id": "sci-460",
+      "text": "Hypertension is chronic high blood pressure; renin–angiotensin–aldosterone system modulators are common pharmacologic interventions. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.91,
+      "tags": [
+        "medicine",
+        "cardiology",
+        "physiology"
+      ]
+    },
+    {
+      "id": "sci-461",
+      "text": "Type 2 diabetes involves insulin resistance and relative insulin deficiency; HbA1c reflects average glucose over months. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.91,
+      "tags": [
+        "medicine",
+        "endocrinology",
+        "diabetes"
+      ]
+    },
+    {
+      "id": "sci-462",
+      "text": "Atherosclerosis is lipid-driven plaque in arteries; rupture triggers thrombosis causing myocardial infarction and stroke. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "medicine",
+        "cardiology",
+        "pathology"
+      ]
+    },
+    {
+      "id": "sci-463",
+      "text": "Sepsis is dysregulated host response to infection; early fluids and antibiotics improve outcomes, but organ failure remains a major mortality driver.",
+      "confidence": 0.89,
+      "tags": [
+        "medicine",
+        "critical-care",
+        "infection"
+      ]
+    },
+    {
+      "id": "sci-464",
+      "text": "Prodrugs are inactive precursors metabolized into active drugs, improving absorption or targeting tissues; many antivirals and chemotherapy agents use this strategy.",
+      "confidence": 0.89,
+      "tags": [
+        "medicine",
+        "pharmacology",
+        "design"
+      ]
+    },
+    {
+      "id": "sci-465",
+      "text": "Placebo effects combine expectation, conditioning, and care context; randomized trials use placebo arms to separate drug-specific effects from non-specific relief.",
+      "confidence": 0.88,
+      "tags": [
+        "medicine",
+        "trials",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "sci-466",
+      "text": "Screening programs trade earlier detection against overdiagnosis; lead-time bias can inflate apparent survival even without changing disease course. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.87,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "screening"
+      ]
+    },
+    {
+      "id": "sci-467",
+      "text": "Odds ratios approximate relative risks for rare outcomes but diverge for common events; careful interpretation is needed in case-control studies.",
+      "confidence": 0.88,
+      "tags": [
+        "medicine",
+        "epidemiology",
+        "statistics"
+      ]
+    },
+    {
+      "id": "sci-468",
+      "text": "Stem cell transplants replace hematopoietic systems in some leukemias; graft-versus-host disease arises when donor immune cells attack host tissues. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.88,
+      "tags": [
+        "medicine",
+        "oncology",
+        "transplant"
+      ]
+    },
+    {
+      "id": "sci-469",
+      "text": "Gene therapy delivers functional genes using viral vectors; immune responses to vectors and insertional mutagenesis are key safety considerations. Standard references and survey articles routinely present this material.",
+      "confidence": 0.87,
+      "tags": [
+        "medicine",
+        "genetics",
+        "therapy"
+      ]
+    },
+    {
+      "id": "sci-470",
+      "text": "Hippocrates emphasized natural causes and clinical observation; while many ancient ideas were wrong, systematic recording advanced medicine. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "history",
+        "medicine"
+      ]
+    },
+    {
+      "id": "sci-471",
+      "text": "The scientific method combines hypotheses, controlled experiments, and statistical inference; falsifiability distinguishes scientific claims from unfalsifiable assertions. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.9,
+      "tags": [
+        "science",
+        "method",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "sci-472",
+      "text": "Peer review evaluates manuscripts before publication; it improves quality but can miss errors, bias, or fraud, so replication remains essential.",
+      "confidence": 0.89,
+      "tags": [
+        "science",
+        "method",
+        "publishing"
+      ]
+    },
+    {
+      "id": "sci-473",
+      "text": "Preprints disseminate findings before peer review, accelerating communication during crises; readers must assess credibility independently. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "publishing",
+        "open-science"
+      ]
+    },
+    {
+      "id": "sci-474",
+      "text": "The International System of Units defines seven base quantities including meter, kilogram, second, ampere, kelvin, mole, and candela with fixed constants.",
+      "confidence": 0.94,
+      "tags": [
+        "science",
+        "units",
+        "si"
+      ]
+    },
+    {
+      "id": "sci-475",
+      "text": "SI prefixes from kilo to pico scale units by powers of ten; consistency reduces arithmetic errors in scientific communication. Standard references and survey articles routinely present this material.",
+      "confidence": 0.93,
+      "tags": [
+        "science",
+        "units",
+        "measurement"
+      ]
+    },
+    {
+      "id": "sci-476",
+      "text": "Dimensional analysis checks equations by matching units; it can derive scaling laws without explicit detailed modeling. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.92,
+      "tags": [
+        "science",
+        "method",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-477",
+      "text": "Significant figures communicate measurement precision; rules for multiplication and addition preserve appropriate uncertainty in reported results. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.91,
+      "tags": [
+        "science",
+        "method",
+        "statistics"
+      ]
+    },
+    {
+      "id": "sci-478",
+      "text": "Galileo's inclined-plane experiments and telescopic observations challenged Aristotelian physics; emphasis on quantitative measurement became central. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "history",
+        "experiments"
+      ]
+    },
+    {
+      "id": "sci-479",
+      "text": "Newton's prism experiments showed sunlight contains a spectrum of colors; dispersion arises from wavelength-dependent refractive index in glass. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.91,
+      "tags": [
+        "science",
+        "history",
+        "optics"
+      ]
+    },
+    {
+      "id": "sci-480",
+      "text": "The Michelson–Morley experiment found no detectable ether wind for light, motivating Lorentz transformations and Einstein's special relativity. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.9,
+      "tags": [
+        "science",
+        "history",
+        "relativity"
+      ]
+    },
+    {
+      "id": "sci-481",
+      "text": "Rutherford scattering revealed compact positively charged nuclei; gold foil experiments disproved the plum pudding atomic model. Standard references and survey articles routinely present this material.",
+      "confidence": 0.92,
+      "tags": [
+        "science",
+        "history",
+        "atomic"
+      ]
+    },
+    {
+      "id": "sci-482",
+      "text": "The photoelectric effect experiments by Lenard and Hertz motivated Einstein's light quanta paper; Millikan later measured electron charge carefully. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.89,
+      "tags": [
+        "science",
+        "history",
+        "quantum"
+      ]
+    },
+    {
+      "id": "sci-483",
+      "text": "The double-slit experiment demonstrates interference for electrons and photons; which-path information can destroy interference patterns. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.92,
+      "tags": [
+        "science",
+        "experiments",
+        "quantum"
+      ]
+    },
+    {
+      "id": "sci-484",
+      "text": "The Nobel Prize in Physics has recognized discoveries from X-rays to gravitational waves; economics and peace prizes differ in selection criteria.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "nobel",
+        "history"
+      ]
+    },
+    {
+      "id": "sci-485",
+      "text": "Barbara McClintock won a Nobel for transposable elements in maize; her work highlighted mobile genetic elements before molecular cloning tools.",
+      "confidence": 0.89,
+      "tags": [
+        "science",
+        "nobel",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-486",
+      "text": "Katalin Karikó and Drew Weissman contributed to mRNA vaccine nucleoside modifications that reduce innate immune activation; this enabled rapid COVID-19 vaccines.",
+      "confidence": 0.87,
+      "tags": [
+        "science",
+        "nobel",
+        "medicine"
+      ]
+    },
+    {
+      "id": "sci-487",
+      "text": "The Human Genome Project produced a reference sequence; later sequencing costs dropped orders of magnitude, enabling precision medicine. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "science",
+        "genomics",
+        "history"
+      ]
+    },
+    {
+      "id": "sci-488",
+      "text": "CRISPR-Cas9 earned Nobel recognition for programmable genome editing; off-target effects and delivery remain active engineering challenges. Introductory courses and technical surveys commonly include this content.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "nobel",
+        "biotechnology"
+      ]
+    },
+    {
+      "id": "sci-489",
+      "text": "Open science initiatives share data, code, and protocols; reproducibility crises in psychology and biomedicine spurred preregistration and standards. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.86,
+      "tags": [
+        "science",
+        "method",
+        "reproducibility"
+      ]
+    },
+    {
+      "id": "sci-490",
+      "text": "Meta-analyses aggregate studies to estimate effect sizes; heterogeneity and publication bias must be assessed to avoid misleading conclusions. This background is summarized consistently across curricula and review literature.",
+      "confidence": 0.89,
+      "tags": [
+        "science",
+        "statistics",
+        "meta-analysis"
+      ]
+    },
+    {
+      "id": "sci-491",
+      "text": "Bayesian inference updates probabilities with evidence; priors and likelihoods matter, especially in low-data regimes. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "statistics",
+        "bayesian"
+      ]
+    },
+    {
+      "id": "sci-492",
+      "text": "Occam's razor favors simpler models among those fitting data, though simplicity must be defined carefully in machine learning and physics.",
+      "confidence": 0.86,
+      "tags": [
+        "science",
+        "method",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "sci-493",
+      "text": "Control groups isolate treatment effects; randomization balances unmeasured confounders in expectation, strengthening causal inference. Standard references and survey articles routinely present this material.",
+      "confidence": 0.9,
+      "tags": [
+        "science",
+        "method",
+        "causality"
+      ]
+    },
+    {
+      "id": "sci-494",
+      "text": "Laboratory notebooks record protocols, raw data, and observations; they are legal and scientific evidence in patent disputes and misconduct investigations.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "method",
+        "integrity"
+      ]
+    },
+    {
+      "id": "sci-495",
+      "text": "Citizen science projects crowdsource data collection across astronomy and ecology; quality control and sampling bias require careful design. Textbooks and review papers treat this as established background knowledge.",
+      "confidence": 0.87,
+      "tags": [
+        "science",
+        "method",
+        "citizen-science"
+      ]
+    },
+    {
+      "id": "sci-496",
+      "text": "The Cavendish experiment measured the gravitational constant using torsion balances, weighing Earth's average density and linking laboratory scales to planetary masses.",
+      "confidence": 0.9,
+      "tags": [
+        "science",
+        "history",
+        "experiments"
+      ]
+    },
+    {
+      "id": "sci-497",
+      "text": "Rosalind Franklin's diffraction data informed DNA structure; credit controversies highlight how collaboration, communication, and social context shape discovery narratives. Educators and reviewers frequently cite this relationship without controversy.",
+      "confidence": 0.87,
+      "tags": [
+        "science",
+        "history",
+        "genetics"
+      ]
+    },
+    {
+      "id": "sci-498",
+      "text": "The 2017 observation of neutron-star merger GW170817 across gravitational and electromagnetic channels marked a milestone in multi-messenger astronomy. These ideas appear widely in university textbooks and topical reviews.",
+      "confidence": 0.89,
+      "tags": [
+        "science",
+        "history",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "sci-499",
+      "text": "Confidence intervals express uncertainty from sampling variability; they are not probabilities that a parameter lies inside a fixed interval after data are observed.",
+      "confidence": 0.88,
+      "tags": [
+        "science",
+        "statistics",
+        "inference"
+      ]
+    },
+    {
+      "id": "sci-500",
+      "text": "Null hypothesis significance testing can reject hypotheses but does not quantify evidence strength alone; effect sizes and Bayesian analyses add interpretive value.",
+      "confidence": 0.86,
+      "tags": [
+        "science",
+        "statistics",
+        "method"
+      ]
+    }
+  ]
+}

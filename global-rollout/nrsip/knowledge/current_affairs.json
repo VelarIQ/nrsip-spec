@@ -1,0 +1,2883 @@
+{
+  "domain": "current_affairs",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "curr-001",
+      "text": "Donald Trump has served as president of United States since his second term in January 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "united-states"
+      ]
+    },
+    {
+      "id": "curr-002",
+      "text": "JD Vance has served as vice president of United States since January 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "united-states"
+      ]
+    },
+    {
+      "id": "curr-003",
+      "text": "Emmanuel Macron has served as president of France since May 2017.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "france"
+      ]
+    },
+    {
+      "id": "curr-004",
+      "text": "Vladimir Putin has served as president of Russia since his current term in May 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "russia"
+      ]
+    },
+    {
+      "id": "curr-005",
+      "text": "Mikhail Mishustin has served as prime minister of Russia since January 2020.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "russia"
+      ]
+    },
+    {
+      "id": "curr-006",
+      "text": "Xi Jinping has served as president (paramount leader) of China since his role as General Secretary in November 2012.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "china"
+      ]
+    },
+    {
+      "id": "curr-007",
+      "text": "Li Qiang has served as premier of China since March 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "china"
+      ]
+    },
+    {
+      "id": "curr-008",
+      "text": "Keir Starmer has served as prime minister of United Kingdom since July 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "united-kingdom"
+      ]
+    },
+    {
+      "id": "curr-009",
+      "text": "King Charles III has served as monarch of United Kingdom since September 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "united-kingdom"
+      ]
+    },
+    {
+      "id": "curr-010",
+      "text": "Friedrich Merz has served as chancellor of Germany since May 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "germany"
+      ]
+    },
+    {
+      "id": "curr-011",
+      "text": "Frank-Walter Steinmeier has served as president of Germany since March 2017.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "germany"
+      ]
+    },
+    {
+      "id": "curr-012",
+      "text": "Giorgia Meloni has served as prime minister of Italy since October 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "italy"
+      ]
+    },
+    {
+      "id": "curr-013",
+      "text": "Sergio Mattarella has served as president of Italy since February 2015.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "italy"
+      ]
+    },
+    {
+      "id": "curr-014",
+      "text": "Pedro Sánchez has served as prime minister of Spain since June 2018.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "spain"
+      ]
+    },
+    {
+      "id": "curr-015",
+      "text": "King Felipe VI has served as monarch of Spain since June 2014.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "spain"
+      ]
+    },
+    {
+      "id": "curr-016",
+      "text": "Mark Carney has served as prime minister of Canada since March 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "canada"
+      ]
+    },
+    {
+      "id": "curr-017",
+      "text": "Anthony Albanese has served as prime minister of Australia since May 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "australia"
+      ]
+    },
+    {
+      "id": "curr-018",
+      "text": "Christopher Luxon has served as prime minister of New Zealand since November 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "curr-019",
+      "text": "Narendra Modi has served as prime minister of India since May 2014.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "india"
+      ]
+    },
+    {
+      "id": "curr-020",
+      "text": "Droupadi Murmu has served as president of India since July 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "india"
+      ]
+    },
+    {
+      "id": "curr-021",
+      "text": "Shigeru Ishiba has served as prime minister of Japan since October 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "japan"
+      ]
+    },
+    {
+      "id": "curr-022",
+      "text": "Emperor Naruhito has served as emperor of Japan since May 2019.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "japan"
+      ]
+    },
+    {
+      "id": "curr-023",
+      "text": "Lee Jae-myung has served as president of South Korea since June 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "south-korea"
+      ]
+    },
+    {
+      "id": "curr-024",
+      "text": "Shehbaz Sharif has served as prime minister of Pakistan since March 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "pakistan"
+      ]
+    },
+    {
+      "id": "curr-025",
+      "text": "Muhammad Yunus has served as prime minister of Bangladesh since August 2024 as chief adviser.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "curr-026",
+      "text": "Prabowo Subianto has served as president of Indonesia since October 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "indonesia"
+      ]
+    },
+    {
+      "id": "curr-027",
+      "text": "Anwar Ibrahim has served as prime minister of Malaysia since November 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "malaysia"
+      ]
+    },
+    {
+      "id": "curr-028",
+      "text": "Paetongtarn Shinawatra has served as prime minister of Thailand since August 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "thailand"
+      ]
+    },
+    {
+      "id": "curr-029",
+      "text": "Lawrence Wong has served as prime minister of Singapore since May 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "singapore"
+      ]
+    },
+    {
+      "id": "curr-030",
+      "text": "Pham Minh Chinh has served as prime minister of Vietnam since April 2021.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "vietnam"
+      ]
+    },
+    {
+      "id": "curr-031",
+      "text": "Ferdinand Marcos Jr. has served as president of Philippines since June 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "philippines"
+      ]
+    },
+    {
+      "id": "curr-032",
+      "text": "Abdel Fattah el-Sisi has served as president of Egypt since June 2014.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "egypt"
+      ]
+    },
+    {
+      "id": "curr-033",
+      "text": "Cyril Ramaphosa has served as president of South Africa since February 2018.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "curr-034",
+      "text": "Bola Tinubu has served as president of Nigeria since May 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "nigeria"
+      ]
+    },
+    {
+      "id": "curr-035",
+      "text": "Abiy Ahmed has served as prime minister of Ethiopia since April 2018.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "ethiopia"
+      ]
+    },
+    {
+      "id": "curr-036",
+      "text": "William Ruto has served as president of Kenya since September 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "kenya"
+      ]
+    },
+    {
+      "id": "curr-037",
+      "text": "Claudia Sheinbaum has served as president of Mexico since October 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "mexico"
+      ]
+    },
+    {
+      "id": "curr-038",
+      "text": "Luiz Inácio Lula da Silva has served as president of Brazil since January 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "brazil"
+      ]
+    },
+    {
+      "id": "curr-039",
+      "text": "Javier Milei has served as president of Argentina since December 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "argentina"
+      ]
+    },
+    {
+      "id": "curr-040",
+      "text": "Gabriel Boric has served as president of Chile since March 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "chile"
+      ]
+    },
+    {
+      "id": "curr-041",
+      "text": "Gustavo Petro has served as president of Colombia since August 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "colombia"
+      ]
+    },
+    {
+      "id": "curr-042",
+      "text": "Dina Boluarte has served as president of Peru since December 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "peru"
+      ]
+    },
+    {
+      "id": "curr-043",
+      "text": "Nicolás Maduro has served as president of Venezuela since April 2013.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "venezuela"
+      ]
+    },
+    {
+      "id": "curr-044",
+      "text": "Volodymyr Zelenskyy has served as president of Ukraine since May 2019.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "ukraine"
+      ]
+    },
+    {
+      "id": "curr-045",
+      "text": "Recep Tayyip Erdoğan has served as president of Turkey since August 2014 (became president after years as PM).",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "turkey"
+      ]
+    },
+    {
+      "id": "curr-046",
+      "text": "Ali Khamenei has served as supreme leader of Iran since June 1989.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "iran"
+      ]
+    },
+    {
+      "id": "curr-047",
+      "text": "Masoud Pezeshkian has served as president of Iran since July 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "iran"
+      ]
+    },
+    {
+      "id": "curr-048",
+      "text": "Mohammed bin Salman has served as crown prince and PM of Saudi Arabia since his role as crown prince in June 2017.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "curr-049",
+      "text": "King Salman bin Abdulaziz has served as king of Saudi Arabia since January 2015.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "curr-050",
+      "text": "Mohammed bin Zayed Al Nahyan has served as president of United Arab Emirates since May 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "united-arab-emirates"
+      ]
+    },
+    {
+      "id": "curr-051",
+      "text": "Benjamin Netanyahu has served as prime minister of Israel since his current term in December 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "israel"
+      ]
+    },
+    {
+      "id": "curr-052",
+      "text": "Isaac Herzog has served as president of Israel since July 2021.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "israel"
+      ]
+    },
+    {
+      "id": "curr-053",
+      "text": "Sheikh Tamim bin Hamad Al Thani has served as emir of Qatar since June 2013.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "qatar"
+      ]
+    },
+    {
+      "id": "curr-054",
+      "text": "Kim Jong Un has served as supreme leader of North Korea since December 2011.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "north-korea"
+      ]
+    },
+    {
+      "id": "curr-055",
+      "text": "Miguel Díaz-Canel has served as president of Cuba since April 2018.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "cuba"
+      ]
+    },
+    {
+      "id": "curr-056",
+      "text": "Alexander Lukashenko has served as president of Belarus since July 1994.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "belarus"
+      ]
+    },
+    {
+      "id": "curr-057",
+      "text": "King Carl XVI Gustaf has served as monarch of Sweden since September 1973.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "sweden"
+      ]
+    },
+    {
+      "id": "curr-058",
+      "text": "King Harald V has served as monarch of Norway since January 1991.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "norway"
+      ]
+    },
+    {
+      "id": "curr-059",
+      "text": "King Frederik X has served as monarch of Denmark since January 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "denmark"
+      ]
+    },
+    {
+      "id": "curr-060",
+      "text": "King Willem-Alexander has served as monarch of Netherlands since April 2013.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "netherlands"
+      ]
+    },
+    {
+      "id": "curr-061",
+      "text": "King Philippe has served as monarch of Belgium since July 2013.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "belgium"
+      ]
+    },
+    {
+      "id": "curr-062",
+      "text": "Pope Leo XIV has served as pope of Vatican City since May 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "vatican-city"
+      ]
+    },
+    {
+      "id": "curr-063",
+      "text": "Ursula von der Leyen has served as president of European Commission since December 2019.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "european-commission"
+      ]
+    },
+    {
+      "id": "curr-064",
+      "text": "António Costa has served as president of European Council since December 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "european-council"
+      ]
+    },
+    {
+      "id": "curr-065",
+      "text": "António Guterres has served as secretary general of United Nations since January 2017.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "united-nations"
+      ]
+    },
+    {
+      "id": "curr-066",
+      "text": "Mark Rutte has served as secretary general of NATO since October 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "nato"
+      ]
+    },
+    {
+      "id": "curr-067",
+      "text": "Tedros Adhanom Ghebreyesus has served as director general of World Health Organization since July 2017.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "world-health-organization"
+      ]
+    },
+    {
+      "id": "curr-068",
+      "text": "Kristalina Georgieva has served as managing director of International Monetary Fund since October 2019.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "international-monetary-fund"
+      ]
+    },
+    {
+      "id": "curr-069",
+      "text": "Ajay Banga has served as president of World Bank since June 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "world-bank"
+      ]
+    },
+    {
+      "id": "curr-070",
+      "text": "Ngozi Okonjo-Iweala has served as director general of World Trade Organization since March 2021.",
+      "confidence": 0.9,
+      "tags": [
+        "leader",
+        "head-of-state",
+        "world-trade-organization"
+      ]
+    },
+    {
+      "id": "curr-071",
+      "text": "The United Nations was founded on October 24, 1945 and currently has 193 member states.",
+      "confidence": 0.9,
+      "tags": [
+        "un",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-072",
+      "text": "The UN Security Council has 15 members, including 5 permanent veto-wielding members (US, UK, France, Russia, China).",
+      "confidence": 0.9,
+      "tags": [
+        "un",
+        "unsc",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-073",
+      "text": "The UN General Assembly is composed of all 193 UN member states, each with one vote.",
+      "confidence": 0.9,
+      "tags": [
+        "un",
+        "general-assembly",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-074",
+      "text": "The UN headquarters is located in New York City.",
+      "confidence": 0.9,
+      "tags": [
+        "un",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-075",
+      "text": "NATO was established on April 4, 1949 and has 32 member states as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "nato",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-076",
+      "text": "NATO members include the United States, Canada, the United Kingdom, France, Germany, Italy, Spain, Turkey, Poland, Netherlands, Belgium, Norway, Denmark, Greece, Portugal, Czech Republic, Hungary, Romania, Bulgaria, Slovakia, Slovenia, Estonia, Latvia, Lithuania, Croatia, Albania, Montenegro, North Macedonia, Iceland, Luxembourg, Finland, and Sweden.",
+      "confidence": 0.9,
+      "tags": [
+        "nato",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-077",
+      "text": "Finland joined NATO on April 4, 2023, becoming its 31st member.",
+      "confidence": 0.9,
+      "tags": [
+        "nato",
+        "finland",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-078",
+      "text": "Sweden joined NATO on March 7, 2024, becoming its 32nd member.",
+      "confidence": 0.9,
+      "tags": [
+        "nato",
+        "sweden",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-079",
+      "text": "NATO headquarters is located in Brussels, Belgium.",
+      "confidence": 0.9,
+      "tags": [
+        "nato",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-080",
+      "text": "The European Union has 27 member states following the United Kingdom's departure on January 31, 2020.",
+      "confidence": 0.9,
+      "tags": [
+        "eu",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-081",
+      "text": "The euro is the official currency of 20 EU member states forming the eurozone as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "eu",
+        "eurozone",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-082",
+      "text": "Croatia became the 20th eurozone member on January 1, 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "eu",
+        "eurozone",
+        "croatia",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-083",
+      "text": "EU institutions include the European Commission (Brussels), European Parliament (Strasbourg/Brussels), Council of the EU, and European Council.",
+      "confidence": 0.9,
+      "tags": [
+        "eu",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-084",
+      "text": "The G7 consists of Canada, France, Germany, Italy, Japan, the United Kingdom, and the United States.",
+      "confidence": 0.9,
+      "tags": [
+        "g7",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-085",
+      "text": "The G20 includes 19 countries plus the European Union and the African Union (added 2023).",
+      "confidence": 0.9,
+      "tags": [
+        "g20",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-086",
+      "text": "BRICS originally referred to Brazil, Russia, India, China, and South Africa; in 2024 it expanded to include Egypt, Ethiopia, Iran, and the UAE.",
+      "confidence": 0.9,
+      "tags": [
+        "brics",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-087",
+      "text": "The African Union has 55 member states (54 countries plus the disputed Sahrawi Arab Democratic Republic).",
+      "confidence": 0.9,
+      "tags": [
+        "african-union",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-088",
+      "text": "ASEAN (Association of Southeast Asian Nations) has 10 member states: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, and Vietnam.",
+      "confidence": 0.9,
+      "tags": [
+        "asean",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-089",
+      "text": "MERCOSUR is a South American trade bloc with full members Argentina, Brazil, Paraguay, Uruguay, and Bolivia (acceded 2024).",
+      "confidence": 0.9,
+      "tags": [
+        "mercosur",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-090",
+      "text": "OPEC has 12 member states as of 2024, including Saudi Arabia, Iraq, Iran, Kuwait, UAE, Venezuela, Algeria, Nigeria, Libya, Gabon, Equatorial Guinea, and the Republic of Congo.",
+      "confidence": 0.9,
+      "tags": [
+        "opec",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-091",
+      "text": "OPEC+ adds 10 non-OPEC oil producers including Russia, Mexico, Kazakhstan, and Oman.",
+      "confidence": 0.9,
+      "tags": [
+        "opec-plus",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-092",
+      "text": "The Commonwealth of Nations comprises 56 member states, mostly former British territories.",
+      "confidence": 0.9,
+      "tags": [
+        "commonwealth",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-093",
+      "text": "The World Trade Organization (WTO) was established on January 1, 1995 and has 164 member states as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "wto",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-094",
+      "text": "The International Monetary Fund (IMF) has 190 member countries.",
+      "confidence": 0.9,
+      "tags": [
+        "imf",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-095",
+      "text": "The World Bank Group consists of five institutions including IBRD and IDA, with 189 member countries.",
+      "confidence": 0.9,
+      "tags": [
+        "world-bank",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-096",
+      "text": "The Organisation for Economic Co-operation and Development (OECD) has 38 member countries as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "oecd",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-097",
+      "text": "The Shanghai Cooperation Organisation (SCO) has 9 full members: China, Russia, India, Pakistan, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, and Iran.",
+      "confidence": 0.9,
+      "tags": [
+        "sco",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-098",
+      "text": "The Arab League has 22 member states.",
+      "confidence": 0.9,
+      "tags": [
+        "arab-league",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-099",
+      "text": "The Organization of Islamic Cooperation has 57 member states.",
+      "confidence": 0.9,
+      "tags": [
+        "oic",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-100",
+      "text": "The Council of Europe has 46 member states (Russia was expelled in March 2022).",
+      "confidence": 0.9,
+      "tags": [
+        "council-of-europe",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-101",
+      "text": "The European Court of Human Rights sits in Strasbourg, France.",
+      "confidence": 0.9,
+      "tags": [
+        "echr",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-102",
+      "text": "The International Court of Justice is located in The Hague, Netherlands.",
+      "confidence": 0.9,
+      "tags": [
+        "icj",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-103",
+      "text": "The International Criminal Court is also based in The Hague and has 124 state parties as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "icc",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-104",
+      "text": "The Organization of American States (OAS) has 35 member states in the Americas.",
+      "confidence": 0.9,
+      "tags": [
+        "oas",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-105",
+      "text": "The Pacific Islands Forum has 18 member states across Oceania.",
+      "confidence": 0.9,
+      "tags": [
+        "pif",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-106",
+      "text": "The Caribbean Community (CARICOM) has 15 member states.",
+      "confidence": 0.9,
+      "tags": [
+        "caricom",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-107",
+      "text": "The Gulf Cooperation Council (GCC) comprises Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, and Oman.",
+      "confidence": 0.9,
+      "tags": [
+        "gcc",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-108",
+      "text": "UNESCO has 194 member states as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "unesco",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-109",
+      "text": "The Organisation for the Prohibition of Chemical Weapons (OPCW) is based in The Hague.",
+      "confidence": 0.9,
+      "tags": [
+        "opcw",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-110",
+      "text": "The International Atomic Energy Agency (IAEA) is headquartered in Vienna, Austria.",
+      "confidence": 0.9,
+      "tags": [
+        "iaea",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-111",
+      "text": "The World Economic Forum holds its annual meeting in Davos, Switzerland.",
+      "confidence": 0.9,
+      "tags": [
+        "wef",
+        "davos",
+        "organization"
+      ]
+    },
+    {
+      "id": "curr-112",
+      "text": "Apple Inc. had a market capitalization of approximately $3.7 trillion as of late 2024, making it among the most valuable public companies in history.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "apple",
+        "market-cap",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-113",
+      "text": "Microsoft had a market capitalization of approximately $3.3 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "microsoft",
+        "market-cap",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-114",
+      "text": "NVIDIA's market capitalization surged to about $3.4 trillion in late 2024 amid the AI boom.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "nvidia",
+        "market-cap",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-115",
+      "text": "Alphabet (Google) had a market capitalization of approximately $2.3 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "alphabet",
+        "google",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-116",
+      "text": "Amazon had a market capitalization of approximately $2.4 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "amazon",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-117",
+      "text": "Saudi Aramco had a market capitalization of approximately $1.8 trillion as of late 2024, making it the world's most valuable oil company.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "aramco",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-118",
+      "text": "Meta Platforms (Facebook) had a market capitalization of approximately $1.5 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "meta",
+        "facebook",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-119",
+      "text": "Berkshire Hathaway had a market capitalization of approximately $1.0 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "berkshire-hathaway",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-120",
+      "text": "Tesla had a market capitalization of approximately $1.0 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "tesla",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-121",
+      "text": "TSMC (Taiwan Semiconductor) had a market capitalization of approximately $1.0 trillion as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "tsmc",
+        "taiwan",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-122",
+      "text": "Eli Lilly was the largest pharmaceutical company by market cap in 2024, exceeding $700 billion.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "eli-lilly",
+        "pharmaceutical",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-123",
+      "text": "Visa, Mastercard, and JPMorgan Chase are among the largest US financial companies by market cap as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-124",
+      "text": "ExxonMobil and Chevron are the largest US-listed oil and gas companies by market cap as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "exxon",
+        "chevron",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-125",
+      "text": "Walmart had revenue of approximately $648 billion in fiscal year 2024, making it the world's largest company by revenue.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "walmart",
+        "revenue",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-126",
+      "text": "Amazon, ExxonMobil, Apple, and UnitedHealth Group rank among the top 10 US companies by revenue (2023).",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "fortune-500",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-127",
+      "text": "Toyota was the world's largest automaker by sales volume in 2023 with about 11.2 million vehicles.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "toyota",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-128",
+      "text": "BYD overtook Tesla as the world's largest electric-vehicle manufacturer by sales in late 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "byd",
+        "ev",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-129",
+      "text": "ICBC, China Construction Bank, Agricultural Bank of China, and Bank of China are the four largest banks by total assets as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "company",
+        "bank",
+        "china",
+        "business"
+      ]
+    },
+    {
+      "id": "curr-130",
+      "text": "The United States has the world's largest economy, with nominal GDP of approximately $29 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "us",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-131",
+      "text": "China has the world's second-largest economy, with nominal GDP of approximately $18.8 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "china",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-132",
+      "text": "Germany has the world's third-largest economy, with nominal GDP of approximately $4.6 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "germany",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-133",
+      "text": "Japan has the world's fourth-largest economy, with nominal GDP of approximately $4.1 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "japan",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-134",
+      "text": "India has the world's fifth-largest economy, with nominal GDP of approximately $3.9 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "india",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-135",
+      "text": "The United Kingdom is the world's sixth-largest economy with nominal GDP of approximately $3.6 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "uk",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-136",
+      "text": "France is the world's seventh-largest economy with nominal GDP of approximately $3.1 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "france",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-137",
+      "text": "Italy is the world's eighth-largest economy with nominal GDP of approximately $2.4 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "italy",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-138",
+      "text": "Brazil is the world's ninth-largest economy with nominal GDP of approximately $2.3 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "brazil",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-139",
+      "text": "Canada is the world's tenth-largest economy with nominal GDP of approximately $2.2 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "canada",
+        "gdp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-140",
+      "text": "Russia is the world's 11th-largest economy by nominal GDP at approximately $2.2 trillion in 2024 (and 4th by PPP).",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "russia",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-141",
+      "text": "Mexico's economy ranked 12th globally in 2024 with nominal GDP near $2 trillion.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "mexico",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-142",
+      "text": "Australia's economy ranked 14th globally in 2024 with nominal GDP near $1.7 trillion.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "australia",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-143",
+      "text": "South Korea ranked 13th globally with nominal GDP near $1.7 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "south-korea",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-144",
+      "text": "Spain's economy ranked 15th globally in 2024 with nominal GDP near $1.7 trillion.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "spain",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-145",
+      "text": "Indonesia's economy ranked 16th globally in 2024 with nominal GDP near $1.4 trillion.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "indonesia",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-146",
+      "text": "Saudi Arabia ranked 17th globally with nominal GDP near $1.1 trillion in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "saudi-arabia",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-147",
+      "text": "Turkey, Switzerland, and Poland complete the top 20 economies by nominal GDP in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "ranking",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-148",
+      "text": "China is the world's largest economy by purchasing power parity (PPP), surpassing the United States since 2014.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "china",
+        "ppp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-149",
+      "text": "By PPP the world's top economies in 2024 are China, the United States, India, Russia, and Japan.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "ppp",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-150",
+      "text": "The combined G7 economies account for roughly 30% of global GDP as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "g7",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-151",
+      "text": "The eurozone has a combined GDP of approximately $15 trillion as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "economy",
+        "eurozone",
+        "macro"
+      ]
+    },
+    {
+      "id": "curr-152",
+      "text": "India became the world's most populous country in 2023, surpassing China with about 1.43 billion people.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "india",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-153",
+      "text": "China remains the second most populous country with about 1.41 billion people in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "china",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-154",
+      "text": "The United States is the third most populous country with about 335 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "us",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-155",
+      "text": "Indonesia is the fourth most populous country with about 277 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "indonesia",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-156",
+      "text": "Pakistan is the fifth most populous country with about 240 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "pakistan",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-157",
+      "text": "Nigeria is the sixth most populous country with about 224 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "nigeria",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-158",
+      "text": "Brazil is the seventh most populous country with about 216 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "brazil",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-159",
+      "text": "Bangladesh is the eighth most populous country with about 173 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "bangladesh",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-160",
+      "text": "Russia is the ninth most populous country with about 144 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "russia",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-161",
+      "text": "Mexico is the tenth most populous country with about 128 million in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "mexico",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-162",
+      "text": "World population reached 8 billion on November 15, 2022 according to the United Nations.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "world",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-163",
+      "text": "Africa is projected to host more than half of global population growth between 2020 and 2050.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "africa",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-164",
+      "text": "Japan, Italy, and Germany are among the world's most aged populations as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "demographics",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-165",
+      "text": "Niger has the world's highest fertility rate at approximately 6.7 children per woman in 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "fertility",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-166",
+      "text": "South Korea has the world's lowest fertility rate, around 0.72 children per woman in 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "population",
+        "fertility",
+        "south-korea",
+        "demographics"
+      ]
+    },
+    {
+      "id": "curr-167",
+      "text": "The FIFA Men's World Cup has been won by Germany (2014), France (2018), and Argentina (2022).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "curr-168",
+      "text": "The FIFA Women's World Cup has been won by the United States (2015, 2019) and Spain (2023).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "womens-world-cup"
+      ]
+    },
+    {
+      "id": "curr-169",
+      "text": "The UEFA Champions League winners 2015–2024 include Barcelona (2015), Real Madrid (2016, 2017, 2018, 2022, 2024), Liverpool (2019), Bayern Munich (2020), Chelsea (2021), and Manchester City (2023).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "champions-league"
+      ]
+    },
+    {
+      "id": "curr-170",
+      "text": "The UEFA European Championship has been won by Portugal (2016), Italy (2020), and Spain (2024).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "uefa-euro"
+      ]
+    },
+    {
+      "id": "curr-171",
+      "text": "The Copa América has been won by Chile (2015, 2016 Centenario), Brazil (2019), and Argentina (2021, 2024).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "copa-america"
+      ]
+    },
+    {
+      "id": "curr-172",
+      "text": "The NBA Finals winners 2015–2024 include Golden State Warriors (2015, 2017, 2018, 2022), Cleveland Cavaliers (2016), Toronto Raptors (2019), Los Angeles Lakers (2020), Milwaukee Bucks (2021), Denver Nuggets (2023), and Boston Celtics (2024).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "nba"
+      ]
+    },
+    {
+      "id": "curr-173",
+      "text": "The Super Bowl winners 2015–2024 include New England Patriots (2015, 2017, 2019), Denver Broncos (2016), Philadelphia Eagles (2018), Kansas City Chiefs (2020, 2023, 2024), Tampa Bay Buccaneers (2021), Los Angeles Rams (2022).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "super-bowl",
+        "nfl"
+      ]
+    },
+    {
+      "id": "curr-174",
+      "text": "The MLB World Series winners 2015–2024 include Kansas City Royals (2015), Chicago Cubs (2016), Houston Astros (2017, 2022), Boston Red Sox (2018), Washington Nationals (2019), Los Angeles Dodgers (2020, 2024), Atlanta Braves (2021), and Texas Rangers (2023).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "mlb"
+      ]
+    },
+    {
+      "id": "curr-175",
+      "text": "The NHL Stanley Cup winners 2015–2024 include Chicago Blackhawks (2015), Pittsburgh Penguins (2016, 2017), Washington Capitals (2018), St. Louis Blues (2019), Tampa Bay Lightning (2020, 2021), Colorado Avalanche (2022), Vegas Golden Knights (2023), and Florida Panthers (2024).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "nhl"
+      ]
+    },
+    {
+      "id": "curr-176",
+      "text": "The Cricket World Cup has been won by Australia (2015, 2023) and England (2019).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "cricket"
+      ]
+    },
+    {
+      "id": "curr-177",
+      "text": "The ICC T20 World Cup winners include West Indies (2016), Australia (2021), England (2022), India (2024).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "cricket",
+        "t20"
+      ]
+    },
+    {
+      "id": "curr-178",
+      "text": "The Rugby World Cup was won by New Zealand (2015) and South Africa (2019, 2023).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "rugby"
+      ]
+    },
+    {
+      "id": "curr-179",
+      "text": "The English Premier League has been won by Manchester City a record-tying number of times in the 2017–2024 period.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "premier-league"
+      ]
+    },
+    {
+      "id": "curr-180",
+      "text": "The Spanish La Liga has been dominated by Barcelona, Real Madrid, and Atlético Madrid in the past decade.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "la-liga"
+      ]
+    },
+    {
+      "id": "curr-181",
+      "text": "Lionel Messi has won the Ballon d'Or a record 8 times (most recently in 2023).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "ballon-dor",
+        "messi"
+      ]
+    },
+    {
+      "id": "curr-182",
+      "text": "Cristiano Ronaldo has won the Ballon d'Or 5 times.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "ballon-dor",
+        "ronaldo"
+      ]
+    },
+    {
+      "id": "curr-183",
+      "text": "Novak Djokovic has won 24 Grand Slam tennis singles titles, the men's record as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "tennis",
+        "djokovic"
+      ]
+    },
+    {
+      "id": "curr-184",
+      "text": "Serena Williams won 23 Grand Slam tennis singles titles, the most in the Open Era.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "tennis",
+        "serena"
+      ]
+    },
+    {
+      "id": "curr-185",
+      "text": "Tiger Woods has won 15 men's golf majors, second all-time behind Jack Nicklaus' 18.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "golf",
+        "woods"
+      ]
+    },
+    {
+      "id": "curr-186",
+      "text": "Lewis Hamilton has won the Formula 1 Driver's Championship 7 times, tying Michael Schumacher's record.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "f1",
+        "hamilton"
+      ]
+    },
+    {
+      "id": "curr-187",
+      "text": "Max Verstappen has won the Formula 1 Driver's Championship in 2021, 2022, 2023, and 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "f1",
+        "verstappen"
+      ]
+    },
+    {
+      "id": "curr-188",
+      "text": "Simone Biles has won 11 Olympic medals, the most by any American gymnast.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "gymnastics",
+        "biles"
+      ]
+    },
+    {
+      "id": "curr-189",
+      "text": "Eliud Kipchoge holds the official men's marathon world record at 2:00:35 (2023).",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "athletics",
+        "kipchoge"
+      ]
+    },
+    {
+      "id": "curr-190",
+      "text": "The 2024 Summer Olympics in Paris were topped by the United States and China with 40 gold medals each.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "olympics",
+        "paris-2024"
+      ]
+    },
+    {
+      "id": "curr-191",
+      "text": "The Nobel Prize in Physics has been awarded since 1901 for outstanding contributions to physics.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "physics"
+      ]
+    },
+    {
+      "id": "curr-192",
+      "text": "The Nobel Prize in Chemistry has been awarded since 1901 for outstanding contributions to chemistry.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "curr-193",
+      "text": "The Nobel Prize in Physiology or Medicine has been awarded since 1901 for discoveries in medicine.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "medicine"
+      ]
+    },
+    {
+      "id": "curr-194",
+      "text": "The Nobel Prize in Literature has been awarded since 1901 for outstanding literary work in an idealistic direction.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "literature"
+      ]
+    },
+    {
+      "id": "curr-195",
+      "text": "The Nobel Peace Prize has been awarded since 1901 for fraternity between nations and peace conferences.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace"
+      ]
+    },
+    {
+      "id": "curr-196",
+      "text": "The Sveriges Riksbank Prize in Economic Sciences (Nobel Prize in Economics) has been awarded since 1969 in memory of Alfred Nobel.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "economics"
+      ]
+    },
+    {
+      "id": "curr-197",
+      "text": "Nobel Prizes are announced annually in October and presented on December 10, the anniversary of Alfred Nobel's death in 1896.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel"
+      ]
+    },
+    {
+      "id": "curr-198",
+      "text": "The Nobel Prize in 2024 in Physiology or Medicine was awarded for the discovery of microRNA.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "medicine",
+        "2024"
+      ]
+    },
+    {
+      "id": "curr-199",
+      "text": "The 2024 Nobel Prize in Physics was awarded to John Hopfield and Geoffrey Hinton for foundational work on artificial neural networks.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "physics",
+        "ai",
+        "2024"
+      ]
+    },
+    {
+      "id": "curr-200",
+      "text": "The 2024 Nobel Prize in Chemistry was awarded to David Baker, Demis Hassabis, and John Jumper for protein design and structure prediction.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "chemistry",
+        "alphafold",
+        "2024"
+      ]
+    },
+    {
+      "id": "curr-201",
+      "text": "The 2024 Nobel Peace Prize was awarded to Nihon Hidankyo, the Japanese organization of atomic bomb survivors.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "2024"
+      ]
+    },
+    {
+      "id": "curr-202",
+      "text": "The 2024 Nobel Prize in Literature was awarded to South Korean author Han Kang.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "literature",
+        "2024"
+      ]
+    },
+    {
+      "id": "curr-203",
+      "text": "The 2024 Sveriges Riksbank Prize in Economics was awarded to Daron Acemoglu, Simon Johnson, and James Robinson.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "economics",
+        "2024"
+      ]
+    },
+    {
+      "id": "curr-204",
+      "text": "Marie Curie is the only person to have won Nobel Prizes in two different sciences (Physics 1903, Chemistry 1911).",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "curie"
+      ]
+    },
+    {
+      "id": "curr-205",
+      "text": "Linus Pauling is the only person to have won two unshared Nobel Prizes (Chemistry 1954, Peace 1962).",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "pauling"
+      ]
+    },
+    {
+      "id": "curr-206",
+      "text": "Malala Yousafzai became the youngest Nobel laureate at age 17, winning the Peace Prize in 2014.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "yousafzai"
+      ]
+    },
+    {
+      "id": "curr-207",
+      "text": "Mother Teresa won the Nobel Peace Prize in 1979.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "mother-teresa"
+      ]
+    },
+    {
+      "id": "curr-208",
+      "text": "Nelson Mandela and F. W. de Klerk shared the 1993 Nobel Peace Prize.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "mandela"
+      ]
+    },
+    {
+      "id": "curr-209",
+      "text": "Barack Obama won the Nobel Peace Prize in 2009.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "obama"
+      ]
+    },
+    {
+      "id": "curr-210",
+      "text": "The European Union was awarded the Nobel Peace Prize in 2012.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "eu"
+      ]
+    },
+    {
+      "id": "curr-211",
+      "text": "The 2023 Nobel Peace Prize was awarded to Iranian activist Narges Mohammadi.",
+      "confidence": 0.9,
+      "tags": [
+        "nobel",
+        "peace",
+        "iran"
+      ]
+    },
+    {
+      "id": "curr-212",
+      "text": "ChatGPT is developed by OpenAI, founded in San Francisco in December 2015.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "openai",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-213",
+      "text": "Google DeepMind is the AI research division of Alphabet, formed in April 2023 by merging DeepMind and Google Brain.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "deepmind",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-214",
+      "text": "Anthropic, founded in 2021, develops the Claude family of large language models.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "anthropic",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-215",
+      "text": "Meta develops the open-weight Llama family of language models.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "meta",
+        "llama",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-216",
+      "text": "xAI, founded by Elon Musk in 2023, develops the Grok large language model.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "xai",
+        "grok",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-217",
+      "text": "Mistral AI is a French startup founded in 2023 that develops open-weight language models.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "mistral",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-218",
+      "text": "Microsoft Copilot is the AI assistant integrated across Microsoft products since 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "copilot",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-219",
+      "text": "NVIDIA dominates the AI accelerator market with its H100, H200, and Blackwell B200 GPUs as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "nvidia",
+        "ai-chip",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-220",
+      "text": "TSMC manufactures most leading-edge semiconductors at 3-nanometer process technology as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "tsmc",
+        "semiconductor",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-221",
+      "text": "ASML of the Netherlands is the sole supplier of extreme-ultraviolet (EUV) lithography machines used in advanced chip making.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "asml",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-222",
+      "text": "SpaceX achieved successful catch of the Super Heavy booster on the launch tower in October 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "spacex",
+        "starship",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-223",
+      "text": "Starlink, SpaceX's satellite internet service, has over 6,000 active satellites as of late 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "starlink",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-224",
+      "text": "Bitcoin reached a price exceeding $100,000 in December 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "bitcoin",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-225",
+      "text": "The Bitcoin halving event of April 2024 reduced new bitcoin issuance to 3.125 BTC per block.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "bitcoin",
+        "halving",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-226",
+      "text": "Ethereum transitioned from proof-of-work to proof-of-stake in 'The Merge' on September 15, 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "ethereum",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-227",
+      "text": "5G mobile networks reached widespread deployment in major economies between 2020 and 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "5g",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-228",
+      "text": "Apple Vision Pro mixed-reality headset launched in the United States on February 2, 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "tech-status",
+        "apple-vision-pro",
+        "technology"
+      ]
+    },
+    {
+      "id": "curr-229",
+      "text": "The six official languages of the United Nations are Arabic, Chinese, English, French, Russian, and Spanish.",
+      "confidence": 0.9,
+      "tags": [
+        "un",
+        "languages",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-230",
+      "text": "English is the most widely spoken language in the world by total speakers (about 1.5 billion as of 2023).",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "english",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-231",
+      "text": "Mandarin Chinese has the most native speakers of any language with about 940 million.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "mandarin",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-232",
+      "text": "Spanish has approximately 500 million native speakers worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "spanish",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-233",
+      "text": "Hindi has approximately 345 million native speakers, primarily in India.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "hindi",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-234",
+      "text": "Arabic in its various forms has approximately 360 million native speakers.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "arabic",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-235",
+      "text": "French has 80 million native speakers and around 274 million total speakers worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "french",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-236",
+      "text": "Portuguese is spoken natively by approximately 230 million people, including in Brazil and Portugal.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "portuguese",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-237",
+      "text": "Russian has approximately 150 million native speakers.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "russian",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-238",
+      "text": "Bengali has approximately 230 million native speakers.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "bengali",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-239",
+      "text": "Japanese has approximately 125 million native speakers.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "japanese",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-240",
+      "text": "German has approximately 95 million native speakers.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "german",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-241",
+      "text": "Swahili is spoken by 100+ million people across East Africa.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "swahili",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-242",
+      "text": "There are approximately 7,000 living languages in the world today.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "diversity",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-243",
+      "text": "UNESCO classifies more than 40% of the world's languages as endangered.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "unesco",
+        "language"
+      ]
+    },
+    {
+      "id": "curr-244",
+      "text": "The US dollar accounts for approximately 58% of global foreign exchange reserves as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "us-dollar",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-245",
+      "text": "The euro is the second most-held reserve currency, accounting for about 20% of global reserves in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "euro",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-246",
+      "text": "The Japanese yen, British pound, and Chinese renminbi are also among the top reserve currencies.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "reserves",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-247",
+      "text": "The euro is the official currency of 20 EU member states and 4 small non-EU states (Andorra, Monaco, San Marino, Vatican City).",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "euro",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-248",
+      "text": "The CFA franc is used in 14 African countries divided between West and Central African unions.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "cfa-franc",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-249",
+      "text": "The Eastern Caribbean dollar is used by 8 Caribbean states.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "ecd",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-250",
+      "text": "Ecuador, El Salvador, and Panama use the US dollar as their official currency.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "us-dollar",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-251",
+      "text": "Hong Kong's currency is pegged to the US dollar at a band around 7.80 HKD to 1 USD.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "hkd",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-252",
+      "text": "The Saudi riyal has been pegged to the US dollar at 3.75 SAR per USD since 1986.",
+      "confidence": 0.9,
+      "tags": [
+        "currency",
+        "saudi-riyal",
+        "currency"
+      ]
+    },
+    {
+      "id": "curr-253",
+      "text": "Global crude oil production averaged about 102 million barrels per day in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "oil"
+      ]
+    },
+    {
+      "id": "curr-254",
+      "text": "The United States is the world's largest producer of crude oil at about 13 million barrels per day in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "oil",
+        "us"
+      ]
+    },
+    {
+      "id": "curr-255",
+      "text": "Saudi Arabia and Russia are the next largest oil producers after the United States.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "oil"
+      ]
+    },
+    {
+      "id": "curr-256",
+      "text": "The OPEC+ alliance accounts for roughly 40% of global oil production.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "opec-plus"
+      ]
+    },
+    {
+      "id": "curr-257",
+      "text": "Global natural gas production was about 4 trillion cubic meters in 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "natural-gas"
+      ]
+    },
+    {
+      "id": "curr-258",
+      "text": "China is the world's largest producer of solar panels and electric vehicles as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "solar",
+        "china"
+      ]
+    },
+    {
+      "id": "curr-259",
+      "text": "Global installed solar capacity exceeded 1.6 terawatts by the end of 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "solar"
+      ]
+    },
+    {
+      "id": "curr-260",
+      "text": "Global wind power capacity exceeded 1 terawatt by the end of 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "energy",
+        "wind"
+      ]
+    },
+    {
+      "id": "curr-261",
+      "text": "Atmospheric CO2 concentration exceeded 420 ppm at the Mauna Loa observatory in 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "climate",
+        "co2"
+      ]
+    },
+    {
+      "id": "curr-262",
+      "text": "The 2015 Paris Agreement aims to limit warming to well below 2 °C and pursue 1.5 °C above pre-industrial levels.",
+      "confidence": 0.9,
+      "tags": [
+        "climate",
+        "paris-agreement"
+      ]
+    },
+    {
+      "id": "curr-263",
+      "text": "Global average temperatures in 2023 and 2024 set successive record highs.",
+      "confidence": 0.9,
+      "tags": [
+        "climate",
+        "temperature"
+      ]
+    },
+    {
+      "id": "curr-264",
+      "text": "Around 80 countries have set net-zero emissions targets, mostly for 2050.",
+      "confidence": 0.9,
+      "tags": [
+        "climate",
+        "net-zero"
+      ]
+    },
+    {
+      "id": "curr-265",
+      "text": "The IPCC, formed in 1988, is the United Nations body for assessing the science of climate change.",
+      "confidence": 0.9,
+      "tags": [
+        "climate",
+        "ipcc"
+      ]
+    },
+    {
+      "id": "curr-266",
+      "text": "The internet had approximately 5.4 billion users worldwide in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "users"
+      ]
+    },
+    {
+      "id": "curr-267",
+      "text": "Facebook (Meta) has approximately 3 billion monthly active users as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "facebook"
+      ]
+    },
+    {
+      "id": "curr-268",
+      "text": "YouTube has over 2.5 billion logged-in monthly users as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "youtube"
+      ]
+    },
+    {
+      "id": "curr-269",
+      "text": "WhatsApp has over 2 billion monthly active users worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "whatsapp"
+      ]
+    },
+    {
+      "id": "curr-270",
+      "text": "TikTok has over 1.5 billion monthly active users in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "curr-271",
+      "text": "Instagram has over 2 billion monthly active users as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "instagram"
+      ]
+    },
+    {
+      "id": "curr-272",
+      "text": "X (formerly Twitter) has approximately 600 million monthly active users in 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "x",
+        "twitter"
+      ]
+    },
+    {
+      "id": "curr-273",
+      "text": "LinkedIn has over 1 billion members as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "linkedin"
+      ]
+    },
+    {
+      "id": "curr-274",
+      "text": "Wikipedia has more than 60 million articles across over 300 language editions as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "curr-275",
+      "text": "Approximately 5.5 billion smartphone users worldwide as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "internet",
+        "smartphone"
+      ]
+    },
+    {
+      "id": "curr-276",
+      "text": "Global life expectancy at birth was approximately 73 years in 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "life-expectancy"
+      ]
+    },
+    {
+      "id": "curr-277",
+      "text": "Cardiovascular disease is the leading cause of death worldwide, accounting for around 18 million deaths annually.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "mortality"
+      ]
+    },
+    {
+      "id": "curr-278",
+      "text": "Cancer caused approximately 10 million deaths worldwide in 2022.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "cancer"
+      ]
+    },
+    {
+      "id": "curr-279",
+      "text": "Diabetes affected an estimated 537 million adults worldwide in 2021.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "diabetes"
+      ]
+    },
+    {
+      "id": "curr-280",
+      "text": "HIV/AIDS has caused over 40 million deaths since the start of the epidemic, with approximately 39 million people living with HIV in 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "hiv-aids"
+      ]
+    },
+    {
+      "id": "curr-281",
+      "text": "Malaria caused approximately 608,000 deaths in 2022, mostly in sub-Saharan Africa.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "malaria"
+      ]
+    },
+    {
+      "id": "curr-282",
+      "text": "Tuberculosis caused approximately 1.3 million deaths in 2022, second only to COVID-19 among infectious diseases.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "tb"
+      ]
+    },
+    {
+      "id": "curr-283",
+      "text": "Smoking causes approximately 8 million deaths annually worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "smoking"
+      ]
+    },
+    {
+      "id": "curr-284",
+      "text": "WHO has 194 member states and is headquartered in Geneva, Switzerland.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "who"
+      ]
+    },
+    {
+      "id": "curr-285",
+      "text": "The COVID-19 pandemic has caused at least 7 million confirmed deaths and 14+ million estimated excess deaths worldwide as of 2024.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "covid-19"
+      ]
+    },
+    {
+      "id": "curr-286",
+      "text": "China and India are the world's largest producers of rice and wheat.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "curr-287",
+      "text": "Brazil is the world's largest producer and exporter of soybeans, coffee, and orange juice.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "brazil"
+      ]
+    },
+    {
+      "id": "curr-288",
+      "text": "The United States is the world's largest exporter of corn (maize).",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "us"
+      ]
+    },
+    {
+      "id": "curr-289",
+      "text": "Russia and Ukraine together accounted for roughly 25% of global wheat exports before the 2022 war.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "wheat"
+      ]
+    },
+    {
+      "id": "curr-290",
+      "text": "The world produces approximately 800 million tons of wheat annually as of 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "wheat"
+      ]
+    },
+    {
+      "id": "curr-291",
+      "text": "Beef production is led by the United States, Brazil, and the European Union.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "beef"
+      ]
+    },
+    {
+      "id": "curr-292",
+      "text": "Global fish and aquaculture production exceeds 180 million tons annually as of 2023.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "fish"
+      ]
+    },
+    {
+      "id": "curr-293",
+      "text": "Vietnam is the world's largest producer of robusta coffee; Brazil dominates arabica coffee production.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "coffee"
+      ]
+    },
+    {
+      "id": "curr-294",
+      "text": "China is the world's largest producer of vegetables and pork.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "china"
+      ]
+    }
+  ]
+}

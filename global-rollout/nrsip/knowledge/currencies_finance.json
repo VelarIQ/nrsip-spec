@@ -1,0 +1,2428 @@
+{
+  "domain": "currencies_finance",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "fin-001",
+      "text": "ISO 4217 is the international standard for currency codes (3-letter alphabetic + 3-digit numeric).",
+      "confidence": 0.97,
+      "tags": [
+        "iso",
+        "standard"
+      ]
+    },
+    {
+      "id": "fin-002",
+      "text": "USD (840) — United States Dollar — symbol $; subunit cent (1/100).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso"
+      ]
+    },
+    {
+      "id": "fin-003",
+      "text": "EUR (978) — Euro — symbol €; used by 20 EU member states (Eurozone) and others.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "eu"
+      ]
+    },
+    {
+      "id": "fin-004",
+      "text": "GBP (826) — Pound Sterling — symbol £; United Kingdom; subunit penny (1/100).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "uk"
+      ]
+    },
+    {
+      "id": "fin-005",
+      "text": "JPY (392) — Japanese Yen — symbol ¥; no subunit in everyday use.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "japan"
+      ]
+    },
+    {
+      "id": "fin-006",
+      "text": "CNY (156) — Chinese Yuan Renminbi — symbol ¥ or 元; subunit jiao (1/10), fen (1/100).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "china"
+      ]
+    },
+    {
+      "id": "fin-007",
+      "text": "CHF (756) — Swiss Franc — symbol CHF or Fr.; Switzerland and Liechtenstein.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "switzerland"
+      ]
+    },
+    {
+      "id": "fin-008",
+      "text": "CAD (124) — Canadian Dollar — symbol $ or C$.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "canada"
+      ]
+    },
+    {
+      "id": "fin-009",
+      "text": "AUD (036) — Australian Dollar — symbol $ or A$; also used in several Pacific nations.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "australia"
+      ]
+    },
+    {
+      "id": "fin-010",
+      "text": "NZD (554) — New Zealand Dollar — symbol $ or NZ$.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "fin-011",
+      "text": "HKD (344) — Hong Kong Dollar — symbol HK$.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "hong-kong"
+      ]
+    },
+    {
+      "id": "fin-012",
+      "text": "SGD (702) — Singapore Dollar — symbol S$.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "singapore"
+      ]
+    },
+    {
+      "id": "fin-013",
+      "text": "KRW (410) — South Korean Won — symbol ₩.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "korea"
+      ]
+    },
+    {
+      "id": "fin-014",
+      "text": "INR (356) — Indian Rupee — symbol ₹.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "india"
+      ]
+    },
+    {
+      "id": "fin-015",
+      "text": "BRL (986) — Brazilian Real — symbol R$.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "brazil"
+      ]
+    },
+    {
+      "id": "fin-016",
+      "text": "MXN (484) — Mexican Peso — symbol $.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "mexico"
+      ]
+    },
+    {
+      "id": "fin-017",
+      "text": "ARS (032) — Argentine Peso — symbol $.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "argentina"
+      ]
+    },
+    {
+      "id": "fin-018",
+      "text": "CLP (152) — Chilean Peso — symbol $.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "chile"
+      ]
+    },
+    {
+      "id": "fin-019",
+      "text": "COP (170) — Colombian Peso — symbol $.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "colombia"
+      ]
+    },
+    {
+      "id": "fin-020",
+      "text": "PEN (604) — Peruvian Sol — symbol S/.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "peru"
+      ]
+    },
+    {
+      "id": "fin-021",
+      "text": "VEF/VES (937) — Venezuelan Bolívar Soberano.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "venezuela"
+      ]
+    },
+    {
+      "id": "fin-022",
+      "text": "UYU (858) — Uruguayan Peso.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "uruguay"
+      ]
+    },
+    {
+      "id": "fin-023",
+      "text": "BOB (068) — Bolivian Boliviano.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bolivia"
+      ]
+    },
+    {
+      "id": "fin-024",
+      "text": "PYG (600) — Paraguayan Guaraní.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "paraguay"
+      ]
+    },
+    {
+      "id": "fin-025",
+      "text": "ZAR (710) — South African Rand — symbol R.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "fin-026",
+      "text": "NGN (566) — Nigerian Naira — symbol ₦.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "nigeria"
+      ]
+    },
+    {
+      "id": "fin-027",
+      "text": "EGP (818) — Egyptian Pound — symbol E£.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "egypt"
+      ]
+    },
+    {
+      "id": "fin-028",
+      "text": "MAD (504) — Moroccan Dirham.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "morocco"
+      ]
+    },
+    {
+      "id": "fin-029",
+      "text": "DZD (012) — Algerian Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "algeria"
+      ]
+    },
+    {
+      "id": "fin-030",
+      "text": "KES (404) — Kenyan Shilling.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "kenya"
+      ]
+    },
+    {
+      "id": "fin-031",
+      "text": "GHS (936) — Ghanaian Cedi — symbol ₵.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "ghana"
+      ]
+    },
+    {
+      "id": "fin-032",
+      "text": "UGX (800) — Ugandan Shilling.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "uganda"
+      ]
+    },
+    {
+      "id": "fin-033",
+      "text": "TZS (834) — Tanzanian Shilling.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "tanzania"
+      ]
+    },
+    {
+      "id": "fin-034",
+      "text": "ETB (230) — Ethiopian Birr.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "ethiopia"
+      ]
+    },
+    {
+      "id": "fin-035",
+      "text": "RUB (643) — Russian Ruble — symbol ₽.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "russia"
+      ]
+    },
+    {
+      "id": "fin-036",
+      "text": "UAH (980) — Ukrainian Hryvnia — symbol ₴.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "ukraine"
+      ]
+    },
+    {
+      "id": "fin-037",
+      "text": "PLN (985) — Polish Złoty — symbol zł.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "poland"
+      ]
+    },
+    {
+      "id": "fin-038",
+      "text": "CZK (203) — Czech Koruna — symbol Kč.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "czechia"
+      ]
+    },
+    {
+      "id": "fin-039",
+      "text": "HUF (348) — Hungarian Forint — symbol Ft.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "hungary"
+      ]
+    },
+    {
+      "id": "fin-040",
+      "text": "RON (946) — Romanian Leu.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "romania"
+      ]
+    },
+    {
+      "id": "fin-041",
+      "text": "BGN (975) — Bulgarian Lev.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bulgaria"
+      ]
+    },
+    {
+      "id": "fin-042",
+      "text": "HRK retired in 2023 when Croatia adopted the Euro.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "croatia",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-043",
+      "text": "DKK (208) — Danish Krone.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "denmark"
+      ]
+    },
+    {
+      "id": "fin-044",
+      "text": "SEK (752) — Swedish Krona.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "sweden"
+      ]
+    },
+    {
+      "id": "fin-045",
+      "text": "NOK (578) — Norwegian Krone.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "norway"
+      ]
+    },
+    {
+      "id": "fin-046",
+      "text": "ISK (352) — Icelandic Króna.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "iceland"
+      ]
+    },
+    {
+      "id": "fin-047",
+      "text": "TRY (949) — Turkish Lira — symbol ₺.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "turkey"
+      ]
+    },
+    {
+      "id": "fin-048",
+      "text": "ILS (376) — Israeli New Shekel — symbol ₪.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "israel"
+      ]
+    },
+    {
+      "id": "fin-049",
+      "text": "SAR (682) — Saudi Riyal.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "fin-050",
+      "text": "AED (784) — UAE Dirham.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "uae"
+      ]
+    },
+    {
+      "id": "fin-051",
+      "text": "QAR (634) — Qatari Riyal.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "qatar"
+      ]
+    },
+    {
+      "id": "fin-052",
+      "text": "BHD (048) — Bahraini Dinar (highest-value common currency).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bahrain"
+      ]
+    },
+    {
+      "id": "fin-053",
+      "text": "KWD (414) — Kuwaiti Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "kuwait"
+      ]
+    },
+    {
+      "id": "fin-054",
+      "text": "OMR (512) — Omani Rial.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "oman"
+      ]
+    },
+    {
+      "id": "fin-055",
+      "text": "JOD (400) — Jordanian Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "jordan"
+      ]
+    },
+    {
+      "id": "fin-056",
+      "text": "LBP (422) — Lebanese Pound.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "lebanon"
+      ]
+    },
+    {
+      "id": "fin-057",
+      "text": "IRR (364) — Iranian Rial.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "iran"
+      ]
+    },
+    {
+      "id": "fin-058",
+      "text": "IQD (368) — Iraqi Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "iraq"
+      ]
+    },
+    {
+      "id": "fin-059",
+      "text": "AFN (971) — Afghan Afghani.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "afghanistan"
+      ]
+    },
+    {
+      "id": "fin-060",
+      "text": "PKR (586) — Pakistani Rupee.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "pakistan"
+      ]
+    },
+    {
+      "id": "fin-061",
+      "text": "BDT (050) — Bangladeshi Taka — symbol ৳.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "fin-062",
+      "text": "LKR (144) — Sri Lankan Rupee.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "sri-lanka"
+      ]
+    },
+    {
+      "id": "fin-063",
+      "text": "NPR (524) — Nepalese Rupee.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "nepal"
+      ]
+    },
+    {
+      "id": "fin-064",
+      "text": "BTN (064) — Bhutanese Ngultrum (pegged to INR 1:1).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bhutan"
+      ]
+    },
+    {
+      "id": "fin-065",
+      "text": "MMK (104) — Myanmar Kyat.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "myanmar"
+      ]
+    },
+    {
+      "id": "fin-066",
+      "text": "THB (764) — Thai Baht — symbol ฿.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "thailand"
+      ]
+    },
+    {
+      "id": "fin-067",
+      "text": "VND (704) — Vietnamese Đồng — symbol ₫.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "vietnam"
+      ]
+    },
+    {
+      "id": "fin-068",
+      "text": "PHP (608) — Philippine Peso — symbol ₱.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "philippines"
+      ]
+    },
+    {
+      "id": "fin-069",
+      "text": "IDR (360) — Indonesian Rupiah — symbol Rp.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "indonesia"
+      ]
+    },
+    {
+      "id": "fin-070",
+      "text": "MYR (458) — Malaysian Ringgit — symbol RM.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "malaysia"
+      ]
+    },
+    {
+      "id": "fin-071",
+      "text": "KHR (116) — Cambodian Riel.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "cambodia"
+      ]
+    },
+    {
+      "id": "fin-072",
+      "text": "LAK (418) — Lao Kip.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "laos"
+      ]
+    },
+    {
+      "id": "fin-073",
+      "text": "BND (096) — Brunei Dollar (interchangeable 1:1 with SGD).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "brunei"
+      ]
+    },
+    {
+      "id": "fin-074",
+      "text": "MOP (446) — Macanese Pataca.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "macau"
+      ]
+    },
+    {
+      "id": "fin-075",
+      "text": "TWD (901) — New Taiwan Dollar — symbol NT$.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "taiwan"
+      ]
+    },
+    {
+      "id": "fin-076",
+      "text": "KZT (398) — Kazakhstani Tenge — symbol ₸.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "kazakhstan"
+      ]
+    },
+    {
+      "id": "fin-077",
+      "text": "UZS (860) — Uzbekistani Som.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "uzbekistan"
+      ]
+    },
+    {
+      "id": "fin-078",
+      "text": "AZN (944) — Azerbaijani Manat.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "azerbaijan"
+      ]
+    },
+    {
+      "id": "fin-079",
+      "text": "GEL (981) — Georgian Lari — symbol ₾.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "georgia"
+      ]
+    },
+    {
+      "id": "fin-080",
+      "text": "AMD (051) — Armenian Dram.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "armenia"
+      ]
+    },
+    {
+      "id": "fin-081",
+      "text": "BYN (933) — Belarusian Ruble.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "belarus"
+      ]
+    },
+    {
+      "id": "fin-082",
+      "text": "MDL (498) — Moldovan Leu.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "moldova"
+      ]
+    },
+    {
+      "id": "fin-083",
+      "text": "RSD (941) — Serbian Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "serbia"
+      ]
+    },
+    {
+      "id": "fin-084",
+      "text": "MKD (807) — Macedonian Denar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "north-macedonia"
+      ]
+    },
+    {
+      "id": "fin-085",
+      "text": "BAM (977) — Bosnia & Herzegovina Convertible Mark.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bosnia"
+      ]
+    },
+    {
+      "id": "fin-086",
+      "text": "ALL (008) — Albanian Lek.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "albania"
+      ]
+    },
+    {
+      "id": "fin-087",
+      "text": "XCD (951) — East Caribbean Dollar (Antigua, Dominica, Grenada, etc.).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "caribbean"
+      ]
+    },
+    {
+      "id": "fin-088",
+      "text": "XOF (952) — West African CFA Franc (8 countries; pegged to EUR).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "africa"
+      ]
+    },
+    {
+      "id": "fin-089",
+      "text": "XAF (950) — Central African CFA Franc (6 countries; pegged to EUR).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "africa"
+      ]
+    },
+    {
+      "id": "fin-090",
+      "text": "XPF (953) — CFP Franc (French Polynesia, New Caledonia, Wallis & Futuna).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "pacific"
+      ]
+    },
+    {
+      "id": "fin-091",
+      "text": "FJD (242) — Fijian Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "fiji"
+      ]
+    },
+    {
+      "id": "fin-092",
+      "text": "PGK (598) — Papua New Guinea Kina.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "papua-new-guinea"
+      ]
+    },
+    {
+      "id": "fin-093",
+      "text": "WST (882) — Samoan Tālā.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "samoa"
+      ]
+    },
+    {
+      "id": "fin-094",
+      "text": "TOP (776) — Tongan Paʻanga.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "tonga"
+      ]
+    },
+    {
+      "id": "fin-095",
+      "text": "CUP (192) — Cuban Peso; CUC abolished in 2021.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "cuba"
+      ]
+    },
+    {
+      "id": "fin-096",
+      "text": "DOP (214) — Dominican Peso.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "dominican-republic"
+      ]
+    },
+    {
+      "id": "fin-097",
+      "text": "HTG (332) — Haitian Gourde.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "haiti"
+      ]
+    },
+    {
+      "id": "fin-098",
+      "text": "JMD (388) — Jamaican Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "jamaica"
+      ]
+    },
+    {
+      "id": "fin-099",
+      "text": "TTD (780) — Trinidad & Tobago Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "trinidad"
+      ]
+    },
+    {
+      "id": "fin-100",
+      "text": "BSD (044) — Bahamian Dollar (pegged 1:1 to USD).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bahamas"
+      ]
+    },
+    {
+      "id": "fin-101",
+      "text": "BBD (052) — Barbadian Dollar (pegged 2:1 to USD).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "barbados"
+      ]
+    },
+    {
+      "id": "fin-102",
+      "text": "BMD (060) — Bermudian Dollar (pegged 1:1 to USD).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "bermuda"
+      ]
+    },
+    {
+      "id": "fin-103",
+      "text": "KYD (136) — Cayman Islands Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "cayman"
+      ]
+    },
+    {
+      "id": "fin-104",
+      "text": "XAU (959), XAG (961), XPT (962), XPD (964) — ISO codes for gold, silver, platinum, palladium (per troy ounce).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "metals",
+        "iso"
+      ]
+    },
+    {
+      "id": "fin-105",
+      "text": "XDR (960) — Special Drawing Right (IMF basket currency).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "imf",
+        "iso"
+      ]
+    },
+    {
+      "id": "fin-106",
+      "text": "XBT or BTC (informal) for Bitcoin; not formally part of ISO 4217 yet.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "crypto"
+      ]
+    },
+    {
+      "id": "fin-107",
+      "text": "Eurozone members (2026): Austria, Belgium, Croatia (since 2023), Cyprus, Estonia, Finland, France, Germany, Greece, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Portugal, Slovakia, Slovenia, Spain.",
+      "confidence": 0.97,
+      "tags": [
+        "eu",
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-108",
+      "text": "Forex (FX) markets trade ~$7.5 trillion per day (BIS 2022 survey).",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "fact"
+      ]
+    },
+    {
+      "id": "fin-109",
+      "text": "Currency pair quote 'EUR/USD = 1.0850' means 1 euro = 1.0850 USD; EUR is base, USD is quote.",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "concept"
+      ]
+    },
+    {
+      "id": "fin-110",
+      "text": "Pip (percentage in point) is the smallest standard quote increment, typically 0.0001 for most pairs (0.01 for JPY pairs).",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "concept"
+      ]
+    },
+    {
+      "id": "fin-111",
+      "text": "Bid/ask spread is the difference between buy and sell quotes; tighter spreads in liquid pairs.",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "concept"
+      ]
+    },
+    {
+      "id": "fin-112",
+      "text": "Major pairs: EUR/USD, USD/JPY, GBP/USD, USD/CHF, AUD/USD, USD/CAD, NZD/USD.",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "majors"
+      ]
+    },
+    {
+      "id": "fin-113",
+      "text": "Cross pairs do not include USD (e.g., EUR/GBP, EUR/JPY).",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "concept"
+      ]
+    },
+    {
+      "id": "fin-114",
+      "text": "Carry trade borrows in low-interest currency to invest in higher-yielding currency.",
+      "confidence": 0.97,
+      "tags": [
+        "forex",
+        "strategy"
+      ]
+    },
+    {
+      "id": "fin-115",
+      "text": "APR (Annual Percentage Rate) is the simple yearly interest rate without compounding effects.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "interest"
+      ]
+    },
+    {
+      "id": "fin-116",
+      "text": "APY (Annual Percentage Yield) accounts for compounding: APY = (1 + r/n)^n − 1.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "interest"
+      ]
+    },
+    {
+      "id": "fin-117",
+      "text": "Compound interest formula: A = P(1 + r/n)^(nt) for periodic compounding.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "interest"
+      ]
+    },
+    {
+      "id": "fin-118",
+      "text": "Continuous compounding: A = P · e^(rt).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "interest"
+      ]
+    },
+    {
+      "id": "fin-119",
+      "text": "Rule of 72: doubling time ≈ 72 / annual % rate (works near 6–10%).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "rule-of-72"
+      ]
+    },
+    {
+      "id": "fin-120",
+      "text": "Inflation is the rise in general price level over time; deflation is the opposite.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "inflation"
+      ]
+    },
+    {
+      "id": "fin-121",
+      "text": "CPI (Consumer Price Index) measures price changes of a basket of consumer goods; published by BLS in the US.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "cpi"
+      ]
+    },
+    {
+      "id": "fin-122",
+      "text": "PPI (Producer Price Index) measures wholesale price changes upstream of CPI.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "ppi"
+      ]
+    },
+    {
+      "id": "fin-123",
+      "text": "Core CPI excludes food and energy due to volatility.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "cpi"
+      ]
+    },
+    {
+      "id": "fin-124",
+      "text": "Hyperinflation conventionally exceeds 50% per month (Cagan's definition); examples include Zimbabwe 2008, Venezuela 2010s.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "inflation"
+      ]
+    },
+    {
+      "id": "fin-125",
+      "text": "Real interest rate ≈ nominal rate − inflation (Fisher equation).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "interest"
+      ]
+    },
+    {
+      "id": "fin-126",
+      "text": "Federal Reserve target inflation rate (US) is 2% measured by Core PCE.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "us"
+      ]
+    },
+    {
+      "id": "fin-127",
+      "text": "P/E ratio = price per share / earnings per share; measures valuation.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-128",
+      "text": "Forward P/E uses estimated future earnings; trailing P/E uses past 12 months.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-129",
+      "text": "EPS (earnings per share) = (net income − preferred dividends) / outstanding shares.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-130",
+      "text": "Market capitalization = share price × shares outstanding.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-131",
+      "text": "Dividend yield = annual dividends per share / share price.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-132",
+      "text": "PEG ratio = P/E / annual EPS growth rate; P/B = price / book value per share.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-133",
+      "text": "Bull market is rising, bear market is a sustained drop ≥20% from highs.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-134",
+      "text": "ETF (Exchange Traded Fund) tracks an index, sector, or asset basket and trades like a stock.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "etf"
+      ]
+    },
+    {
+      "id": "fin-135",
+      "text": "Mutual funds price once daily at NAV; ETFs trade intraday.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "funds"
+      ]
+    },
+    {
+      "id": "fin-136",
+      "text": "Short selling profits from price decline by borrowing and selling shares.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-137",
+      "text": "NYSE (New York Stock Exchange) is the largest stock exchange by market cap (~$25T).",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "nyse"
+      ]
+    },
+    {
+      "id": "fin-138",
+      "text": "NASDAQ is heavily tech-focused; home to Apple, Microsoft, NVIDIA, Alphabet.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "nasdaq"
+      ]
+    },
+    {
+      "id": "fin-139",
+      "text": "LSE (London Stock Exchange) is the UK's primary equity exchange; FTSE 100 main index.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "lse"
+      ]
+    },
+    {
+      "id": "fin-140",
+      "text": "TSE (Tokyo Stock Exchange) hosts Nikkei 225 and TOPIX indices.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "tse"
+      ]
+    },
+    {
+      "id": "fin-141",
+      "text": "SSE (Shanghai Stock Exchange) is mainland China's largest; SZSE is Shenzhen.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "china"
+      ]
+    },
+    {
+      "id": "fin-142",
+      "text": "HKEX (Hong Kong Exchanges) lists Hang Seng Index constituents.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "hong-kong"
+      ]
+    },
+    {
+      "id": "fin-143",
+      "text": "Euronext is a pan-European exchange covering Paris, Amsterdam, Brussels, Lisbon, Dublin, Oslo, Milan.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "euronext"
+      ]
+    },
+    {
+      "id": "fin-144",
+      "text": "BSE and NSE are India's main exchanges; Sensex (BSE) and Nifty 50 (NSE) are headline indices.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "india"
+      ]
+    },
+    {
+      "id": "fin-145",
+      "text": "TSX (Toronto) and ASX (Australia) are major commonwealth exchanges; SIX Swiss Exchange in Zurich.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange"
+      ]
+    },
+    {
+      "id": "fin-146",
+      "text": "Frankfurt Börse hosts DAX 40 index.",
+      "confidence": 0.97,
+      "tags": [
+        "exchange",
+        "germany"
+      ]
+    },
+    {
+      "id": "fin-147",
+      "text": "S&P 500 tracks 500 large US-listed companies; DJIA tracks 30 blue chips; Russell 2000 tracks small caps.",
+      "confidence": 0.97,
+      "tags": [
+        "index",
+        "us"
+      ]
+    },
+    {
+      "id": "fin-148",
+      "text": "Nikkei 225 is price-weighted; S&P 500 is market-cap weighted.",
+      "confidence": 0.97,
+      "tags": [
+        "index",
+        "weighting"
+      ]
+    },
+    {
+      "id": "fin-149",
+      "text": "MSCI World and FTSE Global All Cap track global equities.",
+      "confidence": 0.97,
+      "tags": [
+        "index",
+        "global"
+      ]
+    },
+    {
+      "id": "fin-150",
+      "text": "Bond yield moves inversely to price; coupon is the periodic interest payment.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-151",
+      "text": "Yield curve plots yields vs maturities; an inverted curve historically precedes recessions.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-152",
+      "text": "US Treasury securities: T-bills (≤1y, no coupon), T-notes (2–10y), T-bonds (20–30y), TIPS (inflation-linked).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds",
+        "us"
+      ]
+    },
+    {
+      "id": "fin-153",
+      "text": "Junk (high-yield) bonds rate below BBB−/Baa3.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-154",
+      "text": "Bond duration measures price sensitivity to interest rate changes.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-155",
+      "text": "Bitcoin (BTC) launched January 3, 2009; uses Proof-of-Work consensus with SHA-256.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "fin-156",
+      "text": "Bitcoin's max supply is capped at 21 million; ~94% mined by 2025.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "fin-157",
+      "text": "Bitcoin block time is ~10 minutes; halving event quarters block reward every 210,000 blocks (~4 years).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "fin-158",
+      "text": "Ethereum (ETH) launched July 2015; transitioned to Proof-of-Stake (PoS) in 2022 (The Merge).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ethereum"
+      ]
+    },
+    {
+      "id": "fin-159",
+      "text": "Ethereum gas measures computational work; fees paid in gwei (1 gwei = 10⁻⁹ ETH).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ethereum"
+      ]
+    },
+    {
+      "id": "fin-160",
+      "text": "Smart contracts are programmable on Ethereum, Solana, and other Layer 1 blockchains.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "smart-contracts"
+      ]
+    },
+    {
+      "id": "fin-161",
+      "text": "Stablecoins like USDT (Tether) and USDC (Circle) peg to fiat (typically USD).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "stablecoin"
+      ]
+    },
+    {
+      "id": "fin-162",
+      "text": "DeFi (Decentralized Finance) protocols include Uniswap, Aave, MakerDAO.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "defi"
+      ]
+    },
+    {
+      "id": "fin-163",
+      "text": "NFTs (Non-Fungible Tokens) represent unique digital assets, typically on Ethereum (ERC-721) or Solana.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "nft"
+      ]
+    },
+    {
+      "id": "fin-164",
+      "text": "LIBOR was fully phased out in June 2023; SOFR replaces it for USD loans.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "rates",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-165",
+      "text": "Basel III sets international banking capital adequacy standards (CET1 ratio ≥ 4.5%).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "regulation"
+      ]
+    },
+    {
+      "id": "fin-166",
+      "text": "FATCA requires US persons to report foreign financial assets; CRS is the OECD international equivalent.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "regulation"
+      ]
+    },
+    {
+      "id": "fin-167",
+      "text": "SWIFT (Society for Worldwide Interbank Financial Telecommunication) facilitates cross-border bank messaging via BIC codes.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-168",
+      "text": "IBAN (International Bank Account Number) standard ISO 13616; max 34 alphanumeric characters.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-169",
+      "text": "Visa and Mastercard process most global card payments; UnionPay dominates in China.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-170",
+      "text": "Money market funds invest in short-term high-quality debt; SEC rule changes (2014, 2023) added liquidity fees.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "funds"
+      ]
+    },
+    {
+      "id": "fin-171",
+      "text": "Black–Scholes (1973) prices European options assuming geometric Brownian motion.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "derivatives"
+      ]
+    },
+    {
+      "id": "fin-172",
+      "text": "Greeks: Delta (price sensitivity), Gamma (delta sensitivity), Theta (time decay), Vega (volatility), Rho (rate).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "options"
+      ]
+    },
+    {
+      "id": "fin-173",
+      "text": "Implied volatility is the volatility input that prices an option to its market price.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "options"
+      ]
+    },
+    {
+      "id": "fin-174",
+      "text": "Forward contract is OTC bilateral; futures are exchange-traded standardized contracts.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "derivatives"
+      ]
+    },
+    {
+      "id": "fin-175",
+      "text": "Hedge funds use leverage, derivatives, and short selling; usually require accredited investors.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "funds"
+      ]
+    },
+    {
+      "id": "fin-176",
+      "text": "Private equity invests in private companies; venture capital is early-stage subset.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "pe"
+      ]
+    },
+    {
+      "id": "fin-177",
+      "text": "IPO (Initial Public Offering) is the first sale of stock to the public.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "ipo"
+      ]
+    },
+    {
+      "id": "fin-178",
+      "text": "SPAC (Special Purpose Acquisition Company) is a 'blank-check' shell that lists then merges with target.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "spac"
+      ]
+    },
+    {
+      "id": "fin-179",
+      "text": "Dividend payout ratio = dividends per share / EPS.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "stocks"
+      ]
+    },
+    {
+      "id": "fin-180",
+      "text": "Free cash flow = operating cash flow − capital expenditures.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-181",
+      "text": "EBITDA = Earnings Before Interest, Taxes, Depreciation, and Amortization.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-182",
+      "text": "ROI = (gain − cost)/cost; ROE = net income / shareholders' equity; ROA = net income / total assets.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-183",
+      "text": "Working capital = current assets − current liabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-184",
+      "text": "Gross margin = (revenue − COGS)/revenue; operating margin = operating income / revenue; net margin = net income / revenue.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-185",
+      "text": "Debt-to-equity ratio = total liabilities / shareholders' equity.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-186",
+      "text": "Quick ratio = (current assets − inventory)/current liabilities; current ratio = current assets/current liabilities.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-187",
+      "text": "Inventory turnover = COGS / average inventory.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "metrics"
+      ]
+    },
+    {
+      "id": "fin-188",
+      "text": "GDP (Gross Domestic Product) measures total final goods/services produced; nominal vs real (inflation-adjusted).",
+      "confidence": 0.97,
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "id": "fin-189",
+      "text": "GNI (Gross National Income) adds net income from abroad to GDP.",
+      "confidence": 0.97,
+      "tags": [
+        "macro"
+      ]
+    },
+    {
+      "id": "fin-190",
+      "text": "Unemployment rate = unemployed / labor force; U-3 (headline) vs U-6 (broader, includes underemployed).",
+      "confidence": 0.97,
+      "tags": [
+        "macro",
+        "labor"
+      ]
+    },
+    {
+      "id": "fin-191",
+      "text": "Trade balance = exports − imports; surplus when positive.",
+      "confidence": 0.97,
+      "tags": [
+        "macro",
+        "trade"
+      ]
+    },
+    {
+      "id": "fin-192",
+      "text": "Current account includes trade balance plus net income and transfers.",
+      "confidence": 0.97,
+      "tags": [
+        "macro",
+        "trade"
+      ]
+    },
+    {
+      "id": "fin-193",
+      "text": "Capital account records net change in ownership of national assets.",
+      "confidence": 0.97,
+      "tags": [
+        "macro",
+        "trade"
+      ]
+    },
+    {
+      "id": "fin-194",
+      "text": "Money supply: M0 = currency, M1 = M0 + demand deposits, M2 = M1 + savings, M3 = M2 + large deposits.",
+      "confidence": 0.97,
+      "tags": [
+        "macro",
+        "money"
+      ]
+    },
+    {
+      "id": "fin-195",
+      "text": "Quantitative easing (QE) is large-scale central bank purchase of assets to lower long-term rates.",
+      "confidence": 0.97,
+      "tags": [
+        "macro",
+        "policy"
+      ]
+    },
+    {
+      "id": "fin-196",
+      "text": "US currency notes are issued in $1, $2, $5, $10, $20, $50, $100; coins in 1¢, 5¢, 10¢, 25¢, 50¢, $1.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "us"
+      ]
+    },
+    {
+      "id": "fin-197",
+      "text": "Euro notes: €5, €10, €20, €50, €100, €200; coins: 1c, 2c, 5c, 10c, 20c, 50c, €1, €2.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "eu"
+      ]
+    },
+    {
+      "id": "fin-198",
+      "text": "UK notes: £5, £10, £20, £50; coins 1p, 2p, 5p, 10p, 20p, 50p, £1, £2.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "uk"
+      ]
+    },
+    {
+      "id": "fin-199",
+      "text": "Bretton Woods (1944) established a USD-gold-pegged international monetary system; collapsed in 1971 (Nixon shock).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-200",
+      "text": "Plaza Accord (1985) coordinated USD depreciation against JPY and DEM.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-201",
+      "text": "Petrodollar refers to USD earned by oil exporters; underpins USD reserve status alongside USD-denominated trade.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-202",
+      "text": "Reserve currencies (IMF COFER, 2024): USD ~58%, EUR ~20%, JPY ~5%, GBP ~5%, others remainder.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "reserves"
+      ]
+    },
+    {
+      "id": "fin-203",
+      "text": "Commercial banks accept deposits and make loans; central banks set monetary policy.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-204",
+      "text": "Federal Reserve (US, 1913), ECB (Eurozone, 1998), BOE (UK, 1694), BOJ (Japan, 1882), PBOC (China, 1948), RBI (India, 1935) are major central banks.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "central-banks"
+      ]
+    },
+    {
+      "id": "fin-205",
+      "text": "FDIC insures US bank deposits up to $250,000 per depositor per bank; UK FSCS covers £85,000.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "deposit-insurance"
+      ]
+    },
+    {
+      "id": "fin-206",
+      "text": "Progressive tax: marginal rate increases with income; flat tax: single rate; regressive: rate falls with income.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "tax"
+      ]
+    },
+    {
+      "id": "fin-207",
+      "text": "Capital gains tax may differ from ordinary income tax; many jurisdictions favor long-term gains.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "tax"
+      ]
+    },
+    {
+      "id": "fin-208",
+      "text": "VAT (Value Added Tax) is a consumption tax collected at each production stage; standard EU VAT 15%–27%.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "tax",
+        "eu"
+      ]
+    },
+    {
+      "id": "fin-209",
+      "text": "US sales tax varies by state and locality; no national VAT.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "tax",
+        "us"
+      ]
+    },
+    {
+      "id": "fin-210",
+      "text": "Gold often acts as a hedge against inflation and currency depreciation.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "commodities"
+      ]
+    },
+    {
+      "id": "fin-211",
+      "text": "Brent and WTI are the two main crude oil benchmarks; OPEC+ coordinates production targets.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "commodities"
+      ]
+    },
+    {
+      "id": "fin-212",
+      "text": "Copper is sometimes called Dr. Copper for its sensitivity to global growth.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "commodities"
+      ]
+    },
+    {
+      "id": "fin-213",
+      "text": "AOA (973) — Angolan Kwanza.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "angola"
+      ]
+    },
+    {
+      "id": "fin-214",
+      "text": "MZN (943) — Mozambican Metical.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "mozambique"
+      ]
+    },
+    {
+      "id": "fin-215",
+      "text": "MUR (480) — Mauritian Rupee.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "mauritius"
+      ]
+    },
+    {
+      "id": "fin-216",
+      "text": "MGA (969) — Malagasy Ariary.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "madagascar"
+      ]
+    },
+    {
+      "id": "fin-217",
+      "text": "RWF (646) — Rwandan Franc.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "rwanda"
+      ]
+    },
+    {
+      "id": "fin-218",
+      "text": "XCG and similar are reserved/unassigned within ISO 4217.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso"
+      ]
+    },
+    {
+      "id": "fin-219",
+      "text": "ZWL (932) — Zimbabwean Dollar; replaced multiple times due to hyperinflation.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "zimbabwe"
+      ]
+    },
+    {
+      "id": "fin-220",
+      "text": "SOS (706) — Somali Shilling.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "somalia"
+      ]
+    },
+    {
+      "id": "fin-221",
+      "text": "DJF (262) — Djiboutian Franc.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "djibouti"
+      ]
+    },
+    {
+      "id": "fin-222",
+      "text": "SDG (938) — Sudanese Pound.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "sudan"
+      ]
+    },
+    {
+      "id": "fin-223",
+      "text": "SSP (728) — South Sudanese Pound.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "south-sudan"
+      ]
+    },
+    {
+      "id": "fin-224",
+      "text": "YER (886) — Yemeni Rial.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "yemen"
+      ]
+    },
+    {
+      "id": "fin-225",
+      "text": "SYP (760) — Syrian Pound.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "syria"
+      ]
+    },
+    {
+      "id": "fin-226",
+      "text": "LYD (434) — Libyan Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "libya"
+      ]
+    },
+    {
+      "id": "fin-227",
+      "text": "TND (788) — Tunisian Dinar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "tunisia"
+      ]
+    },
+    {
+      "id": "fin-228",
+      "text": "GTQ (320) — Guatemalan Quetzal.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "guatemala"
+      ]
+    },
+    {
+      "id": "fin-229",
+      "text": "HNL (340) — Honduran Lempira.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "honduras"
+      ]
+    },
+    {
+      "id": "fin-230",
+      "text": "NIO (558) — Nicaraguan Córdoba.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "nicaragua"
+      ]
+    },
+    {
+      "id": "fin-231",
+      "text": "CRC (188) — Costa Rican Colón.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "costa-rica"
+      ]
+    },
+    {
+      "id": "fin-232",
+      "text": "PAB (590) — Panamanian Balboa (pegged 1:1 USD; USD circulates).",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "panama"
+      ]
+    },
+    {
+      "id": "fin-233",
+      "text": "BZD (084) — Belize Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "belize"
+      ]
+    },
+    {
+      "id": "fin-234",
+      "text": "GYD (328) — Guyanese Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "guyana"
+      ]
+    },
+    {
+      "id": "fin-235",
+      "text": "SRD (968) — Surinamese Dollar.",
+      "confidence": 0.97,
+      "tags": [
+        "currency",
+        "iso",
+        "suriname"
+      ]
+    },
+    {
+      "id": "fin-236",
+      "text": "Yield curve inversion (10y < 2y) preceded each US recession since 1955 (with 1 false signal).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "macro"
+      ]
+    },
+    {
+      "id": "fin-237",
+      "text": "US Federal Funds Rate is set by FOMC; sets short-term lending rate between banks.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "us"
+      ]
+    },
+    {
+      "id": "fin-238",
+      "text": "ECB Main Refinancing Operations rate guides Eurozone policy.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "eu"
+      ]
+    },
+    {
+      "id": "fin-239",
+      "text": "Dow 30 components are price-weighted; one $1 move equally affects index by Dow Divisor.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "index"
+      ]
+    },
+    {
+      "id": "fin-240",
+      "text": "Russell 1000 covers ~1000 large/mid-cap US stocks; Russell 2000 covers small-caps.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "index"
+      ]
+    },
+    {
+      "id": "fin-241",
+      "text": "VIX (CBOE Volatility Index) measures 30-day implied volatility on S&P 500 options; the 'fear gauge'.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "vix"
+      ]
+    },
+    {
+      "id": "fin-242",
+      "text": "Volatility annualization: σ_annual ≈ σ_daily × √252 (trading days per year).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "volatility"
+      ]
+    },
+    {
+      "id": "fin-243",
+      "text": "Yield to maturity (YTM) is the IRR of holding a bond to maturity at current price.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-244",
+      "text": "Modified duration ≈ Macaulay duration / (1 + YTM/k).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-245",
+      "text": "Convexity captures second-order price-yield curvature.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "bonds"
+      ]
+    },
+    {
+      "id": "fin-246",
+      "text": "Bitcoin halving 2024 reduced block reward to 3.125 BTC; next halving expected 2028.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "fin-247",
+      "text": "Ethereum gas limit per block ~30 million gas (target 15 million).",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "ethereum"
+      ]
+    },
+    {
+      "id": "fin-248",
+      "text": "Bitcoin difficulty adjusts every 2,016 blocks (~2 weeks) to maintain ~10 min block time.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "fin-249",
+      "text": "Layer 2 solutions: Bitcoin Lightning Network; Ethereum Optimism, Arbitrum, zkSync, StarkNet.",
+      "confidence": 0.97,
+      "tags": [
+        "crypto",
+        "layer-2"
+      ]
+    },
+    {
+      "id": "fin-250",
+      "text": "Negative interest rates (e.g., Switzerland, Japan) charge depositors for holding cash.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "rates"
+      ]
+    },
+    {
+      "id": "fin-251",
+      "text": "Currency board pegs domestic money supply to foreign reserves at fixed rate (Hong Kong, Bulgaria).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "regime"
+      ]
+    },
+    {
+      "id": "fin-252",
+      "text": "Dollarization: full adoption of USD as legal tender (Ecuador, El Salvador, Zimbabwe).",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "regime"
+      ]
+    },
+    {
+      "id": "fin-253",
+      "text": "Eurodollar deposits are USD held outside US banking system; reflect global USD demand.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "fx"
+      ]
+    },
+    {
+      "id": "fin-254",
+      "text": "BIS (Bank for International Settlements) coordinates among central banks; based in Basel.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "international"
+      ]
+    },
+    {
+      "id": "fin-255",
+      "text": "World Bank and IMF were established at Bretton Woods 1944.",
+      "confidence": 0.97,
+      "tags": [
+        "finance",
+        "history"
+      ]
+    }
+  ]
+}

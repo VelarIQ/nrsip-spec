@@ -1,0 +1,4296 @@
+{
+  "domain": "languages",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "dial-0001",
+      "text": "General American (GenAm) is the broadly rhotic, regionally neutral accent of much of the U.S. interior and is the de facto reference for U.S. broadcasting, with the cot–caught merger now spreading from west to east.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-us",
+        "general-american",
+        "rhotic"
+      ]
+    },
+    {
+      "id": "dial-0002",
+      "text": "American Southern English (en-US-Southern) is characterized by the 'Southern Drawl', monophthongization of /aɪ/ to [aː] (so 'ride' sounds like 'rahd'), and the pin–pen merger that makes 'pin' and 'pen' homophones.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-us-southern",
+        "southern-drawl",
+        "merger"
+      ]
+    },
+    {
+      "id": "dial-0003",
+      "text": "African-American Vernacular English (AAVE), also called Black English or Ebonics, is a rule-governed sociolect with features such as the habitual 'be' (e.g. 'she be working'), copula deletion ('she ø working'), and ain't as a general negator.",
+      "confidence": 0.93,
+      "tags": [
+        "english",
+        "aave",
+        "sociolect",
+        "habitual-be"
+      ]
+    },
+    {
+      "id": "dial-0004",
+      "text": "Boston (Eastern New England) English is non-rhotic ('pahk the cah'), uses a broad /a/ in BATH-words (so 'half' rhymes with 'calf'), and has the cot–caught distinction with caught raised to [ɔː].",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-us-boston",
+        "non-rhotic",
+        "broad-a"
+      ]
+    },
+    {
+      "id": "dial-0005",
+      "text": "New York City English is variably non-rhotic, raises the THOUGHT vowel to [ɔə] ('cawfee tawk'), and has a strong split of TRAP into a tense [eə] before voiced consonants and nasals (e.g. 'mad' [meəd] vs 'mat' [mæt]).",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-us-nyc",
+        "non-rhotic",
+        "trap-split"
+      ]
+    },
+    {
+      "id": "dial-0006",
+      "text": "Inland Northern (Great Lakes) American English exhibits the Northern Cities Vowel Shift, in which the TRAP vowel raises toward [eə], LOT fronts toward [a], and THOUGHT lowers toward [ɑ].",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-us-midwest",
+        "ncvs",
+        "vowel-shift"
+      ]
+    },
+    {
+      "id": "dial-0007",
+      "text": "Midland American English, spoken across Ohio, Indiana, Illinois, Missouri, and Kansas, is generally rhotic and serves as a transition zone between Northern and Southern features, with the cot–caught merger increasingly common.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-us-midland",
+        "rhotic",
+        "transition"
+      ]
+    },
+    {
+      "id": "dial-0008",
+      "text": "California (Western) English uses the California Vowel Shift, with TRAP backed before /n/ and /l/, the GOOSE vowel fronted to [ʉː] ('do' as [dʉː]), and the LOT–THOUGHT (cot–caught) merger near-universal.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-us-ca",
+        "vowel-shift",
+        "goose-fronting"
+      ]
+    },
+    {
+      "id": "dial-0009",
+      "text": "Pacific Northwest English is closely related to California English but additionally exhibits the cot–caught merger and a distinct prevelar raising of TRAP before /g/ (so 'bag' approaches 'beg').",
+      "confidence": 0.89,
+      "tags": [
+        "english",
+        "en-us-pnw",
+        "merger",
+        "prevelar"
+      ]
+    },
+    {
+      "id": "dial-0010",
+      "text": "Pittsburgh (Pittsburghese) English is famous for monophthongization of /aʊ/ to [aː] (so 'downtown' sounds like 'dahn-tahn'), the second-person plural pronoun 'yinz', and lexical items like 'jagoff' and 'gum band'.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-us-pittsburgh",
+        "monophthong",
+        "yinz"
+      ]
+    },
+    {
+      "id": "dial-0011",
+      "text": "Philadelphia English has a complex split of the TRAP vowel similar to New York City and is famous for canonical pronunciations like 'wooder' for water and 'hoagie' for a submarine sandwich.",
+      "confidence": 0.89,
+      "tags": [
+        "english",
+        "en-us-philadelphia",
+        "trap-split",
+        "lexicon"
+      ]
+    },
+    {
+      "id": "dial-0012",
+      "text": "Appalachian English, spoken in the Appalachian Mountain region, retains many older English features such as 'a-prefixing' on participles ('he was a-running'), positive 'anymore' ('the cars are too expensive anymore'), and double modals ('might could').",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-us-appalachia",
+        "a-prefix",
+        "double-modals"
+      ]
+    },
+    {
+      "id": "dial-0013",
+      "text": "Cajun English, spoken in southern Louisiana, is heavily influenced by Cajun French and features the loss of /h/ (h-dropping), unaspirated /p, t, k/, and substitution of [d] for [ð] (so 'this' becomes 'dis').",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-us-cajun",
+        "louisiana",
+        "french-influence"
+      ]
+    },
+    {
+      "id": "dial-0014",
+      "text": "Hawaiian Pidgin English (Hawaiʻi Creole English, HCE) is an English-based creole that arose on 19th-century sugar plantations from contact among English, Hawaiian, Cantonese, Portuguese, Japanese, Filipino, and Korean workers.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "hwc",
+        "creole",
+        "hawaii"
+      ]
+    },
+    {
+      "id": "dial-0015",
+      "text": "Chicano English is a stable ethnolect of Mexican-American communities (especially in California and the Southwest) characterized by syllable-timed rhythm, monophthongal vowels, and lexical influence from Spanish.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "chicano-english",
+        "ethnolect",
+        "syllable-timed"
+      ]
+    },
+    {
+      "id": "dial-0016",
+      "text": "Received Pronunciation (RP), also called BBC English or 'Queen's English', is the prestige British accent associated with southern English educated speech; it is non-rhotic, uses long monophthongs, and was famously the historical broadcast standard.",
+      "confidence": 0.93,
+      "tags": [
+        "english",
+        "en-gb-rp",
+        "received-pronunciation",
+        "non-rhotic"
+      ]
+    },
+    {
+      "id": "dial-0017",
+      "text": "Estuary English is a London-area accent spreading through southern England that combines features of RP with Cockney influences such as t-glottalization (so 'butter' becomes [ˈbʌʔə]) and l-vocalization (so 'milk' approaches [mɪwk]).",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-gb-estuary",
+        "t-glottal",
+        "l-vocalization"
+      ]
+    },
+    {
+      "id": "dial-0018",
+      "text": "Cockney is the traditional working-class dialect of East London, characterized by h-dropping ('ouse' for house), th-fronting (/θ/ → [f] in 'free' for three), and the diphthong shift in PRICE (so 'I' sounds [ɔɪ]).",
+      "confidence": 0.93,
+      "tags": [
+        "english",
+        "en-gb-cockney",
+        "th-fronting",
+        "h-dropping"
+      ]
+    },
+    {
+      "id": "dial-0019",
+      "text": "Multicultural London English (MLE), sometimes called Jafaican, is a sociolect that emerged in inner London in the 1980s among multi-ethnic working-class youth, with influence from Caribbean Creole, West African Englishes, South Asian Englishes, and Cockney.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "mle",
+        "london",
+        "youth-vernacular"
+      ]
+    },
+    {
+      "id": "dial-0020",
+      "text": "Geordie is the dialect of Tyneside (Newcastle and Gateshead) in northeast England, with conservative features such as the GOAT diphthong [oʊ̯ə], a uvular /R/ (the 'Northumberland Burr', now mostly lost), and lexical items like 'canny' and 'wor'.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-gb-geordie",
+        "tyneside",
+        "burr"
+      ]
+    },
+    {
+      "id": "dial-0021",
+      "text": "Scouse is the dialect of Liverpool, marked by lenition of /k/ and /t/ (so 'back' becomes a fricative [bax]), the FACE vowel as a monophthong [eː], and an Irish-influenced intonation reflecting 19th-century immigration.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-gb-scouse",
+        "liverpool",
+        "lenition"
+      ]
+    },
+    {
+      "id": "dial-0022",
+      "text": "West Country English (Devon, Somerset, Cornwall) is one of the few rhotic varieties remaining in England, with voiced initial fricatives (so 'farmer' historically [ˈvaːrmər]) and the use of 'I be', 'thou bist', and 'we be' for forms of 'to be'.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-gb-westcountry",
+        "rhotic",
+        "be-paradigm"
+      ]
+    },
+    {
+      "id": "dial-0023",
+      "text": "Yorkshire English is famous for the FOOT–STRUT merger (so 'put' and 'putt' rhyme), use of definite article reduction ('t' for 'the'), and the second-person familiar pronoun 'thou'/'tha' surviving in some areas.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-gb-yorkshire",
+        "foot-strut",
+        "definite-article"
+      ]
+    },
+    {
+      "id": "dial-0024",
+      "text": "Brummie (Birmingham English) is the West Midlands accent often parodied for its narrow PRICE diphthong, weak unstressed vowels, and the FACE diphthong realized as [aɪ] (so 'face' approaches 'fice').",
+      "confidence": 0.89,
+      "tags": [
+        "english",
+        "en-gb-brummie",
+        "birmingham",
+        "diphthong"
+      ]
+    },
+    {
+      "id": "dial-0025",
+      "text": "Welsh English is the variety spoken in Wales, with influence from Welsh on rhythm and intonation, retention of /h/ (unlike Cockney), and lexical items such as 'cwtch' (cuddle) borrowed from Welsh.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-gb-welsh",
+        "wales",
+        "celtic-substrate"
+      ]
+    },
+    {
+      "id": "dial-0026",
+      "text": "Scottish English is rhotic with a tap or trill /r/, has the cot–caught merger, and exhibits the Scottish Vowel Length Rule (vowels are long before voiced fricatives and /r/ but short elsewhere).",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-gb-scottish",
+        "scotland",
+        "vowel-length-rule"
+      ]
+    },
+    {
+      "id": "dial-0027",
+      "text": "Scots, the West Germanic sister language to English spoken in Lowland Scotland and Ulster, is sometimes considered a dialect and sometimes a separate language; it has its own literary tradition (Robert Burns) and is recognized by the EU as a regional language.",
+      "confidence": 0.9,
+      "tags": [
+        "scots",
+        "language-status",
+        "scotland",
+        "germanic"
+      ]
+    },
+    {
+      "id": "dial-0028",
+      "text": "Hiberno-English (Irish English) is rhotic, often uses the after-perfect construction borrowed from Irish ('I'm after eating' = 'I have just eaten'), and uses 'ye' or 'yiz' as the second-person plural pronoun.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-ie",
+        "after-perfect",
+        "rhotic"
+      ]
+    },
+    {
+      "id": "dial-0029",
+      "text": "Ulster English is the variety of Northern Ireland and parts of County Donegal, with features inherited from Lowland Scots (the Ulster Scots component) and from Hiberno-English contact.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-gb-ulster",
+        "northern-ireland",
+        "scots-influence"
+      ]
+    },
+    {
+      "id": "dial-0030",
+      "text": "Australian English is non-rhotic with a distinctive vowel system: the diphthongs of FACE, PRICE, GOAT, and MOUTH have all undergone clockwise rotation, so 'day' often sounds close to 'die' to American ears.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-au",
+        "non-rhotic",
+        "diphthong-shift"
+      ]
+    },
+    {
+      "id": "dial-0031",
+      "text": "New Zealand English shares the Australian diphthong shift but has additionally undergone the centralization of the KIT vowel to [ɘ], so 'fish and chips' sounds to other English speakers like 'fush and chups'.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-nz",
+        "kit-centralization",
+        "non-rhotic"
+      ]
+    },
+    {
+      "id": "dial-0032",
+      "text": "South African English is non-rhotic with vowel features influenced by Afrikaans, including the KIT-split (a tense allophone before /k, ŋ/ and a centralized one elsewhere) and a high TRAP vowel that approaches [e].",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-za",
+        "non-rhotic",
+        "kit-split"
+      ]
+    },
+    {
+      "id": "dial-0033",
+      "text": "Canadian English is rhotic and famous for Canadian Raising: the diphthongs /aɪ/ and /aʊ/ are produced with a higher onset before voiceless consonants, so the 'ow' in 'house' sounds different from 'houses'.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-ca",
+        "rhotic",
+        "canadian-raising"
+      ]
+    },
+    {
+      "id": "dial-0034",
+      "text": "Newfoundland English, the most distinctive Canadian variety, has roots in 17th–19th-century West Country and Irish English and exhibits features such as the after-perfect, slit-fricative /t/, and unique vocabulary like 'b'y' (boy).",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-ca-nl",
+        "newfoundland",
+        "after-perfect"
+      ]
+    },
+    {
+      "id": "dial-0035",
+      "text": "Indian English is the second-language variety of South Asia, syllable-timed (rather than stress-timed), with retroflex /ʈ, ɖ/ for English /t, d/, monophthongal vowels, and progressive aspect with stative verbs ('I am knowing').",
+      "confidence": 0.93,
+      "tags": [
+        "english",
+        "en-in",
+        "syllable-timed",
+        "retroflex"
+      ]
+    },
+    {
+      "id": "dial-0036",
+      "text": "Singapore English (Singlish) is a colloquial English-based contact variety influenced by Hokkien, Malay, Tamil, and Cantonese, famous for sentence-final particles such as lah, lor, leh, meh, and ah.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-sg",
+        "singlish",
+        "particles"
+      ]
+    },
+    {
+      "id": "dial-0037",
+      "text": "Philippine English is rhotic with American influence, but is syllable-timed and uses calques from Tagalog and other Philippine languages such as 'salvage' (to summarily kill, from Spanish/Tagalog) and 'comfort room' (restroom).",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-ph",
+        "rhotic",
+        "american-influence"
+      ]
+    },
+    {
+      "id": "dial-0038",
+      "text": "Jamaican English (the acrolect) coexists with Jamaican Patois (Patwa), an English-based creole; the two form a continuum from the basilect (creole) through mesolectal mixed varieties to the standard acrolect.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-jm",
+        "creole-continuum",
+        "patwa"
+      ]
+    },
+    {
+      "id": "dial-0039",
+      "text": "Castilian Spanish (español castellano) maintains the distinción between the dental fricative /θ/ (written z, or c before e/i) and /s/, so 'caza' (hunt) and 'casa' (house) are pronounced differently.",
+      "confidence": 0.93,
+      "tags": [
+        "spanish",
+        "es-es",
+        "distincion",
+        "castilian"
+      ]
+    },
+    {
+      "id": "dial-0040",
+      "text": "Latin American Spanish broadly exhibits seseo, in which the historical /θ/ has merged with /s/, so 'caza' and 'casa' are homophones; this also applies in southern Spain (Andalusia, Canary Islands).",
+      "confidence": 0.93,
+      "tags": [
+        "spanish",
+        "es-latam",
+        "seseo",
+        "merger"
+      ]
+    },
+    {
+      "id": "dial-0041",
+      "text": "Voseo is the use of the pronoun vos instead of tú as the familiar second-person singular, dominant in Argentina, Uruguay, Paraguay, Central America, and parts of Colombia, Bolivia, and Ecuador.",
+      "confidence": 0.93,
+      "tags": [
+        "spanish",
+        "voseo",
+        "es-ar",
+        "pronouns"
+      ]
+    },
+    {
+      "id": "dial-0042",
+      "text": "Yeísmo, the merger of historical /ʎ/ (ll) with /j/ (y), is now near-universal across the Spanish-speaking world; in Rioplatense Spanish (Argentina, Uruguay) it is realized as [ʃ] or [ʒ] (sheísmo or zheísmo), so 'lluvia' sounds like 'shoo-via'.",
+      "confidence": 0.92,
+      "tags": [
+        "spanish",
+        "yeismo",
+        "es-ar",
+        "rioplatense"
+      ]
+    },
+    {
+      "id": "dial-0043",
+      "text": "Mexican Spanish (es-MX) is the most populous Spanish variety with ≈130 million speakers and is famous for Nahuatl loanwords like 'aguacate' (avocado), 'chocolate', 'tomate', and 'cacahuate' (peanut).",
+      "confidence": 0.93,
+      "tags": [
+        "spanish",
+        "es-mx",
+        "nahuatl-loans",
+        "lexicon"
+      ]
+    },
+    {
+      "id": "dial-0044",
+      "text": "Caribbean Spanish (Cuba, Puerto Rico, Dominican Republic, coastal Venezuela and Colombia) aspirates or deletes syllable-final /s/, so 'los amigos' becomes [loh aˈmiɣoh] or [lo aˈmiɣo], and weakens or trills the syllable-final /r/.",
+      "confidence": 0.92,
+      "tags": [
+        "spanish",
+        "es-caribbean",
+        "s-aspiration",
+        "es-cu"
+      ]
+    },
+    {
+      "id": "dial-0045",
+      "text": "Andean Spanish is spoken in the highlands of Peru, Bolivia, Ecuador and northwestern Argentina, with strong substrate influence from Quechua and Aymara, including frequent use of double possessives ('su casa de Juan').",
+      "confidence": 0.91,
+      "tags": [
+        "spanish",
+        "es-pe",
+        "andean",
+        "quechua-influence"
+      ]
+    },
+    {
+      "id": "dial-0046",
+      "text": "Chilean Spanish is famous for rapid speech, syllable-final /s/ aspiration, vocabulary unique to Chile such as 'pololo' (boyfriend) and 'cachái' (you understand?), and a distinctive voseo conjugation (tú cantái instead of tú cantas).",
+      "confidence": 0.91,
+      "tags": [
+        "spanish",
+        "es-cl",
+        "chilean",
+        "voseo"
+      ]
+    },
+    {
+      "id": "dial-0047",
+      "text": "Rioplatense Spanish is the variety of Argentina and Uruguay around the Río de la Plata, marked by voseo (vos sos for tú eres), the sheísmo/zheísmo pronunciation of ll and y, and Italian-influenced intonation from massive 19th–20th-century immigration.",
+      "confidence": 0.92,
+      "tags": [
+        "spanish",
+        "es-ar",
+        "rioplatense",
+        "italian-influence"
+      ]
+    },
+    {
+      "id": "dial-0048",
+      "text": "Colombian Spanish is highly diverse: Bogotá Spanish (Rolo) is conservative and prestigious, Paisa Spanish of Antioquia uses voseo, Caribbean coastal Colombian Spanish aspirates /s/, and Pacific coastal Spanish has Afro-Colombian features.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-co",
+        "colombian",
+        "diversity"
+      ]
+    },
+    {
+      "id": "dial-0049",
+      "text": "Peruvian Spanish encompasses several varieties: Andean Peruvian (with Quechua substrate), coastal Lima Spanish (the prestige standard), and Amazonian Peruvian Spanish (with influence from indigenous Amazonian languages).",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-pe",
+        "peruvian",
+        "varieties"
+      ]
+    },
+    {
+      "id": "dial-0050",
+      "text": "Andalusian Spanish (es-ES-andalucia) of southern Spain shares with Latin American varieties seseo (or its variant ceceo, in which /s/ merges to /θ/), syllable-final /s/ aspiration, and dropping of intervocalic /d/.",
+      "confidence": 0.91,
+      "tags": [
+        "spanish",
+        "es-es-andalucia",
+        "seseo",
+        "ceceo"
+      ]
+    },
+    {
+      "id": "dial-0051",
+      "text": "Canarian Spanish (Islas Canarias) shares many features with Caribbean Spanish, including seseo and aspiration, due to historical migration patterns and is geographically and linguistically a bridge to Latin American Spanish.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-es-canarias",
+        "canarian",
+        "caribbean-affinities"
+      ]
+    },
+    {
+      "id": "dial-0052",
+      "text": "Equatoguinean Spanish, the only African variety of Spanish (Equatorial Guinea), exhibits features influenced by Bantu languages such as Fang, including some loss of the /r/–/l/ distinction.",
+      "confidence": 0.88,
+      "tags": [
+        "spanish",
+        "es-gq",
+        "africa",
+        "bantu-influence"
+      ]
+    },
+    {
+      "id": "dial-0053",
+      "text": "Spanglish, particularly U.S. Spanglish in communities such as Mexican-American, Puerto Rican, and Cuban-American, involves systematic code-switching and lexical borrowing (e.g. 'parquear' for park a car, 'rufo' for roof).",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "spanglish",
+        "code-switching",
+        "us"
+      ]
+    },
+    {
+      "id": "dial-0054",
+      "text": "Chavacano (Chabacano) is a Spanish-based creole spoken in Zamboanga City and parts of Mindanao in the Philippines, the only Spanish-based creole in Asia, with lexicon drawn largely from Mexican Spanish but grammar from Visayan languages.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "chabacano",
+        "creole",
+        "philippines"
+      ]
+    },
+    {
+      "id": "dial-0055",
+      "text": "Ladino (Judeo-Spanish) preserves features of late-medieval Castilian Spanish, including the distinction between /b/ and /v/, the conservative pronunciation of /x/ as [ʃ] (so 'mujer' is [muˈʒer] or [muˈʃer]), and many archaic words like 'mansevo' (young man).",
+      "confidence": 0.91,
+      "tags": [
+        "spanish",
+        "ladino",
+        "judeo-spanish",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0056",
+      "text": "Paraguayan Spanish is spoken in a deeply bilingual context with Guaraní, leading to widespread Guaraní loanwords (e.g. 'che', 'mitái') and the colloquial mixed code Jopará that combines Spanish and Guaraní freely.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-py",
+        "paraguayan",
+        "guarani-bilingualism"
+      ]
+    },
+    {
+      "id": "dial-0057",
+      "text": "Modern Standard Arabic (al-fuṣḥā, MSA) is the formal pan-Arab register based on Classical Arabic; it is the language of news, formal speeches, books, and inter-Arab communication, but no one's first spoken language.",
+      "confidence": 0.94,
+      "tags": [
+        "arabic",
+        "msa",
+        "fusha",
+        "formal"
+      ]
+    },
+    {
+      "id": "dial-0058",
+      "text": "Egyptian Arabic (Maṣrī) is the most widely understood spoken Arabic dialect with ≈100 million speakers, with the distinctive realization of Classical Arabic /q/ as a glottal stop [ʔ] (so 'qalb' (heart) becomes [ʔalb]) and /j/ as [g] (so 'jamīl' (beautiful) becomes [gamiːl]).",
+      "confidence": 0.93,
+      "tags": [
+        "arabic",
+        "arz",
+        "egyptian",
+        "phonology"
+      ]
+    },
+    {
+      "id": "dial-0059",
+      "text": "Levantine Arabic (Shāmī) covers Syria, Lebanon, Palestine, and Jordan; it has a distinctive imāla (raising of /a/ to [e] or [i] in certain environments), uses the interrogative 'shū' for 'what', and the negation pattern with circumfixed 'ma...sh'.",
+      "confidence": 0.93,
+      "tags": [
+        "arabic",
+        "apc",
+        "levantine",
+        "imala"
+      ]
+    },
+    {
+      "id": "dial-0060",
+      "text": "North Levantine Arabic, spoken in Syria and Lebanon, often realizes Classical /q/ as a glottal stop in urban Beirut and Damascus, while rural and Druze varieties retain [q] or use [g].",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "apc-north",
+        "syria",
+        "lebanon"
+      ]
+    },
+    {
+      "id": "dial-0061",
+      "text": "South Levantine Arabic, spoken in Palestine and Jordan, has urban/rural/Bedouin sociolects: urban speakers say 'ʔal' (he said), rural speakers 'kal' or 'tʃal' with a palatalized /k/, and Bedouin speakers 'gal'.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "ajp",
+        "palestinian",
+        "jordanian"
+      ]
+    },
+    {
+      "id": "dial-0062",
+      "text": "Maghrebi Arabic (Darija, dārija) covers Morocco, Algeria, Tunisia, and Libya; it is characterized by significant vowel reduction (with consonant clusters of three or four consonants), Berber substrate vocabulary, and substantial French and Spanish loanwords.",
+      "confidence": 0.93,
+      "tags": [
+        "arabic",
+        "ary",
+        "darija",
+        "maghrebi"
+      ]
+    },
+    {
+      "id": "dial-0063",
+      "text": "Moroccan Arabic (Darija marākshiyya) realizes Classical /q/ as [q] or [g] depending on region and lexeme, often elides short vowels entirely, and contains extensive Berber and French loanwords (e.g. 'la voiture' borrowed as 'l-fitur').",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "ary",
+        "moroccan",
+        "darija"
+      ]
+    },
+    {
+      "id": "dial-0064",
+      "text": "Algerian Arabic shares many Maghrebi features with Moroccan but is more lexically influenced by French due to 132 years of colonial rule, with French phrases used freely in everyday speech.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "arq",
+        "algerian",
+        "french-influence"
+      ]
+    },
+    {
+      "id": "dial-0065",
+      "text": "Tunisian Arabic uses 'shnuwwa' for 'what' (where Egyptian uses 'eh' and Levantine uses 'shū'), retains Berber substrate features, and has substantial Italian and French loanwords.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "aeb",
+        "tunisian",
+        "maghrebi"
+      ]
+    },
+    {
+      "id": "dial-0066",
+      "text": "Libyan Arabic, particularly Tripolitanian Libyan, is transitional between Maghrebi and Egyptian Arabic varieties; it tends to retain Classical /q/ as [g] in most words.",
+      "confidence": 0.89,
+      "tags": [
+        "arabic",
+        "ayl",
+        "libyan",
+        "transitional"
+      ]
+    },
+    {
+      "id": "dial-0067",
+      "text": "Hassaniya Arabic (Ḥassāniyya) is the Arabic of Mauritania, Western Sahara, and adjacent areas; it preserves classical features such as the /ð/–/d/ distinction and contains substantial Berber and Wolof loanwords.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "mey",
+        "hassaniya",
+        "mauritania"
+      ]
+    },
+    {
+      "id": "dial-0068",
+      "text": "Gulf Arabic (Khalījī) covers the eastern Arabian Peninsula (Saudi Arabia eastern province, UAE, Qatar, Bahrain, Kuwait, Oman); it generally retains Classical /q/ as [g], uses 'shū' or 'sh-' for 'what', and shows Persian and Hindi/Urdu loanwords from trade.",
+      "confidence": 0.92,
+      "tags": [
+        "arabic",
+        "afb",
+        "khaliji",
+        "gulf"
+      ]
+    },
+    {
+      "id": "dial-0069",
+      "text": "Hejazi Arabic, the urban dialect of western Saudi Arabia (Mecca, Medina, Jeddah), is conservative in many respects and is the variety in which much of the Quranic recitation tradition was preserved.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "acw",
+        "hejazi",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "dial-0070",
+      "text": "Najdi Arabic, the dialect of central Saudi Arabia (Riyadh, the Najd plateau), is closer to Bedouin Arabic varieties and has features such as the affricate [dʒ] for /j/ in word-initial position.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "ars",
+        "najdi",
+        "saudi-arabia"
+      ]
+    },
+    {
+      "id": "dial-0071",
+      "text": "Iraqi (Mesopotamian) Arabic comes in two main flavors: gilit-dialects (named for the word for 'I said'), spoken by Bedouin-descent and most Muslims, and qeltu-dialects, spoken by Christians, Jews, and northern Iraqis, both with Aramaic, Persian, and Turkish substrate.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "acm",
+        "iraqi",
+        "mesopotamian"
+      ]
+    },
+    {
+      "id": "dial-0072",
+      "text": "Yemeni Arabic includes some of the most conservative Arabic dialects, often retaining classical features lost elsewhere; Sanaani Yemeni preserves the original /q/ as [q] and the /j/ (jīm) as [g].",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "ayh",
+        "yemeni",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0073",
+      "text": "Sudanese Arabic is spoken in Sudan and is influenced by Nubian and other African substrate languages; it generally retains Classical /q/ as [g] and uses Sub-Saharan vocabulary not found elsewhere.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "apd",
+        "sudanese",
+        "nubian-substrate"
+      ]
+    },
+    {
+      "id": "dial-0074",
+      "text": "Chadian Arabic (Shuwa Arabic) serves as a lingua franca across the Lake Chad basin (Chad, Cameroon, Niger, Sudan); it is heavily influenced by Sub-Saharan African languages.",
+      "confidence": 0.89,
+      "tags": [
+        "arabic",
+        "shu",
+        "chadian",
+        "shuwa"
+      ]
+    },
+    {
+      "id": "dial-0075",
+      "text": "Juba Arabic is an Arabic-based pidgin/creole spoken in South Sudan as a lingua franca; it has a heavily simplified Arabic grammar and significant English influence following South Sudanese independence.",
+      "confidence": 0.89,
+      "tags": [
+        "arabic",
+        "pga",
+        "juba",
+        "south-sudan"
+      ]
+    },
+    {
+      "id": "dial-0076",
+      "text": "Cypriot Maronite Arabic (Sanna) is a critically endangered Arabic variety spoken in Kormakitis, Cyprus, with about 1,000 speakers; it preserves features of medieval Levantine Arabic with strong Greek influence.",
+      "confidence": 0.88,
+      "tags": [
+        "arabic",
+        "acy",
+        "cypriot",
+        "endangered"
+      ]
+    },
+    {
+      "id": "dial-0077",
+      "text": "Andalusi Arabic was the Arabic spoken in Al-Andalus (Islamic Iberia) from the 8th to 17th centuries; it has left its mark on modern Spanish vocabulary (over 4,000 words) and grammar.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "xaa",
+        "andalusi",
+        "historical"
+      ]
+    },
+    {
+      "id": "dial-0078",
+      "text": "Maltese is the only major descendant of Andalusi/Sicilian Arabic to survive as a community language; it preserves a Semitic morphology while writing in the Latin alphabet and incorporating about 50% Italian/Sicilian/English vocabulary.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "mlt",
+        "maltese",
+        "siculo-arabic"
+      ]
+    },
+    {
+      "id": "dial-0079",
+      "text": "The Sinitic languages are conventionally divided into seven major topolect groups: Mandarin (Guānhuà), Wu, Xiang, Gan, Hakka (Kèjiā), Min, and Yue (Cantonese).",
+      "confidence": 0.94,
+      "tags": [
+        "chinese",
+        "sinitic",
+        "topolects",
+        "classification"
+      ]
+    },
+    {
+      "id": "dial-0080",
+      "text": "Standard Mandarin (Pǔtōnghuà 普通话) is based on the Beijing dialect's pronunciation, the northern dialects' grammar, and modern vernacular literature's vocabulary; it has been promoted as the national language since the 1956 reforms.",
+      "confidence": 0.93,
+      "tags": [
+        "chinese",
+        "mandarin",
+        "putonghua",
+        "beijing"
+      ]
+    },
+    {
+      "id": "dial-0081",
+      "text": "Mandarin Chinese itself contains many regional sub-dialects often mutually unintelligible: Northeastern Mandarin, Beijing Mandarin, Jin (sometimes considered separate), Central Plains Mandarin, Lan-Yin Mandarin, Southwestern Mandarin, and Lower Yangtze Mandarin.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "mandarin",
+        "varieties",
+        "sub-dialects"
+      ]
+    },
+    {
+      "id": "dial-0082",
+      "text": "Sichuanese is a Southwestern Mandarin variety spoken by ≈120 million people in Sichuan, Chongqing, Yunnan, Guizhou, and Hubei; it differs significantly from Standard Mandarin in tones and lexicon.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "sichuanese",
+        "mandarin",
+        "southwestern"
+      ]
+    },
+    {
+      "id": "dial-0083",
+      "text": "Cantonese (Yuè 粵語) preserves the final stop consonants (-p, -t, -k) and the nasal codas (-m, -n, -ng) lost in Mandarin, has six to nine tones, and is the prestige Sinitic language of Hong Kong, Macau, and Guangdong.",
+      "confidence": 0.93,
+      "tags": [
+        "chinese",
+        "yue",
+        "cantonese",
+        "tones"
+      ]
+    },
+    {
+      "id": "dial-0084",
+      "text": "Taishanese (Toisan) is a divergent Yue variety spoken in Taishan County, Guangdong, and famously exported by 19th-century Chinese laborers to North America (Chinatowns of San Francisco, New York, etc.); it has up to nine tones and lexical items not found in Cantonese.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "yue",
+        "taishanese",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0085",
+      "text": "Wu Chinese (Wú 吳語), centered on Shanghai and the Yangtze Delta, preserves a three-way contrast in stop consonants (voiceless aspirated, voiceless unaspirated, voiced) lost in Mandarin and most other Sinitic varieties.",
+      "confidence": 0.92,
+      "tags": [
+        "chinese",
+        "wu",
+        "shanghainese",
+        "voicing"
+      ]
+    },
+    {
+      "id": "dial-0086",
+      "text": "Shanghainese is the urban prestige variety of Wu, with a tonal system that exhibits extensive sandhi: tones change based on adjacent tones, often resulting in only the first syllable's tone being distinctive in compounds.",
+      "confidence": 0.92,
+      "tags": [
+        "chinese",
+        "wuu",
+        "shanghainese",
+        "tone-sandhi"
+      ]
+    },
+    {
+      "id": "dial-0087",
+      "text": "Wenzhounese (a southern Wu variety) is famously unintelligible even to other Wu speakers; during World War II, Chinese forces reportedly used Wenzhounese speakers as code talkers because the dialect was so impenetrable.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "wuu",
+        "wenzhounese",
+        "code-talkers"
+      ]
+    },
+    {
+      "id": "dial-0088",
+      "text": "Min Chinese (Mǐn 閩語) is the most internally diverse Sinitic group, preserving features of Old Chinese predating the Tang dynasty; it is the only major branch that did not descend from Middle Chinese.",
+      "confidence": 0.92,
+      "tags": [
+        "chinese",
+        "min",
+        "old-chinese",
+        "divergence"
+      ]
+    },
+    {
+      "id": "dial-0089",
+      "text": "Min is divided into Coastal Min (which includes Eastern Min, Pu-Xian Min, Southern Min, and Hainanese) and Inland Min (Northern Min, Central Min); Southern Min has the largest speaker community.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "min",
+        "subdivisions",
+        "coastal"
+      ]
+    },
+    {
+      "id": "dial-0090",
+      "text": "Hokkien (Southern Min, Mǐnnán 閩南) is the dominant Sinitic language of Taiwan (Taiwanese Hokkien), Fujian's southern coast (Quanzhou, Xiamen), and the overseas Chinese of Singapore, Penang, and the Philippines.",
+      "confidence": 0.93,
+      "tags": [
+        "chinese",
+        "nan",
+        "hokkien",
+        "southern-min"
+      ]
+    },
+    {
+      "id": "dial-0091",
+      "text": "Taiwanese Hokkien (Tâi-gí, 台語) is spoken by roughly 70% of Taiwan's population and is being reclaimed as a heritage language; it is written using Han characters, the Pe̍h-ōe-jī Latin orthography, and the more recent Tâi-lô system.",
+      "confidence": 0.92,
+      "tags": [
+        "chinese",
+        "nan",
+        "taiwanese",
+        "peh-oe-ji"
+      ]
+    },
+    {
+      "id": "dial-0092",
+      "text": "Teochew (Cháozhōuhuà 潮州話) is a Southern Min variety spoken in eastern Guangdong and exported to Singapore, Thailand, and Cambodia; it is mutually intelligible with Hokkien only with difficulty.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "nan",
+        "teochew",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0093",
+      "text": "Hainanese (Qióngwén 瓊文) is a Southern Min variety of Hainan Island; it is highly divergent and not mutually intelligible with mainland Hokkien.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "nan",
+        "hainanese",
+        "divergent"
+      ]
+    },
+    {
+      "id": "dial-0094",
+      "text": "Hakka (Kèjiā 客家) is spoken across southern China (Guangdong, Fujian, Jiangxi), Taiwan, Malaysia, and the Chinese diaspora; the name 'guest people' reflects the Hakka's history of migration from northern China.",
+      "confidence": 0.92,
+      "tags": [
+        "chinese",
+        "hak",
+        "hakka",
+        "migration"
+      ]
+    },
+    {
+      "id": "dial-0095",
+      "text": "Gan Chinese (Gàn 贛語) is named for the Gan River and spoken in Jiangxi Province; it shares many phonological features with Hakka, with which it forms a transition zone.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "gan",
+        "jiangxi",
+        "transition"
+      ]
+    },
+    {
+      "id": "dial-0096",
+      "text": "Xiang Chinese (Xiāng 湘語), the language of Hunan Province, is the native language of Mao Zedong; Old Xiang preserves voiced obstruents from Middle Chinese, while New Xiang has merged them under Mandarin influence.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "hsn",
+        "xiang",
+        "hunan"
+      ]
+    },
+    {
+      "id": "dial-0097",
+      "text": "Jin Chinese (Jìn 晉語) of Shanxi Province is sometimes classified as a separate Sinitic group rather than as part of Mandarin because it preserves a Middle Chinese 'entering tone' (rùshēng) ending in a glottal stop.",
+      "confidence": 0.89,
+      "tags": [
+        "chinese",
+        "cjy",
+        "jin",
+        "entering-tone"
+      ]
+    },
+    {
+      "id": "dial-0098",
+      "text": "Hindustani is the colloquial koiné of north India and Pakistan that subsumes both Hindi and Urdu in everyday speech; the divergence between Hindi and Urdu emerged primarily through the formal high registers and choice of script.",
+      "confidence": 0.93,
+      "tags": [
+        "hindi-urdu",
+        "hindustani",
+        "koine",
+        "spectrum"
+      ]
+    },
+    {
+      "id": "dial-0099",
+      "text": "Sanskritized Hindi (Manak Hindi) is the high register of Hindi promoted in independent India, with vocabulary drawn from Sanskrit (e.g. 'dūrabhāṣ' for telephone, 'rājyapāl' for governor) and writing in Devanagari.",
+      "confidence": 0.92,
+      "tags": [
+        "hindi",
+        "sanskritized",
+        "high-register",
+        "manak"
+      ]
+    },
+    {
+      "id": "dial-0100",
+      "text": "Persianized Urdu is the high register of Urdu promoted in Pakistan, with vocabulary drawn from Persian and Arabic (e.g. 'maraz' for disease vs Hindi 'rog'; 'iʿlān' for announcement vs Hindi 'ghoṣaṇā') and writing in the Nastaliq style of the Perso-Arabic script.",
+      "confidence": 0.92,
+      "tags": [
+        "urdu",
+        "persianized",
+        "high-register",
+        "nastaliq"
+      ]
+    },
+    {
+      "id": "dial-0101",
+      "text": "Bazaar Hindustani (Rekhta historically) is the everyday spoken register where the Hindi/Urdu distinction effectively disappears and speakers from both communities understand each other completely.",
+      "confidence": 0.91,
+      "tags": [
+        "hindi-urdu",
+        "rekhta",
+        "bazaar",
+        "informal"
+      ]
+    },
+    {
+      "id": "dial-0102",
+      "text": "Dakhini (Deccani) is a southern Hindustani variety spoken in Hyderabad and parts of Karnataka and Andhra Pradesh; historically it was an important literary language under the Bahmani and Qutb Shahi sultanates from the 14th century.",
+      "confidence": 0.91,
+      "tags": [
+        "urdu",
+        "dakhini",
+        "deccani",
+        "hyderabad"
+      ]
+    },
+    {
+      "id": "dial-0103",
+      "text": "Fiji Hindi (Fiji Baat) is a koiné Indo-Aryan variety spoken by Indo-Fijians, derived primarily from Awadhi and Bhojpuri brought by 19th-century indentured laborers, with English and Fijian loanwords.",
+      "confidence": 0.9,
+      "tags": [
+        "hindi",
+        "fiji-hindi",
+        "indentured",
+        "koine"
+      ]
+    },
+    {
+      "id": "dial-0104",
+      "text": "Caribbean Hindustani (Sarnami in Suriname, Caribbean Hindustani in Trinidad and Guyana) developed from north Indian indentured laborers' speech in the 19th century and is now severely contracted under English/Dutch influence.",
+      "confidence": 0.89,
+      "tags": [
+        "hindi-urdu",
+        "sarnami",
+        "caribbean",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0105",
+      "text": "Brazilian Portuguese (português brasileiro, pt-BR) is spoken by ≈210 million Brazilians and is the world's most populous variety of Portuguese; it differs from European Portuguese in phonology, vocabulary, and grammar.",
+      "confidence": 0.93,
+      "tags": [
+        "portuguese",
+        "pt-br",
+        "brazilian",
+        "demographics"
+      ]
+    },
+    {
+      "id": "dial-0106",
+      "text": "European Portuguese (português europeu, pt-PT) is spoken in Portugal by ≈10 million; it has reduced unstressed vowels (especially the famously elided word-final /e/) and stress-timed rhythm, in contrast to the syllable-timed rhythm of Brazilian Portuguese.",
+      "confidence": 0.92,
+      "tags": [
+        "portuguese",
+        "pt-pt",
+        "european",
+        "phonology"
+      ]
+    },
+    {
+      "id": "dial-0107",
+      "text": "In Brazilian Portuguese, the second-person pronoun 'você' has largely replaced 'tu' as the default informal form, while Portuguese still uses 'tu' for intimacy and 'você' for politeness; this affects verb conjugations across the entire pronoun system.",
+      "confidence": 0.92,
+      "tags": [
+        "portuguese",
+        "pt-br",
+        "voce",
+        "pronouns"
+      ]
+    },
+    {
+      "id": "dial-0108",
+      "text": "In Brazilian Portuguese, progressive aspect is formed with gerund (estou falando, 'I am speaking'), while European Portuguese uses 'a + infinitive' (estou a falar); both constructions emerged after Portuguese arrived in Brazil.",
+      "confidence": 0.91,
+      "tags": [
+        "portuguese",
+        "progressive",
+        "gerund",
+        "pt-br"
+      ]
+    },
+    {
+      "id": "dial-0109",
+      "text": "Brazilian Portuguese frequently uses object pronouns proclitically (e.g. 'me dá um café'), while European Portuguese uses them enclitically when not triggered by a preceding word (e.g. 'dá-me um café').",
+      "confidence": 0.9,
+      "tags": [
+        "portuguese",
+        "clitic-placement",
+        "pt-br",
+        "pt-pt"
+      ]
+    },
+    {
+      "id": "dial-0110",
+      "text": "Brazilian Portuguese spelling and European Portuguese spelling were largely unified by the 1990 Orthographic Agreement (Acordo Ortográfico), implemented in stages between 2009 and 2016, removing many silent consonants and unifying some accent rules.",
+      "confidence": 0.9,
+      "tags": [
+        "portuguese",
+        "orthographic-agreement",
+        "spelling",
+        "1990"
+      ]
+    },
+    {
+      "id": "dial-0111",
+      "text": "Caipira Portuguese is a regional Brazilian dialect spoken in São Paulo's interior, southern Minas Gerais, and parts of Goiás and Mato Grosso; it is famous for the retroflex 'r' (the 'r caipira') in syllable-final position.",
+      "confidence": 0.9,
+      "tags": [
+        "portuguese",
+        "pt-br-caipira",
+        "retroflex",
+        "interior"
+      ]
+    },
+    {
+      "id": "dial-0112",
+      "text": "Carioca Portuguese is the dialect of Rio de Janeiro, with palatalized /t/ and /d/ before /i/ (so 'tia' sounds [tʃiɐ]), final /s/ pronounced [ʃ] (the 'chiado'), and was historically influenced by the Portuguese court that fled to Rio in 1808.",
+      "confidence": 0.9,
+      "tags": [
+        "portuguese",
+        "pt-br-carioca",
+        "rio",
+        "chiado"
+      ]
+    },
+    {
+      "id": "dial-0113",
+      "text": "Nordestino Portuguese is the dialect of northeastern Brazil (Pernambuco, Bahia, Ceará, etc.); it is conservative in many ways and has been heavily influenced by African languages spoken by enslaved Africans brought during the colonial period.",
+      "confidence": 0.9,
+      "tags": [
+        "portuguese",
+        "pt-br-nordestino",
+        "northeast",
+        "african-influence"
+      ]
+    },
+    {
+      "id": "dial-0114",
+      "text": "Angolan Portuguese (pt-AO) is the standard of Angola, where it is the official language and primary lingua franca; it shows substantial influence from Bantu languages such as Kimbundu, Umbundu, and Kikongo.",
+      "confidence": 0.91,
+      "tags": [
+        "portuguese",
+        "pt-ao",
+        "angolan",
+        "bantu-influence"
+      ]
+    },
+    {
+      "id": "dial-0115",
+      "text": "Mozambican Portuguese (pt-MZ) is the official standard of Mozambique, with pronunciation features influenced by Bantu languages such as Makhuwa, Sena, and Tsonga.",
+      "confidence": 0.91,
+      "tags": [
+        "portuguese",
+        "pt-mz",
+        "mozambican",
+        "bantu-influence"
+      ]
+    },
+    {
+      "id": "dial-0116",
+      "text": "Cape Verdean Portuguese (pt-CV) is the official standard of Cape Verde and coexists with the Cape Verdean Creole (Kriolu) that virtually all Cape Verdeans speak natively.",
+      "confidence": 0.9,
+      "tags": [
+        "portuguese",
+        "pt-cv",
+        "cape-verde",
+        "diglossia"
+      ]
+    },
+    {
+      "id": "dial-0117",
+      "text": "Macanese Portuguese (pt-MO), the variety of Macau, is now severely contracted but historically formed the basis of the Macanese Patois (Patuá), an endangered Portuguese-based creole.",
+      "confidence": 0.88,
+      "tags": [
+        "portuguese",
+        "pt-mo",
+        "macau",
+        "creole-roots"
+      ]
+    },
+    {
+      "id": "dial-0118",
+      "text": "Galician (galego) and Portuguese share a common medieval origin in Galician-Portuguese, the language of the early Iberian lyric poetry; Galician and northern Portuguese dialects are still mutually intelligible with little difficulty.",
+      "confidence": 0.91,
+      "tags": [
+        "portuguese",
+        "galician",
+        "medieval",
+        "intelligibility"
+      ]
+    },
+    {
+      "id": "dial-0119",
+      "text": "Metropolitan French (français de France, fr-FR) is the Paris-based standard codified by the Académie française since 1635 and used in education, broadcasting, and government across France.",
+      "confidence": 0.93,
+      "tags": [
+        "french",
+        "fr-fr",
+        "metropolitan",
+        "academie-francaise"
+      ]
+    },
+    {
+      "id": "dial-0120",
+      "text": "Quebec French (français québécois, fr-CA) is spoken by ≈7 million Canadians and is the official language of Quebec; it preserves several conservative features lost in Metropolitan French (e.g. the affricate [t͡s] for /t/ before /i, y/) and has many English-derived loanwords.",
+      "confidence": 0.92,
+      "tags": [
+        "french",
+        "fr-ca",
+        "quebec",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0121",
+      "text": "Quebec French uses 'tu' more freely than Metropolitan French, and the diphthongization of long vowels (e.g. 'fête' as [faɪ̯t]) is a hallmark feature; the joual sociolect is the working-class urban Montreal variety.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "fr-ca",
+        "joual",
+        "diphthongization"
+      ]
+    },
+    {
+      "id": "dial-0122",
+      "text": "Acadian French is spoken in the Maritime provinces of Canada (especially New Brunswick), Maine, and Louisiana; it preserves features of 17th-century Western French dialects from Poitou and Saintonge brought by early colonists.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "acadian",
+        "new-brunswick",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0123",
+      "text": "Cajun French (français cajun) is descended from Acadian French and is spoken in southern Louisiana by descendants of Acadians expelled from Canada in the 1755 Grand Dérangement; it has substantial English influence.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "frc",
+        "louisiana",
+        "cajun"
+      ]
+    },
+    {
+      "id": "dial-0124",
+      "text": "Belgian French (fr-BE) is spoken in Wallonia and Brussels; it is famous for using septante (70), nonante (90), and historically octante (80) where Metropolitan French uses soixante-dix, quatre-vingts, and quatre-vingt-dix.",
+      "confidence": 0.92,
+      "tags": [
+        "french",
+        "fr-be",
+        "belgian",
+        "numbers"
+      ]
+    },
+    {
+      "id": "dial-0125",
+      "text": "Swiss French (fr-CH) is spoken in Romandy (western Switzerland) and uses septante (70), huitante or octante (80) in some cantons, and nonante (90); it also has many loanwords from Swiss German.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "fr-ch",
+        "swiss",
+        "numbers"
+      ]
+    },
+    {
+      "id": "dial-0126",
+      "text": "African French is spoken across West and Central Africa as the official language of more than 20 countries; varieties include Senegalese French, Ivorian French (with the popular Nouchi sociolect), Cameroonian French, Congolese French, and many more.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "african-french",
+        "lingua-franca",
+        "varieties"
+      ]
+    },
+    {
+      "id": "dial-0127",
+      "text": "Ivorian French (fr-CI) of Côte d'Ivoire has spawned Nouchi, a popular slang and emerging sociolect of Abidjan that mixes French with words from local languages such as Dyula, Baoulé, and Bété, plus English.",
+      "confidence": 0.9,
+      "tags": [
+        "french",
+        "ci",
+        "nouchi",
+        "abidjan"
+      ]
+    },
+    {
+      "id": "dial-0128",
+      "text": "Maghrebi French is the variety spoken in Algeria, Tunisia, and Morocco, with substantial Arabic and Berber influence and code-switching common in everyday speech.",
+      "confidence": 0.89,
+      "tags": [
+        "french",
+        "maghrebi-french",
+        "arabic-influence",
+        "code-switching"
+      ]
+    },
+    {
+      "id": "dial-0129",
+      "text": "Haitian French is the variety used by the educated minority in Haiti alongside Haitian Creole (Kreyòl Ayisyen), which is itself a French-based creole spoken by virtually all Haitians and gaining literary prestige.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "haitian-french",
+        "creole-coexistence",
+        "kreyol"
+      ]
+    },
+    {
+      "id": "dial-0130",
+      "text": "Réunion Creole and Mauritian Creole are French-based creoles of the Indian Ocean islands; though spoken alongside French, they are mutually distinct and often unintelligible to French speakers without exposure.",
+      "confidence": 0.89,
+      "tags": [
+        "french",
+        "indian-ocean-creoles",
+        "reunion",
+        "mauritius"
+      ]
+    },
+    {
+      "id": "dial-0131",
+      "text": "Standard German (Hochdeutsch) is the codified literary and broadcast standard of all German-speaking countries; the codification draws primarily from Luther's 1534 Bible translation and East Central German chancellery norms.",
+      "confidence": 0.93,
+      "tags": [
+        "german",
+        "hochdeutsch",
+        "standard",
+        "luther"
+      ]
+    },
+    {
+      "id": "dial-0132",
+      "text": "Austrian Standard German (de-AT) is the official variety of Austria, with distinctive vocabulary such as Jänner (vs Januar), Marille (vs Aprikose for apricot), Erdäpfel (vs Kartoffeln for potatoes), and Schlagobers (vs Schlagsahne for whipped cream).",
+      "confidence": 0.92,
+      "tags": [
+        "german",
+        "de-at",
+        "austrian",
+        "lexicon"
+      ]
+    },
+    {
+      "id": "dial-0133",
+      "text": "Swiss Standard German (de-CH) is the official written variety of German Switzerland; the letter ß is not used and is always replaced by ss (so Straße is written Strasse), and it has many loanwords from French.",
+      "confidence": 0.92,
+      "tags": [
+        "german",
+        "de-ch",
+        "swiss",
+        "ss"
+      ]
+    },
+    {
+      "id": "dial-0134",
+      "text": "Swiss German (Schwiizerdütsch) is the collective name for the Alemannic dialects used in everyday speech across German-speaking Switzerland; it differs so substantially from Standard German that High German speakers without exposure often cannot understand it.",
+      "confidence": 0.93,
+      "tags": [
+        "german",
+        "gsw",
+        "schwiizerdutsch",
+        "alemannic"
+      ]
+    },
+    {
+      "id": "dial-0135",
+      "text": "Liechtenstein German is essentially identical to the Swiss German of neighboring St. Gallen and Vorarlberg, an Alemannic dialect significantly different from Standard German used in writing.",
+      "confidence": 0.88,
+      "tags": [
+        "german",
+        "liechtenstein",
+        "alemannic",
+        "vorarlberg"
+      ]
+    },
+    {
+      "id": "dial-0136",
+      "text": "Bavarian (Boarisch) is an Upper German dialect group spoken in Bavaria, Austria (except Vorarlberg), and South Tyrol; it is mutually unintelligible with Standard German for many speakers and has been classified by ISO as a separate language (bar).",
+      "confidence": 0.92,
+      "tags": [
+        "german",
+        "bar",
+        "bavarian",
+        "upper-german"
+      ]
+    },
+    {
+      "id": "dial-0137",
+      "text": "Austro-Bavarian dialects of Vienna (Wienerisch) feature distinctive vocabulary (e.g. Beisl 'pub', Heuriger 'wine tavern'), the diminutive -erl (Stüberl 'small room'), and a tradition of word-play and humor.",
+      "confidence": 0.9,
+      "tags": [
+        "german",
+        "wienerisch",
+        "vienna",
+        "diminutive"
+      ]
+    },
+    {
+      "id": "dial-0138",
+      "text": "Low German (Plattdüütsch / Niederdeutsch) is spoken in northern Germany and the eastern Netherlands; it descends from Old Saxon and is distinct enough from High German that Dutch speakers often understand it more easily than southern Germans.",
+      "confidence": 0.92,
+      "tags": [
+        "german",
+        "nds",
+        "low-german",
+        "platt"
+      ]
+    },
+    {
+      "id": "dial-0139",
+      "text": "High German (Hochdeutsch) historically refers to the upland southern dialects (Upper German + Central German) that underwent the High German Consonant Shift (e.g. p → pf/ff, t → ts/ss, k → kx/x), distinguishing them from Low German and from English/Dutch.",
+      "confidence": 0.92,
+      "tags": [
+        "german",
+        "high-german",
+        "consonant-shift",
+        "historical"
+      ]
+    },
+    {
+      "id": "dial-0140",
+      "text": "Pennsylvania German (Pennsylvania Dutch, Pennsilfaanisch Deitsch) is a West Central German variety descended from 18th-century Palatine immigrants to North America; it is still actively spoken by Old Order Amish and Mennonite communities.",
+      "confidence": 0.91,
+      "tags": [
+        "german",
+        "pdc",
+        "pennsylvania",
+        "amish"
+      ]
+    },
+    {
+      "id": "dial-0141",
+      "text": "Yiddish, while sometimes considered a Germanic dialect, is a fully developed West Germanic language descended from Middle High German with extensive Hebrew, Aramaic, Slavic and (later) Romance influence.",
+      "confidence": 0.91,
+      "tags": [
+        "german",
+        "yiddish",
+        "west-germanic",
+        "middle-high-german"
+      ]
+    },
+    {
+      "id": "dial-0142",
+      "text": "Saxon (Sächsisch), the dialect group of Saxony, is the variety on which much of the early Hochdeutsch standardization was modeled, but the Saxon spoken today is often stigmatized as a distinctive regional accent.",
+      "confidence": 0.89,
+      "tags": [
+        "german",
+        "sachsisch",
+        "saxon",
+        "stigmatized"
+      ]
+    },
+    {
+      "id": "dial-0143",
+      "text": "Hessisch is the Central German dialect group of Hesse around Frankfurt and Wiesbaden; it has features such as the lenition of intervocalic /b/ to /w/ (so 'haben' becomes 'hawwe') and is widely heard in popular comedy.",
+      "confidence": 0.88,
+      "tags": [
+        "german",
+        "hessian",
+        "hesse",
+        "lenition"
+      ]
+    },
+    {
+      "id": "dial-0144",
+      "text": "Berlinerisch (Berlin German) is the dialect of Berlin, with conspicuous features such as 'icke' for 'ich' (I), 'ja' replacing standard 'das' in many contexts, and Slavic-influenced vocabulary from neighboring areas.",
+      "confidence": 0.89,
+      "tags": [
+        "german",
+        "berlinerisch",
+        "berlin",
+        "lexicon"
+      ]
+    },
+    {
+      "id": "dial-0145",
+      "text": "Plautdietsch is the Low German variety of Russian Mennonites (now spread to Canada, Mexico, Paraguay, Bolivia, and Germany); it preserves features of 16th-century West Prussian Low German with some Slavic loanwords.",
+      "confidence": 0.9,
+      "tags": [
+        "german",
+        "pdt",
+        "plautdietsch",
+        "mennonite"
+      ]
+    },
+    {
+      "id": "dial-0146",
+      "text": "Luxembourgish (Lëtzebuergesch) is a Moselle Franconian variety that has been the official national language of Luxembourg since 1984; it is sometimes classified as a German dialect and sometimes as a separate language.",
+      "confidence": 0.91,
+      "tags": [
+        "german",
+        "ltz",
+        "luxembourgish",
+        "moselle-franconian"
+      ]
+    },
+    {
+      "id": "dial-0147",
+      "text": "The 'dialects' of Italian outside Tuscany are in fact sister Romance languages descended directly from Latin alongside Tuscan rather than evolutions of standard Italian; Linguasphere recognizes more than 30 distinct Italo-Romance varieties.",
+      "confidence": 0.91,
+      "tags": [
+        "italian",
+        "italo-romance",
+        "dialect-classification",
+        "tuscan"
+      ]
+    },
+    {
+      "id": "dial-0148",
+      "text": "Neapolitan (Napulitano) is an Italo-Romance language of Campania and southern Italy with about 5.7 million speakers; it has features such as the loss of unstressed final vowels and a rich literary tradition.",
+      "confidence": 0.91,
+      "tags": [
+        "italian",
+        "nap",
+        "neapolitan",
+        "italo-romance"
+      ]
+    },
+    {
+      "id": "dial-0149",
+      "text": "Sicilian (Sicilianu) is the Romance language of Sicily and southern Calabria, classified by ISO as a separate language; it preserves Greek, Arabic, Norman French, and Spanish loanwords reflecting Sicily's complex history.",
+      "confidence": 0.91,
+      "tags": [
+        "italian",
+        "scn",
+        "sicilian",
+        "history"
+      ]
+    },
+    {
+      "id": "dial-0150",
+      "text": "Venetian (Vèneto) is spoken in Venice and the Veneto region with about 4 million speakers; it is grammatically distinct from Italian (e.g. obligatory subject clitics) and has its own ISO 639-3 code (vec).",
+      "confidence": 0.9,
+      "tags": [
+        "italian",
+        "vec",
+        "venetian",
+        "clitics"
+      ]
+    },
+    {
+      "id": "dial-0151",
+      "text": "Sardinian (Sardu) is the most conservative Romance language and is spoken on the island of Sardinia; it is recognized as a separate language by ISO with several main varieties (Logudorese, Campidanese, Nuorese, etc.).",
+      "confidence": 0.91,
+      "tags": [
+        "sardinian",
+        "srd",
+        "conservative",
+        "romance"
+      ]
+    },
+    {
+      "id": "dial-0152",
+      "text": "Friulian (Furlan) is a Romance language of Friuli in northeastern Italy with about 600,000 speakers; it is part of the Rhaeto-Romance group along with Romansh and Ladin.",
+      "confidence": 0.89,
+      "tags": [
+        "italian",
+        "fur",
+        "friulian",
+        "rhaeto-romance"
+      ]
+    },
+    {
+      "id": "dial-0153",
+      "text": "Romanesco is the urban dialect of Rome, today closer to Standard Italian than other central or southern Italian dialects, but with characteristic features such as the geminate consonants in places where standard Italian has single ones.",
+      "confidence": 0.89,
+      "tags": [
+        "italian",
+        "romanesco",
+        "rome",
+        "geminates"
+      ]
+    },
+    {
+      "id": "dial-0154",
+      "text": "Russian dialects are conventionally divided into two main groups: Northern Russian (with okanye, the clear pronunciation of unstressed /o/) and Southern Russian (with akanye, in which unstressed /o/ becomes [a]).",
+      "confidence": 0.92,
+      "tags": [
+        "russian",
+        "okanye",
+        "akanye",
+        "dialects"
+      ]
+    },
+    {
+      "id": "dial-0155",
+      "text": "Central (Moscow) Russian, the basis of the literary standard, mixes the akanye of Southern Russian dialects with the consonant system of Northern Russian dialects.",
+      "confidence": 0.91,
+      "tags": [
+        "russian",
+        "moscow",
+        "central",
+        "standard-basis"
+      ]
+    },
+    {
+      "id": "dial-0156",
+      "text": "Northern Russian dialects, spoken historically across the area from Novgorod to the White Sea, retain plosive [g] (vs the southern fricative [ɣ]), distinguish unstressed /o/ from /a/, and use some unique vocabulary preserved from Old East Slavic.",
+      "confidence": 0.9,
+      "tags": [
+        "russian",
+        "northern",
+        "okanye",
+        "novgorod"
+      ]
+    },
+    {
+      "id": "dial-0157",
+      "text": "Southern Russian dialects, spoken in the area south of Moscow, have features such as akanye, fricative [ɣ] for /g/, and palatalized verb endings; they share more features with Belarusian and Ukrainian than Northern dialects do.",
+      "confidence": 0.9,
+      "tags": [
+        "russian",
+        "southern",
+        "akanye",
+        "frication"
+      ]
+    },
+    {
+      "id": "dial-0158",
+      "text": "Standard Japanese (Hyōjungo) is based on the Yamanote dialect of Tokyo and is used in education, broadcasting, and government across Japan; it largely displaced regional dialects from formal use after the Meiji period.",
+      "confidence": 0.92,
+      "tags": [
+        "japanese",
+        "hyojungo",
+        "tokyo",
+        "yamanote"
+      ]
+    },
+    {
+      "id": "dial-0159",
+      "text": "Kansai-ben (関西弁), the dialect group of Osaka, Kyoto, and Kobe, has distinctive vocabulary (e.g. ookini for thanks, akan for must not), pitch accent (different from Tokyo's), and the copula や ya instead of the standard だ da.",
+      "confidence": 0.92,
+      "tags": [
+        "japanese",
+        "kansai-ben",
+        "osaka",
+        "pitch-accent"
+      ]
+    },
+    {
+      "id": "dial-0160",
+      "text": "Tōhoku-ben (東北弁) refers to the dialects of northeastern Honshu, often called zūzū-ben for its centralized vowels (so /i/ and /u/ may merge to a central [ɨ]) and famously associated with rural and old-fashioned speech in popular media.",
+      "confidence": 0.91,
+      "tags": [
+        "japanese",
+        "tohoku-ben",
+        "zuzu-ben",
+        "vowel-merger"
+      ]
+    },
+    {
+      "id": "dial-0161",
+      "text": "Hakata-ben (博多弁) and other Kyūshū dialects are spoken on Kyushu, with sentence-final particles like ばい (bai) and と (to) and a distinctive copula じゃ ja.",
+      "confidence": 0.9,
+      "tags": [
+        "japanese",
+        "hakata-ben",
+        "kyushu",
+        "particles"
+      ]
+    },
+    {
+      "id": "dial-0162",
+      "text": "The Ryukyuan languages of Okinawa and the surrounding islands (Okinawan, Kunigami, Miyako, Yaeyama, Yonaguni) form a sister branch to Japanese within the Japonic family, mutually unintelligible with Japanese and listed as endangered by UNESCO.",
+      "confidence": 0.91,
+      "tags": [
+        "japanese",
+        "ryukyuan",
+        "okinawa",
+        "endangered"
+      ]
+    },
+    {
+      "id": "dial-0163",
+      "text": "Standard Korean (Pyojuneo, 표준어) of South Korea is based on the Seoul dialect; North Korean Munhwaŏ (문화어) is based on Pyongyang and was intentionally purged of Sino-Korean and English loanwords during Kim Il-sung's language reforms.",
+      "confidence": 0.92,
+      "tags": [
+        "korean",
+        "pyojuneo",
+        "munhwao",
+        "north-south"
+      ]
+    },
+    {
+      "id": "dial-0164",
+      "text": "Gyeongsang dialect (경상도 사투리), spoken in southeastern Korea around Busan and Daegu, retains a phonemic pitch accent that has been lost in the Seoul standard, with distinctive sentence-final particles such as ~데이 and ~노.",
+      "confidence": 0.91,
+      "tags": [
+        "korean",
+        "gyeongsang",
+        "pitch-accent",
+        "busan"
+      ]
+    },
+    {
+      "id": "dial-0165",
+      "text": "Jeju (제주어) is so divergent from mainland Korean that linguists classify it as a separate Koreanic language; UNESCO listed it as critically endangered in 2010 with only about 5,000 native speakers, all elderly.",
+      "confidence": 0.92,
+      "tags": [
+        "korean",
+        "jeju",
+        "endangered",
+        "koreanic"
+      ]
+    },
+    {
+      "id": "dial-0166",
+      "text": "Northern Vietnamese (centered on Hanoi) maintains the full six-tone system of Vietnamese (level, falling, rising, dipping-rising, broken-rising, sharp-falling) on which the standard orthography is based.",
+      "confidence": 0.92,
+      "tags": [
+        "vietnamese",
+        "hanoi",
+        "tones",
+        "northern"
+      ]
+    },
+    {
+      "id": "dial-0167",
+      "text": "Southern Vietnamese (centered on Ho Chi Minh City) merges the hỏi (dipping-rising) and ngã (broken-rising) tones to a single tone, effectively reducing the system to five tones.",
+      "confidence": 0.91,
+      "tags": [
+        "vietnamese",
+        "saigon",
+        "tone-merger",
+        "southern"
+      ]
+    },
+    {
+      "id": "dial-0168",
+      "text": "Central Vietnamese, particularly the Huế dialect, is conservative in its phonology and is sometimes described as harder for other Vietnamese speakers to understand than the gap between Northern and Southern varieties.",
+      "confidence": 0.9,
+      "tags": [
+        "vietnamese",
+        "hue",
+        "central",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0169",
+      "text": "Modern Standard Greek (Νέα Ελληνική) is based primarily on the Peloponnese dialect (specifically a version close to the speech of the educated middle class) and was officially adopted as the sole official language in 1976, replacing the artificial Katharevousa.",
+      "confidence": 0.92,
+      "tags": [
+        "greek",
+        "demotic",
+        "peloponnese",
+        "katharevousa"
+      ]
+    },
+    {
+      "id": "dial-0170",
+      "text": "Cypriot Greek is the variety of Cyprus, with conservative phonology (preservation of double consonants), unique vocabulary, and substantial Turkish loanwords from centuries of Ottoman rule.",
+      "confidence": 0.91,
+      "tags": [
+        "greek",
+        "el-cy",
+        "cypriot",
+        "ottoman"
+      ]
+    },
+    {
+      "id": "dial-0171",
+      "text": "Pontic Greek was historically spoken along the Black Sea coast of Anatolia (Pontus); after the 1923 Greek-Turkish population exchange, most speakers settled in Greece, with smaller communities remaining in Russia, Georgia, and Ukraine.",
+      "confidence": 0.9,
+      "tags": [
+        "greek",
+        "pnt",
+        "pontic",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0172",
+      "text": "Cappadocian Greek, the heavily Turkish-influenced Greek of central Anatolia, was nearly extinct after the 1923 population exchange but survived in some Greek refugee villages and was 'rediscovered' by linguists in 2005.",
+      "confidence": 0.89,
+      "tags": [
+        "greek",
+        "cpg",
+        "cappadocian",
+        "rediscovered"
+      ]
+    },
+    {
+      "id": "dial-0173",
+      "text": "Tsakonian, spoken in the eastern Peloponnese, is the only surviving descendant of the ancient Doric Greek dialect (rather than Attic-Ionic Koine like all other Greek varieties); it is critically endangered with only a few hundred elderly speakers.",
+      "confidence": 0.91,
+      "tags": [
+        "greek",
+        "tsd",
+        "tsakonian",
+        "doric"
+      ]
+    },
+    {
+      "id": "dial-0174",
+      "text": "Griko (Salentino Greek) and Italo-Greek (Calabrian Greek) are two Greek varieties spoken in southern Italy by descendants of Byzantine Greek settlers, both critically endangered.",
+      "confidence": 0.88,
+      "tags": [
+        "greek",
+        "griko",
+        "italo-greek",
+        "byzantine"
+      ]
+    },
+    {
+      "id": "dial-0175",
+      "text": "Swahili coastal varieties (Kimvita of Mombasa, Kiamu of Lamu, Kiunguja of Zanzibar) preserve more conservative features and Arabic vocabulary than the inland varieties spread by trade and colonial education.",
+      "confidence": 0.91,
+      "tags": [
+        "swahili",
+        "kimvita",
+        "kiamu",
+        "coastal"
+      ]
+    },
+    {
+      "id": "dial-0176",
+      "text": "Standard Swahili was based on the Kiunguja dialect of Zanzibar by British colonial linguists in the 1930s, codifying it for use across what was then British and German East Africa.",
+      "confidence": 0.91,
+      "tags": [
+        "swahili",
+        "kiunguja",
+        "standardization",
+        "1930s"
+      ]
+    },
+    {
+      "id": "dial-0177",
+      "text": "Congolese Swahili (Kingwana) is a simplified, often non-class-prefix variety used as a lingua franca in eastern Democratic Republic of the Congo; it is mutually intelligible with standard Swahili only with effort.",
+      "confidence": 0.89,
+      "tags": [
+        "swahili",
+        "swc",
+        "kingwana",
+        "congo"
+      ]
+    },
+    {
+      "id": "dial-0178",
+      "text": "Tehrani Persian is the prestige variety of Iranian Farsi and the basis of the modern Iranian standard; it has features such as the colloquial loss of word-final /h/ in some words and contracted verb forms.",
+      "confidence": 0.91,
+      "tags": [
+        "persian",
+        "tehrani",
+        "iranian",
+        "fa-ir"
+      ]
+    },
+    {
+      "id": "dial-0179",
+      "text": "Dari Persian (prs), the Afghan variety, is conservative and closer to Classical Persian in pronunciation, retaining features such as the majhul vowels [eː] and [oː] that have merged with [iː] and [uː] in Iranian Persian.",
+      "confidence": 0.91,
+      "tags": [
+        "persian",
+        "dari",
+        "afghanistan",
+        "majhul"
+      ]
+    },
+    {
+      "id": "dial-0180",
+      "text": "Tajiki Persian (tg) of Tajikistan is essentially a variety of Persian written in Cyrillic since 1939; literary Tajiki has retained many older Persian features lost in modern Iranian Farsi due to Russian and Soviet influence.",
+      "confidence": 0.91,
+      "tags": [
+        "persian",
+        "tg",
+        "tajiki",
+        "cyrillic"
+      ]
+    },
+    {
+      "id": "dial-0181",
+      "text": "Hazaragi Persian (haz) is spoken by the Hazara people of central Afghanistan and Pakistan; it has substantial Mongolic and Turkic vocabulary reflecting the Hazaras' historical origins and is considered a separate variety.",
+      "confidence": 0.9,
+      "tags": [
+        "persian",
+        "haz",
+        "hazaragi",
+        "mongolic-substrate"
+      ]
+    },
+    {
+      "id": "dial-0182",
+      "text": "Standard Bengali (Promito Bangla) is based historically on the Nadia dialect of West Bengal; modern standard Bengali in Bangladesh has shifted toward the speech of Dhaka.",
+      "confidence": 0.91,
+      "tags": [
+        "bengali",
+        "promito",
+        "nadia",
+        "standard"
+      ]
+    },
+    {
+      "id": "dial-0183",
+      "text": "Sylheti is spoken in northeastern Bangladesh's Sylhet division and Indian Barak Valley; it has its own historical script (Sylheti Nagari) and is often considered a separate Indo-Aryan language with limited mutual intelligibility with Standard Bengali.",
+      "confidence": 0.91,
+      "tags": [
+        "bengali",
+        "syl",
+        "sylheti",
+        "nagari"
+      ]
+    },
+    {
+      "id": "dial-0184",
+      "text": "Chittagonian (Chatgaiyya) is spoken in southeastern Bangladesh around Chittagong and is generally considered a separate language from Standard Bengali, with which it has limited mutual intelligibility.",
+      "confidence": 0.9,
+      "tags": [
+        "bengali",
+        "ctg",
+        "chittagonian",
+        "separate"
+      ]
+    },
+    {
+      "id": "dial-0185",
+      "text": "Rohingya is the language of the Rohingya people of Myanmar's Rakhine State, descended from a variety of medieval Bengali; it is written today in the modern Hanifi Rohingya script and increasingly in Latin and Arabic.",
+      "confidence": 0.9,
+      "tags": [
+        "bengali",
+        "rhg",
+        "rohingya",
+        "hanifi-script"
+      ]
+    },
+    {
+      "id": "dial-0186",
+      "text": "Modern Israeli Hebrew (Ivrit) was revived as a spoken language by Eliezer Ben-Yehuda and the Yishuv (pre-state Jewish settlement) in late-19th- and early-20th-century Palestine; it is the only natural language to have been successfully revived as a native vernacular.",
+      "confidence": 0.93,
+      "tags": [
+        "hebrew",
+        "ivrit",
+        "revival",
+        "ben-yehuda"
+      ]
+    },
+    {
+      "id": "dial-0187",
+      "text": "Mizrahi Hebrew pronunciation, used by Jewish communities from Arab and Muslim countries, retains the pharyngeal consonants ʿayin /ʕ/ and ḥeth /ħ/ that have merged with /ʔ/ and /x/ in modern Ashkenazi-influenced Israeli Hebrew.",
+      "confidence": 0.91,
+      "tags": [
+        "hebrew",
+        "mizrahi",
+        "pharyngeal",
+        "pronunciation"
+      ]
+    },
+    {
+      "id": "dial-0188",
+      "text": "Yemenite Hebrew is the most conservative liturgical pronunciation tradition, preserving the distinction between bet (b/v), gimel (g/ɣ), dalet (d/ð), kaph (k/x), pe (p/f), and tav (t/θ) consonants of Tiberian Hebrew.",
+      "confidence": 0.91,
+      "tags": [
+        "hebrew",
+        "yemenite",
+        "tiberian",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0189",
+      "text": "Standard Polish is based on a koiné of the Greater Polish (Wielkopolski) and Lesser Polish (Małopolski) dialects, with some influence from Mazovian (the dialect group around Warsaw).",
+      "confidence": 0.9,
+      "tags": [
+        "polish",
+        "wielkopolski",
+        "malopolski",
+        "standard"
+      ]
+    },
+    {
+      "id": "dial-0190",
+      "text": "Silesian (Ślōnsko gŏdka) is spoken in Upper Silesia and is often classified as a separate Lechitic language rather than a Polish dialect; it has been recognized by ISO with code szl.",
+      "confidence": 0.9,
+      "tags": [
+        "polish",
+        "szl",
+        "silesian",
+        "lechitic"
+      ]
+    },
+    {
+      "id": "dial-0191",
+      "text": "Kashubian (Kaszëbsczi), spoken in Pomerania, is a closely related West Slavic language to Polish with about 100,000 active speakers and recognition as a regional language in Poland since 2005.",
+      "confidence": 0.9,
+      "tags": [
+        "polish",
+        "csb",
+        "kashubian",
+        "regional-language"
+      ]
+    },
+    {
+      "id": "dial-0192",
+      "text": "Czech and Slovak are highly mutually intelligible (often above 90% passive comprehension), having been deliberately treated as one language ('Czechoslovak') during the existence of Czechoslovakia from 1918 to 1992.",
+      "confidence": 0.92,
+      "tags": [
+        "czech",
+        "slovak",
+        "intelligibility",
+        "czechoslovak"
+      ]
+    },
+    {
+      "id": "dial-0193",
+      "text": "Common Czech (Obecná čeština) is the colloquial register of Bohemia, with characteristic features such as -ý → -ej (dobrej for dobrý 'good'), used widely in everyday speech but largely absent from formal writing.",
+      "confidence": 0.9,
+      "tags": [
+        "czech",
+        "obecna-cestina",
+        "colloquial",
+        "vowel-shift"
+      ]
+    },
+    {
+      "id": "dial-0194",
+      "text": "Moravian dialects of Czech are often more conservative than Bohemian varieties and lack many of the features of Common Czech; some Moravian dialects (e.g. Slovácko) are transitional toward Slovak.",
+      "confidence": 0.89,
+      "tags": [
+        "czech",
+        "moravian",
+        "conservative",
+        "transitional"
+      ]
+    },
+    {
+      "id": "dial-0195",
+      "text": "Norwegian has two official written standards (Bokmål and Nynorsk) but no single official spoken standard; speakers use their regional dialects in all settings, including parliament and broadcasting.",
+      "confidence": 0.93,
+      "tags": [
+        "norwegian",
+        "no-bokmal",
+        "no-nynorsk",
+        "spoken-norm"
+      ]
+    },
+    {
+      "id": "dial-0196",
+      "text": "Bokmål descends from the written Dano-Norwegian of the colonial era (Norway was in union with Denmark for centuries) and is used by about 85% of Norwegians.",
+      "confidence": 0.91,
+      "tags": [
+        "norwegian",
+        "no-bokmal",
+        "dano-norwegian",
+        "history"
+      ]
+    },
+    {
+      "id": "dial-0197",
+      "text": "Nynorsk was codified by Ivar Aasen in the 1850s, drawing on rural western Norwegian dialects to create a written standard distinct from the Danish-influenced Bokmål; it is used by about 15% of Norwegians, primarily in western Norway.",
+      "confidence": 0.91,
+      "tags": [
+        "norwegian",
+        "no-nynorsk",
+        "ivar-aasen",
+        "western-dialects"
+      ]
+    },
+    {
+      "id": "dial-0198",
+      "text": "Trondheim/Trøndersk dialects of central Norway are famous for apocope (loss of word-final vowels), so the standard 'å være' becomes 'å vær' and the question 'hva sa du?' becomes 'kâ sa du?'.",
+      "confidence": 0.9,
+      "tags": [
+        "norwegian",
+        "trondersk",
+        "apocope",
+        "trondheim"
+      ]
+    },
+    {
+      "id": "dial-0199",
+      "text": "Northern Norwegian dialects, spoken in Nordland, Troms, and Finnmark, have substrate influence from the Sámi languages and Kven (a Finnic language), with grammatical features and vocabulary distinct from southern Norwegian.",
+      "confidence": 0.89,
+      "tags": [
+        "norwegian",
+        "northern",
+        "sami",
+        "kven"
+      ]
+    },
+    {
+      "id": "dial-0200",
+      "text": "Standard Istanbul Turkish (İstanbul Türkçesi) has been the basis of standard Turkish since the 19th-century Ottoman language reforms and the Turkish Language Reform of 1928 (alphabet replacement) and 1932 (vocabulary purification).",
+      "confidence": 0.92,
+      "tags": [
+        "turkish",
+        "istanbul",
+        "standard",
+        "language-reform"
+      ]
+    },
+    {
+      "id": "dial-0201",
+      "text": "Anatolian dialects of Turkish vary considerably across regions, with major sub-groups including Western Anatolian (Aydın, Denizli), Central Anatolian (Konya), Eastern Anatolian (Erzurum, Kars), and Black Sea Turkish (Trabzon-area, with Greek substrate).",
+      "confidence": 0.9,
+      "tags": [
+        "turkish",
+        "anatolian",
+        "varieties",
+        "regional"
+      ]
+    },
+    {
+      "id": "dial-0202",
+      "text": "Cypriot Turkish (tr-CY) of Northern Cyprus has features distinct from Standard Turkish, including influence from Greek and English, and the use of evidential markers (mi/miş) less rigidly than in Standard Turkish.",
+      "confidence": 0.9,
+      "tags": [
+        "turkish",
+        "tr-cy",
+        "cypriot",
+        "greek-influence"
+      ]
+    },
+    {
+      "id": "dial-0203",
+      "text": "Karamanli Turkish was historically the Turkish spoken by the Greek Orthodox Karamanlides of central Anatolia, written in the Greek alphabet rather than the Arabic script used by Ottoman Muslims; it is now extinct as a community language.",
+      "confidence": 0.89,
+      "tags": [
+        "turkish",
+        "karamanli",
+        "greek-alphabet",
+        "historical"
+      ]
+    },
+    {
+      "id": "dial-0204",
+      "text": "Tamil exhibits a sharp diglossia between literary Tamil (centamiḻ, written and formal) and spoken Tamil (koṭuntamiḻ, everyday colloquial), with extensive grammatical and lexical differences between the two.",
+      "confidence": 0.92,
+      "tags": [
+        "tamil",
+        "diglossia",
+        "centamil",
+        "kodun-tamil"
+      ]
+    },
+    {
+      "id": "dial-0205",
+      "text": "Sri Lankan (Jaffna) Tamil is considered very conservative and is closer to Old Tamil than the modern colloquial Indian varieties; it preserves features lost in Indian Tamil dialects.",
+      "confidence": 0.91,
+      "tags": [
+        "tamil",
+        "ta-lk",
+        "jaffna",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0206",
+      "text": "Madras Bashai is the colloquial Chennai mixture of Tamil with English (the metropolis was originally Madras) and Hindi/Urdu, with many code-switched expressions and a distinctive intonation.",
+      "confidence": 0.89,
+      "tags": [
+        "tamil",
+        "madras-bashai",
+        "chennai",
+        "code-switching"
+      ]
+    },
+    {
+      "id": "dial-0207",
+      "text": "Native Esperanto speakers (denaskuloj), of whom there are about 1,000 worldwide, often grew up in families where Esperanto was the common language between parents from different language backgrounds; the largest concentration is in Europe.",
+      "confidence": 0.89,
+      "tags": [
+        "esperanto",
+        "denaska",
+        "native-speakers",
+        "international"
+      ]
+    },
+    {
+      "id": "dial-0208",
+      "text": "Tok Pisin shares vocabulary with Bislama (Vanuatu) and Solomon Islands Pijin; the three Melanesian Pidgin English varieties together form a continuum and are partially mutually intelligible.",
+      "confidence": 0.9,
+      "tags": [
+        "tok-pisin",
+        "bislama",
+        "pijin",
+        "continuum"
+      ]
+    },
+    {
+      "id": "dial-0209",
+      "text": "Haitian Creole (Kreyòl Ayisyen) became co-official with French in Haiti in 1987; it has a French-derived lexicon (90%+ of vocabulary) but a grammatical structure influenced by West African Niger-Congo languages.",
+      "confidence": 0.92,
+      "tags": [
+        "creole",
+        "haitian-creole",
+        "ht",
+        "french-lexifier"
+      ]
+    },
+    {
+      "id": "dial-0210",
+      "text": "Mauritian Creole (Kreol Morisien) and Seychellois Creole are French-based creoles of the western Indian Ocean; both have been promoted as written languages in recent decades, with Mauritian Creole standardized by the 2011 Lortograf Kreol Morisien.",
+      "confidence": 0.89,
+      "tags": [
+        "creole",
+        "mauritian-creole",
+        "seychelles",
+        "french-lexifier"
+      ]
+    },
+    {
+      "id": "dial-0211",
+      "text": "Cape Verdean Creole (Kriolu/Kabuverdianu) is a Portuguese-based creole spoken by all Cape Verdeans as their native language; it has two main varieties (Sotavento and Barlavento) and is increasingly used in writing.",
+      "confidence": 0.91,
+      "tags": [
+        "creole",
+        "cape-verdean",
+        "kriolu",
+        "portuguese-lexifier"
+      ]
+    },
+    {
+      "id": "dial-0212",
+      "text": "Papiamentu (Papiamento) is an Iberian-based creole of Aruba, Bonaire, and Curaçao with primarily Portuguese and Spanish lexicon and West African Bantu, Dutch, and English influence; it is the everyday language of the ABC islands.",
+      "confidence": 0.91,
+      "tags": [
+        "creole",
+        "papiamentu",
+        "abc-islands",
+        "iberian"
+      ]
+    },
+    {
+      "id": "dial-0213",
+      "text": "The Hindi Belt (Hindi paṭṭī) of north India encompasses dozens of distinct Indo-Aryan varieties (Awadhi, Braj, Bhojpuri, Maithili, Magahi, Bundeli, Bagheli, etc.) that are administratively classified as 'Hindi' but are mutually unintelligible with each other and with Standard Hindi.",
+      "confidence": 0.92,
+      "tags": [
+        "hindi",
+        "hindi-belt",
+        "varieties",
+        "classification"
+      ]
+    },
+    {
+      "id": "dial-0214",
+      "text": "Bhojpuri, with about 51 million speakers across eastern Uttar Pradesh, western Bihar, Nepal, Mauritius, Fiji, Suriname, and Trinidad, is sometimes counted as a Hindi dialect and sometimes as a separate Indo-Aryan language.",
+      "confidence": 0.91,
+      "tags": [
+        "hindi",
+        "bhojpuri",
+        "diaspora",
+        "classification"
+      ]
+    },
+    {
+      "id": "dial-0215",
+      "text": "Khariboli was the medieval Indo-Aryan dialect of the Delhi region that became the basis for both modern Standard Hindi and Standard Urdu; the divergence between the two emerged in the 18th–19th centuries through register and script choices.",
+      "confidence": 0.92,
+      "tags": [
+        "hindi",
+        "khariboli",
+        "delhi",
+        "common-origin"
+      ]
+    },
+    {
+      "id": "dial-0216",
+      "text": "Occitan (lenga d'òc) is a Gallo-Romance language of southern France with major varieties including Provençal, Languedocien, Gascon, Limousin, and Auvergnat; it had a major medieval literary tradition (the troubadours) and is recognized by France as a 'language of France' but has no official status.",
+      "confidence": 0.91,
+      "tags": [
+        "occitan",
+        "oc",
+        "troubadours",
+        "gallo-romance"
+      ]
+    },
+    {
+      "id": "dial-0217",
+      "text": "Aranese is a variety of Gascon Occitan spoken in Catalonia's Val d'Aran; it has been an official language of Catalonia (alongside Catalan and Spanish) since 2006 and of the Val d'Aran since 1990.",
+      "confidence": 0.89,
+      "tags": [
+        "occitan",
+        "aranese",
+        "val-daran",
+        "official-status"
+      ]
+    },
+    {
+      "id": "dial-0218",
+      "text": "Romansh (Rumantsch) is a Rhaeto-Romance language of southeastern Switzerland with five main varieties (Sursilvan, Sutsilvan, Surmiran, Puter, Vallader); it has been one of Switzerland's four national languages since 1938 and a partial official language since 1996.",
+      "confidence": 0.91,
+      "tags": [
+        "romansh",
+        "rm",
+        "switzerland",
+        "rhaeto-romance"
+      ]
+    },
+    {
+      "id": "dial-0219",
+      "text": "Ladin (Ladin) is a Rhaeto-Romance language of the Italian Dolomites (South Tyrol, Trentino, Belluno) with about 30,000 speakers; it should not be confused with Ladino (Judeo-Spanish), which is Iberian Romance.",
+      "confidence": 0.9,
+      "tags": [
+        "ladin",
+        "lld",
+        "dolomites",
+        "rhaeto-romance"
+      ]
+    },
+    {
+      "id": "dial-0220",
+      "text": "Finland Swedish (suomenruotsi, finlandssvenska) is the variety of Swedish spoken by the ≈5% Swedish-speaking minority of Finland; it has no pitch accent and is often more conservative phonetically than Sweden Swedish.",
+      "confidence": 0.91,
+      "tags": [
+        "swedish",
+        "sv-fi",
+        "finland-swedish",
+        "no-pitch-accent"
+      ]
+    },
+    {
+      "id": "dial-0221",
+      "text": "Älvdalska (Elfdalian) is a divergent North Germanic variety of the Älvdalen parish in Dalarna, Sweden, which preserves nasalization, a four-case system, and other Old Norse features; it is often considered a separate language with about 2,500 speakers.",
+      "confidence": 0.9,
+      "tags": [
+        "swedish",
+        "ovd",
+        "elfdalian",
+        "old-norse-features"
+      ]
+    },
+    {
+      "id": "dial-0222",
+      "text": "Faroese is closely related to Icelandic and Western Norwegian dialects but has had centuries of Danish influence; it became a national language of the Faroe Islands in 1937.",
+      "confidence": 0.91,
+      "tags": [
+        "faroese",
+        "fo",
+        "danish-influence",
+        "national-language"
+      ]
+    },
+    {
+      "id": "dial-0223",
+      "text": "Min Nan literary readings (kuanzi-im, 文字音) and colloquial readings (peh-ue-im, 白話音) are two distinct pronunciation systems for the same Han characters in Hokkien, used respectively for Sino-Japanese-style scholarly registers and everyday speech.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "hokkien",
+        "literary-readings",
+        "colloquial-readings"
+      ]
+    },
+    {
+      "id": "dial-0224",
+      "text": "Vietnamese has Sino-Vietnamese vocabulary (Hán-Việt) layered on its native Mon-Khmer base; about 60% of Vietnamese formal vocabulary is Sino-Vietnamese, paralleling the Sinosphere influence on Korean (Sino-Korean) and Japanese (Sino-Japanese).",
+      "confidence": 0.91,
+      "tags": [
+        "vietnamese",
+        "han-viet",
+        "sino-vietnamese",
+        "sinosphere"
+      ]
+    },
+    {
+      "id": "dial-0225",
+      "text": "Lingala has a colloquial 'Bangala' variety (Kinshasa Lingala) that has dropped many noun-class prefixes; this simplified urban form is the language of much Congolese popular music (Soukous) and has spread Lingala across Africa.",
+      "confidence": 0.9,
+      "tags": [
+        "lingala",
+        "ln",
+        "kinshasa",
+        "soukous"
+      ]
+    },
+    {
+      "id": "dial-0226",
+      "text": "Ndebele in southern Africa exists in two distinct varieties: Northern Ndebele (Zimbabwe), descended from a 19th-century Zulu offshoot of Mzilikazi's followers, and Southern Ndebele (South Africa), with deeper local roots; the two are not mutually intelligible.",
+      "confidence": 0.91,
+      "tags": [
+        "ndebele",
+        "northern",
+        "southern",
+        "split"
+      ]
+    },
+    {
+      "id": "dial-0227",
+      "text": "Bantu languages broadly use noun-class systems (often 15–20 classes) marked by prefixes that trigger concord on adjectives, verbs, demonstratives, and other parts of speech; the canonical example is Swahili's mtoto/watoto (child/children) class 1/2.",
+      "confidence": 0.92,
+      "tags": [
+        "bantu",
+        "noun-classes",
+        "concord",
+        "swahili"
+      ]
+    },
+    {
+      "id": "dial-0228",
+      "text": "Khoisan languages (the click languages of southern Africa, including Khoekhoegowab, Juǀʼhoan, and N|uu) feature up to five distinct click consonants (dental, alveolar, palatal, lateral, bilabial) that have been borrowed into neighboring Bantu languages such as Zulu and Xhosa.",
+      "confidence": 0.91,
+      "tags": [
+        "khoisan",
+        "clicks",
+        "borrowing",
+        "africa"
+      ]
+    },
+    {
+      "id": "dial-0229",
+      "text": "Navajo (Diné Bizaad) and the other Athabaskan languages are unusual for having phonemic tone in a Native American language family; tonogenesis in Athabaskan is associated with the loss of glottalized syllable codas.",
+      "confidence": 0.9,
+      "tags": [
+        "navajo",
+        "athabaskan",
+        "tone",
+        "tonogenesis"
+      ]
+    },
+    {
+      "id": "dial-0230",
+      "text": "The Inuit dialect continuum stretches from Iñupiat in Alaska through Inuvialuktun, Inuinnaqtun, and Inuktitut in Canada to Kalaallisut in Greenland; speakers at adjacent points understand each other but the extremes are not mutually intelligible.",
+      "confidence": 0.91,
+      "tags": [
+        "inuit",
+        "continuum",
+        "iñupiaq",
+        "kalaallisut"
+      ]
+    },
+    {
+      "id": "dial-0231",
+      "text": "Aymara and Quechua share many typological features (SOV order, agglutinative morphology, evidential markers) due to long contact in the Andes, but they belong to different language families and are not mutually intelligible.",
+      "confidence": 0.91,
+      "tags": [
+        "aymara",
+        "quechua",
+        "sprachbund",
+        "andes"
+      ]
+    },
+    {
+      "id": "dial-0232",
+      "text": "Tigrinya, Amharic, and Tigre form the principal Ethiopian Semitic languages, all written in the Ge'ez (Fidäl) abugida and unique among Semitic languages for their SOV (verb-final) word order, likely due to Cushitic substrate influence.",
+      "confidence": 0.91,
+      "tags": [
+        "ethiopian-semitic",
+        "ge-ez",
+        "sov",
+        "cushitic-substrate"
+      ]
+    },
+    {
+      "id": "dial-0233",
+      "text": "Maltese is the only Semitic language to be an official language of the European Union and the only Semitic language conventionally written in the Latin alphabet (since the early 20th century, though earlier scholars used various Roman-letter systems).",
+      "confidence": 0.92,
+      "tags": [
+        "maltese",
+        "mt",
+        "european-union",
+        "latin-script"
+      ]
+    },
+    {
+      "id": "dial-0234",
+      "text": "Yiddish dialects are conventionally divided into Western Yiddish (now nearly extinct) and Eastern Yiddish; Eastern Yiddish in turn divides into Northeastern (Litvish), Mideastern (Poylish), and Southeastern (Ukrainish).",
+      "confidence": 0.91,
+      "tags": [
+        "yiddish",
+        "western",
+        "eastern",
+        "varieties"
+      ]
+    },
+    {
+      "id": "dial-0235",
+      "text": "Romani has many regional varieties differing in their substrate vocabulary: Vlax Romani has many Romanian loanwords, Sinte Romani many German loans, Iberian Romani (Caló) is heavily relexified to Spanish, and Anglo-Romani is a register of English with Romani vocabulary.",
+      "confidence": 0.91,
+      "tags": [
+        "romani",
+        "vlax",
+        "sinte",
+        "calo"
+      ]
+    },
+    {
+      "id": "dial-0236",
+      "text": "Texan English is a sub-variety of American Southern English with additional features such as the pin-pen merger, monophthongization of /aɪ/, distinctive vocabulary like 'fixin' to' (about to), and Spanish-derived loanwords from Mexican-American contact.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-us-tx",
+        "texan",
+        "pin-pen-merger"
+      ]
+    },
+    {
+      "id": "dial-0237",
+      "text": "Florida English is internally diverse: South Florida English shows significant Spanish influence (especially Cuban), the Florida panhandle shares features with the Deep South, and central Florida has a more general American character.",
+      "confidence": 0.88,
+      "tags": [
+        "english",
+        "en-us-fl",
+        "florida",
+        "spanish-influence"
+      ]
+    },
+    {
+      "id": "dial-0238",
+      "text": "Upper Midwestern English (Minnesota, Wisconsin, parts of the Dakotas) is famous for its Scandinavian and German substrate influence, the cot-caught merger, and lexical items like 'pop' for soft drink and 'hotdish' for casserole.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-us-um",
+        "upper-midwest",
+        "scandinavian-substrate"
+      ]
+    },
+    {
+      "id": "dial-0239",
+      "text": "Maine and Vermont (Northern New England) English is non-rhotic in coastal areas and rhotic inland, with conservative lexical items such as 'wicked' as an intensifier ('wicked good') and 'ayuh' for 'yes'.",
+      "confidence": 0.89,
+      "tags": [
+        "english",
+        "en-us-ne-north",
+        "maine",
+        "ayuh"
+      ]
+    },
+    {
+      "id": "dial-0240",
+      "text": "Gullah (Geechee) is an English-based creole spoken by African Americans on the Sea Islands of Georgia and South Carolina, preserving more West African and Caribbean Creole grammatical features than any other African-American variety on the U.S. mainland.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "gul",
+        "gullah",
+        "creole"
+      ]
+    },
+    {
+      "id": "dial-0241",
+      "text": "Caribbean English includes the standard Englishes of Jamaica, Trinidad and Tobago, Barbados, Guyana, and Belize, all of which coexist with English-based creoles (Patwa, Trinidadian Creole, Bajan, Guyanese Creolese, Belizean Kriol).",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "caribbean",
+        "creole-continuum",
+        "anglophone"
+      ]
+    },
+    {
+      "id": "dial-0242",
+      "text": "Bajan (Barbadian Creole) is the English-based creole of Barbados; unlike most Caribbean English-based creoles, Bajan shows substantial influence from Hiberno-English (Irish English) due to large 17th-century Irish indentured servant migrations.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "bjs",
+        "bajan",
+        "barbados"
+      ]
+    },
+    {
+      "id": "dial-0243",
+      "text": "Singaporean English (Singlish) features sentence-final particles such as 'lah' (assertion), 'leh' (mild assertion), 'lor' (resignation), 'meh' (skepticism), 'hor' (seeking agreement), and 'ah' (questioning), all borrowed from Hokkien and Cantonese.",
+      "confidence": 0.92,
+      "tags": [
+        "english",
+        "en-sg",
+        "singlish",
+        "particles"
+      ]
+    },
+    {
+      "id": "dial-0244",
+      "text": "Singapore English coexists with Singlish in a continuum: standard Singapore English is used in formal contexts (the 'acrolect'), Singlish in informal everyday speech (the 'basilect'), with mesolectal mixing in between.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-sg",
+        "diglossia",
+        "continuum"
+      ]
+    },
+    {
+      "id": "dial-0245",
+      "text": "Malaysian English (Manglish) shares many features with Singlish (the same Sinitic, Malay, and Tamil substrates) but has additional Bahasa Malaysia influence and is more strongly Anglo-British in its standard form due to historical educational links.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-my",
+        "manglish",
+        "british-roots"
+      ]
+    },
+    {
+      "id": "dial-0246",
+      "text": "Kenyan English and Tanzanian English are influenced by Swahili (especially in lexicon and intonation) and serve as official languages alongside Swahili; they are part of the broader East African English continuum.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-ke",
+        "en-tz",
+        "swahili-influence"
+      ]
+    },
+    {
+      "id": "dial-0247",
+      "text": "Nigerian English (the standard form) is distinct from Nigerian Pidgin (Naijá); the standard form is used in education, government, and broadcasting, while Pidgin serves as a popular lingua franca across ethnic lines.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-ng",
+        "naija",
+        "diglossia"
+      ]
+    },
+    {
+      "id": "dial-0248",
+      "text": "Ghanaian English is generally rhotic (unlike most West African Englishes) and follows British orthographic conventions; it is the official language and lingua franca of Ghana, alongside Akan, Ewe, Ga, and Dagbani.",
+      "confidence": 0.89,
+      "tags": [
+        "english",
+        "en-gh",
+        "rhotic",
+        "official"
+      ]
+    },
+    {
+      "id": "dial-0249",
+      "text": "South African English (SAE) coexists with 11 other official languages; SAE has internal varieties including White SAE, Cape Flats English (associated with Coloured communities), Black SAE, and Indian SAE.",
+      "confidence": 0.91,
+      "tags": [
+        "english",
+        "en-za",
+        "varieties",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "dial-0250",
+      "text": "Zimbabwean English is the lingua franca of Zimbabwe and was historically influenced by both British colonial English and South African English; it shares many features with the latter.",
+      "confidence": 0.88,
+      "tags": [
+        "english",
+        "en-zw",
+        "zimbabwean",
+        "southern-african"
+      ]
+    },
+    {
+      "id": "dial-0251",
+      "text": "Hong Kong English is a variety influenced by Cantonese phonology and grammar; it is generally non-rhotic, exhibits TH-fronting and L-vocalization, and uses Cantonese-derived discourse markers in informal speech.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-hk",
+        "cantonese-influence",
+        "non-rhotic"
+      ]
+    },
+    {
+      "id": "dial-0252",
+      "text": "Pakistani English shares many features with Indian English (syllable-timed rhythm, retroflex consonants) but is more influenced by Urdu rather than Hindi-Urdu; it follows British spelling conventions and pronunciation models.",
+      "confidence": 0.9,
+      "tags": [
+        "english",
+        "en-pk",
+        "urdu-influence",
+        "british-norms"
+      ]
+    },
+    {
+      "id": "dial-0253",
+      "text": "Sri Lankan English is non-rhotic with British spelling conventions; the variety has features influenced by Sinhala and Tamil substrates and is generally considered closer to Indian English than to Pakistani English.",
+      "confidence": 0.89,
+      "tags": [
+        "english",
+        "en-lk",
+        "non-rhotic",
+        "british-norms"
+      ]
+    },
+    {
+      "id": "dial-0254",
+      "text": "The Bogotá variety of Colombian Spanish (Rolo or Cachaco) is considered one of the most prestigious Spanish varieties and is famous for its careful articulation, retention of intervocalic /d/, and use of 'usted' even in intimate contexts.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-co-bogota",
+        "rolo",
+        "prestige"
+      ]
+    },
+    {
+      "id": "dial-0255",
+      "text": "Paisa Spanish is the variety of Antioquia Department in Colombia (Medellín region); it uses voseo with distinctive verb endings (vos comés, vos sentís) and has highly recognizable intonation and vocabulary like 'parcero' (friend).",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-co-paisa",
+        "voseo",
+        "medellin"
+      ]
+    },
+    {
+      "id": "dial-0256",
+      "text": "Caribbean Colombian Spanish, spoken on the Atlantic coast (Cartagena, Barranquilla), shares features with Cuban and Puerto Rican Spanish: aspiration of /s/, weakened /r/, and a faster rhythm than highland Colombian.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-co-coast",
+        "caribbean",
+        "atlantic"
+      ]
+    },
+    {
+      "id": "dial-0257",
+      "text": "Costa Rican Spanish features the use of 'usted' in nearly all contexts including with intimates and even pets, plus voseo as well; the result is a complex three-way pronoun system (tú, vos, usted) used in different contexts.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-cr",
+        "ustedeo",
+        "voseo"
+      ]
+    },
+    {
+      "id": "dial-0258",
+      "text": "Honduran Spanish, like Salvadoran and Guatemalan, uses voseo as the dominant familiar second-person form and has substantial Lenca, Maya, and Nahuatl substrate vocabulary.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-hn",
+        "central-america",
+        "voseo"
+      ]
+    },
+    {
+      "id": "dial-0259",
+      "text": "Salvadoran Spanish (caliche) uses voseo and has its own distinctive vocabulary and slang ('chero' for friend, 'chivo' for cool); like other Central American varieties it aspirates syllable-final /s/.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-sv",
+        "caliche",
+        "voseo"
+      ]
+    },
+    {
+      "id": "dial-0260",
+      "text": "Guatemalan Spanish has both voseo and tuteo, varying by class and region; the Spanish of indigenous Guatemalans often shows substantial Mayan substrate influence.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-gt",
+        "voseo",
+        "maya-substrate"
+      ]
+    },
+    {
+      "id": "dial-0261",
+      "text": "Panamanian Spanish, especially in coastal areas, has Caribbean features (s-aspiration, r-weakening) but the highlands and the city of Panama have a more conservative pronunciation; English loanwords are notable due to U.S. canal-zone influence.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-pa",
+        "caribbean",
+        "english-loanwords"
+      ]
+    },
+    {
+      "id": "dial-0262",
+      "text": "Venezuelan Spanish includes coastal varieties (Caracas, Maracaibo) with Caribbean features and Andean varieties (Mérida, Táchira) that are more conservative; voseo is used in Zulia state.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-ve",
+        "caracas",
+        "andean"
+      ]
+    },
+    {
+      "id": "dial-0263",
+      "text": "Ecuadorian Spanish includes coastal (Guayaquil, with Caribbean features), highland (Quito, Sierra; with Quechua substrate), and Amazonian varieties; the highland variety is famous for clear pronunciation of /s/.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-ec",
+        "highland",
+        "coastal"
+      ]
+    },
+    {
+      "id": "dial-0264",
+      "text": "Bolivian Spanish has highland (with strong Quechua and Aymara substrate) and lowland varieties; the highland Andean Spanish exhibits double-possessive constructions and use of the historic preterit where Castilian uses the perfect.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-bo",
+        "andean",
+        "indigenous-substrate"
+      ]
+    },
+    {
+      "id": "dial-0265",
+      "text": "Uruguayan Spanish (rioplatense uruguayo) is very similar to Argentine rioplatense but tends to be slightly more conservative phonologically; both use voseo and the sheísmo/zheísmo pronunciation.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-uy",
+        "rioplatense",
+        "voseo"
+      ]
+    },
+    {
+      "id": "dial-0266",
+      "text": "Northwestern Argentine Spanish (in Salta, Jujuy, and Tucumán) has more Andean features and Quechua substrate than the Buenos Aires-based rioplatense standard, with retroflex /r/ in some areas.",
+      "confidence": 0.88,
+      "tags": [
+        "spanish",
+        "es-ar-nw",
+        "andean",
+        "regional"
+      ]
+    },
+    {
+      "id": "dial-0267",
+      "text": "Cuban Spanish, beyond the general Caribbean features, has Havana variants with strong /r/ → /l/ neutralization in some sociolects (so 'cárcel' (jail) becomes [kalsel]) and lexicon influenced by Bantu languages from the slave trade.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-cu",
+        "havana",
+        "bantu-substrate"
+      ]
+    },
+    {
+      "id": "dial-0268",
+      "text": "Puerto Rican Spanish features velarization of word-final /n/ to [ŋ] (so 'pan' becomes [paŋ]), the velar [x] for the trill /r/ in some sociolects (so 'Puerto Rico' becomes [pwexto xiko]), and substantial English influence due to U.S. statehood.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-pr",
+        "velarization",
+        "english-influence"
+      ]
+    },
+    {
+      "id": "dial-0269",
+      "text": "Dominican Spanish has the Cibao region's distinctive vocalization of syllable-final /r/ and /l/ to /i/ (so 'puerta' becomes [pweita]), one of the most distinctive features of any Spanish variety.",
+      "confidence": 0.9,
+      "tags": [
+        "spanish",
+        "es-do",
+        "cibao",
+        "vocalization"
+      ]
+    },
+    {
+      "id": "dial-0270",
+      "text": "Filipino Spanish was the language of administration and elite culture in the Philippines until the early 20th century; it survives today only in the Spanish-based Chavacano creole and as a heritage language for older Filipinos.",
+      "confidence": 0.89,
+      "tags": [
+        "spanish",
+        "es-ph",
+        "historical",
+        "chavacano-roots"
+      ]
+    },
+    {
+      "id": "dial-0271",
+      "text": "The Arabic dialect continuum can be classified into Maghrebi (western), Egyptian–Sudanic, Levantine, Mesopotamian, Peninsular, and other groups; Maghrebi and Mashriqi (eastern) are the broadest division, with each cluster differing significantly from the others.",
+      "confidence": 0.92,
+      "tags": [
+        "arabic",
+        "continuum",
+        "maghrebi",
+        "mashriqi"
+      ]
+    },
+    {
+      "id": "dial-0272",
+      "text": "In Egyptian Arabic, the present continuous is formed with the prefix بـ (bi-) on the imperfect verb (e.g. بيكتب bi-yiktib 'he is writing'), a feature shared with Levantine Arabic but absent in MSA and Maghrebi.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "arz",
+        "bi-imperfect",
+        "aspect"
+      ]
+    },
+    {
+      "id": "dial-0273",
+      "text": "In Levantine Arabic, negation is typically formed with circumfix ma...sh (e.g. ما بكتبشmā b-iktib-š 'I don't write') in much of Palestine and Lebanon, and with bare ma- in northern Levantine areas.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "apc",
+        "negation",
+        "circumfix"
+      ]
+    },
+    {
+      "id": "dial-0274",
+      "text": "Maghrebi Darija aspect markers differ from Eastern Arabic: Moroccan uses ka- or ta- as the imperfective prefix (ka-y-kteb 'he writes'), while Tunisian also uses qa- in some constructions.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "ary",
+        "tense-aspect",
+        "darija"
+      ]
+    },
+    {
+      "id": "dial-0275",
+      "text": "The future tense in Arabic dialects is marked variously: by حـ (ḥa-) or هـ (ha-) in Egyptian and Levantine, by رايح (rāyiḥ) literally 'going' in Levantine, by ماشي (māshī) in Maghrebi, and by بـ (b-) in some Gulf varieties.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "future-tense",
+        "varieties",
+        "grammar"
+      ]
+    },
+    {
+      "id": "dial-0276",
+      "text": "The realization of Classical Arabic /q/ varies: as [q] in MSA, classical recitation, and rural Maghreb; as glottal stop [ʔ] in urban Egyptian, urban Levantine, and Maltese; as [g] in Bedouin, Gulf, Iraqi, Yemeni, Sudanese, and rural Egyptian; and as [k] in some Palestinian rural varieties.",
+      "confidence": 0.92,
+      "tags": [
+        "arabic",
+        "qaf",
+        "phonology",
+        "varieties"
+      ]
+    },
+    {
+      "id": "dial-0277",
+      "text": "The dialect chain of the Arab world is largely a continuum: Egyptian and Sudanese are mutually intelligible; Levantine and Egyptian have substantial intelligibility; Levantine and Iraqi share many features; but Moroccan and Iraqi or Yemeni are quite difficult mutually.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "continuum",
+        "intelligibility",
+        "geography"
+      ]
+    },
+    {
+      "id": "dial-0278",
+      "text": "Syrian Arabic is a Levantine variety with internal divisions (Damascene, Aleppine, Hauranian); the Damascene urban dialect uses [ʔ] for /q/, while rural Hauranian and Druze varieties retain [q] or [g].",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "syrian",
+        "levantine",
+        "internal-variation"
+      ]
+    },
+    {
+      "id": "dial-0279",
+      "text": "Lebanese Arabic, also Levantine, uses [ʔ] for /q/ in urban Beirut and most of the country; the imāla (raising of /a/) is particularly strong, so 'بيت' (house) is [beːt] rather than the [bayt] of Classical Arabic.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "lebanese",
+        "imala",
+        "beirut"
+      ]
+    },
+    {
+      "id": "dial-0280",
+      "text": "Palestinian Arabic urban varieties (Jerusalem, Nablus, Hebron) use [ʔ] for /q/, rural Palestinian varieties use [k] (so 'qalb' (heart) becomes [kalb], a homophone of the word for 'dog'), and Bedouin Palestinian uses [g].",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "palestinian",
+        "qaf",
+        "rural-urban"
+      ]
+    },
+    {
+      "id": "dial-0281",
+      "text": "Bahraini Arabic is a Gulf variety with two main sociolects: 'Arab' Bahraini (Sunni, with Najdi-influenced features) and Baharna (Shia, with conservative features and some Aramaic substrate from earlier Christian and Jewish populations).",
+      "confidence": 0.89,
+      "tags": [
+        "arabic",
+        "abv",
+        "bahraini",
+        "sociolects"
+      ]
+    },
+    {
+      "id": "dial-0282",
+      "text": "Omani Arabic is conservative and includes some features lost in other Gulf Arabic varieties, including a tradition of literary writing in dialect and the use of the historic /q/ as [q] rather than [g].",
+      "confidence": 0.89,
+      "tags": [
+        "arabic",
+        "acx",
+        "omani",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0283",
+      "text": "Emirati Arabic (UAE) is generally part of the Gulf Arabic dialect group but has been heavily influenced in recent decades by massive South Asian and Egyptian/Levantine expatriate communities, leading to a simplified colloquial register.",
+      "confidence": 0.88,
+      "tags": [
+        "arabic",
+        "ar-ae",
+        "emirati",
+        "expatriate-influence"
+      ]
+    },
+    {
+      "id": "dial-0284",
+      "text": "Sinitic varieties (including Mandarin, Cantonese, Wu, Min, Hakka, Gan, Xiang, and Jin) are mutually unintelligible in spoken form but share a common written tradition based on Han characters that allows literate speakers to communicate in writing.",
+      "confidence": 0.93,
+      "tags": [
+        "chinese",
+        "shared-script",
+        "intelligibility",
+        "han-characters"
+      ]
+    },
+    {
+      "id": "dial-0285",
+      "text": "Cantonese has up to nine tones in some traditional analyses (six basic tones plus three checked tones for syllables ending in -p, -t, -k); under another common analysis Cantonese has six tones, with the entering tones treated as conditioned variants.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "yue",
+        "tones",
+        "checked-tones"
+      ]
+    },
+    {
+      "id": "dial-0286",
+      "text": "The Cantonese romanization Jyutping was developed by the Linguistic Society of Hong Kong in 1993 and is now widely used; older systems include Yale (1958) and the Hong Kong Government Cantonese Romanization (used for street and personal names).",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "yue",
+        "jyutping",
+        "romanization"
+      ]
+    },
+    {
+      "id": "dial-0287",
+      "text": "Hong Kong Cantonese is increasingly written using vernacular Cantonese characters and orthography, including unique characters like 嘅 (ge3, possessive), 咗 (zo2, perfective), and 嗰 (go2, that), which are not part of standard written Chinese.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "yue-hk",
+        "vernacular-writing",
+        "characters"
+      ]
+    },
+    {
+      "id": "dial-0288",
+      "text": "Macau Cantonese is essentially the Hong Kong variety with Portuguese loanwords from 400+ years of Portuguese rule, including 燕梳 (jin1so1) for insurance (from Portuguese 'seguro') and 巴士 (baa1si2) for bus.",
+      "confidence": 0.89,
+      "tags": [
+        "chinese",
+        "yue-mo",
+        "portuguese-loans",
+        "macau"
+      ]
+    },
+    {
+      "id": "dial-0289",
+      "text": "Mandarin sub-dialects can differ significantly: Beijing Mandarin has rhotic 'r' coloring (the famous 'Erhua' suffix -儿 -er); Northeastern Mandarin has different vocabulary and intonation; Southwestern Mandarin (Sichuanese, Yunnanese) lacks Erhua and has different tones.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "mandarin",
+        "varieties",
+        "erhua"
+      ]
+    },
+    {
+      "id": "dial-0290",
+      "text": "The Min (Mǐn) Chinese varieties include Eastern Min (e.g. Fuzhounese), Pu-Xian Min, Northern Min, Central Min, and Southern Min (Hokkien, Teochew, Hainanese); these are mutually unintelligible, making Min the most internally diverse Sinitic group.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "min",
+        "internal-diversity",
+        "subgroups"
+      ]
+    },
+    {
+      "id": "dial-0291",
+      "text": "Fuzhounese (Eastern Min, Min Dong) is spoken in northeastern Fujian and exported by Fujianese diaspora to New York's Chinatown (which has a large Fuzhounese-speaking community), London, and Southeast Asia.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "cdo",
+        "fuzhounese",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0292",
+      "text": "Hokkien tone sandhi is famously elaborate: in connected speech, every syllable changes its tone according to its position in the phrase, with only the final syllable retaining its citation tone, in patterns that can take years to master.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "nan",
+        "tone-sandhi",
+        "hokkien"
+      ]
+    },
+    {
+      "id": "dial-0293",
+      "text": "Pe̍h-ōe-jī (POJ) is a Latin orthography for Hokkien developed by Presbyterian missionaries in 19th-century Xiamen; it remains in active use in the Taiwanese Presbyterian Church and is one of the longest continuously-used Latin scripts for any Chinese variety.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "nan",
+        "peh-oe-ji",
+        "missionary"
+      ]
+    },
+    {
+      "id": "dial-0294",
+      "text": "Taiwanese Hokkien (Tâi-gí) entered Taiwan with Hoklo migrants from Fujian in the 17th–19th centuries; it was suppressed during the Japanese colonial era (1895–1945) and the Kuomintang Mandarin-only policy (1949–1987) but has rebounded as a heritage language.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "nan",
+        "taiwanese",
+        "language-policy"
+      ]
+    },
+    {
+      "id": "dial-0295",
+      "text": "Hakka (Kèjiā) preserves Old Chinese consonant distinctions lost elsewhere and shares with Cantonese the final stop consonants (-p, -t, -k); Hakka has been spread by global Chinese diaspora to Taiwan, Malaysia, Indonesia, Suriname, and elsewhere.",
+      "confidence": 0.9,
+      "tags": [
+        "chinese",
+        "hak",
+        "old-chinese",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0296",
+      "text": "Standard written Chinese (書面語) is essentially based on Mandarin grammar; Cantonese, Hokkien, and other topolects have their own written colloquial registers but the formal written language follows Mandarin.",
+      "confidence": 0.91,
+      "tags": [
+        "chinese",
+        "written-chinese",
+        "mandarin-based",
+        "diglossia"
+      ]
+    },
+    {
+      "id": "dial-0297",
+      "text": "Joual is the working-class urban Quebec French sociolect of Montreal, originally stigmatized but rehabilitated in the 1960s by Quiet Revolution writers (Michel Tremblay) who used it to assert a distinct québécois identity.",
+      "confidence": 0.9,
+      "tags": [
+        "french",
+        "joual",
+        "montreal",
+        "quiet-revolution"
+      ]
+    },
+    {
+      "id": "dial-0298",
+      "text": "Chiac is a unique Acadian French variety of southeastern New Brunswick (especially Moncton) that mixes French with substantial English code-switching; it has gained literary attention through Acadian writers and music.",
+      "confidence": 0.89,
+      "tags": [
+        "french",
+        "chiac",
+        "acadian",
+        "code-switching"
+      ]
+    },
+    {
+      "id": "dial-0299",
+      "text": "Senegalese French is influenced by Wolof, the country's lingua franca, and by other indigenous languages; it serves as the official language and language of higher education in Senegal alongside Arabic and Wolof.",
+      "confidence": 0.89,
+      "tags": [
+        "french",
+        "fr-sn",
+        "wolof-influence",
+        "senegal"
+      ]
+    },
+    {
+      "id": "dial-0300",
+      "text": "Cameroonian French differs significantly from Metropolitan French in vocabulary and is one of two official languages alongside English; the country also has the popular Camfranglais sociolect that mixes French, English, and indigenous languages.",
+      "confidence": 0.89,
+      "tags": [
+        "french",
+        "fr-cm",
+        "camfranglais",
+        "cameroon"
+      ]
+    },
+    {
+      "id": "dial-0301",
+      "text": "Belgian French numbers septante (70) and nonante (90) are also used in the Democratic Republic of the Congo and Rwanda; Switzerland additionally uses huitante (80) in some cantons.",
+      "confidence": 0.91,
+      "tags": [
+        "french",
+        "numbers",
+        "septante",
+        "nonante"
+      ]
+    },
+    {
+      "id": "dial-0302",
+      "text": "In Quebec French, Anglicisms are typically translated rather than borrowed (so 'fin de semaine' for 'week-end' instead of the Metropolitan French anglicism), reflecting the Office québécois de la langue française's strong purist policies.",
+      "confidence": 0.9,
+      "tags": [
+        "french",
+        "fr-ca",
+        "anglicisms",
+        "language-policy"
+      ]
+    },
+    {
+      "id": "dial-0303",
+      "text": "Standard German pronunciation is codified in the Aussprachewörterbuch (Pronunciation Dictionary) and Duden, but spoken Standard German varies regionally: Northern German speakers approximate the standard while Southern German speakers tend to retain more dialectal features.",
+      "confidence": 0.91,
+      "tags": [
+        "german",
+        "standard-pronunciation",
+        "duden",
+        "regional-variation"
+      ]
+    },
+    {
+      "id": "dial-0304",
+      "text": "Swiss German diglossia is one of the most extreme in Europe: written communication and formal speech (school, news) use Standard German (Hochdeutsch), but everyday spoken communication—including in Parliament and business meetings—uses Swiss German (Schwiizerdütsch) regional dialects.",
+      "confidence": 0.92,
+      "tags": [
+        "german",
+        "gsw",
+        "diglossia",
+        "switzerland"
+      ]
+    },
+    {
+      "id": "dial-0305",
+      "text": "Bavarian dialects internally divide into Northern Bavarian (Upper Palatinate), Central Bavarian (Munich, Vienna), and Southern Bavarian (Tyrol, Carinthia); they form a continuum across the Bavarian-Austrian border.",
+      "confidence": 0.9,
+      "tags": [
+        "german",
+        "bar",
+        "bavarian",
+        "continuum"
+      ]
+    },
+    {
+      "id": "dial-0306",
+      "text": "Austrian German includes the influence of Slavic and Hungarian (e.g. 'Palatschinken' for crepes, from Slavic) and Italian (e.g. 'Melanzani' for eggplant, from Italian) due to the multi-ethnic Habsburg Empire.",
+      "confidence": 0.9,
+      "tags": [
+        "german",
+        "de-at",
+        "lexicon",
+        "habsburg"
+      ]
+    },
+    {
+      "id": "dial-0307",
+      "text": "Yiddish dialects influence the regional varieties of Eastern Yiddish: Lithuanian Yiddish (Litvish) merges /u/ and /i/, Polish Yiddish (Poylish) preserves the older diphthongs, and Ukrainian Yiddish (Ukrainish) has its own vowel mergers.",
+      "confidence": 0.89,
+      "tags": [
+        "yiddish",
+        "litvish",
+        "poylish",
+        "ukrainish"
+      ]
+    },
+    {
+      "id": "dial-0308",
+      "text": "Italian regional varieties (often called dialetti) range from very close to Standard Italian (Tuscan) to mutually unintelligible (Sicilian, Friulian, Sardinian); the linguistic situation is properly described as a constellation of related Italo-Romance languages, not just dialects of Italian.",
+      "confidence": 0.91,
+      "tags": [
+        "italian",
+        "italo-romance",
+        "regional",
+        "intelligibility"
+      ]
+    },
+    {
+      "id": "dial-0309",
+      "text": "Romanesco, the urban dialect of Rome, has been heavily 'Tuscanized' since the 16th century when the papacy attracted Tuscan-speaking immigrants; modern Romanesco is closer to Standard Italian than dialects of nearby Lazio rural areas.",
+      "confidence": 0.89,
+      "tags": [
+        "italian",
+        "romanesco",
+        "tuscanization",
+        "history"
+      ]
+    },
+    {
+      "id": "dial-0310",
+      "text": "Lombard (Lombàrd) is a Gallo-Italic Romance language of Lombardy with Western Lombard (Milanese) and Eastern Lombard (Bergamasque, Bresciano) varieties; ISO recognizes them as separate languages (lmo).",
+      "confidence": 0.9,
+      "tags": [
+        "italian",
+        "lmo",
+        "lombard",
+        "milanese"
+      ]
+    },
+    {
+      "id": "dial-0311",
+      "text": "Piedmontese (Piemontèis) is a Gallo-Italic Romance language of Piedmont with about 700,000 speakers; it has its own literary tradition and was historically more developed as a literary medium than Italian was in Piedmont before the unification of Italy.",
+      "confidence": 0.89,
+      "tags": [
+        "italian",
+        "pms",
+        "piedmontese",
+        "gallo-italic"
+      ]
+    },
+    {
+      "id": "dial-0312",
+      "text": "Andalusi Arabic was the Iberian Romance-influenced Arabic spoken in Al-Andalus and left over 4,000 loanwords in modern Spanish, including most words beginning with al- (al-azúcar 'sugar', al-godón 'cotton', al-feliz 'happy').",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "xaa",
+        "andalusi",
+        "spanish-loans"
+      ]
+    },
+    {
+      "id": "dial-0313",
+      "text": "Bedouin Arabic dialects are conservative and form a continuum across the Arabian Peninsula and beyond; characteristic features include retention of the dual number, the [g] realization of /q/, and the marker -in for indefinite nouns.",
+      "confidence": 0.9,
+      "tags": [
+        "arabic",
+        "bedouin",
+        "conservative",
+        "dual-number"
+      ]
+    },
+    {
+      "id": "dial-0314",
+      "text": "In Saudi Arabia, Bedouin and sedentary urban dialects show systematic phonological and lexical differences; the prestige Hejazi urban variety is distinct from the more Bedouin-influenced Najdi central variety.",
+      "confidence": 0.89,
+      "tags": [
+        "arabic",
+        "saudi",
+        "bedouin-sedentary",
+        "hejazi-najdi"
+      ]
+    },
+    {
+      "id": "dial-0315",
+      "text": "Eastern Arabia (Bahrain, eastern Saudi Arabia, Kuwait) shows traces of an ancient Aramaic substrate from the pre-Islamic Christian and Jewish populations of Mesopotamia and the Gulf coast.",
+      "confidence": 0.88,
+      "tags": [
+        "arabic",
+        "eastern-arabia",
+        "aramaic-substrate",
+        "history"
+      ]
+    },
+    {
+      "id": "dial-0316",
+      "text": "Catalan dialects divide into Eastern Catalan (Barcelona, Tarragona, Girona, Roussillon, Balearics) and Western Catalan (Lleida, Tarragona's western half, Aragon, Valencia); the main difference is the realization of unstressed vowels.",
+      "confidence": 0.91,
+      "tags": [
+        "catalan",
+        "ca",
+        "eastern",
+        "western"
+      ]
+    },
+    {
+      "id": "dial-0317",
+      "text": "Valencian (Valencià), the variety of the Valencian Community, is officially recognized as a distinct standard form of Catalan with its own normative body (Acadèmia Valenciana de la Llengua); the politically charged status sometimes leads it to be called a separate language.",
+      "confidence": 0.91,
+      "tags": [
+        "catalan",
+        "ca-valencia",
+        "valencian",
+        "politics"
+      ]
+    },
+    {
+      "id": "dial-0318",
+      "text": "Balearic Catalan (Mallorquí, Menorquí, Eivissenc) has the distinctive feature of using the article es/sa (from Latin ipsum/ipsam) instead of el/la (from Latin ille/illa) used elsewhere in Catalan and Romance.",
+      "confidence": 0.91,
+      "tags": [
+        "catalan",
+        "balearic",
+        "ipsum-article",
+        "mallorca"
+      ]
+    },
+    {
+      "id": "dial-0319",
+      "text": "Algherese Catalan (Alguerès) is spoken in Alghero, Sardinia, by descendants of medieval Catalan settlers; it preserves features of medieval Catalan and is critically endangered.",
+      "confidence": 0.89,
+      "tags": [
+        "catalan",
+        "alguerese",
+        "sardinia",
+        "endangered"
+      ]
+    },
+    {
+      "id": "dial-0320",
+      "text": "Galician dialects show a continuum from northwestern (around La Coruña and Lugo) to southeastern (Ourense); the latter shares more features with northern Portuguese, particularly the gheada (the velar pronunciation of /g/).",
+      "confidence": 0.89,
+      "tags": [
+        "galician",
+        "gl-es",
+        "gheada",
+        "continuum"
+      ]
+    },
+    {
+      "id": "dial-0321",
+      "text": "Romanian dialects (Daco-Romanian) show relatively limited internal variation given the language's geographic spread; the Banat, Muntenian, Moldavian, and Transylvanian sub-dialects differ mainly in vocabulary and minor phonological features.",
+      "confidence": 0.89,
+      "tags": [
+        "romanian",
+        "ro",
+        "daco-romanian",
+        "uniformity"
+      ]
+    },
+    {
+      "id": "dial-0322",
+      "text": "Aromanian, Megleno-Romanian, and Istro-Romanian are the three sister Eastern Romance languages of Daco-Romanian; together they descend from the Latin spoken in the Roman Balkans, with each preserved as small isolated communities after the Slavic migrations.",
+      "confidence": 0.91,
+      "tags": [
+        "romanian",
+        "rup",
+        "ruq",
+        "ruo"
+      ]
+    },
+    {
+      "id": "dial-0323",
+      "text": "Polish dialects historically divided into Greater Polish, Lesser Polish, Mazovian, Silesian, and Pomeranian (Kashubian); modern Polish under the influence of mass media has become more uniform, though regional features persist in everyday speech.",
+      "confidence": 0.9,
+      "tags": [
+        "polish",
+        "pl",
+        "dialect-groups",
+        "regional"
+      ]
+    },
+    {
+      "id": "dial-0324",
+      "text": "Górale (Highlander) Polish, spoken in the Tatra Mountains region of southern Poland and northern Slovakia, has features including the mazurzenie (merger of /ʂ ʐ tʂ dʐ/ with /s z ts dz/) and conservative vocabulary.",
+      "confidence": 0.89,
+      "tags": [
+        "polish",
+        "gorale",
+        "mazurzenie",
+        "tatra"
+      ]
+    },
+    {
+      "id": "dial-0325",
+      "text": "Russian Old Believer (Starover) communities in Siberia, the Baltic states, Romania, and the Americas preserve archaic features of 17th-century Russian, including some grammatical and lexical features lost in modern standard Russian.",
+      "confidence": 0.89,
+      "tags": [
+        "russian",
+        "starover",
+        "old-believers",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0326",
+      "text": "Belarusian Trasianka is a mixed code of Belarusian and Russian widely spoken in everyday Belarusian life; analogous to Ukrainian Surzhyk, it represents a sociolinguistic reality of strong Russification.",
+      "confidence": 0.89,
+      "tags": [
+        "belarusian",
+        "trasianka",
+        "mixed-code",
+        "russification"
+      ]
+    },
+    {
+      "id": "dial-0327",
+      "text": "Ukrainian Surzhyk is the colloquial mixed code of Ukrainian and Russian common in central and eastern Ukraine; the term originally referred to a mix of wheat and rye and now denotes the linguistic mix.",
+      "confidence": 0.9,
+      "tags": [
+        "ukrainian",
+        "surzhyk",
+        "mixed-code",
+        "russification"
+      ]
+    },
+    {
+      "id": "dial-0328",
+      "text": "Sephardi Hebrew pronunciation is the basis of modern Israeli Hebrew, drawing from the prayer traditions of Sephardic and Mizrahi communities (Spanish, Italian, Greek, Turkish, Maghrebi, Iraqi, Syrian, Yemenite).",
+      "confidence": 0.91,
+      "tags": [
+        "hebrew",
+        "sephardi",
+        "israeli",
+        "pronunciation"
+      ]
+    },
+    {
+      "id": "dial-0329",
+      "text": "Ashkenazi Hebrew pronunciation is the traditional liturgical pronunciation of European Jewry; it has phonetic features such as /t/ for ת without dagesh (vs Sephardi /t/), /s/ for ת with dagesh (vs Sephardi /t/), and stress patterns different from modern Israeli Hebrew.",
+      "confidence": 0.91,
+      "tags": [
+        "hebrew",
+        "ashkenazi",
+        "liturgical",
+        "pronunciation"
+      ]
+    },
+    {
+      "id": "dial-0330",
+      "text": "Judeo-Arabic refers collectively to Arabic varieties spoken by Jewish communities of the Arab world (Iraqi, Yemenite, Egyptian, Syrian, Moroccan, Libyan, etc.), often written in the Hebrew alphabet and with distinctive religious vocabulary.",
+      "confidence": 0.91,
+      "tags": [
+        "arabic",
+        "judeo-arabic",
+        "jewish-communities",
+        "hebrew-script"
+      ]
+    },
+    {
+      "id": "dial-0331",
+      "text": "Judeo-Persian (Bukhori, Judeo-Tat, etc.) refers to Persian varieties spoken by Jewish communities of Iran, Bukhara, the Caucasus, and Central Asia; many are written in Hebrew script with distinctive religious vocabulary.",
+      "confidence": 0.89,
+      "tags": [
+        "persian",
+        "judeo-persian",
+        "bukhori",
+        "hebrew-script"
+      ]
+    },
+    {
+      "id": "dial-0332",
+      "text": "Judeo-Italian is a collective term for the Italian dialects historically spoken by Italian Jewish communities (Roman, Florentine, Venetian, Mantuan); they preserved archaic features and Hebrew-Aramaic vocabulary.",
+      "confidence": 0.88,
+      "tags": [
+        "italian",
+        "judeo-italian",
+        "endangered",
+        "ghetto-vernaculars"
+      ]
+    },
+    {
+      "id": "dial-0333",
+      "text": "The Cyrillic alphabet was developed in the First Bulgarian Empire (10th century) by disciples of Saints Cyril and Methodius, building on the older Glagolitic script; it is now used for over 50 languages including Russian, Ukrainian, Bulgarian, Serbian, Mongolian, and many minority languages.",
+      "confidence": 0.92,
+      "tags": [
+        "cyrillic",
+        "script",
+        "history",
+        "russia"
+      ]
+    },
+    {
+      "id": "dial-0334",
+      "text": "The Latin alphabet has been adapted to over 600 languages worldwide and is the most widely used writing system; many languages use diacritics or digraphs to extend the basic 26-letter set to represent additional sounds.",
+      "confidence": 0.92,
+      "tags": [
+        "latin",
+        "script",
+        "global",
+        "diacritics"
+      ]
+    },
+    {
+      "id": "dial-0335",
+      "text": "Devanagari is the script used to write Hindi, Marathi, Nepali, Sanskrit, and many other South Asian languages; it is an abugida (alphasyllabary) in which each consonant has an inherent /a/ vowel that can be modified by diacritics.",
+      "confidence": 0.92,
+      "tags": [
+        "devanagari",
+        "abugida",
+        "south-asia",
+        "writing-system"
+      ]
+    },
+    {
+      "id": "dial-0336",
+      "text": "Han characters (汉字 / 漢字, hànzì) are used to write Chinese (Simplified or Traditional), Japanese (kanji), and historically Korean (hanja), Vietnamese (chữ Nôm), and Zhuang (sawndip); the system has been continuously evolving for over 3,000 years.",
+      "confidence": 0.92,
+      "tags": [
+        "han-characters",
+        "writing-system",
+        "sinosphere",
+        "history"
+      ]
+    },
+    {
+      "id": "dial-0337",
+      "text": "Mainland China adopted Simplified Chinese characters in 1956 and 1964 to improve literacy; Taiwan, Hong Kong, Macau, and most of the Chinese diaspora continue to use Traditional characters, leading to a script-based digraphia in the Sinophone world.",
+      "confidence": 0.92,
+      "tags": [
+        "chinese",
+        "simplified",
+        "traditional",
+        "script-policy"
+      ]
+    },
+    {
+      "id": "dial-0338",
+      "text": "Korean Hangul, promulgated in 1446 by King Sejong the Great, is the most recently created major writing system; it groups individual letter shapes (consonants and vowels) into syllabic blocks based on the position of speech organs.",
+      "confidence": 0.93,
+      "tags": [
+        "korean",
+        "hangul",
+        "sejong",
+        "syllabic-blocks"
+      ]
+    },
+    {
+      "id": "dial-0339",
+      "text": "Japanese is unique among modern major languages in regularly using three scripts simultaneously: kanji (Han characters) for content roots, hiragana for grammatical inflections and native words, and katakana for foreign loanwords and emphasis.",
+      "confidence": 0.93,
+      "tags": [
+        "japanese",
+        "writing-system",
+        "kanji-hiragana-katakana",
+        "trilingual"
+      ]
+    },
+    {
+      "id": "dial-0340",
+      "text": "Mongolian script, used in Inner Mongolia, is written vertically from top to bottom in columns proceeding left to right—the only major script in the world written this way; it derives from the Old Uyghur alphabet, which derives from Sogdian, ultimately from Aramaic.",
+      "confidence": 0.91,
+      "tags": [
+        "mongolian",
+        "vertical-script",
+        "uyghur-derived",
+        "writing-system"
+      ]
+    },
+    {
+      "id": "dial-0341",
+      "text": "Tibetan script (Uchen) is an abugida derived from the Brahmi family via the Gupta script; it preserves ancient orthography that often differs significantly from modern pronunciation, with many silent letters retained from Old Tibetan.",
+      "confidence": 0.91,
+      "tags": [
+        "tibetan",
+        "abugida",
+        "writing-system",
+        "conservative"
+      ]
+    },
+    {
+      "id": "dial-0342",
+      "text": "French numbers from 70 to 99 use a vigesimal (base-20) system inherited from Gaulish: 70 is soixante-dix (60+10), 80 is quatre-vingts (4×20), and 90 is quatre-vingt-dix (4×20+10).",
+      "confidence": 0.92,
+      "tags": [
+        "french",
+        "numerals",
+        "vigesimal",
+        "gaulish-substrate"
+      ]
+    },
+    {
+      "id": "dial-0343",
+      "text": "Danish numbers from 50 to 99 use a complicated half-counting vigesimal system: 50 is halvtreds (half-third [score], i.e. 2½×20 = 50), 70 is halvfjerds (3½×20 = 70), preserving an ancient Norse counting system unique among Germanic languages.",
+      "confidence": 0.91,
+      "tags": [
+        "danish",
+        "numerals",
+        "vigesimal",
+        "half-counting"
+      ]
+    },
+    {
+      "id": "dial-0344",
+      "text": "Welsh has a vigesimal (base-20) traditional counting system: 50 is hanner cant (half-hundred), 18 is deunaw (two-nines), 40 is deugain (two-twenties), with the decimal system also in use in modern contexts.",
+      "confidence": 0.9,
+      "tags": [
+        "welsh",
+        "numerals",
+        "vigesimal",
+        "counting"
+      ]
+    },
+    {
+      "id": "dial-0345",
+      "text": "Maya languages traditionally used a vigesimal numbering system, preserved in modern Yucatec and K'iche'; the system was central to the Maya calendar (with 20-day winals, 360-day tuns, and 7,200-day katuns).",
+      "confidence": 0.9,
+      "tags": [
+        "maya",
+        "numerals",
+        "vigesimal",
+        "calendar"
+      ]
+    },
+    {
+      "id": "dial-0346",
+      "text": "Norwegian, Swedish, and Danish are mutually intelligible to varying degrees, often by reading more than by hearing; the differences are sometimes described as differences of dialect rather than language, though political reality treats them as three languages.",
+      "confidence": 0.91,
+      "tags": [
+        "scandinavian",
+        "intelligibility",
+        "dialect-language",
+        "norway-sweden-denmark"
+      ]
+    },
+    {
+      "id": "dial-0347",
+      "text": "The Slavic dialect continuum across Europe includes the West Slavic group (Czech, Slovak, Polish, Sorbian, Kashubian), East Slavic (Russian, Ukrainian, Belarusian, Rusyn), and South Slavic (Slovenian, Croatian, Serbian, Bosnian, Macedonian, Bulgarian).",
+      "confidence": 0.91,
+      "tags": [
+        "slavic",
+        "continuum",
+        "groupings",
+        "europe"
+      ]
+    },
+    {
+      "id": "dial-0348",
+      "text": "BCMS (Bosnian, Croatian, Montenegrin, Serbian) are mutually intelligible standard varieties of what was once called Serbo-Croatian; they are linguistically one language with multiple national standards but politically four separate languages.",
+      "confidence": 0.92,
+      "tags": [
+        "serbo-croatian",
+        "bcms",
+        "national-standards",
+        "yugoslavia"
+      ]
+    },
+    {
+      "id": "dial-0349",
+      "text": "The Macedonian-Bulgarian dialect continuum is so seamless that there is no clear linguistic boundary between the two; political and historical factors led to standard Macedonian being codified separately from Bulgarian after 1944.",
+      "confidence": 0.91,
+      "tags": [
+        "macedonian",
+        "bulgarian",
+        "continuum",
+        "codification"
+      ]
+    },
+    {
+      "id": "dial-0350",
+      "text": "Indonesian and Malay are essentially two standard registers of the same language: Bahasa Indonesia (the Riau-Johor-based national language of Indonesia) and Bahasa Melayu (the standard of Malaysia, Brunei, and Singapore); they are mutually intelligible but diverge in vocabulary, especially technical terms.",
+      "confidence": 0.92,
+      "tags": [
+        "malay-indonesian",
+        "bahasa",
+        "intelligibility",
+        "divergence"
+      ]
+    },
+    {
+      "id": "dial-0351",
+      "text": "Hindi-Urdu is a textbook example of how political and religious factors can split a single colloquial language (Hindustani) into two separate national standards through divergent script choices (Devanagari vs Perso-Arabic) and high-vocabulary sources (Sanskrit vs Persian/Arabic).",
+      "confidence": 0.92,
+      "tags": [
+        "hindi-urdu",
+        "splitting",
+        "script",
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "dial-0352",
+      "text": "Bokmål and Nynorsk illustrate that two written standards can serve a single spoken language; spoken Norwegian dialects can be ascribed to either standard primarily based on regional and personal preference rather than linguistic criteria.",
+      "confidence": 0.9,
+      "tags": [
+        "norwegian",
+        "written-standards",
+        "no-bokmal",
+        "no-nynorsk"
+      ]
+    },
+    {
+      "id": "dial-0353",
+      "text": "The Tagalog–Filipino relationship parallels the Hindi-Urdu and Malay-Indonesian situations: Filipino is the standardized national language of the Philippines, based on Tagalog with vocabulary additions from other Philippine and foreign languages.",
+      "confidence": 0.91,
+      "tags": [
+        "tagalog",
+        "filipino",
+        "national-language",
+        "standardization"
+      ]
+    },
+    {
+      "id": "dial-0354",
+      "text": "Pidgin and creole linguistics distinguishes pidgins (simplified contact languages with no native speakers) from creoles (pidgins that have been nativized and developed full linguistic complexity); the developmental sequence is called creolization.",
+      "confidence": 0.91,
+      "tags": [
+        "creole",
+        "pidgin",
+        "linguistics",
+        "creolization"
+      ]
+    },
+    {
+      "id": "dial-0355",
+      "text": "Sign languages are full natural languages with their own grammars, distinct from any spoken language; American Sign Language (ASL) is more closely related to French Sign Language (LSF) than to British Sign Language (BSL) due to its 19th-century French roots.",
+      "confidence": 0.92,
+      "tags": [
+        "sign-language",
+        "asl",
+        "lsf",
+        "bsl"
+      ]
+    },
+    {
+      "id": "dial-0356",
+      "text": "World sign languages include American Sign Language (ASL), British Sign Language (BSL), French Sign Language (LSF), Japanese Sign Language (JSL), Chinese Sign Language (CSL), Auslan (Australian), and many more, each with its own grammar and lexicon.",
+      "confidence": 0.91,
+      "tags": [
+        "sign-language",
+        "world",
+        "grammar",
+        "diversity"
+      ]
+    },
+    {
+      "id": "dial-0357",
+      "text": "International Sign (sometimes called Gestuno) is a contact pidgin used at international Deaf events; it is not a full language but a simplified means of communication between users of different national sign languages.",
+      "confidence": 0.89,
+      "tags": [
+        "sign-language",
+        "international-sign",
+        "gestuno",
+        "pidgin"
+      ]
+    },
+    {
+      "id": "dial-0358",
+      "text": "Dialect leveling is the reduction of dialectal differences over time due to mass media, urbanization, and social mobility; it has accelerated in most developed countries during the 20th and 21st centuries, leading to the loss of many traditional dialects.",
+      "confidence": 0.9,
+      "tags": [
+        "sociolinguistics",
+        "dialect-leveling",
+        "media",
+        "urbanization"
+      ]
+    },
+    {
+      "id": "dial-0359",
+      "text": "Code-switching is the systematic alternation between two or more languages or dialects within a single conversation, common in bilingual communities (e.g. Spanglish in U.S. Latino communities, Camfranglais in Cameroon, Hinglish in urban India).",
+      "confidence": 0.91,
+      "tags": [
+        "sociolinguistics",
+        "code-switching",
+        "bilingualism",
+        "varieties"
+      ]
+    },
+    {
+      "id": "dial-0360",
+      "text": "Sprachbund (Sprachraum) refers to a group of geographically adjacent languages that have converged on similar typological features through long contact, despite belonging to different language families; the Balkans, South Asia, and Mesoamerica are classic examples.",
+      "confidence": 0.91,
+      "tags": [
+        "linguistics",
+        "sprachbund",
+        "areal-features",
+        "convergence"
+      ]
+    },
+    {
+      "id": "dial-0361",
+      "text": "The Balkan Sprachbund includes Bulgarian, Macedonian, Romanian, Albanian, Greek, and Serbo-Croatian (Torlakian); shared features include postposed definite articles (in Bulgarian, Macedonian, Romanian, Albanian), loss of the infinitive, and a future tense formed with a special particle.",
+      "confidence": 0.91,
+      "tags": [
+        "linguistics",
+        "balkan-sprachbund",
+        "areal",
+        "convergence"
+      ]
+    },
+    {
+      "id": "dial-0362",
+      "text": "The South Asian Sprachbund encompasses Indo-Aryan, Dravidian, Tibeto-Burman, and Austroasiatic languages of South Asia; shared features include retroflex consonants, SOV word order, dative subjects, and reduplicated forms.",
+      "confidence": 0.91,
+      "tags": [
+        "linguistics",
+        "south-asian-sprachbund",
+        "retroflex",
+        "sov"
+      ]
+    },
+    {
+      "id": "dial-0363",
+      "text": "The Mesoamerican Sprachbund includes Nahuatl, Mayan, Mixe-Zoquean, Otomanguean, and Totonacan languages; shared features include numeral classifiers, vigesimal counting, possessive constructions with body-part metaphors, and 'verb-object-subject' word order in some.",
+      "confidence": 0.9,
+      "tags": [
+        "linguistics",
+        "mesoamerican-sprachbund",
+        "vigesimal",
+        "areal"
+      ]
+    },
+    {
+      "id": "dial-0364",
+      "text": "UNESCO classifies endangered languages on a scale from 'safe' through 'vulnerable', 'definitely endangered', 'severely endangered', 'critically endangered', to 'extinct'; about 40% of the world's ≈7,000 languages are endangered.",
+      "confidence": 0.92,
+      "tags": [
+        "endangered-languages",
+        "unesco",
+        "classification",
+        "global"
+      ]
+    },
+    {
+      "id": "dial-0365",
+      "text": "Hawaiian is one of the most successful language revitalization stories: from fewer than 50 children fluent in the 1980s, the language has been revitalized through Pūnana Leo immersion preschools and a full-immersion K-12 system to thousands of speakers today.",
+      "confidence": 0.91,
+      "tags": [
+        "hawaiian",
+        "revitalization",
+        "punana-leo",
+        "success-story"
+      ]
+    },
+    {
+      "id": "dial-0366",
+      "text": "Māori has been revitalized in New Zealand through Kōhanga Reo language nests, Kura Kaupapa Māori schools, Māori-language television (Māori Television, since 2004), and recognition as an official language of New Zealand in 1987.",
+      "confidence": 0.92,
+      "tags": [
+        "maori",
+        "revitalization",
+        "kohanga-reo",
+        "official-language"
+      ]
+    },
+    {
+      "id": "dial-0367",
+      "text": "Welsh, after a century of decline, has stabilized and grown thanks to the Welsh Language Act 1993 and the Welsh Language (Wales) Measure 2011, which give it equal status with English in Wales; about 562,000 (19%) of Wales residents could speak Welsh in 2021.",
+      "confidence": 0.91,
+      "tags": [
+        "welsh",
+        "revitalization",
+        "language-act",
+        "stabilization"
+      ]
+    },
+    {
+      "id": "dial-0368",
+      "text": "Cornish, having become extinct as a community language by the late 18th century, has been revived through 20th-century efforts; it is now spoken by several hundred fluent speakers and has Standard Written Form (SWF, 2008) for unified writing.",
+      "confidence": 0.91,
+      "tags": [
+        "cornish",
+        "revival",
+        "swf",
+        "extinction"
+      ]
+    },
+    {
+      "id": "dial-0369",
+      "text": "Manx, the Goidelic Celtic language of the Isle of Man, lost its last native speaker (Ned Maddrell) in 1974 but has been successfully revived through Bunscoill Ghaelgagh (Manx-medium primary school) and is now reclassified by UNESCO from 'extinct' to 'critically endangered'.",
+      "confidence": 0.91,
+      "tags": [
+        "manx",
+        "revival",
+        "bunscoill-ghaelgagh",
+        "reclassification"
+      ]
+    },
+    {
+      "id": "dial-0370",
+      "text": "Hebrew is the most successful language revival in history: a language that had no native speakers for nearly 2,000 years (used only liturgically) was revived as the everyday language of millions through the dedicated efforts of Eliezer Ben-Yehuda and the Yishuv in late-19th- and early-20th-century Palestine.",
+      "confidence": 0.93,
+      "tags": [
+        "hebrew",
+        "revival",
+        "ben-yehuda",
+        "unique"
+      ]
+    },
+    {
+      "id": "dial-0371",
+      "text": "Tok Pisin is one of the three official languages of Papua New Guinea (alongside English and Hiri Motu), and serves as the most widely understood lingua franca in a country with over 800 indigenous languages, the most linguistically diverse nation on Earth.",
+      "confidence": 0.92,
+      "tags": [
+        "tok-pisin",
+        "papua-new-guinea",
+        "lingua-franca",
+        "diversity"
+      ]
+    },
+    {
+      "id": "dial-0372",
+      "text": "Vanuatu has approximately 110 indigenous languages for a population of about 300,000 — the highest density of languages per capita in the world; Bislama, English, and French are the three official languages.",
+      "confidence": 0.91,
+      "tags": [
+        "vanuatu",
+        "linguistic-density",
+        "bislama",
+        "official-languages"
+      ]
+    },
+    {
+      "id": "dial-0373",
+      "text": "Solomon Islands Pijin, Tok Pisin (PNG), and Bislama (Vanuatu) form a Melanesian Pidgin English continuum; they share much vocabulary and grammar but have diverged enough since the 19th century to be considered distinct languages.",
+      "confidence": 0.91,
+      "tags": [
+        "pijin",
+        "melanesian-pidgin",
+        "continuum",
+        "english-based"
+      ]
+    },
+    {
+      "id": "dial-0374",
+      "text": "Australia is home to about 250 Aboriginal languages and over 800 dialect groups, of which only about 13 are still being learned by children today; the Pama-Nyungan family covers most of the continent except in the far north.",
+      "confidence": 0.91,
+      "tags": [
+        "aboriginal-languages",
+        "australia",
+        "pama-nyungan",
+        "endangered"
+      ]
+    },
+    {
+      "id": "dial-0375",
+      "text": "Kriol (Australian Kriol) is an English-based creole spoken by about 30,000 Aboriginal Australians, primarily in northern Australia; it developed in the 19th century from contact between English and dozens of Australian Aboriginal languages.",
+      "confidence": 0.9,
+      "tags": [
+        "kriol",
+        "australia",
+        "creole",
+        "aboriginal"
+      ]
+    },
+    {
+      "id": "dial-0376",
+      "text": "The Khoisan languages of southern Africa (Khoekhoegowab, ǃXóõ, Juǀʼhoan, N|uu, etc.) are famous for click consonants and have phoneme inventories among the largest in the world; ǃXóõ has been recorded with up to 164 distinct sound units.",
+      "confidence": 0.91,
+      "tags": [
+        "khoisan",
+        "clicks",
+        "phoneme-inventory",
+        "complexity"
+      ]
+    },
+    {
+      "id": "dial-0377",
+      "text": "Many African languages have noun-class systems based on a system of inherited noun-class prefixes from Proto-Bantu; languages like Swahili have ≈15 classes, Zulu and Xhosa have ≈15, while some other Bantu languages have 18 or more classes.",
+      "confidence": 0.91,
+      "tags": [
+        "bantu",
+        "noun-classes",
+        "proto-bantu",
+        "concord"
+      ]
+    },
+    {
+      "id": "dial-0378",
+      "text": "Languages with 'tonal complexity' (more than four contrastive level tones, contour tones, register tones, etc.) are clustered in three world areas: East/Southeast Asia (Mandarin, Cantonese, Vietnamese, Thai, Hmong), West Africa (Yoruba, Igbo), and Mesoamerica (Otomanguean languages).",
+      "confidence": 0.91,
+      "tags": [
+        "tonal-languages",
+        "global",
+        "areas",
+        "complexity"
+      ]
+    },
+    {
+      "id": "dial-0379",
+      "text": "Otomanguean languages of Mexico (Mixtec, Zapotec, Mazahua, Otomí, Triqui, Chatino) are some of the most tonally complex languages in the world; some Mixtec varieties have up to 12 contrastive tonal melodies.",
+      "confidence": 0.9,
+      "tags": [
+        "otomanguean",
+        "tonal-complexity",
+        "mexico",
+        "mixtec"
+      ]
+    },
+    {
+      "id": "dial-0380",
+      "text": "English, Mandarin, Spanish, Hindi, and Arabic together account for over 4 billion native or second-language speakers, more than half the global population; the next ten most-spoken languages add another 2 billion.",
+      "confidence": 0.93,
+      "tags": [
+        "languages",
+        "demographics",
+        "world",
+        "speakers"
+      ]
+    },
+    {
+      "id": "dial-0381",
+      "text": "The most widely studied second languages worldwide are English (≈1.5 billion learners and speakers), French (≈300 million), Spanish (≈75 million), Mandarin Chinese (≈40 million), and German (≈15 million); these reflect both colonial legacies and current economic importance.",
+      "confidence": 0.91,
+      "tags": [
+        "language-learning",
+        "second-language",
+        "demographics",
+        "education"
+      ]
+    },
+    {
+      "id": "dial-0382",
+      "text": "ISO 639 has three sets of codes: ISO 639-1 (two-letter codes for ≈180 major languages), ISO 639-2 (three-letter codes for ≈500 languages), and ISO 639-3 (three-letter codes for over 7,800 languages, the most comprehensive set).",
+      "confidence": 0.93,
+      "tags": [
+        "iso-639",
+        "codes",
+        "language-identification",
+        "standards"
+      ]
+    },
+    {
+      "id": "dial-0383",
+      "text": "Glottolog (developed by the Max Planck Institute) catalogs ≈8,500 spoken languages and is widely used as a reference for genetic classification; Ethnologue (SIL International) lists ≈7,150 living languages and is widely used for sociolinguistic data.",
+      "confidence": 0.91,
+      "tags": [
+        "language-catalogs",
+        "glottolog",
+        "ethnologue",
+        "classification"
+      ]
+    },
+    {
+      "id": "dial-0384",
+      "text": "Languages can be classified genetically by descent (Indo-European, Sino-Tibetan, Niger-Congo, etc.), typologically by structure (SOV vs SVO, agglutinative vs fusional, etc.), and areally by geographic groupings (Sprachbünde).",
+      "confidence": 0.91,
+      "tags": [
+        "linguistics",
+        "classification",
+        "genetic",
+        "typological"
+      ]
+    },
+    {
+      "id": "dial-0385",
+      "text": "The Indo-European language family, with about 3 billion speakers, is the largest family by speaker count; it includes the Germanic, Romance, Slavic, Indo-Iranian, Celtic, Hellenic, Baltic, Albanian, and Armenian branches plus extinct branches like Anatolian and Tocharian.",
+      "confidence": 0.93,
+      "tags": [
+        "indo-european",
+        "family",
+        "branches",
+        "global"
+      ]
+    },
+    {
+      "id": "dial-0386",
+      "text": "The Sino-Tibetan family (≈1.4 billion speakers) is the second-largest by speaker count, dominated by Mandarin Chinese; it also includes Burmese, Tibetan, the other Sinitic languages, and hundreds of Tibeto-Burman languages of the Himalayas and Southeast Asia.",
+      "confidence": 0.92,
+      "tags": [
+        "sino-tibetan",
+        "family",
+        "mandarin",
+        "tibetan-burman"
+      ]
+    },
+    {
+      "id": "dial-0387",
+      "text": "The Niger-Congo family is the world's largest by number of languages (≈1,540) and covers most of sub-Saharan Africa; it includes the vast Bantu sub-group, plus Atlantic, Mande, Kwa, Gur, Adamawa-Ubangi, and other branches.",
+      "confidence": 0.92,
+      "tags": [
+        "niger-congo",
+        "family",
+        "africa",
+        "bantu"
+      ]
+    },
+    {
+      "id": "dial-0388",
+      "text": "The Austronesian family (≈386 million speakers, ≈1,200 languages) covers Madagascar, much of Southeast Asia, and the Pacific; it includes Malay-Indonesian, Tagalog, Cebuano, Javanese, Malagasy, Hawaiian, Maori, Samoan, Fijian, and many others.",
+      "confidence": 0.92,
+      "tags": [
+        "austronesian",
+        "family",
+        "pacific",
+        "diaspora"
+      ]
+    },
+    {
+      "id": "dial-0389",
+      "text": "The Afro-Asiatic family (≈400 million speakers) covers North Africa and the Middle East; it includes Semitic (Arabic, Hebrew, Amharic, Tigrinya, Maltese), Berber (Amazigh), Cushitic (Oromo, Somali), Chadic (Hausa), Egyptian (Coptic), and Omotic.",
+      "confidence": 0.92,
+      "tags": [
+        "afro-asiatic",
+        "family",
+        "north-africa",
+        "middle-east"
+      ]
+    },
+    {
+      "id": "dial-0390",
+      "text": "Language isolates—languages with no demonstrated genetic relationship to any other language—include Basque (Europe), Korean (East Asia, sometimes), Ainu (Japan), Burushaski (Pakistan), Sumerian (extinct), and many indigenous languages of the Americas.",
+      "confidence": 0.92,
+      "tags": [
+        "language-isolates",
+        "basque",
+        "isolate",
+        "classification"
+      ]
+    }
+  ]
+}

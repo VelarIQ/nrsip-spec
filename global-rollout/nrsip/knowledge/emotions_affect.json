@@ -1,0 +1,2648 @@
+{
+  "domain": "emotions_affect",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "emo-001",
+      "text": "Paul Ekman proposed six basic emotions universally recognized across cultures: happiness, sadness, anger, fear, surprise, disgust.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-002",
+      "text": "Ekman later added contempt as a seventh basic emotion based on cross-cultural recognition studies.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-003",
+      "text": "Robert Plutchik's wheel of emotions identifies 8 primary emotions arranged in opposing pairs: joy/sadness, trust/disgust, fear/anger, surprise/anticipation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions"
+      ]
+    },
+    {
+      "id": "emo-004",
+      "text": "Plutchik's emotions vary in intensity (e.g., serenity-joy-ecstasy) and combine to form complex emotions (e.g., love = joy + trust).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions"
+      ]
+    },
+    {
+      "id": "emo-005",
+      "text": "Plutchik proposed primary emotions as evolutionarily adaptive responses serving survival functions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions"
+      ]
+    },
+    {
+      "id": "emo-006",
+      "text": "Dimensional models of emotion (e.g., Russell's circumplex) place emotions in 2D space of valence (positive-negative) and arousal (high-low).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-007",
+      "text": "PANAS (Positive and Negative Affect Schedule) treats positive and negative affect as relatively independent dimensions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-008",
+      "text": "Tellegen's three-factor model adds engagement to valence and arousal.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-009",
+      "text": "Constructed emotion theory (Lisa Feldman Barrett) argues emotions are not biologically basic but constructed from core affect plus conceptual knowledge.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-010",
+      "text": "Appraisal theories (Lazarus, Scherer) hold that emotions arise from cognitive evaluations of events.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-011",
+      "text": "Lazarus distinguished primary appraisal (relevance, threat) from secondary appraisal (coping resources).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-012",
+      "text": "Component process model (Scherer) describes emotion as coordinated changes in cognitive, physiological, motivational, expressive, and feeling components.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-013",
+      "text": "James-Lange theory (1880s) proposed emotions follow from bodily responses: 'we feel sad because we cry'.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-014",
+      "text": "Cannon-Bard theory (1920s) proposed emotion and bodily response occur simultaneously, both triggered by thalamic processing.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-015",
+      "text": "Schachter-Singer two-factor theory (1962) requires both physiological arousal and cognitive label for emotion.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-016",
+      "text": "Misattribution of arousal: arousal from one source can be misinterpreted as another emotion (Dutton & Aron suspension bridge study).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-017",
+      "text": "Facial feedback hypothesis: facial expressions can influence emotional experience (Strack pen-in-mouth study failed major replication).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-018",
+      "text": "Embodied emotion: bodily states inform and shape emotional experience.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-019",
+      "text": "Ekman and Friesen's Facial Action Coding System (FACS) catalogs facial muscle movements (action units) underlying expressions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-020",
+      "text": "Cross-cultural facial recognition studies (Ekman in New Guinea) supported universality of basic emotion expressions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "basic-emotions",
+        "cultural",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-021",
+      "text": "Critics argue cross-cultural studies overestimated universality due to forced-choice methods; some variability exists.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-022",
+      "text": "Display rules govern when and how emotions are expressed, varying across cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-023",
+      "text": "Genuine smiles (Duchenne) involve both zygomatic major (mouth) and orbicularis oculi (eye) muscles.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-024",
+      "text": "Polite (non-Duchenne) smiles involve only mouth muscles and lack eye crinkling.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-025",
+      "text": "Microexpressions are brief facial displays (under 0.5 seconds) potentially leaking concealed emotions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-026",
+      "text": "Microexpression detection training has limited evidence for improving lie detection.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-027",
+      "text": "Contempt expression involves unilateral lip corner raise.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-028",
+      "text": "Disgust expression involves nose wrinkle and upper lip raise (levator labii superioris).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-029",
+      "text": "Fear expression includes raised brows, widened eyes, stretched horizontal lips.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-030",
+      "text": "Anger expression includes lowered/drawn brows, hard stare, pressed lips, sometimes bared teeth.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-031",
+      "text": "Sadness expression includes inner brow raise (frontalis), lip corner depression (depressor anguli oris).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-032",
+      "text": "Surprise expression includes raised brows, widened eyes, dropped jaw; brief and often transitions to other emotions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-033",
+      "text": "Happiness expression includes Duchenne smile with cheek raise from orbicularis oculi.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-034",
+      "text": "James Gross's process model of emotion regulation identifies five strategy families across the emotion-generation timeline.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-035",
+      "text": "Situation selection: choosing or avoiding situations to influence emotions (e.g., avoiding a stressful meeting).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-036",
+      "text": "Situation modification: directly altering a situation (e.g., having a difficult conversation differently).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-037",
+      "text": "Attentional deployment: shifting attention within a situation (e.g., distraction, concentration, mindfulness).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-038",
+      "text": "Cognitive change (reappraisal): reinterpreting situation meaning to alter emotional impact.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-039",
+      "text": "Response modulation: directly modifying emotional responses (e.g., suppression, exercise, deep breathing).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-040",
+      "text": "Cognitive reappraisal generally produces better long-term outcomes than expressive suppression.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-041",
+      "text": "Expressive suppression can reduce expressive component without changing felt emotion, increasing physiological cost.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-042",
+      "text": "Distraction is more effective for high-intensity emotions; reappraisal for moderate intensity.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-043",
+      "text": "Acceptance involves allowing emotional experience without trying to change it; central to ACT and mindfulness.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-044",
+      "text": "Rumination is repetitive passive focus on distress that worsens depression and anxiety.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-045",
+      "text": "Worry is anticipatory cognitive activity about future negative events; central to GAD.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-046",
+      "text": "Cognitive defusion (ACT): treating thoughts as mental events rather than reality.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-047",
+      "text": "Self-distancing (talking to self in third person) can reduce emotional reactivity.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-048",
+      "text": "Emotion regulation flexibility: matching strategy to context predicts well-being better than rigid use of single strategy.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-049",
+      "text": "Effective emotion regulation includes recognition, acceptance, modulation, and goal-directed action.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-050",
+      "text": "Mayer-Salovey-Caruso model of emotional intelligence: four-branch hierarchical ability model.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "emotional-intelligence"
+      ]
+    },
+    {
+      "id": "emo-051",
+      "text": "MSCEIT four branches: perceiving emotions, using emotions to facilitate thought, understanding emotions, managing emotions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "emotional-intelligence"
+      ]
+    },
+    {
+      "id": "emo-052",
+      "text": "Daniel Goleman's popular EI model includes self-awareness, self-regulation, motivation, empathy, social skills.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-053",
+      "text": "Trait EI (Petrides) measures emotion-related self-perceptions; ability EI measures actual capacities.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-054",
+      "text": "EI predicts workplace and academic outcomes with small-to-moderate effect sizes beyond IQ and personality.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-055",
+      "text": "MSCEIT scoring uses consensus or expert criteria due to lack of objective right answers in emotional tasks.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "emotional-intelligence"
+      ]
+    },
+    {
+      "id": "emo-056",
+      "text": "EI training programs show modest effects with limited long-term follow-up.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-057",
+      "text": "Self-awareness is foundational for emotional intelligence and self-regulation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "emotional-intelligence"
+      ]
+    },
+    {
+      "id": "emo-058",
+      "text": "Empathy in EI includes both understanding others' emotions and concern for their well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-059",
+      "text": "Emotion regulation is core component of EI predicting interpersonal and mental health outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-060",
+      "text": "Joseph LeDoux's 'low road' (thalamus to amygdala) and 'high road' (thalamus to cortex to amygdala) for fear processing.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-061",
+      "text": "Amygdala is central to fear learning and threat detection; bilateral lesions impair fear conditioning.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-062",
+      "text": "Patient SM with bilateral amygdala damage shows impaired fear recognition and lacks behavioral fear responses.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-063",
+      "text": "Insular cortex integrates interoceptive signals supporting feelings of bodily state.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-064",
+      "text": "Anterior insula activation correlates with subjective emotional experience.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-065",
+      "text": "Anterior cingulate cortex involved in conflict monitoring, pain affect, and emotional regulation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-066",
+      "text": "Ventromedial prefrontal cortex integrates value signals and supports emotion regulation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-067",
+      "text": "Dorsolateral prefrontal cortex supports cognitive reappraisal of emotions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-068",
+      "text": "Orbitofrontal cortex represents reward value and updates valuations.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-069",
+      "text": "Nucleus accumbens (ventral striatum) responds to rewards and reward prediction.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-070",
+      "text": "Hypothalamus coordinates autonomic and endocrine emotional responses.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-071",
+      "text": "Periaqueductal gray supports defensive behaviors (freezing, fight/flight).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-072",
+      "text": "Reward and aversion circuits overlap in ventral striatum but show distinct microcircuit responses.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-073",
+      "text": "Mesolimbic dopamine signals reward prediction error guiding learning.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-074",
+      "text": "Serotonin influences mood, impulse control, social behavior; 5-HT depletion can lower mood in vulnerable individuals.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-075",
+      "text": "Norepinephrine from locus coeruleus supports arousal and attention to salient stimuli.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-076",
+      "text": "Cortisol from HPA axis activation modulates emotional learning and memory.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-077",
+      "text": "Oxytocin influences social bonding, trust, in-group preferences; effects context-dependent.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-078",
+      "text": "Vasopressin influences pair bonding and aggression in animal models.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-079",
+      "text": "Endocannabinoids modulate stress and emotional responses through CB1 receptors.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-080",
+      "text": "Affect is broad term encompassing emotion, mood, and feeling states.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-081",
+      "text": "Emotion is brief (seconds to minutes) intense response with specific cause and clear object.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-082",
+      "text": "Mood is longer (hours to days) lower-intensity state often without clear object.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-083",
+      "text": "Feeling is subjective experience component of emotion or affect.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-084",
+      "text": "Sentiment is enduring affective evaluation toward person, object, or idea.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-085",
+      "text": "Mood congruence: emotional state biases attention, memory, and judgment.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-086",
+      "text": "Mood incongruent recall is harder, especially for positive memories during depression.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-087",
+      "text": "Mood-state-dependent memory: information learned in one mood best recalled in same mood.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-088",
+      "text": "Core affect (Russell) is consciously accessible neurophysiological state described by valence and arousal.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-089",
+      "text": "Discrete vs dimensional emotion debate continues with evidence for both perspectives.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-090",
+      "text": "Display rules govern emotional expression, varying across cultures (individualistic emphasize expression, collectivistic emphasize restraint).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "cultural",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-091",
+      "text": "Hyper-cognition of certain emotions varies culturally (e.g., Mandarin shame distinctions).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "cultural",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-092",
+      "text": "Ifaluk fago combines compassion, love, and sadness; not directly translatable to English.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-093",
+      "text": "Schadenfreude (German): pleasure at another's misfortune.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-094",
+      "text": "Mudita (Pali/Sanskrit): sympathetic joy at another's good fortune.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-095",
+      "text": "Saudade (Portuguese): bittersweet longing for someone or something absent.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-096",
+      "text": "Hygge (Danish): cozy contentment in simple comforts.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-097",
+      "text": "Wabi-sabi (Japanese): finding beauty in imperfection and impermanence.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-098",
+      "text": "Awe is mixed emotion of wonder and smallness in face of vastness, with reduced self-focus.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-099",
+      "text": "Awe research (Keltner) shows it increases prosocial behavior, generosity, and well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-100",
+      "text": "Cultural neuroscience reveals emotion-related brain activity can differ by cultural background.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-101",
+      "text": "Emotion vocabulary varies cross-culturally with implications for emotion experience (linguistic relativity).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-102",
+      "text": "Alexithymia is difficulty identifying and describing one's own emotions, with externally oriented thinking style.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "alexithymia"
+      ]
+    },
+    {
+      "id": "emo-103",
+      "text": "Toronto Alexithymia Scale (TAS-20) is the most widely used alexithymia measure.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "alexithymia"
+      ]
+    },
+    {
+      "id": "emo-104",
+      "text": "Alexithymia prevalence is approximately 10% in general population, higher in psychiatric and somatic disorders.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "alexithymia"
+      ]
+    },
+    {
+      "id": "emo-105",
+      "text": "Alexithymia is associated with somatization, eating disorders, substance use, and PTSD.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "alexithymia"
+      ]
+    },
+    {
+      "id": "emo-106",
+      "text": "Alexithymia is dimensional rather than categorical and has both trait-like and state-like components.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "alexithymia"
+      ]
+    },
+    {
+      "id": "emo-107",
+      "text": "Alexithymia is highly comorbid with autism spectrum disorder (~50% in ASD samples).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "alexithymia"
+      ]
+    },
+    {
+      "id": "emo-108",
+      "text": "Cognitive empathy (theory of mind, perspective-taking) is understanding another's mental state.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-109",
+      "text": "Affective empathy involves sharing another's emotional state.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-110",
+      "text": "Compassionate empathy (compassion) involves caring concern motivating helpful action without distress.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-111",
+      "text": "Empathic distress can lead to burnout and avoidance; compassion training fosters sustainable engagement (Singer).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-112",
+      "text": "Mirror neurons hypothesized to underlie empathy via direct experiential simulation; debated mechanism.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-113",
+      "text": "Interpersonal Reactivity Index (Davis) measures perspective-taking, fantasy, empathic concern, personal distress.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-114",
+      "text": "Empathy can be cultivated via loving-kindness meditation and compassion-focused training.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-115",
+      "text": "Empathy gap (cold-hot): underestimating influence of visceral states on behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-116",
+      "text": "Identifiable victim effect: greater empathy and giving for individual victim than statistical many.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-117",
+      "text": "Compassion fatigue and secondary traumatic stress affect helping professionals.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-118",
+      "text": "Sympathy is feeling for someone (concern) without sharing their feelings.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-119",
+      "text": "Emotional contagion is automatic mimicry and synchronization of emotional expressions, vocalizations, and movements.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-120",
+      "text": "Hatfield's primitive emotional contagion theory describes mimicry and feedback as mechanisms.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-121",
+      "text": "Emotional contagion occurs in dyads, groups, and even via social media (controversial Facebook study).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-122",
+      "text": "Mood contagion in workplaces affects team dynamics and performance.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-123",
+      "text": "Crowd emotions spread via contagion supporting collective behaviors and panics.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-124",
+      "text": "Caregivers can experience contagion of patients' moods affecting clinical interactions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-125",
+      "text": "Fear processing centrally involves amygdala with conditioning supported by basolateral nucleus and expression by central nucleus.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-126",
+      "text": "Anxiety differs from fear by being future-oriented and less object-specific; involves bed nucleus of stria terminalis.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-127",
+      "text": "Sadness activates subgenual anterior cingulate cortex (Brodmann area 25); target for DBS in depression.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-128",
+      "text": "Crying may serve emotional regulation, social signaling, and stress relief functions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-129",
+      "text": "Disgust prominently activates insula and basal ganglia; protects from contamination.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-130",
+      "text": "Moral disgust shares neural substrate with physical disgust, supporting embodied morality.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-131",
+      "text": "Anger involves prefrontal-amygdala interactions and increased left prefrontal asymmetry.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-132",
+      "text": "Joy and pleasure involve nucleus accumbens, ventral pallidum hedonic hotspots.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-133",
+      "text": "Surprise is brief and involves rapid orienting; activates parietal and frontal attention networks.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-134",
+      "text": "Pride increases physiological arousal and is associated with dominance and prestige displays.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-135",
+      "text": "Embarrassment involves blushing (sympathetic activation), gaze aversion, and self-conscious expression.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-136",
+      "text": "Guilt involves prefrontal regions; motivates reparative behavior toward harmed other.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-137",
+      "text": "Shame involves global negative self-evaluation; motivates withdrawal and concealment.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-138",
+      "text": "Self-conscious emotions (pride, shame, guilt, embarrassment) require self-awareness and social comparison.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-139",
+      "text": "Awe activates brain regions associated with self-transcendence and reduced default mode activity.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-140",
+      "text": "Nostalgia is bittersweet longing for the past; functions include identity continuity, social connection, meaning-making.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-141",
+      "text": "Schadenfreude activates reward regions when observing rivals' misfortune.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-142",
+      "text": "Gratitude activates medial prefrontal cortex and is associated with prosocial behavior, well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-143",
+      "text": "Forgiveness reduces anger and stress; associated with health benefits.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-144",
+      "text": "Loneliness affects health via inflammation, sleep disruption, and HPA dysregulation; comparable mortality risk to smoking.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-145",
+      "text": "Mixed emotions can be experienced simultaneously (e.g., bittersweet) challenging strict bipolar valence models.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-146",
+      "text": "Bittersweet emotions are common at life transitions: graduations, weddings, retirements.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-147",
+      "text": "Schadenfreude combines pleasure and disapproval at others' misfortune.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-148",
+      "text": "Nostalgia combines pleasure of remembering with sadness of loss.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-149",
+      "text": "Empathic happiness for another's gain may include personal envy or reflection on absence.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-150",
+      "text": "Awe combines fear and wonder in the presence of vastness.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-151",
+      "text": "Sublime experiences involve mixed pleasure and dread (e.g., great storms, mountains).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-152",
+      "text": "Polyvagal theory (Stephen Porges) proposes hierarchical autonomic responses: ventral vagal social engagement, sympathetic mobilization, dorsal vagal immobilization.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-153",
+      "text": "Polyvagal theory has gained popularity in trauma therapy but remains controversial in mainstream physiology.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-154",
+      "text": "Critics note that some polyvagal claims about myelinated vagal pathways evolution are not supported by comparative anatomy.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-155",
+      "text": "Heart rate variability (HRV) is used as marker of vagal tone in polyvagal-influenced interventions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-156",
+      "text": "Therapeutic applications of polyvagal theory include emphasis on safety cues, co-regulation, and bottom-up interventions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-157",
+      "text": "Self-conscious emotions emerge later in development (around 18-24 months) requiring self-awareness.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-158",
+      "text": "Shame is a global negative self-evaluation: 'I am bad'.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-159",
+      "text": "Guilt is behavior-specific negative self-evaluation: 'I did something bad'.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-160",
+      "text": "Pride includes authentic (achievement-based) and hubristic (grandiose) variants.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-161",
+      "text": "Embarrassment involves self-presentation concerns and is socially face-saving when displayed.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-162",
+      "text": "Shame proneness predicts depression, withdrawal, and aggression more than guilt proneness.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-163",
+      "text": "Guilt proneness predicts reparative and prosocial behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-164",
+      "text": "Shame may have evolved as appeasement signal preventing exclusion from group.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-165",
+      "text": "Survivor guilt occurs when one survives or thrives while others suffer.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-166",
+      "text": "Moral emotions (shame, guilt, contempt, disgust, anger) regulate social behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": "emo-167",
+      "text": "Depression is characterized by persistent low mood, anhedonia, often disrupted reward processing.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-168",
+      "text": "Anhedonia in depression includes consummatory (in-the-moment pleasure) and motivational (effort, anticipation) deficits.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-169",
+      "text": "Anxiety involves heightened threat detection, avoidance behaviors, and physiological arousal.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-170",
+      "text": "PTSD involves re-experiencing, avoidance, negative cognitions/mood, and arousal alterations.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-171",
+      "text": "Borderline personality disorder features intense emotional dysregulation with rapid shifts.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-172",
+      "text": "Bipolar disorder features extremes of mood with manic/hypomanic and depressive episodes.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-173",
+      "text": "Anger and irritability are common transdiagnostic features across many psychiatric conditions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-174",
+      "text": "Apathy is reduced motivation and emotional responsiveness, distinct from depression.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-175",
+      "text": "Pseudobulbar affect: involuntary laughing/crying disproportionate to mood, common in stroke, ALS, MS.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-176",
+      "text": "Affective blunting refers to reduced emotional expression and experience, common in schizophrenia.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-177",
+      "text": "Catatonic affect features stupor, mutism, and immobility.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-178",
+      "text": "Affective lability refers to rapid shifts in emotion often with brief intensity.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-179",
+      "text": "Mood incongruent psychotic features in mood disorders worsen prognosis.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-180",
+      "text": "Self-report emotion measures: PANAS, DES, BMIS, mood adjective checklists.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-181",
+      "text": "Behavioral emotion measures include facial expression coding (FACS) and emotional behavior observation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-182",
+      "text": "Physiological emotion measures: heart rate, skin conductance, facial EMG, cortisol.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-183",
+      "text": "Neural emotion measures: fMRI, EEG (frontal asymmetry), PET.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-184",
+      "text": "Implicit emotion measures: Implicit Association Test, affective priming, facial EMG.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-185",
+      "text": "Experience sampling method (ESM) collects emotion data in everyday life via prompts.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-186",
+      "text": "Ecological momentary assessment (EMA) uses smartphones to track emotion in natural context.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-187",
+      "text": "Day Reconstruction Method (Kahneman) reconstructs prior day's emotional experiences.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-188",
+      "text": "Convergence between different emotion measures is often modest (low to moderate correlations).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-189",
+      "text": "Newborns show distress, contentment, and interest from birth.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-190",
+      "text": "Social smile emerges around 6-8 weeks indicating recognition of caregivers.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-191",
+      "text": "Stranger anxiety emerges around 6-9 months and gradually resolves.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-192",
+      "text": "Self-conscious emotions emerge at 18-24 months with self-recognition.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-193",
+      "text": "Emotion understanding develops through preschool and middle childhood.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-194",
+      "text": "Display rules learned by school age allow strategic management of emotional expression.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-195",
+      "text": "Emotion regulation skills develop through childhood and adolescence with parental scaffolding.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-196",
+      "text": "Effortful control in early childhood predicts later emotional and behavioral outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-197",
+      "text": "Emotion socialization includes parental modeling, coaching, and reactions to child emotions.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-198",
+      "text": "Gottman's emotion coaching parents have children with better social and emotional outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-199",
+      "text": "Adolescent emotional intensity peaks with limbic-prefrontal developmental imbalance.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-200",
+      "text": "Older adults often show better emotion regulation and positivity bias in attention/memory.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation"
+      ]
+    },
+    {
+      "id": "emo-201",
+      "text": "Right hemisphere has been associated with emotion processing, especially negative emotion (Davidson valence hypothesis).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-202",
+      "text": "Frontal alpha asymmetry (left > right) associated with approach motivation and positive affect.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-203",
+      "text": "Frontal alpha asymmetry (right > left) associated with withdrawal motivation and negative affect.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-204",
+      "text": "Right insula activity correlates with subjective interoceptive awareness.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-205",
+      "text": "Amygdala-prefrontal connectivity supports emotion regulation; weakened in depression and anxiety.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "regulation",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-206",
+      "text": "Hippocampus contextualizes emotional memories; smaller volume in PTSD and chronic stress.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-207",
+      "text": "Limbic system (Papez circuit, MacLean) historical concept including hippocampus, amygdala, cingulate, hypothalamus.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-208",
+      "text": "Triune brain model (MacLean) of reptilian, paleomammalian, neomammalian brain is largely outdated but pedagogically common.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-209",
+      "text": "Music induces emotions via expectancy, association, mirror, contagion, brainstem reflex, episodic memory mechanisms.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-210",
+      "text": "Goosebumps from emotional music involve dopamine release in reward circuit (Salimpoor).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-211",
+      "text": "Tearjerker films induce sadness with cortisol release and possible mood improvement after.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-212",
+      "text": "Comedy and laughter increase positive affect and reduce stress hormones.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-213",
+      "text": "Crying may release stress, signal need, and elicit social support.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-214",
+      "text": "Smiling may improve mood through facial feedback though replications mixed.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "expression"
+      ]
+    },
+    {
+      "id": "emo-215",
+      "text": "Touch and physical affection release oxytocin and reduce stress responses.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-216",
+      "text": "Social rejection activates pain-related brain regions (Eisenberger).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-217",
+      "text": "Social pain and physical pain share neural substrates including dorsal anterior cingulate.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-218",
+      "text": "Acetaminophen has been shown to reduce social pain in some studies (DeWall et al, controversial).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-219",
+      "text": "Loneliness predicts mortality with effect comparable to smoking 15 cigarettes per day (Holt-Lunstad).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-220",
+      "text": "Social connection is among the strongest predictors of health and longevity.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-221",
+      "text": "Awe walks (regular nature walks focused on awe) have been shown to increase positive affect in older adults.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-222",
+      "text": "Forest bathing (shinrin-yoku) reduces cortisol and improves mood in Japanese research.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-223",
+      "text": "Pet ownership has small positive associations with mental health and stress reduction.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-224",
+      "text": "Gratitude journaling shows small-to-moderate effects on well-being in meta-analyses.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-225",
+      "text": "Loving-kindness meditation increases positive affect and prosocial behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-226",
+      "text": "Compassion meditation shows brain changes including increased insula and TPJ activation (Lutz, Davidson).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-227",
+      "text": "Approach motivation is associated with positive affect and left frontal activation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-228",
+      "text": "Avoidance motivation is associated with negative affect and right frontal activation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-229",
+      "text": "BAS (Behavioral Activation System) sensitive to reward; BIS (Behavioral Inhibition System) sensitive to threat (Gray).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-230",
+      "text": "BIS/BAS scales measure individual differences in approach-avoidance motivation.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-231",
+      "text": "Reinforcement Sensitivity Theory (Gray, McNaughton) revised to include FFFS (fight-flight-freeze system).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-232",
+      "text": "Trait positive affectivity correlates with extraversion; trait negative affectivity with neuroticism.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience"
+      ]
+    },
+    {
+      "id": "emo-233",
+      "text": "Affective forecasting errors include impact bias (overestimating intensity/duration) and immune neglect (underestimating coping).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-234",
+      "text": "Hedonic adaptation reduces emotional impact of recurring events over time.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-235",
+      "text": "Affective contrast: prior context influences current emotional reaction (e.g., relief after danger).",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-236",
+      "text": "Peak-end rule: retrospective emotional evaluation weighted by peak intensity and ending.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-237",
+      "text": "Duration neglect: emotional total of experience matters less than peak/end for memory.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-238",
+      "text": "Misattribution of arousal: arousal from one source attributed to current stimulus.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-239",
+      "text": "Mood-as-information (Schwarz): current mood used as cue for evaluating unrelated targets.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-240",
+      "text": "Affect heuristic (Slovic): risk and benefit judgments influenced by affective tag.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-241",
+      "text": "Somatic markers (Damasio): bodily emotional signals guide decision-making.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "emo-242",
+      "text": "Iowa Gambling Task: ventromedial prefrontal patients fail to develop anticipatory skin conductance to risky decks.",
+      "confidence": 0.93,
+      "tags": [
+        "emotion",
+        "neuroscience",
+        "development"
+      ]
+    },
+    {
+      "id": "emo-243",
+      "text": "Emotion has been measured cross-culturally with consistency for basic emotions but variability in subtle and complex emotions.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-244",
+      "text": "Russell's circumplex model arranges emotions in a circle around valence and arousal axes.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-245",
+      "text": "Watson and Tellegen's two-factor model uses positive activation and negative activation dimensions.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-246",
+      "text": "Stress emotions activate sympathetic nervous system: increased heart rate, blood pressure, respiration, sweating.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-247",
+      "text": "Polyvagal theory's social engagement system involves myelinated vagus and face-heart connection per Porges.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-248",
+      "text": "Vagal tone (high) is associated with emotional flexibility and recovery from stress.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-249",
+      "text": "Vagus nerve stimulation reduces depression and treats refractory epilepsy.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-250",
+      "text": "Heart rate variability biofeedback can improve emotion regulation in some studies.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-251",
+      "text": "Galvanic skin response (electrodermal activity) tracks sympathetic arousal and emotional engagement.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-252",
+      "text": "Pupil dilation reflects arousal, cognitive load, and emotional engagement.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-253",
+      "text": "Facial EMG over corrugator (frowning) and zygomaticus (smiling) muscles tracks subtle emotion responses.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-254",
+      "text": "Affect labeling: putting feelings into words reduces amygdala activity and dampens emotional response (Lieberman).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-255",
+      "text": "Naming emotion may be therapeutic mechanism in talk therapies.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-256",
+      "text": "Interoceptive accuracy correlates with emotion experience intensity.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-257",
+      "text": "Heartbeat detection task measures interoceptive accuracy.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-258",
+      "text": "Interoceptive ability is reduced in alexithymia, eating disorders, and depression.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-259",
+      "text": "Multidimensional Assessment of Interoceptive Awareness (MAIA) measures interoceptive attention and emotion regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-260",
+      "text": "Body scans in mindfulness training increase interoceptive awareness.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-261",
+      "text": "Mindfulness meditation reduces amygdala reactivity and improves emotion regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-262",
+      "text": "Long-term meditators show structural changes including increased gray matter in insula.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-263",
+      "text": "Loving-kindness meditation increases positive emotion and prosocial behavior over weeks.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-264",
+      "text": "Compassion-focused therapy (Gilbert) addresses shame and self-criticism via cultivating self-compassion.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-265",
+      "text": "Self-compassion (Neff) includes self-kindness, common humanity, mindful awareness of suffering.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-266",
+      "text": "Self-criticism is associated with depression, anxiety, eating disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-267",
+      "text": "Negative self-talk can be modified via cognitive restructuring and self-compassion practices.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-268",
+      "text": "Distress tolerance skills (DBT) include radical acceptance, distraction, self-soothing, improving the moment.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-269",
+      "text": "TIPP skills (Temperature, Intense exercise, Paced breathing, Paired muscle relaxation) reduce acute distress.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-270",
+      "text": "Wise mind in DBT integrates emotion mind and reasonable mind.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-271",
+      "text": "Opposite action (DBT) involves acting opposite to emotion-driven urges to change emotion.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-272",
+      "text": "Check the facts (DBT) tests emotional reactions against evidence.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-273",
+      "text": "Cognitive reappraisal training reduces depressive and anxious symptoms in clinical trials.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-274",
+      "text": "Acceptance-based emotion regulation (ACT) emphasizes psychological flexibility.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-275",
+      "text": "Diffusion exercises in ACT (e.g., 'I'm having the thought that...') reduce thought fusion.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-276",
+      "text": "Values clarification supports values-based action despite difficult emotions.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-277",
+      "text": "Behavioral activation increases positive emotion via engagement in pleasurable/mastery activities.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-278",
+      "text": "Behavioral activation is as effective as cognitive therapy for depression in some trials.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-279",
+      "text": "Pleasant events scheduling is core behavioral activation technique.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-280",
+      "text": "Mastery activities provide sense of accomplishment counteracting helplessness.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-281",
+      "text": "Gratitude practices (journaling, letters) show small-to-moderate positive effects on well-being.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-282",
+      "text": "Best possible self exercises increase optimism and positive emotion.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-283",
+      "text": "Three good things exercise (Seligman) reduces depression and increases happiness.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-284",
+      "text": "Random acts of kindness increase positive emotion in giver and receiver.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-285",
+      "text": "Savoring techniques amplify and extend positive emotional experiences.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-286",
+      "text": "Anticipatory savoring increases positive emotion before pleasant events.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-287",
+      "text": "Reminiscence savoring supports recall of positive memories.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-288",
+      "text": "Capitalization (sharing positive events) strengthens relationships and boosts positive emotion.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-289",
+      "text": "Active constructive responding to others' good news builds relationships (Gable).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-290",
+      "text": "Negative emotion contagion in workplaces reduces team performance.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-291",
+      "text": "Positive emotion contagion improves team cohesion and creativity.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-292",
+      "text": "Broaden-and-build theory (Fredrickson) proposes positive emotions broaden cognition and build resources.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-293",
+      "text": "Positivity ratio (Losada line) of 3:1 was popularized but mathematics critiqued and retracted.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-294",
+      "text": "Negativity bias: negative events have stronger impact than equivalent positive events.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-295",
+      "text": "Bad is stronger than good principle: research finds asymmetric impact of negative vs positive in many domains.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-296",
+      "text": "Hedonic adaptation reduces both positive and negative emotional impact over time.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-297",
+      "text": "Hedonic treadmill suggests baseline returns despite life events; partial truth with significant individual variation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-298",
+      "text": "Set point theory of happiness now revised acknowledging some events (e.g., disability, widowhood) produce lasting changes.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-299",
+      "text": "Subjective well-being shows moderate stability across years with significant heritability (~30-50%).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-300",
+      "text": "Eudaimonic well-being (meaning, growth, purpose) overlaps but is distinct from hedonic well-being.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-301",
+      "text": "Meaning in life (Steger): coherence, purpose, significance.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-302",
+      "text": "Awe induces small-self, time perception expansion, prosocial tendencies.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-303",
+      "text": "Elevation (Haidt) is positive moral emotion from witnessing virtue, increasing prosocial motivation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-304",
+      "text": "Moral disgust (Haidt, Rozin) parallels physical disgust and motivates avoidance of moral violations.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    },
+    {
+      "id": "emo-305",
+      "text": "Self-conscious emotions of pride, shame, guilt, embarrassment require self-awareness and social context.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion",
+        "extra"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2006 @@
+{
+  "domain": "religion",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "rel-001",
+      "text": "Roman Catholicism recognizes seven sacraments and papal primacy, tracing apostolic succession through bishops and defining doctrine via councils and the Magisterium in communion with the Bishop of Rome.",
+      "confidence": 0.95,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-002",
+      "text": "Eastern Orthodox churches are autocephalous yet share Byzantine liturgy, sacramental theology, and the first seven ecumenical councils, emphasizing icons, fasting seasons, and episcopal conciliarity rather than a universal monarchical papacy.",
+      "confidence": 0.87,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-003",
+      "text": "Mainline Protestant Reformers stressed sola scriptura and justification by faith, reshaping worship, ecclesiology, and political church–state relations across Northern Europe and later global missions.",
+      "confidence": 0.94,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-004",
+      "text": "Anglicanism blends catholic order with reformed emphasis, organizing provinces under archbishops and the Book of Common Prayer while allowing diverse views on Eucharist and episcopacy within broad communion.",
+      "confidence": 0.86,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-005",
+      "text": "Baptist traditions typically practice believer baptism by immersion, congregational governance, and voluntary membership, with wide diversity among national unions and theological orientations worldwide.",
+      "confidence": 0.93,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-006",
+      "text": "Lutheran churches follow Martin Luther’s sacramental teaching on baptism and Eucharist, using confessional documents like the Book of Concord and liturgical forms that vary from high-church to pietist expressions.",
+      "confidence": 0.85,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-007",
+      "text": "Calvinist Reformed theology highlights divine sovereignty, covenant, and disciplined ecclesial life, influencing Presbyterian polity, confessional standards, and ethics in Europe and settler colonies.",
+      "confidence": 0.92,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-008",
+      "text": "Methodism emerged from Wesleyan revival with structured societies, itinerant preaching, and emphasis on sanctification and social holiness, spreading through Britain and the Americas with connectional polity.",
+      "confidence": 0.99,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-009",
+      "text": "Pentecostal and charismatic movements stress baptism in the Holy Spirit, charismatic gifts, and evangelism, producing large global networks and diverse worship styles across cultures.",
+      "confidence": 0.91,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-010",
+      "text": "Oriental Orthodox churches reject the Council of Chalcedon’s Christological definition, maintaining miaphysite teaching and ancient liturgies in Egypt, Ethiopia, Armenia, Syria, and India.",
+      "confidence": 0.98,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-011",
+      "text": "The Great Schism of 1054 deepened institutional division between Rome and Constantinople over jurisdiction, liturgical practice, and theological emphasis, shaping later European and Mediterranean politics.",
+      "confidence": 0.9,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-012",
+      "text": "The Protestant Reformation fragmented Western Latin Christianity through debates on indulgences, authority, and grace, producing new confessions, wars, and eventually plural religious landscapes.",
+      "confidence": 0.97,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-013",
+      "text": "The Catholic Counter-Reformation promoted Trentine reforms, new religious orders like the Jesuits, clarified doctrine, and expanded global missions while responding to Protestant critiques.",
+      "confidence": 0.89,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-014",
+      "text": "Christian biblical canons overlap yet differ: Protestant Bibles typically exclude deuterocanonical books accepted in Catholic and Orthodox traditions, affecting interpretation and liturgical reading.",
+      "confidence": 0.96,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-015",
+      "text": "Christian ethics engages just war theory, human dignity, and charity, with magisterial teaching and denominational statements shaping positions on poverty, migration, bioethics, and peacebuilding.",
+      "confidence": 0.88,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-016",
+      "text": "Monasticism shaped Christianity through Benedictine, Franciscan, Dominican, and Eastern monastic rules, preserving learning, chant, pilgrimage networks, and contemplative practices across centuries.",
+      "confidence": 0.95,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-017",
+      "text": "Ecclesiology varies: Catholics emphasize Petrine ministry; Orthodox emphasize conciliarity; Protestants range from episcopal to congregational models, influencing governance and ecumenical dialogue.",
+      "confidence": 0.87,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-018",
+      "text": "Christian liturgical calendars structure seasons like Advent, Lent, and Easter, aligning fasting, feasts, and lectionaries to narrate salvation history in parish life worldwide.",
+      "confidence": 0.94,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-019",
+      "text": "Vatican City functions as the sovereign seat of the papacy, housing curial offices, archives, and St. Peter’s Basilica, while diplomatic relations follow the Holy See’s unique international status.",
+      "confidence": 0.86,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-020",
+      "text": "Ecumenical movements since the twentieth century pursued shared statements on justification and baptism, even as full communion remains incomplete between major communions.",
+      "confidence": 0.93,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-021",
+      "text": "Christian art and architecture—from basilicas to Gothic cathedrals—encode theology in stone, glass, and music, while icon theology remains central in Orthodox devotional culture.",
+      "confidence": 0.85,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-022",
+      "text": "Christian missions intertwined with empire and translation, producing vernacular Bibles and local theologies that also prompted critique of cultural imposition and syncretic creativity.",
+      "confidence": 0.92,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-023",
+      "text": "Christian feminism and liberation theology reinterpret scripture and tradition to address gender justice, colonial legacies, and economic inequality within diverse denominational contexts.",
+      "confidence": 0.99,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-024",
+      "text": "Christian eschatology ranges from amillennial to premillennial views, shaping popular expectations, political rhetoric, and ethical urgency in different communities. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.91,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-025",
+      "text": "Christian sacramental theology debates real presence, validity of orders, and intercommunion rules, affecting worship practice and ecumenical hospitality at altars worldwide.",
+      "confidence": 0.98,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-026",
+      "text": "Christian social teaching in Catholicism articulates subsidiarity and solidarity, influencing labor ethics, environmental statements, and public policy debates in plural societies.",
+      "confidence": 0.9,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-027",
+      "text": "Christian hymnody and contemporary worship music reflect theological emphases and cultural aesthetics, shaping congregational participation and global exchanges of repertoire.",
+      "confidence": 0.97,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-028",
+      "text": "Christian education systems—from Sunday schools to seminaries—transmit doctrine, languages, and pastoral skills while adapting to secular accreditation and digital learning.",
+      "confidence": 0.89,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-029",
+      "text": "Christian encounters with Judaism and Islam involve shared Abrahamic themes, contested histories, and modern interfaith councils addressing antisemitism, peace, and scriptural interpretation.",
+      "confidence": 0.96,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-030",
+      "text": "Christianity’s demographic center has shifted southward, with vibrant growth in Africa, Asia, and Latin America reshaping mission flows, leadership, and theological priorities globally.",
+      "confidence": 0.88,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-031",
+      "text": "Syriac Christianity sustained liturgical languages and manuscript cultures across Mesopotamia and Kerala, linking ancient churches to debates about christology and communion boundaries long after empire borders changed.",
+      "confidence": 0.95,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-032",
+      "text": "Anabaptist movements historically rejected infant baptism and sometimes state churches, influencing pacifist witness, communal experiments, and later free-church polity debates in Europe and the Americas.",
+      "confidence": 0.87,
+      "tags": [
+        "christianity",
+        "beliefs",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-033",
+      "text": "The Five Pillars structure Muslim life: shahada (faith), salat (prayer), zakat (alms), sawm (fasting in Ramadan), and hajj (pilgrimage) for those able, grounding ethics and communal rhythm.",
+      "confidence": 0.94,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-034",
+      "text": "The Quran is recited in classical Arabic and understood as God’s direct speech revealed to Muhammad, guiding law, ethics, and spirituality across Sunni and Shi‘i interpretive traditions.",
+      "confidence": 0.86,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-035",
+      "text": "Sunni Islam derives religious authority broadly from the Quran, hadith corpora, scholarly consensus, and analogical reasoning within madhhabs that organize jurisprudence for daily life.",
+      "confidence": 0.93,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-036",
+      "text": "Shi‘i Islam emphasizes Imams as authoritative interpreters after Muhammad, with Twelver theology central in Iran and Iraq and distinct rituals commemorating Karbala’s martyrdoms.",
+      "confidence": 0.85,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-037",
+      "text": "The early Rashidun caliphate expanded under Abu Bakr, Umar, Uthman, and Ali, consolidating Arab-led rule while debates over succession seeded later Sunni–Shi‘i divisions.",
+      "confidence": 0.92,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-038",
+      "text": "Umayyad rule moved the capital to Damascus, developing imperial administration, coinage, and architectural patronage while Arab elites initially distinguished status from non-Arab Muslims.",
+      "confidence": 0.99,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-039",
+      "text": "Abbasid Baghdad fostered translation movements, philosophy, medicine, and astronomy, making the caliphate a hub of learning that transmitted knowledge to Latin Europe.",
+      "confidence": 0.91,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-040",
+      "text": "Islamic law (fiqh) addresses worship, contracts, family, and criminal norms through school-based reasoning, local custom where permitted, and modern codification debates in nation-states.",
+      "confidence": 0.98,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-041",
+      "text": "Sufism cultivates tariqas, dhikr, and spiritual poetry, producing figures like Rumi while sometimes encountering criticism from reformists who stress textual literalism.",
+      "confidence": 0.9,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-042",
+      "text": "Islamic finance prohibits riba in conventional forms, promoting profit-sharing and asset-backed contracts, though products vary and scholars debate modern banking structures.",
+      "confidence": 0.97,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-043",
+      "text": "The hajj unites pilgrims in Mecca’s rites echoing Abrahamic narratives, while umrah can occur year-round; logistics involve massive crowd management and public health planning.",
+      "confidence": 0.89,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-044",
+      "text": "Ramadan fasting from dawn to sunset encourages self-discipline and charity, with communal iftars and nightly tarawih prayers strengthening neighborhood bonds across cultures.",
+      "confidence": 0.96,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-045",
+      "text": "Islamic art favors geometric patterns, arabesques, and calligraphy, often avoiding figural imagery in religious spaces while regional styles incorporate local motifs and materials.",
+      "confidence": 0.88,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-046",
+      "text": "Hadith sciences classify reports by chain and text, shaping jurisprudence; Sunni and Shi‘i collections differ, influencing legal outcomes on marriage, inheritance, and worship details.",
+      "confidence": 0.95,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-047",
+      "text": "Islamic theology (kalam) debated divine attributes, free will, and the uncreated Quran, engaging Mutazilite and Asharite schools that influenced later scholastic syntheses.",
+      "confidence": 0.87,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-048",
+      "text": "Colonial encounters reshaped Islamic institutions, producing reform movements ranging from Salafi emphasis on early practice to nationalist and modernist projects in education and law.",
+      "confidence": 0.94,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-049",
+      "text": "Muslim minority contexts raise questions on citizenship, religious accommodation, and gender roles, with diverse fiqh opinions on dress codes, holidays, and chaplaincy in institutions.",
+      "confidence": 0.86,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-050",
+      "text": "Islamic medical ethics engages organ donation, end-of-life care, and reproductive technologies through scripture, objectives of law (maqasid), and professional guidelines.",
+      "confidence": 0.93,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-051",
+      "text": "Islamic environmental themes appear in stewardship (khilafa) language and conservation ethics, inspiring grassroots initiatives and scholarly statements on climate responsibility.",
+      "confidence": 0.85,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-052",
+      "text": "Islamic banking supervision includes sharia boards auditing contracts, yet harmonization across countries remains uneven as global finance evolves rapidly. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.92,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-053",
+      "text": "Islamic education ranges from kuttab memorization to Al-Azhar-style seminaries and Western universities offering Islamic studies, producing diverse clerical and academic leadership.",
+      "confidence": 0.99,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-054",
+      "text": "Islamic family law governs marriage, divorce, and child custody with classical rules adapted by national codes, sometimes sparking debates on women’s rights and reform.",
+      "confidence": 0.91,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-055",
+      "text": "Islamic calendar months begin with lunar sighting or calculation, affecting holiday dates and interfaith scheduling in cities with diverse Muslim populations.",
+      "confidence": 0.98,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-056",
+      "text": "Islamic charity beyond zakat includes sadaqa and waqf endowments historically funding schools, hospitals, and waterworks in premodern cities across Afro-Eurasia.",
+      "confidence": 0.9,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-057",
+      "text": "Islamic contributions to mathematics and optics advanced algebra and experimental methods, later influencing European scientists who built on Andalusian and Persian treatises.",
+      "confidence": 0.97,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-058",
+      "text": "Islamic jurisprudence on warfare distinguishes combatants, emphasizes proportionality themes in classical manuals, and is revisited by modern ethicists confronting asymmetric conflict.",
+      "confidence": 0.89,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-059",
+      "text": "Islamic dietary rules prohibit pork and require proper slaughter for meat, shaping supply chains, labeling, and hospitality norms in multicultural urban food systems.",
+      "confidence": 0.96,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-060",
+      "text": "Islamic revival movements in the twentieth century promoted da‘wa, publishing, and political participation, with varied outcomes for democracy, gender policies, and pluralism.",
+      "confidence": 0.88,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-061",
+      "text": "Islamic architecture features courtyards, minarets, and qibla orientation, adapting climates from Maghreb riads to Mughal gardens and Southeast Asian timber mosques.",
+      "confidence": 0.95,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-062",
+      "text": "Islamic bioethics consults fiqh councils on vaccination, genetics, and AI, seeking coherence between technological change and moral frameworks rooted in revelation and community welfare.",
+      "confidence": 0.87,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-063",
+      "text": "Ismaili Shi‘i communities follow a living imamate in their contemporary articulation, organizing transnational institutions for education and development alongside distinctive ritual and interpretive traditions.",
+      "confidence": 0.94,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-064",
+      "text": "Ibadi Islam, significant in Oman and parts of North Africa, preserves early Kharijite debates in moderated form, with distinct jurisprudence and historical imamate models unlike Twelver or Sunni mainstream narratives.",
+      "confidence": 0.86,
+      "tags": [
+        "islam",
+        "practice",
+        "history"
+      ]
+    },
+    {
+      "id": "rel-065",
+      "text": "The Torah comprises the Five Books of Moses, central to synagogue liturgy, weekly parashah cycles, and halakhic reasoning that extends commandments into detailed everyday guidance.",
+      "confidence": 0.93,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-066",
+      "text": "The Talmud combines Mishnah and Gemara, recording rabbinic debate on civil, ritual, and ethical law, becoming the backbone of later codes like Maimonides’ Mishneh Torah and the Shulchan Aruch.",
+      "confidence": 0.85,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-067",
+      "text": "Rabbinic Judaism emerged after the Temple’s destruction, shifting focus to prayer, study, and community courts while preserving messianic hope and memory of Jerusalem.",
+      "confidence": 0.92,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-068",
+      "text": "Orthodox Judaism maintains strict halakhic observance, with Hasidic groups emphasizing rebbe courts and mystical devotion alongside Yeshivish focus on Talmudic analysis.",
+      "confidence": 0.99,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-069",
+      "text": "Conservative Judaism seeks halakhic change through committee process, balancing tradition with modern scholarship on history, gender roles, and technology in Jewish life.",
+      "confidence": 0.91,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-070",
+      "text": "Reform and liberal movements prioritize ethical monotheism and personal autonomy, adapting liturgy and inclusion policies while debating boundaries of halakhic obligation.",
+      "confidence": 0.98,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-071",
+      "text": "Jewish diaspora histories span Iberian expulsion, Eastern European shtetl culture, and Sephardi–Mizrahi migrations, producing diverse languages, foods, and liturgical rites.",
+      "confidence": 0.9,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-072",
+      "text": "Zionism intertwined nationalism with Jewish self-determination, culminating in Israel’s founding and ongoing debates about religion’s role in law, military service, and public Shabbat.",
+      "confidence": 0.97,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-073",
+      "text": "Kashrut rules separate meat and dairy, mandate slaughter supervision, and shape industrial certification, travel meals, and communal kitchens in observant communities.",
+      "confidence": 0.89,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-074",
+      "text": "Shabbat prohibits creative labor categories derived from the Mishnah, encouraging rest, family meals, and synagogue attendance while inspiring technology workarounds debated by rabbis.",
+      "confidence": 0.96,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-075",
+      "text": "Jewish lifecycle rituals include brit milah, bar and bat mitzvah, marriage under a chuppah, and mourning practices like shiva, embedding law within communal support structures.",
+      "confidence": 0.88,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-076",
+      "text": "Jewish philosophy spans Saadia Gaon, Maimonides’ rationalism, and modern existential thinkers, engaging science, ethics, and the problem of suffering after the Shoah.",
+      "confidence": 0.95,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-077",
+      "text": "Kabbalah and mysticism explore sefirot, tikkun, and Hasidic stories, influencing prayer kavannot and popular spirituality while requiring careful study within teacher lineages.",
+      "confidence": 0.87,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-078",
+      "text": "Hebrew revived as a modern vernacular complements liturgical Hebrew, affecting education, media, and diglossia patterns among Israelis and diaspora learners worldwide.",
+      "confidence": 0.94,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-079",
+      "text": "Antisemitism mutated from religious tropes to racial pseudoscience and conspiracy theories, necessitating education, legal protections, and interfaith solidarity in contemporary plural societies.",
+      "confidence": 0.86,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-080",
+      "text": "Jewish ethics emphasizes tzedakah, tikkun olam, and arguments for justice from prophets, informing social activism on refugees, labor rights, and environmental stewardship.",
+      "confidence": 0.93,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-081",
+      "text": "Synagogue architecture varies from Moorish revival to modernist brutalism, while the aron kodesh orients toward Jerusalem and accommodates Torah reading and cantillation traditions.",
+      "confidence": 0.85,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-082",
+      "text": "Jewish music includes cantorial art, klezmer, and Israeli pop, blending diaspora memories with regional instruments and contemporary production for festivals and lifecycle events.",
+      "confidence": 0.92,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-083",
+      "text": "Jewish calendars intercalate lunar months with solar seasons, setting High Holidays early or late relative to Gregorian dates and affecting school and work accommodations.",
+      "confidence": 0.99,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-084",
+      "text": "Jewish feminism re-examines mitzvot, liturgy, and leadership, producing egalitarian minyanim, women’s Talmud programs, and ongoing halakhic conversation about ordination models.",
+      "confidence": 0.91,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-085",
+      "text": "Jewish interfaith dialogue addresses shared scripture, land narratives, and reconciliation projects, while political realities complicate partnerships in contested regions. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.98,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-086",
+      "text": "Jewish genetic counseling and disease screening address founder mutations in some communities, raising bioethical questions about stigma, marriage, and communal health education.",
+      "confidence": 0.9,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-087",
+      "text": "Jewish education spans day schools, summer camps, and adult learning, balancing Hebrew literacy, Israel education, and critical historical inquiry in diverse ideological settings.",
+      "confidence": 0.97,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-088",
+      "text": "Jewish humor and literature refract persecution and modernity through Yiddish writers, American novelists, and Israeli authors interrogating identity, war, and migration.",
+      "confidence": 0.89,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-089",
+      "text": "Jewish law on tech includes timers for Shabbat, eruv boundaries for carrying, and responsa on surveillance, illustrating halakha’s encounter with engineering change.",
+      "confidence": 0.96,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-090",
+      "text": "Jewish environmental initiatives cite bal tashchit and shmita cycles, promoting sustainable agriculture experiments and debt-release ethics adapted for modern economies.",
+      "confidence": 0.88,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-091",
+      "text": "Jewish museums and memorials preserve ritual objects and Holocaust evidence, shaping public memory while curators navigate trauma-sensitive exhibition design and education.",
+      "confidence": 0.95,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-092",
+      "text": "Jewish denominations differ on conversion standards, patrilineal descent, and LGBTQ inclusion, affecting membership boundaries and family acceptance in evolving societies.",
+      "confidence": 0.87,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-093",
+      "text": "Jewish culinary traditions—Ashkenazi, Sephardi, Mizrahi—reflect kashrut and diaspora trade routes, producing holiday-specific foods and fusion cuisines in global cities. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.94,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-094",
+      "text": "Jewish legal pluralism across countries means marriage and divorce recognition varies, prompting prenuptial agreements and advocacy for equitable get procedures in civil courts.",
+      "confidence": 0.86,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-095",
+      "text": "Jewish Renewal and independent minyanim experiment with music, gender inclusion, and spiritual practices, debating boundaries between innovation and halakhic obligation in plural Jewish landscapes.",
+      "confidence": 0.93,
+      "tags": [
+        "judaism",
+        "texts",
+        "communities"
+      ]
+    },
+    {
+      "id": "rel-096",
+      "text": "The Vedas include Samhitas, Brahmanas, Aranyakas, and Upanishads, forming scriptural layers that ritualists, philosophers, and later bhakti poets interpreted across millennia.",
+      "confidence": 0.85,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-097",
+      "text": "The Mahabharata and Ramayana epic narratives transmit dharma dilemmas, devotional ideals, and political ethics through regional retellings, theater, and television adaptations.",
+      "confidence": 0.92,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-098",
+      "text": "Shaivism centers on Shiva as destroyer and yogi, with temples, lingams, and festivals like Maha Shivaratri expressing ascetic and household devotional themes across India.",
+      "confidence": 0.99,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-099",
+      "text": "Vaishnavism emphasizes Vishnu’s avatars, especially Krishna and Rama, with sampradayas differing on grace, ritual, and guru lineage while spreading globally through movements.",
+      "confidence": 0.91,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-100",
+      "text": "Shaktism venerates Devi as supreme power, linking tantric ritual, pilgrimage to pithas, and goddess festivals that intersect with local village guardian traditions.",
+      "confidence": 0.98,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-101",
+      "text": "Smarta traditions promote panchayatana worship of five deities, accommodating philosophical non-dualism while integrating popular iconography in household shrines. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.9,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-102",
+      "text": "Dharma names duty aligned with stage of life (ashrama) and social role (varna) in classical theory, though modern reformers critique caste rigidities and promote equality.",
+      "confidence": 0.97,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-103",
+      "text": "Karma links actions to ethical consequences across rebirths, interpreted variously by schools from ritual purity emphasis to devotional surrender as liberation strategy.",
+      "confidence": 0.89,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-104",
+      "text": "Moksha names liberation from samsara, pursued through jnana yoga, karma yoga, bhakti, and raja yoga pathways described in texts like the Bhagavad Gita.",
+      "confidence": 0.96,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-105",
+      "text": "The Bhagavad Gita dialogues on duty, detachment, and devotion became a touchstone for Indian leaders and global readers seeking spiritual synthesis amid conflict.",
+      "confidence": 0.88,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-106",
+      "text": "Hindu temple architecture features towering gopurams, inner sanctums, and processional deities, while pilgrimage routes concentrate economic activity and seasonal crowds.",
+      "confidence": 0.95,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-107",
+      "text": "Ayurveda and yoga traditions intersect with Hindu ritual calendars, though global yoga markets often secularize postures while ashrams preserve broader philosophical study.",
+      "confidence": 0.87,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-108",
+      "text": "Caste historically organized labor, marriage, and purity rules, prompting anti-caste movements, constitutional safeguards in India, and ongoing debates on representation and justice.",
+      "confidence": 0.94,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-109",
+      "text": "Hindu reform movements from Arya Samaj to Ramakrishna Mission reinterpreted scripture, education, and social service, influencing nationalism and diaspora community formation.",
+      "confidence": 0.86,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-110",
+      "text": "Hindu festivals like Diwali, Holi, and Navaratri blend myth, seasonal agriculture, and neighborhood celebration, with diaspora adaptations in public parades and school holidays.",
+      "confidence": 0.93,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-111",
+      "text": "Hindu philosophy includes six darshanas, such as Nyaya logic, Vedanta non-dualism, and Samkhya categories, debating metaphysics, epistemology, and liberation’s nature.",
+      "confidence": 0.85,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-112",
+      "text": "Hindu iconography encodes multiple arms, vehicles, and companions for deities, helping devotees meditate on cosmic functions and moral lessons in visual narratives.",
+      "confidence": 0.92,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-113",
+      "text": "Hindu law digests historically guided marriage and inheritance for communities, while modern civil codes and uniform law debates reshape gender and property rights.",
+      "confidence": 0.99,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-114",
+      "text": "Hindu nationalism as a political ideology selectively mobilizes symbols, sparking scholarly dispute over secularism, minority rights, and historical narratives in South Asia.",
+      "confidence": 0.91,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-115",
+      "text": "Hindu diaspora temples negotiate zoning, priest imports, and youth programming, balancing Sanskrit liturgy with English explanations and multicultural civic engagement.",
+      "confidence": 0.98,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-116",
+      "text": "Hindu environmental themes appear in reverence for rivers, sacred groves, and cow protection debates, intersecting with urban pollution governance and climate activism.",
+      "confidence": 0.9,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-117",
+      "text": "Hindu music includes Carnatic and Hindustani classical systems, bhajan kirtan, and film songs that circulate devotional emotion across languages and media platforms.",
+      "confidence": 0.97,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-118",
+      "text": "Hindu tantra employs mantras, mandalas, and initiation lineages, requiring careful teacher guidance and often misunderstood by outsiders through sensational stereotypes.",
+      "confidence": 0.89,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-119",
+      "text": "Hindu ethics engages ahimsa debates from diet to warfare, influencing figures like Gandhi while contemporary discussions weigh animal rights and agricultural labor conditions.",
+      "confidence": 0.96,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-120",
+      "text": "Hindu calendars set lunar tithis for festivals and fasts, creating movable observances that interfaith planners must track for school exams and workplace accommodations.",
+      "confidence": 0.88,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-121",
+      "text": "Hindu pilgrimage sites like Varanasi, Puri, and Tirupati concentrate ritual labor, infrastructure stress, and charitable endowments sustaining local economies. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.95,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-122",
+      "text": "Hindu–Christian and Hindu–Muslim intellectual exchanges shaped comparative religion fields, colonial education, and sometimes conflict over conversion and temple politics. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.87,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-123",
+      "text": "Hindu feminism critiques patriarchal practices while reclaiming goddess theology and women’s leadership in ashrams, academia, and ritual innovation debates. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.94,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-124",
+      "text": "Hindu cosmology narrates cyclical ages (yugas) and vast time scales, influencing popular astrology, storytelling, and contrasts with linear historical frameworks.",
+      "confidence": 0.86,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-125",
+      "text": "Hindu wedding rituals span kanyadaan, saptapadi, and regional variants, symbolizing vows and community witness while adapting to interfaith marriages and legal registration.",
+      "confidence": 0.93,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-126",
+      "text": "Hindu scripture oral transmission preserved phonetic precision in Vedic recitation, later complemented by palm-leaf manuscripts, print culture, and digital archives worldwide.",
+      "confidence": 0.85,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-127",
+      "text": "Jain influences on nonviolence debates intersect with Hindu discussions of ahimsa, especially regarding diet and pilgrimage ethics, while distinct Jain cosmologies and monastic rules remain institutionally separate.",
+      "confidence": 0.92,
+      "tags": [
+        "hinduism",
+        "philosophy",
+        "practice"
+      ]
+    },
+    {
+      "id": "rel-128",
+      "text": "The Four Noble Truths diagnose suffering, identify craving’s role, posit cessation, and prescribe the Eightfold Path as training in ethics, concentration, and insight for liberation.",
+      "confidence": 0.99,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-129",
+      "text": "The Noble Eightfold Path lists right view, intention, speech, action, livelihood, effort, mindfulness, and concentration, integrating moral restraint with meditative cultivation.",
+      "confidence": 0.91,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-130",
+      "text": "Theravada traditions preserve Pali Canon texts in Sri Lanka and Southeast Asia, emphasizing monastic vinaya, vipassana insight, and merit-making for favorable rebirth.",
+      "confidence": 0.98,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-131",
+      "text": "Mahayana sutras expand bodhisattva ideals, emptiness teachings, and skillful means, producing schools like Pure Land, Zen, and Nichiren with diverse practices and cosmologies.",
+      "confidence": 0.9,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-132",
+      "text": "Vajrayana Buddhism employs initiation, mantras, and mandalas, flourishing in Tibet, Bhutan, and Nepal under lineages that combine monastic discipline with tantric ritual expertise.",
+      "confidence": 0.97,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-133",
+      "text": "Zen highlights zazen sitting, koan study, and direct pointing beyond words, with Rinzai and Soto styles differing on curriculum intensity and gradual versus sudden emphases.",
+      "confidence": 0.89,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-134",
+      "text": "Buddhist meditation maps stages of concentration and insight, while neuroscience studies examine attention training, though interpretations vary on metaphysical claims.",
+      "confidence": 0.96,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-135",
+      "text": "Buddhist ethics foregrounds the five precepts for laypeople—refraining from killing, stealing, sexual misconduct, false speech, and intoxication—with stricter rules for monastics.",
+      "confidence": 0.88,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-136",
+      "text": "Buddhist economics discussions apply interdependence and sufficiency to development, critiquing consumerism while supporting microfinance and ethical business experiments in Asia.",
+      "confidence": 0.95,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-137",
+      "text": "Buddhist chaplaincy grows in hospitals and prisons, adapting contemplative care to plural patients while navigating sectarian differences and clinical confidentiality norms.",
+      "confidence": 0.87,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-138",
+      "text": "Buddhist art features stupas, Buddha images, and Jataka reliefs narrating past lives, guiding devotion and teaching narratives for illiterate audiences historically.",
+      "confidence": 0.94,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-139",
+      "text": "Buddhist councils historically compiled canons and debated doctrine, shaping sectarian boundaries as communities spread along Silk Road trade and maritime networks.",
+      "confidence": 0.86,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-140",
+      "text": "Buddhist philosophy analyzes momentariness, non-self, and dependent origination, influencing Abhidharma debates and later Madhyamaka and Yogacara systematizations. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.93,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-141",
+      "text": "Buddhist monasticism depends on alms rounds and lay support, linking merit economies to temple construction, education, and festival sponsorship in village life.",
+      "confidence": 0.85,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-142",
+      "text": "Buddhist environmental activism cites interdependence and compassion, inspiring tree ordination movements and conservation projects in parts of mainland and island Southeast Asia.",
+      "confidence": 0.92,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-143",
+      "text": "Buddhist modernism reinterpreted tradition for scientific audiences, producing global converts and sometimes tensions with folk practices and nationalist Buddhism. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.99,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-144",
+      "text": "Buddhist pilgrimage to Bodh Gaya, Lumbini, and Kushinagar connects practitioners to biography sites, while tourism management addresses crowds and heritage preservation.",
+      "confidence": 0.91,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-145",
+      "text": "Buddhist psychology interfaces with mindfulness-based therapies, though clinicians distinguish clinical protocols from religious vows and teacher–student relationships. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.98,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-146",
+      "text": "Buddhist funerals and ancestor rituals vary by culture, incorporating chanting, merit transfer, and cremation practices aligned with rebirth cosmology and family obligations.",
+      "confidence": 0.9,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-147",
+      "text": "Buddhist–Hindu interactions in South Asia include shared terminology yet distinct goals, while Himalayan regions blend practices in ways scholars label syncretic carefully.",
+      "confidence": 0.97,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-148",
+      "text": "Buddhist nationalism in some countries links majority identity to religion, raising concerns for minority rights, constitutional secularism, and interreligious violence prevention.",
+      "confidence": 0.89,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-149",
+      "text": "Buddhist nuns’ ordination lines differ by region, with advocacy for bhikkhuni revival facing institutional resistance yet producing international support networks.",
+      "confidence": 0.96,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-150",
+      "text": "Buddhist universities and meditation centers in the West teach philosophy and retreat schedules, negotiating fees, accessibility, and cultural appropriation critiques.",
+      "confidence": 0.88,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-151",
+      "text": "Buddhist cosmology describes multiple realms and long eons, informing ethical urgency differently than linear apocalyptic timelines in some Abrahamic traditions.",
+      "confidence": 0.95,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-152",
+      "text": "Buddhist diplomacy appears in cultural exchanges and peace initiatives, though states also deploy Buddhist heritage for soft power in contested geopolitical arenas.",
+      "confidence": 0.87,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-153",
+      "text": "Buddhist ethics of speech emphasizes truthful, harmonious communication, relevant to digital misinformation debates among teachers and online communities worldwide. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.94,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-154",
+      "text": "Buddhist vegetarianism varies: some Mahayana communities emphasize compassion diets; many Theravada contexts permit meat if not seen or heard killed for oneself.",
+      "confidence": 0.86,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-155",
+      "text": "Buddhist temples operate schools, clinics, and disaster relief, embedding sangha institutions in civil society especially where state social services remain uneven.",
+      "confidence": 0.93,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-156",
+      "text": "Buddhist art conservation protects murals and manuscripts in dry climates and earthquake zones, requiring climate control, training, and community stewardship partnerships.",
+      "confidence": 0.85,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-157",
+      "text": "Buddhist meditation apps scale instruction globally, raising questions about teacher qualification, trauma sensitivity, and commodification of contemplative practice. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.92,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-158",
+      "text": "Buddhist interfaith dialogue addresses shared meditation ethics, climate action, and peacebuilding, while theological incommensurabilities remain openly acknowledged by participants. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.99,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-159",
+      "text": "Buddhist canons differ by school: Pali Tipitaka, Chinese Mahayana collections, and Tibetan Kangyur/Tengyur organize texts differently, affecting which sutras communities treat as authoritative for doctrine and ritual.",
+      "confidence": 0.91,
+      "tags": [
+        "buddhism",
+        "teachings",
+        "schools"
+      ]
+    },
+    {
+      "id": "rel-160",
+      "text": "Sikhism founded by Guru Nanak in Punjab stresses one formless God, honest labor, and sharing through langar communal kitchens open to all castes and backgrounds without discrimination.",
+      "confidence": 0.98,
+      "tags": [
+        "sikhism",
+        "scripture",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-161",
+      "text": "The Guru Granth Sahib is scripture and eternal Guru, recited in gurdwaras with kirtan music, while historical gurus’ lives exemplify justice, martyrdom, and community organization.",
+      "confidence": 0.9,
+      "tags": [
+        "sikhism",
+        "scripture",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-162",
+      "text": "The Khalsa initiated by Guru Gobind Singh combines articles of faith, disciplined lifestyle, and collective identity, shaping political history and diaspora visibility with turbans and uncut hair.",
+      "confidence": 0.97,
+      "tags": [
+        "sikhism",
+        "scripture",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-163",
+      "text": "Sikh festivals like Vaisakhi celebrate harvest and Khalsa founding, featuring nagar kirtan processions and volunteer service mobilizations in cities from Amritsar to Vancouver.",
+      "confidence": 0.89,
+      "tags": [
+        "sikhism",
+        "scripture",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-164",
+      "text": "Sikh ethics emphasizes naam simran meditation, seva service, and equality before God, influencing advocacy on human rights, education, and disaster relief globally.",
+      "confidence": 0.96,
+      "tags": [
+        "sikhism",
+        "scripture",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-165",
+      "text": "Taoism centers on the Dao as way and source, expressed in the Daodejing’s paradoxes about wu wei effortless action, yielding leadership, and harmony with natural patterns.",
+      "confidence": 0.88,
+      "tags": [
+        "taoism",
+        "philosophy",
+        "china"
+      ]
+    },
+    {
+      "id": "rel-166",
+      "text": "Taoist alchemy and meditation traditions pursue longevity through breath, visualization, and elixir practices historically linked to court patronage and mountain hermit communities.",
+      "confidence": 0.95,
+      "tags": [
+        "taoism",
+        "philosophy",
+        "china"
+      ]
+    },
+    {
+      "id": "rel-167",
+      "text": "Taoist pantheons and temple festivals intermingle with popular religion in China, featuring exorcistic rites, spirit mediums, and local gods under bureaucratic celestial metaphors.",
+      "confidence": 0.87,
+      "tags": [
+        "taoism",
+        "philosophy",
+        "china"
+      ]
+    },
+    {
+      "id": "rel-168",
+      "text": "Confucianism emphasizes ren benevolence, li ritual propriety, and xiao filial piety, shaping education systems, family hierarchy ideals, and meritocratic bureaucracy in East Asian history.",
+      "confidence": 0.94,
+      "tags": [
+        "confucianism",
+        "ethics",
+        "east-asia"
+      ]
+    },
+    {
+      "id": "rel-169",
+      "text": "Neo-Confucian philosophers like Zhu Xi synthesized metaphysics with ethics, influencing imperial examinations and moral self-cultivation practices across Korea, Vietnam, and Japan.",
+      "confidence": 0.86,
+      "tags": [
+        "confucianism",
+        "ethics",
+        "east-asia"
+      ]
+    },
+    {
+      "id": "rel-170",
+      "text": "Modern New Confucian thinkers engage democracy and human rights debates, reinterpreting classical texts for plural societies while critiquing authoritarian instrumentalization selectively.",
+      "confidence": 0.93,
+      "tags": [
+        "confucianism",
+        "ethics",
+        "east-asia"
+      ]
+    },
+    {
+      "id": "rel-171",
+      "text": "Shinto venerates kami of nature and ancestors, linking shrine worship to seasonal matsuri, purification rites, and imperial myth narratives recorded in early Japanese chronicles.",
+      "confidence": 0.85,
+      "tags": [
+        "shinto",
+        "japan",
+        "ritual"
+      ]
+    },
+    {
+      "id": "rel-172",
+      "text": "Shinto–Buddhist combinatory practice historically merged shrine and temple functions, while Meiji-era separation policies reconfigured institutional identities and ritual calendars. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.92,
+      "tags": [
+        "shinto",
+        "japan",
+        "ritual"
+      ]
+    },
+    {
+      "id": "rel-173",
+      "text": "Contemporary Shinto shrines manage tourism, environmental conservation of sacred forests, and life-cycle ceremonies from newborn blessings to weddings amid secular demographics.",
+      "confidence": 0.99,
+      "tags": [
+        "shinto",
+        "japan",
+        "ritual"
+      ]
+    },
+    {
+      "id": "rel-174",
+      "text": "Zoroastrianism founded by Zarathustra emphasizes Ahura Mazda, ethical dualism between truth and falsehood, fire temples, and rituals preserving an ancient Iranian religious heritage.",
+      "confidence": 0.91,
+      "tags": [
+        "zoroastrianism",
+        "iran",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-175",
+      "text": "Parsi communities in India maintained traditions and philanthropic institutions while facing demographic decline, urban development pressures, and debates on conversion and intermarriage.",
+      "confidence": 0.98,
+      "tags": [
+        "zoroastrianism",
+        "iran",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-176",
+      "text": "Zoroastrian cosmology narrates cosmic renovation (frashokereti) and judgment motifs that influenced later religious imageries across West Asian intellectual history. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.9,
+      "tags": [
+        "zoroastrianism",
+        "iran",
+        "ethics"
+      ]
+    },
+    {
+      "id": "rel-177",
+      "text": "Indigenous Australian Dreaming maps songlines tying land, law, and kinship, sustaining oral knowledge systems that colonial borders disrupted yet communities revitalize through art and courts.",
+      "confidence": 0.97,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-178",
+      "text": "Amazonian shamanic traditions use plant knowledge and ritual diets, now entangled with conservation politics, intellectual property debates, and respectful collaboration protocols.",
+      "confidence": 0.89,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-179",
+      "text": "Native North American ceremonial cycles—sun dances, potlatches, and sweat lodges—vary by nation, facing legal protections, appropriation risks, and revitalization after boarding school trauma.",
+      "confidence": 0.96,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-180",
+      "text": "African indigenous religions involve ancestors, divination, and masquerades, interacting dynamically with Christianity and Islam through translation, rivalry, and shared festival spaces.",
+      "confidence": 0.88,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-181",
+      "text": "Pacific navigation traditions fused star lore with oral genealogies, enabling voyaging societies whose revitalization projects reconnect youth with maritime heritage and environmental care.",
+      "confidence": 0.95,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-182",
+      "text": "Sámi shamanic drums and reindeer herding cosmologies face climate change and mining impacts, while legal recognition advances indigenous parliaments and language education in Nordic states.",
+      "confidence": 0.87,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-183",
+      "text": "Andean earth-beings and reciprocity ethics inform agriculture festivals, informing debates about extractivism, water rights, and plurinational constitutions in contemporary politics.",
+      "confidence": 0.94,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-184",
+      "text": "Urban indigenous spirituality adapts ceremonies to apartments and prisons, building intertribal powwows and digital archives that protect songs while sharing selective public education.",
+      "confidence": 0.86,
+      "tags": [
+        "indigenous",
+        "land",
+        "traditions"
+      ]
+    },
+    {
+      "id": "rel-185",
+      "text": "Greek mythology’s Olympian pantheon structures epics like Homer’s Iliad, where divine quarrels mirror human honor codes and city-state rivalries across the Aegean world.",
+      "confidence": 0.93,
+      "tags": [
+        "mythology",
+        "comparative",
+        "literature"
+      ]
+    },
+    {
+      "id": "rel-186",
+      "text": "Norse myths of Ragnarök and Yggdrasil influenced medieval sagas and modern media, encoding Viking-era values on fate, craftsmanship, and harsh northern environments.",
+      "confidence": 0.85,
+      "tags": [
+        "mythology",
+        "comparative",
+        "literature"
+      ]
+    },
+    {
+      "id": "rel-187",
+      "text": "Egyptian myths of Osiris, Isis, and Horus explain kingship, fertility, and afterlife trials recorded in pyramid texts and temple reliefs along the Nile’s ritual landscape.",
+      "confidence": 0.92,
+      "tags": [
+        "mythology",
+        "comparative",
+        "literature"
+      ]
+    },
+    {
+      "id": "rel-188",
+      "text": "Mesopotamian epics like Gilgamesh explore mortality and friendship, circulating across cuneiform libraries and informing later flood narratives found in broader West Asian literature.",
+      "confidence": 0.99,
+      "tags": [
+        "mythology",
+        "comparative",
+        "literature"
+      ]
+    },
+    {
+      "id": "rel-189",
+      "text": "Celtic myth cycles feature Tuatha Dé Danann and hero voyages, preserved fragmentarily in medieval manuscripts yet inspiring literature and neo-pagan revival with scholarly caution.",
+      "confidence": 0.91,
+      "tags": [
+        "mythology",
+        "comparative",
+        "literature"
+      ]
+    },
+    {
+      "id": "rel-190",
+      "text": "Comparative mythology studies diffusion, archetypes, and structural patterns, while critics warn against flattening distinct cosmologies or ignoring colonial collection histories of texts.",
+      "confidence": 0.98,
+      "tags": [
+        "mythology",
+        "comparative",
+        "literature"
+      ]
+    },
+    {
+      "id": "rel-191",
+      "text": "Comparative religion as an academic field analyzes ritual, doctrine, and experience across traditions, using phenomenology, sociology, and history while navigating insider–outsider perspectives.",
+      "confidence": 0.9,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-192",
+      "text": "Secularism as state policy ranges from French laïcité to American disestablishment, shaping religious dress in schools, funding for faith charities, and holiday calendars differently.",
+      "confidence": 0.97,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-193",
+      "text": "Religious demographics surveys map adherence trends, though categories like ‘nones’ mix atheists, agnostics, and spiritual-but-not-religious respondents complicating policy interpretation. These points are widely discussed in textbooks, professional standards, and peer-reviewed surveys that inform teaching and practice.",
+      "confidence": 0.89,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-194",
+      "text": "Interfaith dialogue convenes councils after conflicts, producing joint statements on climate, poverty, and peace while grappling with asymmetric power and intra-community dissent.",
+      "confidence": 0.96,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-195",
+      "text": "Religion and science discussions span Galileo-era conflicts to modern genetics, with many traditions reconciling evolution and ethics through institutional statements and education standards.",
+      "confidence": 0.88,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-196",
+      "text": "Religious pluralism in cities fosters festivals, mixed families, and chaplaincy teams in hospitals, testing boundaries of dietary law, gender inclusion, and proselytism norms.",
+      "confidence": 0.95,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-197",
+      "text": "Human rights law protects freedom of religion and belief, yet tensions arise where minority practices clash with majoritarian norms on child marriage, slaughter, or speech regulation.",
+      "confidence": 0.87,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-198",
+      "text": "Religious literacy curricula in public schools aim to reduce prejudice by teaching academic descriptions, requiring careful teacher training to avoid devotional instruction.",
+      "confidence": 0.94,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-199",
+      "text": "Religion and environmental movements intersect in statements on stewardship, earth jurisprudence experiments, and indigenous leadership in climate justice coalitions worldwide.",
+      "confidence": 0.86,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    },
+    {
+      "id": "rel-200",
+      "text": "Religious philanthropy funds hospitals, universities, and disaster relief, while transparency debates address accountability, political influence, and tax exemption criteria in democracies.",
+      "confidence": 0.93,
+      "tags": [
+        "comparative-religion",
+        "secularism",
+        "society"
+      ]
+    }
+  ]
+}

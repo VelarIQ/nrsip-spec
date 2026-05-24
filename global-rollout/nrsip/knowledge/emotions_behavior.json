@@ -1,0 +1,3629 @@
+{
+  "domain": "emotions_behavior",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "emo-001",
+      "text": "This pack covers emotions, emotion regulation, attachment, defense mechanisms, communication, relationships, family systems, group dynamics, trauma responses, addiction patterns, and conflict styles; it is informational and not a substitute for clinical care.",
+      "confidence": 0.92,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "emo-002",
+      "text": "Emotions and behavior are shaped by biology, learning history, culture, current context, and relationships; integrative perspectives outperform single-cause explanations.",
+      "confidence": 0.92,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "emo-003",
+      "text": "Robert Plutchik's psychoevolutionary theory of emotion proposes 8 primary emotions arranged as 4 opposing pairs around a wheel.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "overview"
+      ]
+    },
+    {
+      "id": "emo-004",
+      "text": "Plutchik's 8 primary emotions are joy, trust, fear, surprise, sadness, disgust, anger, and anticipation.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "primary"
+      ]
+    },
+    {
+      "id": "emo-005",
+      "text": "Plutchik's opposing pairs are joy ↔ sadness, trust ↔ disgust, fear ↔ anger, and surprise ↔ anticipation.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "pairs"
+      ]
+    },
+    {
+      "id": "emo-006",
+      "text": "Plutchik's intensity gradations range from mild to intense: serenity → joy → ecstasy; acceptance → trust → admiration; apprehension → fear → terror; distraction → surprise → amazement; pensiveness → sadness → grief; boredom → disgust → loathing; annoyance → anger → rage; interest → anticipation → vigilance.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity"
+      ]
+    },
+    {
+      "id": "emo-007",
+      "text": "Joy intensifies through serenity → joy → ecstasy.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "joy"
+      ]
+    },
+    {
+      "id": "emo-008",
+      "text": "Trust intensifies through acceptance → trust → admiration.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "trust"
+      ]
+    },
+    {
+      "id": "emo-009",
+      "text": "Fear intensifies through apprehension → fear → terror.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "fear"
+      ]
+    },
+    {
+      "id": "emo-010",
+      "text": "Surprise intensifies through distraction → surprise → amazement.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "surprise"
+      ]
+    },
+    {
+      "id": "emo-011",
+      "text": "Sadness intensifies through pensiveness → sadness → grief.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "sadness"
+      ]
+    },
+    {
+      "id": "emo-012",
+      "text": "Disgust intensifies through boredom → disgust → loathing.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "disgust"
+      ]
+    },
+    {
+      "id": "emo-013",
+      "text": "Anger intensifies through annoyance → anger → rage.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "anger"
+      ]
+    },
+    {
+      "id": "emo-014",
+      "text": "Anticipation intensifies through interest → anticipation → vigilance.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "intensity",
+        "anticipation"
+      ]
+    },
+    {
+      "id": "emo-015",
+      "text": "Plutchik's primary dyads (combinations of adjacent primary emotions) include: love (joy + trust), submission (trust + fear), awe (fear + surprise), disapproval (surprise + sadness), remorse (sadness + disgust), contempt (disgust + anger), aggressiveness (anger + anticipation), and optimism (anticipation + joy).",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "dyads",
+        "primary-dyads"
+      ]
+    },
+    {
+      "id": "emo-016",
+      "text": "Plutchik's secondary dyads (one emotion apart) include guilt (joy + fear), curiosity (trust + surprise), despair (fear + sadness), unbelief (surprise + disgust), envy (sadness + anger), cynicism (disgust + anticipation), pride (anger + joy), and hope (anticipation + trust).",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "dyads",
+        "secondary-dyads"
+      ]
+    },
+    {
+      "id": "emo-017",
+      "text": "Plutchik's tertiary dyads (two emotions apart) include delight (joy + surprise), sentimentality (trust + sadness), shame (fear + disgust), outrage (surprise + anger), pessimism (sadness + anticipation), morbidness (disgust + joy), dominance (anger + trust), and anxiety (anticipation + fear).",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "dyads",
+        "tertiary-dyads"
+      ]
+    },
+    {
+      "id": "emo-018",
+      "text": "Plutchik proposed each emotion serves an adaptive function: fear → protection, anger → destruction, joy → reproduction, sadness → reintegration, trust → affiliation, disgust → rejection, anticipation → exploration, surprise → orientation.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "function"
+      ]
+    },
+    {
+      "id": "emo-019",
+      "text": "Plutchik's wheel visualizes both intensity (toward the center is more intense) and similarity (adjacent emotions are more similar than opposing ones).",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "wheel-structure"
+      ]
+    },
+    {
+      "id": "emo-020",
+      "text": "Mixed emotions in Plutchik's framework correspond to combinations of primary emotions, supporting the experience of complex affective states.",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "mixed-emotions"
+      ]
+    },
+    {
+      "id": "emo-021",
+      "text": "Plutchik distinguished emotions (subjective experience) from feelings (cognitive labels) and from behavioral responses (action tendencies).",
+      "confidence": 0.92,
+      "tags": [
+        "plutchik",
+        "definitions"
+      ]
+    },
+    {
+      "id": "emo-022",
+      "text": "Paul Ekman's research supported a set of basic emotions with universally recognized facial expressions across cultures.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "overview"
+      ]
+    },
+    {
+      "id": "emo-023",
+      "text": "Ekman's six basic emotions are happiness, sadness, fear, anger, surprise, and disgust.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "basic-six"
+      ]
+    },
+    {
+      "id": "emo-024",
+      "text": "Contempt was added to Ekman's set as a seventh basic emotion based on cross-cultural recognition studies.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "contempt"
+      ]
+    },
+    {
+      "id": "emo-025",
+      "text": "Ekman later expanded his model to include amusement, contentment, embarrassment, excitement, guilt, pride in achievement, relief, satisfaction, sensory pleasure, and shame as additional emotions with cross-cultural recognition.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "expanded"
+      ]
+    },
+    {
+      "id": "emo-026",
+      "text": "Each basic emotion in Ekman's framework has distinct facial expression, physiological signature, characteristic appraisal, and action tendency.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "features"
+      ]
+    },
+    {
+      "id": "emo-027",
+      "text": "Universal facial expressions hypothesis is supported by recognition studies in literate and preliterate cultures, though modern critiques (Lisa Feldman Barrett) emphasize substantial cultural variation in expression and recognition.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "universality"
+      ]
+    },
+    {
+      "id": "emo-028",
+      "text": "Display rules learned from culture govern when, where, and how emotions are expressed, masked, intensified, or neutralized.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "display-rules"
+      ]
+    },
+    {
+      "id": "emo-029",
+      "text": "FACS (Facial Action Coding System), developed by Ekman and Friesen, codes facial expressions into action units (AUs) corresponding to specific muscle movements.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "facs"
+      ]
+    },
+    {
+      "id": "emo-030",
+      "text": "FACS includes ~46 facial action units (AUs) plus head and gaze codes; trained coders can systematically describe any facial expression.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "facs",
+        "aus"
+      ]
+    },
+    {
+      "id": "emo-031",
+      "text": "Common FACS action units include AU1 (inner brow raiser), AU2 (outer brow raiser), AU4 (brow lowerer), AU5 (upper lid raiser), AU6 (cheek raiser, Duchenne marker), AU7 (lid tightener), AU9 (nose wrinkler), AU10 (upper lip raiser), AU12 (lip corner puller, smile), AU15 (lip corner depressor), AU17 (chin raiser), AU20 (lip stretcher), AU23 (lip tightener), AU25-26 (lips part/jaw drop), AU45 (blink).",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "facs",
+        "au-list"
+      ]
+    },
+    {
+      "id": "emo-032",
+      "text": "Duchenne smile, characterized by AU6 + AU12, involves the orbicularis oculi muscle and is associated with genuine enjoyment, in contrast to non-Duchenne (\"social\") smiles using only AU12.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "duchenne-smile"
+      ]
+    },
+    {
+      "id": "emo-033",
+      "text": "Microexpressions are brief involuntary facial expressions lasting roughly 1/25 to 1/15 of a second, sometimes revealing concealed emotion.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "microexpressions"
+      ]
+    },
+    {
+      "id": "emo-034",
+      "text": "Subtle expressions are facial expressions of low intensity that may be present without microexpressions and require training to recognize reliably.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "subtle"
+      ]
+    },
+    {
+      "id": "emo-035",
+      "text": "Asymmetric facial expressions, particularly in the lower face, are more often associated with deliberately produced emotional displays than spontaneous ones.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "asymmetry"
+      ]
+    },
+    {
+      "id": "emo-036",
+      "text": "Emotional contagion involves the largely automatic mimicry and synchronization of expressions, vocalizations, and behaviors with another person.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "contagion"
+      ]
+    },
+    {
+      "id": "emo-037",
+      "text": "Lying detection accuracy from microexpressions and behavioral cues is generally poor in the absence of structured training and is overestimated by laypeople.",
+      "confidence": 0.92,
+      "tags": [
+        "ekman",
+        "lie-detection"
+      ]
+    },
+    {
+      "id": "emo-038",
+      "text": "Joy is associated with achievement of goals, broadens cognitive scope, increases approach behavior, and is signaled by Duchenne smiling.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "joy"
+      ]
+    },
+    {
+      "id": "emo-039",
+      "text": "Sadness is associated with loss or failure, narrows cognitive scope, prompts withdrawal, signaling and seeking of social support, and physical signs include drooping eyelids, downturned mouth corners, and tearing.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "sadness"
+      ]
+    },
+    {
+      "id": "emo-040",
+      "text": "Fear is associated with appraisal of threat, mobilizes fight/flight/freeze responses, sharpens attention to threat, and is signaled by raised eyebrows, widened eyes, and tense lower face.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "fear"
+      ]
+    },
+    {
+      "id": "emo-041",
+      "text": "Anger is associated with appraisal of injustice, blocked goals, or threat, mobilizes approach toward threat, and is signaled by lowered brows, tightened lips, and squared jaw.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "anger"
+      ]
+    },
+    {
+      "id": "emo-042",
+      "text": "Disgust is associated with avoidance of contamination or violation of moral standards, prompts rejection, and is signaled by nose wrinkling, raised upper lip, and head withdrawal.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "disgust"
+      ]
+    },
+    {
+      "id": "emo-043",
+      "text": "Surprise is brief and follows unexpected events, primes orientation and reappraisal, and is signaled by raised brows, widened eyes, and dropped jaw.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "surprise"
+      ]
+    },
+    {
+      "id": "emo-044",
+      "text": "Contempt is associated with feeling superior to a target, signals social rejection, and is uniquely signaled by unilateral lip corner tightening.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "contempt"
+      ]
+    },
+    {
+      "id": "emo-045",
+      "text": "Anticipation involves orientation toward a possible future event with attentional engagement and goal-directed planning.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "anticipation"
+      ]
+    },
+    {
+      "id": "emo-046",
+      "text": "Trust involves perception of safety and willingness to depend on another, supporting cooperation and social bonding.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "trust"
+      ]
+    },
+    {
+      "id": "emo-047",
+      "text": "Guilt is a self-conscious emotion arising from perceived violation of internalized moral standards and motivates reparative action.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "guilt"
+      ]
+    },
+    {
+      "id": "emo-048",
+      "text": "Shame is a self-conscious emotion involving global negative self-evaluation and prompts withdrawal or hiding behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "shame"
+      ]
+    },
+    {
+      "id": "emo-049",
+      "text": "Embarrassment is a milder self-conscious emotion in response to social blunders and is signaled by averted gaze, nervous smile, and head movement.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "embarrassment"
+      ]
+    },
+    {
+      "id": "emo-050",
+      "text": "Pride is associated with achievement attributed to effort or ability and signals competence and social value.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "pride"
+      ]
+    },
+    {
+      "id": "emo-051",
+      "text": "Hubristic pride involves global positive self-evaluation and is associated with narcissistic and antisocial traits, while authentic pride is tied to specific achievement.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "pride",
+        "types"
+      ]
+    },
+    {
+      "id": "emo-052",
+      "text": "Envy involves wanting what another has and is associated with negative affect; envy can be benign (motivating self-improvement) or malicious (wishing harm to the other).",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "envy"
+      ]
+    },
+    {
+      "id": "emo-053",
+      "text": "Jealousy is the experience of perceived threat to a valued relationship from a rival and includes elements of fear, anger, and sadness.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "jealousy"
+      ]
+    },
+    {
+      "id": "emo-054",
+      "text": "Awe involves perception of vastness that requires accommodation of mental schemas and is associated with prosocial behavior, humility, and well-being.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "awe"
+      ]
+    },
+    {
+      "id": "emo-055",
+      "text": "Gratitude is appreciation for benefits received from others or from life and is associated with stronger relationships, life satisfaction, and resilience.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "gratitude"
+      ]
+    },
+    {
+      "id": "emo-056",
+      "text": "Compassion is concern for another's suffering combined with motivation to help, distinguished from pity which often implies hierarchy.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "compassion"
+      ]
+    },
+    {
+      "id": "emo-057",
+      "text": "Empathy includes affective empathy (feeling with another), cognitive empathy (understanding another's perspective), and empathic concern (motivation to help).",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "empathy"
+      ]
+    },
+    {
+      "id": "emo-058",
+      "text": "Sympathy is acknowledgment of another's suffering and may not include shared affect or motivation to help.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "sympathy"
+      ]
+    },
+    {
+      "id": "emo-059",
+      "text": "Loneliness is the perceived discrepancy between desired and actual social connection; chronic loneliness predicts mental and physical health risks.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "loneliness"
+      ]
+    },
+    {
+      "id": "emo-060",
+      "text": "Boredom is the discomfort of feeling under-stimulated and prompts attention shift; chronic boredom is associated with risk-taking and depression.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "boredom"
+      ]
+    },
+    {
+      "id": "emo-061",
+      "text": "Curiosity is interest in novel information motivating exploration and is associated with learning, well-being, and creativity.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "curiosity"
+      ]
+    },
+    {
+      "id": "emo-062",
+      "text": "Nostalgia is bittersweet recollection of meaningful past experiences and serves identity-affirming and social-bonding functions.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "nostalgia"
+      ]
+    },
+    {
+      "id": "emo-063",
+      "text": "Schadenfreude is pleasure derived from the misfortune of others and is associated with envy and rivalry contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "schadenfreude"
+      ]
+    },
+    {
+      "id": "emo-064",
+      "text": "Hope involves perception of pathways to desired goals plus the agency to pursue them (Snyder's hope theory).",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "hope"
+      ]
+    },
+    {
+      "id": "emo-065",
+      "text": "Fear vs. anxiety distinction: fear is a response to specific identifiable threat; anxiety is anticipatory and may lack a specific stimulus.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "fear-vs-anxiety"
+      ]
+    },
+    {
+      "id": "emo-066",
+      "text": "Anger vs. hostility vs. aggression: anger is the affect, hostility is the attitude, aggression is the behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "component-emotions",
+        "anger-distinctions"
+      ]
+    },
+    {
+      "id": "emo-067",
+      "text": "Emotion regulation refers to the processes by which individuals influence which emotions they have, when they have them, and how they experience and express them (Gross).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "overview"
+      ]
+    },
+    {
+      "id": "emo-068",
+      "text": "Gross's process model identifies five families of regulation strategies along the emotion timeline: situation selection, situation modification, attentional deployment, cognitive change, and response modulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "process-model"
+      ]
+    },
+    {
+      "id": "emo-069",
+      "text": "Situation selection involves choosing to enter or avoid contexts based on expected emotional consequences.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "situation-selection"
+      ]
+    },
+    {
+      "id": "emo-070",
+      "text": "Situation modification involves taking actions to change a situation's emotional impact (e.g., asking for clarification).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "situation-modification"
+      ]
+    },
+    {
+      "id": "emo-071",
+      "text": "Attentional deployment includes distraction (shifting attention away) and concentration (sustaining attention on a particular aspect).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "attentional-deployment"
+      ]
+    },
+    {
+      "id": "emo-072",
+      "text": "Cognitive reappraisal reinterprets the meaning of a situation to change its emotional impact and is generally associated with better psychological outcomes.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "reappraisal"
+      ]
+    },
+    {
+      "id": "emo-073",
+      "text": "Expressive suppression inhibits ongoing emotion-expressive behavior and is associated with worse psychological outcomes than reappraisal in many studies, though context matters.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "suppression"
+      ]
+    },
+    {
+      "id": "emo-074",
+      "text": "Acceptance is allowing emotional experiences without trying to change them and is central to mindfulness- and acceptance-based approaches.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "acceptance"
+      ]
+    },
+    {
+      "id": "emo-075",
+      "text": "Mindful acceptance reduces avoidance and rumination and is associated with reduced symptoms across anxiety, depression, and pain conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "acceptance",
+        "mindful"
+      ]
+    },
+    {
+      "id": "emo-076",
+      "text": "Problem-solving aims to change the situation producing emotion and is most effective for stressors that are controllable.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "problem-solving"
+      ]
+    },
+    {
+      "id": "emo-077",
+      "text": "Rumination is repetitive focus on negative content with poor problem-solving orientation and predicts depression and anxiety.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "rumination"
+      ]
+    },
+    {
+      "id": "emo-078",
+      "text": "Worry is repetitive focus on possible negative future events and is central to GAD; worry serves an emotion-avoidance function in the contrast avoidance model (Newman).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "worry"
+      ]
+    },
+    {
+      "id": "emo-079",
+      "text": "Cognitive distancing—viewing one's experience from a third-person perspective—reduces emotional reactivity and rumination.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "distancing"
+      ]
+    },
+    {
+      "id": "emo-080",
+      "text": "Self-distanced reflection (using one's own name in self-talk) facilitates wise reasoning and emotion regulation in laboratory studies.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "self-distance"
+      ]
+    },
+    {
+      "id": "emo-081",
+      "text": "Labeling emotions (\"affect labeling\") reduces amygdala activity and felt distress in fMRI studies and improves regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "affect-labeling"
+      ]
+    },
+    {
+      "id": "emo-082",
+      "text": "Cognitive reappraisal, acceptance, and problem-solving are flexibly used by emotionally healthy individuals depending on situational controllability.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "emo-083",
+      "text": "Emotion regulation flexibility—the ability to apply different strategies to different contexts—predicts well-being more than habitual use of any one strategy.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "emo-084",
+      "text": "Emotion regulation difficulties are transdiagnostic and central to many psychiatric disorders including BPD, depression, anxiety, eating, and substance use disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "transdiagnostic"
+      ]
+    },
+    {
+      "id": "emo-085",
+      "text": "DBT TIPP skills (Temperature, Intense exercise, Paced breathing, Paired muscle relaxation) rapidly reduce emotional intensity in crisis.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "dbt",
+        "tipp"
+      ]
+    },
+    {
+      "id": "emo-086",
+      "text": "Slow paced breathing (5-6 breaths per minute) increases parasympathetic activity (heart rate variability) and reduces felt anxiety.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "breathing"
+      ]
+    },
+    {
+      "id": "emo-087",
+      "text": "Progressive muscle relaxation (Jacobson) systematically tenses and releases muscle groups to reduce physiological arousal.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "pmr"
+      ]
+    },
+    {
+      "id": "emo-088",
+      "text": "Grounding techniques such as 5-4-3-2-1 sensory orientation interrupt dissociation and panic by anchoring attention to present sensations.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "grounding"
+      ]
+    },
+    {
+      "id": "emo-089",
+      "text": "Behavioral activation schedules positive activities and counters depressive avoidance through engagement with valued and rewarding behaviors.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "behavioral-activation"
+      ]
+    },
+    {
+      "id": "emo-090",
+      "text": "Opposite action (DBT) involves acting opposite to an emotion's action urge when the emotion is unwarranted (e.g., approach when fear is unwarranted).",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "opposite-action"
+      ]
+    },
+    {
+      "id": "emo-091",
+      "text": "Exercise has acute mood benefits via endorphin and monoaminergic mechanisms and longer-term antidepressant effects.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "exercise"
+      ]
+    },
+    {
+      "id": "emo-092",
+      "text": "Sleep regularization improves emotion regulation and reduces reactivity; sleep loss increases negative affect and reduces positive affect.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "sleep"
+      ]
+    },
+    {
+      "id": "emo-093",
+      "text": "Social support is one of the most robust emotion regulation resources, buffering stress and accelerating recovery.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "social-support"
+      ]
+    },
+    {
+      "id": "emo-094",
+      "text": "Self-compassion (Neff) consists of self-kindness, common humanity, and mindfulness and is associated with adaptive emotion regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "self-compassion"
+      ]
+    },
+    {
+      "id": "emo-095",
+      "text": "Co-regulation describes how caregivers help children regulate emotions and is foundational for the development of self-regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "co-regulation"
+      ]
+    },
+    {
+      "id": "emo-096",
+      "text": "Emotion socialization by caregivers (validation, labeling, problem-solving) shapes children's emotion regulation development.",
+      "confidence": 0.92,
+      "tags": [
+        "emotion-regulation",
+        "socialization"
+      ]
+    },
+    {
+      "id": "emo-097",
+      "text": "John Bowlby proposed attachment as an evolved behavioral system promoting infant proximity to caregivers as a survival strategy.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "bowlby"
+      ]
+    },
+    {
+      "id": "emo-098",
+      "text": "Mary Ainsworth's Strange Situation procedure observes infant responses to brief separations and reunions with caregivers to classify attachment.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "ainsworth"
+      ]
+    },
+    {
+      "id": "emo-099",
+      "text": "Secure attachment (~60-65% of low-risk samples) features distress at separation followed by easy comfort upon reunion and continued exploration.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "secure"
+      ]
+    },
+    {
+      "id": "emo-100",
+      "text": "Insecure-avoidant attachment features minimal distress at separation and avoidance of caregiver upon reunion, often with apparently independent exploration.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "avoidant"
+      ]
+    },
+    {
+      "id": "emo-101",
+      "text": "Insecure-resistant/ambivalent attachment features intense distress at separation, ambivalent (seeking-and-resisting) behavior at reunion, and difficulty being soothed.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "resistant"
+      ]
+    },
+    {
+      "id": "emo-102",
+      "text": "Disorganized attachment (Main & Solomon) features contradictory or fearful behavior toward caregivers and is associated with frightening or dissociative caregiver behavior; predicts later psychopathology risk.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "disorganized"
+      ]
+    },
+    {
+      "id": "emo-103",
+      "text": "Internal working models are mental representations of self and others developed from early caregiving experiences and shape later relationships.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "working-models"
+      ]
+    },
+    {
+      "id": "emo-104",
+      "text": "Adult Attachment Interview (AAI) classifies adults as secure-autonomous, dismissing, preoccupied, or unresolved/disorganized based on coherence of attachment narratives.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "aai"
+      ]
+    },
+    {
+      "id": "emo-105",
+      "text": "Hazan and Shaver translated infant attachment patterns into adult romantic attachment categories: secure, anxious-ambivalent, and avoidant.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "adult-romantic"
+      ]
+    },
+    {
+      "id": "emo-106",
+      "text": "Bartholomew and Horowitz's four-category model adds dimensions of model of self (positive vs. negative) and model of other (positive vs. negative): secure, dismissing, preoccupied, and fearful-avoidant.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "four-category"
+      ]
+    },
+    {
+      "id": "emo-107",
+      "text": "Anxious (preoccupied) adults seek high closeness, fear abandonment, and engage in protest behaviors when relational security is threatened.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "anxious-adult"
+      ]
+    },
+    {
+      "id": "emo-108",
+      "text": "Avoidant (dismissing) adults emphasize independence, downplay relational needs, and use deactivating strategies under stress.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "avoidant-adult"
+      ]
+    },
+    {
+      "id": "emo-109",
+      "text": "Fearful-avoidant adults desire closeness but fear it, often related to histories of unresolved trauma; presentation overlaps with disorganized attachment.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "fearful-avoidant"
+      ]
+    },
+    {
+      "id": "emo-110",
+      "text": "Earned secure attachment describes adults whose childhood attachment may have been insecure but who have developed secure functioning through reflective work or supportive relationships.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "earned-security"
+      ]
+    },
+    {
+      "id": "emo-111",
+      "text": "Adult attachment styles predict relationship satisfaction, conflict patterns, sexual behavior, parenting, and stress responses.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "adult-outcomes"
+      ]
+    },
+    {
+      "id": "emo-112",
+      "text": "Secure base in adult relationships supports exploration and growth; safe haven supports comfort under distress.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "secure-base"
+      ]
+    },
+    {
+      "id": "emo-113",
+      "text": "Mirroring of infant emotional states by caregivers supports development of mentalization and affect regulation.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "mirroring"
+      ]
+    },
+    {
+      "id": "emo-114",
+      "text": "Attachment-based therapies (e.g., EFT for couples, Circle of Security for parents, AEDP) leverage attachment principles to promote secure functioning.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "therapies"
+      ]
+    },
+    {
+      "id": "emo-115",
+      "text": "Polyvagal-informed perspectives emphasize the role of social engagement system in modulating attachment behavior under safety vs. threat.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-116",
+      "text": "Attachment patterns are stable but malleable across the lifespan; experience and reflective work can move individuals toward earned security.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "malleability"
+      ]
+    },
+    {
+      "id": "emo-117",
+      "text": "Cross-cultural attachment research finds secure attachment is the modal classification across cultures, with cultural variation in distributions of insecure patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "emo-118",
+      "text": "Attachment in adulthood is measured both with self-report scales (ECR-R) and the AAI, which capture different but related aspects.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "measurement"
+      ]
+    },
+    {
+      "id": "emo-119",
+      "text": "Multiple attachments to several caregivers (parents, grandparents, others) is the developmental norm rather than exception.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "multiple-attachments"
+      ]
+    },
+    {
+      "id": "emo-120",
+      "text": "Attachment styles influence therapeutic alliance: secure patients form alliances more readily; insecure patients may require deliberate alliance-building strategies.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "therapy-alliance"
+      ]
+    },
+    {
+      "id": "emo-121",
+      "text": "Disorganized attachment in childhood is one of the strongest predictors of dissociative symptoms in adulthood.",
+      "confidence": 0.92,
+      "tags": [
+        "attachment",
+        "disorganized",
+        "dissociation"
+      ]
+    },
+    {
+      "id": "emo-122",
+      "text": "Defense mechanisms are largely unconscious psychological strategies that protect the individual from anxiety and conflict, originally described by Sigmund and Anna Freud and elaborated by Vaillant and others.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "overview"
+      ]
+    },
+    {
+      "id": "emo-123",
+      "text": "Vaillant organized defenses into a developmental hierarchy: psychotic, immature, neurotic, and mature.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "emo-124",
+      "text": "Sublimation channels unacceptable impulses into socially valued activities (e.g., aggressive impulses into competitive sports).",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "mature",
+        "sublimation"
+      ]
+    },
+    {
+      "id": "emo-125",
+      "text": "Humor uses comedic perspective to manage stress and conflict without distortion of reality.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "mature",
+        "humor"
+      ]
+    },
+    {
+      "id": "emo-126",
+      "text": "Anticipation involves realistic planning for future discomfort and reduces stress through preparation.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "mature",
+        "anticipation"
+      ]
+    },
+    {
+      "id": "emo-127",
+      "text": "Suppression is the conscious decision to delay attention to a stressor or impulse without forgetting (different from unconscious repression).",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "mature",
+        "suppression"
+      ]
+    },
+    {
+      "id": "emo-128",
+      "text": "Altruism involves using service to others to address one's own needs in a constructive way.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "mature",
+        "altruism"
+      ]
+    },
+    {
+      "id": "emo-129",
+      "text": "Mature defenses are associated with better psychological and physical health outcomes across longitudinal studies.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "mature",
+        "outcomes"
+      ]
+    },
+    {
+      "id": "emo-130",
+      "text": "Repression is the unconscious exclusion of distressing thoughts, memories, or impulses from awareness.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "repression"
+      ]
+    },
+    {
+      "id": "emo-131",
+      "text": "Displacement redirects feelings toward a less threatening target than the original (e.g., kicking the dog after a bad day at work).",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "displacement"
+      ]
+    },
+    {
+      "id": "emo-132",
+      "text": "Intellectualization manages emotional content by focusing on abstract or technical aspects to maintain emotional distance.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "intellectualization"
+      ]
+    },
+    {
+      "id": "emo-133",
+      "text": "Reaction formation transforms an unacceptable impulse into its opposite (e.g., excessive friendliness toward a person one resents).",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "reaction-formation"
+      ]
+    },
+    {
+      "id": "emo-134",
+      "text": "Rationalization provides logical-sounding but inaccurate explanations to justify behaviors driven by other motives.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "rationalization"
+      ]
+    },
+    {
+      "id": "emo-135",
+      "text": "Isolation of affect separates emotional content from cognitive content, allowing discussion of distressing material without feeling.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "isolation"
+      ]
+    },
+    {
+      "id": "emo-136",
+      "text": "Undoing involves performing actions to symbolically negate or atone for prior thoughts or behaviors.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "neurotic",
+        "undoing"
+      ]
+    },
+    {
+      "id": "emo-137",
+      "text": "Projection attributes one's own unacceptable thoughts, feelings, or impulses to others.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "projection"
+      ]
+    },
+    {
+      "id": "emo-138",
+      "text": "Acting out expresses unconscious impulses through behavior rather than reflection or words.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "acting-out"
+      ]
+    },
+    {
+      "id": "emo-139",
+      "text": "Splitting represents people, situations, or self as all good or all bad, common in borderline personality presentations.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "splitting"
+      ]
+    },
+    {
+      "id": "emo-140",
+      "text": "Denial refuses to acknowledge an unpleasant reality (\"This isn't really happening\").",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "denial"
+      ]
+    },
+    {
+      "id": "emo-141",
+      "text": "Idealization views another as flawless, often as a defense against ambivalence.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "idealization"
+      ]
+    },
+    {
+      "id": "emo-142",
+      "text": "Devaluation views another as wholly bad, often after disappointment in idealization.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "devaluation"
+      ]
+    },
+    {
+      "id": "emo-143",
+      "text": "Passive aggression expresses hostility indirectly through procrastination, intentional inefficiency, or stubbornness.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "passive-aggression"
+      ]
+    },
+    {
+      "id": "emo-144",
+      "text": "Somatization expresses psychological distress through physical symptoms.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "somatization"
+      ]
+    },
+    {
+      "id": "emo-145",
+      "text": "Regression returns to behaviors characteristic of an earlier developmental stage under stress.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "regression"
+      ]
+    },
+    {
+      "id": "emo-146",
+      "text": "Hypochondriasis (now illness anxiety) channels distress into preoccupation with bodily concerns.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "immature",
+        "hypochondriasis"
+      ]
+    },
+    {
+      "id": "emo-147",
+      "text": "Psychotic-level defenses include delusional projection (frank delusions about external reality), psychotic denial (denial of external reality), and distortion (gross reshaping of external reality), seen in severe psychopathology.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "psychotic"
+      ]
+    },
+    {
+      "id": "emo-148",
+      "text": "Identification with the aggressor adopts the qualities of a feared figure to manage helplessness, often seen in trauma contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "identification-aggressor"
+      ]
+    },
+    {
+      "id": "emo-149",
+      "text": "Introjection internalizes attributes of others into self-experience, foundational to identity formation but can produce harsh internal critics.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "introjection"
+      ]
+    },
+    {
+      "id": "emo-150",
+      "text": "Identification involves taking on aspects of admired others as part of self-development.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "identification"
+      ]
+    },
+    {
+      "id": "emo-151",
+      "text": "Defenses are not inherently pathological; flexibility, context-appropriateness, and reality-orientation distinguish adaptive from maladaptive use.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "emo-152",
+      "text": "Defensive Functioning Scale (DFS) and Defense Mechanism Rating Scales (DMRS) provide standardized assessment of defense use in clinical research.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "measurement"
+      ]
+    },
+    {
+      "id": "emo-153",
+      "text": "Psychotherapy can shift the defensive repertoire toward more mature defenses with associated improvements in functioning.",
+      "confidence": 0.92,
+      "tags": [
+        "defense-mechanisms",
+        "change"
+      ]
+    },
+    {
+      "id": "emo-154",
+      "text": "Assertive communication clearly expresses one's needs, feelings, and rights while respecting those of others.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "assertive"
+      ]
+    },
+    {
+      "id": "emo-155",
+      "text": "Passive communication avoids expressing one's needs, often resulting in resentment, unmet needs, and lower self-esteem.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "passive"
+      ]
+    },
+    {
+      "id": "emo-156",
+      "text": "Aggressive communication expresses one's needs at the expense of others' rights, often through criticism, blame, or intimidation.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "aggressive"
+      ]
+    },
+    {
+      "id": "emo-157",
+      "text": "Passive-aggressive communication expresses negative feelings indirectly through sarcasm, sulking, procrastination, or backhanded comments.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "passive-aggressive"
+      ]
+    },
+    {
+      "id": "emo-158",
+      "text": "Manipulative communication uses indirect means (guilt, flattery, deception) to influence others without honest expression of needs.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "manipulative"
+      ]
+    },
+    {
+      "id": "emo-159",
+      "text": "DEAR MAN (DBT) skills for asking effectively: Describe, Express, Assert, Reinforce, stay Mindful, Appear confident, Negotiate.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "dbt",
+        "dear-man"
+      ]
+    },
+    {
+      "id": "emo-160",
+      "text": "GIVE (DBT) skills for relationship effectiveness: Gentle, Interested, Validate, Easy manner.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "dbt",
+        "give"
+      ]
+    },
+    {
+      "id": "emo-161",
+      "text": "FAST (DBT) skills for self-respect effectiveness: Fair, no Apologies (when not warranted), Stick to values, Truthful.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "dbt",
+        "fast"
+      ]
+    },
+    {
+      "id": "emo-162",
+      "text": "\"I-statements\" describe one's own feelings and observations without attacking the other (\"I felt hurt when...\" rather than \"You always...\").",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "i-statements"
+      ]
+    },
+    {
+      "id": "emo-163",
+      "text": "Active listening includes attending fully, paraphrasing, asking clarifying questions, and reflecting feelings without immediately responding.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "active-listening"
+      ]
+    },
+    {
+      "id": "emo-164",
+      "text": "Validation acknowledges another's experience as understandable in their context, distinct from agreement.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "validation"
+      ]
+    },
+    {
+      "id": "emo-165",
+      "text": "Six levels of validation (Linehan): paying attention, accurate reflection, mind reading (articulating unspoken), articulating in terms of past/biology, normalizing in terms of present, and radical genuineness.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "validation",
+        "levels"
+      ]
+    },
+    {
+      "id": "emo-166",
+      "text": "Nonviolent Communication (Rosenberg) emphasizes observation without evaluation, identification of feelings, identification of needs, and clear requests.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "nvc"
+      ]
+    },
+    {
+      "id": "emo-167",
+      "text": "Reflective listening reduces defensiveness and strengthens alliance in clinical and personal contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "reflective-listening"
+      ]
+    },
+    {
+      "id": "emo-168",
+      "text": "Open-ended questions invite elaboration; closed-ended questions invite brief answers; both have appropriate uses.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "questions"
+      ]
+    },
+    {
+      "id": "emo-169",
+      "text": "Nonverbal communication (body language, facial expression, tone, proximity) often conveys more emotional information than verbal content.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "nonverbal"
+      ]
+    },
+    {
+      "id": "emo-170",
+      "text": "Mehrabian's 7-38-55 rule applies only to communication of feelings and attitudes when verbal and nonverbal cues conflict, not to all communication.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "mehrabian"
+      ]
+    },
+    {
+      "id": "emo-171",
+      "text": "Cultural variation in communication includes high-context (much meaning carried by context) vs. low-context cultures.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-172",
+      "text": "Direct vs. indirect communication preferences vary across cultures and contexts and influence interpretation of assertiveness.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "cultural-direct-indirect"
+      ]
+    },
+    {
+      "id": "emo-173",
+      "text": "Repair attempts in conversation include statements that try to deescalate tension; recognizing and accepting repairs is a marker of relational health (Gottman).",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "repair"
+      ]
+    },
+    {
+      "id": "emo-174",
+      "text": "Clear boundaries in communication name what one will and will not do, rather than attempting to control others.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "boundaries"
+      ]
+    },
+    {
+      "id": "emo-175",
+      "text": "Saying no without excessive apology, justification, or hostility is a core assertiveness skill.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "assertiveness"
+      ]
+    },
+    {
+      "id": "emo-176",
+      "text": "Empathic accuracy describes how well a listener understands another's emotional experience and predicts relationship satisfaction.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "empathic-accuracy"
+      ]
+    },
+    {
+      "id": "emo-177",
+      "text": "Self-disclosure should match the depth and pace of the other person's disclosure for healthy relational development.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "self-disclosure"
+      ]
+    },
+    {
+      "id": "emo-178",
+      "text": "Tone matching and matching speech rate (with attunement, not mimicry) supports rapport in conversation.",
+      "confidence": 0.92,
+      "tags": [
+        "communication",
+        "matching"
+      ]
+    },
+    {
+      "id": "emo-179",
+      "text": "John Gottman's Sound Relationship House model includes building love maps, sharing fondness and admiration, turning toward bids, positive perspective, managing conflict, making life dreams come true, and creating shared meaning.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "gottman",
+        "srh"
+      ]
+    },
+    {
+      "id": "emo-180",
+      "text": "Gottman's Four Horsemen of the Apocalypse predict relationship deterioration: criticism, contempt, defensiveness, and stonewalling.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "four-horsemen"
+      ]
+    },
+    {
+      "id": "emo-181",
+      "text": "Criticism attacks the partner's character; antidote is gentle start-up using \"I-statements\" about specific behavior.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "criticism"
+      ]
+    },
+    {
+      "id": "emo-182",
+      "text": "Contempt expresses disrespect through mockery, sarcasm, eye-rolling, or hostile humor and is the strongest predictor of divorce; antidote is building a culture of appreciation.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "contempt"
+      ]
+    },
+    {
+      "id": "emo-183",
+      "text": "Defensiveness deflects responsibility and counter-attacks; antidote is taking responsibility for at least part of the problem.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "defensiveness"
+      ]
+    },
+    {
+      "id": "emo-184",
+      "text": "Stonewalling is emotional withdrawal under flooding; antidote is physiological self-soothing via a 20-30 minute break.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "stonewalling"
+      ]
+    },
+    {
+      "id": "emo-185",
+      "text": "Magic ratio of 5 positive interactions to 1 negative interaction during conflict predicts stable, satisfying relationships in Gottman's research.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "magic-ratio"
+      ]
+    },
+    {
+      "id": "emo-186",
+      "text": "Bids for connection are small attempts to engage a partner; turning toward bids strengthens the relationship while turning away or against erodes it.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "bids"
+      ]
+    },
+    {
+      "id": "emo-187",
+      "text": "Love maps refer to detailed knowledge of a partner's inner world (worries, hopes, friends, history) and predict relationship resilience.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "love-maps"
+      ]
+    },
+    {
+      "id": "emo-188",
+      "text": "Repair attempts are statements or behaviors that try to deescalate tension; success depends both on offering and on receiving them.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "repair"
+      ]
+    },
+    {
+      "id": "emo-189",
+      "text": "Soft start-up frames issues with \"I feel X about Y\" rather than \"You always Z\" and increases productive conversation.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "soft-start-up"
+      ]
+    },
+    {
+      "id": "emo-190",
+      "text": "Flooding is the physiological state of feeling emotionally overwhelmed during conflict (heart rate > 100 bpm), reducing capacity to listen and problem-solve.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "flooding"
+      ]
+    },
+    {
+      "id": "emo-191",
+      "text": "Perpetual problems comprise about 69% of relationship conflicts in Gottman's research; managing rather than solving is the goal.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "perpetual-problems"
+      ]
+    },
+    {
+      "id": "emo-192",
+      "text": "Solvable problems can be addressed through conflict resolution skills including soft start-up, accepting influence, repair, and compromise.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "solvable-problems"
+      ]
+    },
+    {
+      "id": "emo-193",
+      "text": "Emotional Bank Account metaphor: small positive interactions accumulate goodwill that buffers inevitable conflicts.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "emotional-bank-account"
+      ]
+    },
+    {
+      "id": "emo-194",
+      "text": "Active constructive responding to a partner's good news (engagement and enthusiasm) predicts relationship satisfaction more than supportive responding to bad news (Gable).",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "active-constructive-responding"
+      ]
+    },
+    {
+      "id": "emo-195",
+      "text": "Self-expansion model (Aron) holds that partners support each other's expansion of self through new experiences, predicting passion maintenance.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "self-expansion"
+      ]
+    },
+    {
+      "id": "emo-196",
+      "text": "Sound Relationship House friendship floors (love maps, fondness/admiration, turning toward) form the foundation for managing conflict and creating shared meaning.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "srh",
+        "friendship"
+      ]
+    },
+    {
+      "id": "emo-197",
+      "text": "Marital research (Gottman) shows that successful couples often have similar conflict styles (validating, volatile, conflict-avoiding) rather than mismatched styles.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "styles"
+      ]
+    },
+    {
+      "id": "emo-198",
+      "text": "Trust in relationships involves believing the partner will act with one's best interest in mind; betrayal involves perceived violation of that trust and is repairable through specific processes.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "trust"
+      ]
+    },
+    {
+      "id": "emo-199",
+      "text": "Forgiveness involves letting go of resentment without necessarily reconciling and is associated with reduced rumination and improved well-being.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "forgiveness"
+      ]
+    },
+    {
+      "id": "emo-200",
+      "text": "Sexual desire discrepancy is common and best addressed through curiosity, communication, and willingness rather than blame.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "sexual-desire"
+      ]
+    },
+    {
+      "id": "emo-201",
+      "text": "Couple therapy modalities with strong evidence include Emotionally Focused Therapy (EFT, Johnson), Gottman Method, and Integrative Behavioral Couple Therapy (IBCT).",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "couple-therapy"
+      ]
+    },
+    {
+      "id": "emo-202",
+      "text": "Co-parenting alliance after separation predicts child outcomes; conflict between parents is more harmful than separation per se.",
+      "confidence": 0.92,
+      "tags": [
+        "relationships-gottman",
+        "co-parenting"
+      ]
+    },
+    {
+      "id": "emo-203",
+      "text": "Family systems theory (Bowen) views the family as an emotional unit and uses systems thinking to describe interactions among family members.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "bowen"
+      ]
+    },
+    {
+      "id": "emo-204",
+      "text": "Differentiation of self refers to the ability to maintain one's sense of self while remaining emotionally connected to family.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "differentiation"
+      ]
+    },
+    {
+      "id": "emo-205",
+      "text": "Triangulation occurs when two-person relational tension is managed by drawing in a third party, stabilizing the dyad while shifting stress to the triangle.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "triangulation"
+      ]
+    },
+    {
+      "id": "emo-206",
+      "text": "Multigenerational transmission process describes how family patterns and emotional functioning are passed across generations.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "transmission"
+      ]
+    },
+    {
+      "id": "emo-207",
+      "text": "Emotional cutoff is managing unresolved family tension by withdrawing physically or emotionally rather than working through it.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "emo-208",
+      "text": "Sibling position influences family roles and behavior patterns; Bowen drew on Toman's work on sibling position complementarity.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "sibling-position"
+      ]
+    },
+    {
+      "id": "emo-209",
+      "text": "Societal regression (Bowen) extends family systems thinking to chronic societal anxiety affecting institutions.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "societal-regression"
+      ]
+    },
+    {
+      "id": "emo-210",
+      "text": "Structural Family Therapy (Minuchin) maps family structure including hierarchy, subsystems, boundaries, and alliances.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "structural"
+      ]
+    },
+    {
+      "id": "emo-211",
+      "text": "Family boundaries can be clear (functional), enmeshed (overly diffuse, with insufficient differentiation), or rigid/disengaged (overly closed).",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "boundaries"
+      ]
+    },
+    {
+      "id": "emo-212",
+      "text": "Enmeshment is excessive closeness with poor differentiation between members and is associated with anxiety and identity difficulties in offspring.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "enmeshment"
+      ]
+    },
+    {
+      "id": "emo-213",
+      "text": "Disengagement is excessive emotional and informational distance among members with poor support and connection.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "disengagement"
+      ]
+    },
+    {
+      "id": "emo-214",
+      "text": "Parentification occurs when a child takes on adult roles or emotional caregiving for parents, with potential developmental consequences.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "parentification"
+      ]
+    },
+    {
+      "id": "emo-215",
+      "text": "Instrumental parentification involves taking on practical adult tasks; emotional parentification involves managing parents' emotional needs.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "parentification",
+        "types"
+      ]
+    },
+    {
+      "id": "emo-216",
+      "text": "Scapegoating designates one family member as the source of family problems, deflecting attention from systemic dynamics.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "scapegoating"
+      ]
+    },
+    {
+      "id": "emo-217",
+      "text": "Identified patient is the family member whose symptoms bring the family to treatment but whose distress often reflects family system dynamics.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "identified-patient"
+      ]
+    },
+    {
+      "id": "emo-218",
+      "text": "Family roles described in addiction literature (Wegscheider) include hero, scapegoat, lost child, mascot, and enabler/codependent.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "roles"
+      ]
+    },
+    {
+      "id": "emo-219",
+      "text": "Strategic Family Therapy (Haley) uses brief, problem-focused interventions including paradoxical directives and reframing.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "strategic"
+      ]
+    },
+    {
+      "id": "emo-220",
+      "text": "Solution-focused family therapy (de Shazer) emphasizes existing strengths and exceptions to problems rather than problem analysis.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "solution-focused"
+      ]
+    },
+    {
+      "id": "emo-221",
+      "text": "Narrative family therapy (White & Epston) externalizes problems and re-authors family narratives.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "narrative"
+      ]
+    },
+    {
+      "id": "emo-222",
+      "text": "Genogram is a multigenerational family map noting structure, relationships, illnesses, and significant events to identify patterns.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "genogram"
+      ]
+    },
+    {
+      "id": "emo-223",
+      "text": "Family life cycle stages include leaving home, joining through marriage, families with young children, families with adolescents, launching children, and families in later life.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "emo-224",
+      "text": "Healthy family functioning includes clear communication, flexible roles, mutual respect, and ability to adapt to developmental and unexpected changes.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "healthy"
+      ]
+    },
+    {
+      "id": "emo-225",
+      "text": "Multifamily therapy groups bring multiple families together for mutual support, normalization, and skill-building.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "multifamily"
+      ]
+    },
+    {
+      "id": "emo-226",
+      "text": "Attachment-Based Family Therapy (ABFT) targets parent-adolescent relationship rupture in the context of adolescent depression.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "abft"
+      ]
+    },
+    {
+      "id": "emo-227",
+      "text": "Emotionally Focused Family Therapy applies attachment principles to repair attachment injuries within families.",
+      "confidence": 0.92,
+      "tags": [
+        "family-systems",
+        "effft"
+      ]
+    },
+    {
+      "id": "emo-228",
+      "text": "Tuckman's stages of group development are forming, storming, norming, performing, and adjourning.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "tuckman"
+      ]
+    },
+    {
+      "id": "emo-229",
+      "text": "Forming stage features orientation, polite engagement, and unclear roles as members get acquainted.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "forming"
+      ]
+    },
+    {
+      "id": "emo-230",
+      "text": "Storming stage features conflict over roles, status, and direction as members assert preferences and test the leader.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "storming"
+      ]
+    },
+    {
+      "id": "emo-231",
+      "text": "Norming stage features establishment of group norms, role clarification, and growing cohesion.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "norming"
+      ]
+    },
+    {
+      "id": "emo-232",
+      "text": "Performing stage features focus on tasks, effective collaboration, and high productivity.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "performing"
+      ]
+    },
+    {
+      "id": "emo-233",
+      "text": "Adjourning stage features task completion, recognition of accomplishments, and member transition out of the group.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "adjourning"
+      ]
+    },
+    {
+      "id": "emo-234",
+      "text": "Groupthink (Janis) describes flawed decision-making in highly cohesive groups featuring illusion of invulnerability, collective rationalization, stereotyping outgroups, self-censorship, illusion of unanimity, direct pressure on dissenters, and self-appointed mindguards.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "groupthink"
+      ]
+    },
+    {
+      "id": "emo-235",
+      "text": "Antidotes to groupthink include encouraging dissent, assigning a devil's advocate, seeking outside opinions, and impartial leadership.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "groupthink",
+        "antidotes"
+      ]
+    },
+    {
+      "id": "emo-236",
+      "text": "Group polarization is the tendency for group discussion to amplify members' initial inclinations, producing more extreme group decisions.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "polarization"
+      ]
+    },
+    {
+      "id": "emo-237",
+      "text": "Social loafing reduces individual effort in group tasks where contributions are not identifiable, particularly in larger groups.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "loafing"
+      ]
+    },
+    {
+      "id": "emo-238",
+      "text": "Köhler effect describes the opposite of social loafing: weaker members work harder in groups when they fear being the cause of group failure.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "kohler"
+      ]
+    },
+    {
+      "id": "emo-239",
+      "text": "Social facilitation (Zajonc) improves performance on simple/well-learned tasks and impairs performance on complex/novel tasks in the presence of others.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "facilitation"
+      ]
+    },
+    {
+      "id": "emo-240",
+      "text": "Deindividuation reduces self-awareness and accountability in group contexts, sometimes leading to behavior that violates personal norms.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "deindividuation"
+      ]
+    },
+    {
+      "id": "emo-241",
+      "text": "Social identity model of deindividuation effects (SIDE) argues anonymity in groups can shift identity to social rather than personal level rather than producing pure disinhibition.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "side"
+      ]
+    },
+    {
+      "id": "emo-242",
+      "text": "Diffusion of responsibility distributes accountability among many people, often reducing individual action (e.g., bystander effect).",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "emo-243",
+      "text": "Group cohesion increases satisfaction and member retention but, when excessive without diversity, can fuel groupthink.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "cohesion"
+      ]
+    },
+    {
+      "id": "emo-244",
+      "text": "Bion's basic assumption groups (dependency, fight-flight, pairing) describe unconscious group dynamics that can interfere with task focus.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "bion"
+      ]
+    },
+    {
+      "id": "emo-245",
+      "text": "Yalom's curative factors in group psychotherapy include universality, instillation of hope, imparting information, altruism, corrective recapitulation of family-of-origin issues, socializing techniques, imitative behavior, interpersonal learning, group cohesiveness, catharsis, and existential factors.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "yalom",
+        "curative-factors"
+      ]
+    },
+    {
+      "id": "emo-246",
+      "text": "Tavistock approach studies group dynamics through experiential conferences attending to authority, leadership, and unconscious group processes.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "tavistock"
+      ]
+    },
+    {
+      "id": "emo-247",
+      "text": "Open vs. closed group format influences development and dynamics; closed groups facilitate deeper trust, while open groups maintain availability.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "format"
+      ]
+    },
+    {
+      "id": "emo-248",
+      "text": "Optimal group size for therapeutic work is typically 6-10 members, balancing diversity with depth.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "size"
+      ]
+    },
+    {
+      "id": "emo-249",
+      "text": "Co-leadership in groups can model collaboration, increase observation, and provide complementary perspectives.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "co-leadership"
+      ]
+    },
+    {
+      "id": "emo-250",
+      "text": "Group norms develop early and are difficult to change later; explicit norm-setting at start improves group function.",
+      "confidence": 0.92,
+      "tags": [
+        "group-dynamics",
+        "norm-setting"
+      ]
+    },
+    {
+      "id": "emo-251",
+      "text": "Acute stress response includes the fight, flight, freeze, and fawn (please/appease) reactions, mobilized by perceived threat.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "acute-stress"
+      ]
+    },
+    {
+      "id": "emo-252",
+      "text": "Sympathetic nervous system activation in fight/flight increases heart rate, blood pressure, respiration, and pupil dilation while diverting blood from digestion to skeletal muscles.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "sympathetic"
+      ]
+    },
+    {
+      "id": "emo-253",
+      "text": "Parasympathetic dorsal vagal activation in freeze produces immobility, reduced heart rate and respiration, and dissociation under inescapable threat.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "dorsal-vagal"
+      ]
+    },
+    {
+      "id": "emo-254",
+      "text": "Fawn response (Walker) involves appeasing or pleasing a threat to neutralize it and is often described in survivors of complex relational trauma.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "fawn"
+      ]
+    },
+    {
+      "id": "emo-255",
+      "text": "Polyvagal theory (Porges) describes three branches: dorsal vagal (immobilization), sympathetic (mobilization), and ventral vagal (social engagement); some basic neuroscience claims are debated.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "polyvagal"
+      ]
+    },
+    {
+      "id": "emo-256",
+      "text": "Window of tolerance (Siegel) is the range of arousal within which a person can effectively engage with experience; outside the window, hyperarousal or hypoarousal predominates.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "window-of-tolerance"
+      ]
+    },
+    {
+      "id": "emo-257",
+      "text": "Hyperarousal (above the window) features anxiety, anger, racing thoughts, hypervigilance, and tension.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "hyperarousal"
+      ]
+    },
+    {
+      "id": "emo-258",
+      "text": "Hypoarousal (below the window) features numbness, dissociation, withdrawal, and shutdown.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "hypoarousal"
+      ]
+    },
+    {
+      "id": "emo-259",
+      "text": "Dissociation includes depersonalization (detachment from self), derealization (detachment from environment), amnesia, identity fragmentation, and emotion constriction.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "dissociation"
+      ]
+    },
+    {
+      "id": "emo-260",
+      "text": "Peritraumatic dissociation (during the traumatic event) is a risk factor for subsequent PTSD development.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "peritraumatic"
+      ]
+    },
+    {
+      "id": "emo-261",
+      "text": "HPA axis (hypothalamic-pituitary-adrenal) regulates cortisol response to stress and is dysregulated in chronic trauma.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "hpa"
+      ]
+    },
+    {
+      "id": "emo-262",
+      "text": "Allostatic load is the cumulative wear and tear on the body from chronic activation of stress response systems.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "allostatic-load"
+      ]
+    },
+    {
+      "id": "emo-263",
+      "text": "Trauma can produce changes in amygdala (hyperactive to threat), hippocampus (volume reductions in chronic PTSD), and prefrontal cortex (reduced top-down regulation).",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "neurobiology"
+      ]
+    },
+    {
+      "id": "emo-264",
+      "text": "Memory in trauma is often non-narrative, fragmented, and sensorily encoded with intrusive re-experiencing.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "memory"
+      ]
+    },
+    {
+      "id": "emo-265",
+      "text": "Emotional flashbacks (Walker) are sudden returns to overwhelming feeling states from the past without visual imagery, common in C-PTSD.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "emotional-flashbacks"
+      ]
+    },
+    {
+      "id": "emo-266",
+      "text": "Trauma triggers are stimuli (sounds, smells, sights, contexts) that elicit a stress response associated with prior trauma.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "triggers"
+      ]
+    },
+    {
+      "id": "emo-267",
+      "text": "Trauma responses are normal reactions to abnormal events; many people recover with social support and time, though formal treatment is needed when symptoms persist or impair function.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "normalization"
+      ]
+    },
+    {
+      "id": "emo-268",
+      "text": "Phase-oriented trauma treatment progresses through safety/stabilization, processing of trauma, and reintegration.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "phases"
+      ]
+    },
+    {
+      "id": "emo-269",
+      "text": "Stabilization skills include grounding, breathing, body-based interventions, and resourcing prior to processing trauma material.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "stabilization"
+      ]
+    },
+    {
+      "id": "emo-270",
+      "text": "Resourcing involves identifying and strengthening internal (memories of safety, mastery) and external (people, places) supports.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "resourcing"
+      ]
+    },
+    {
+      "id": "emo-271",
+      "text": "Pendulation (Levine) alternates attention between distress and resource states to titrate exposure and avoid overwhelm.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "pendulation"
+      ]
+    },
+    {
+      "id": "emo-272",
+      "text": "Titration delivers small doses of trauma material at a manageable level for processing without re-traumatization.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "titration"
+      ]
+    },
+    {
+      "id": "emo-273",
+      "text": "Body-based therapies (Somatic Experiencing, Sensorimotor Psychotherapy) address trauma through body sensations and movement.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "body-based"
+      ]
+    },
+    {
+      "id": "emo-274",
+      "text": "Trauma-focused CBT, prolonged exposure, cognitive processing therapy, and EMDR are first-line evidence-based PTSD therapies.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "evidence-based"
+      ]
+    },
+    {
+      "id": "emo-275",
+      "text": "Survivor responses include posttraumatic growth, resilience, and new meaning-making in many people, alongside symptom burden.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "growth"
+      ]
+    },
+    {
+      "id": "emo-276",
+      "text": "Complex trauma involves chronic, often interpersonal, often early-life trauma (abuse, neglect) and may produce broader self-organization difficulties (C-PTSD in ICD-11).",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "complex-trauma"
+      ]
+    },
+    {
+      "id": "emo-277",
+      "text": "Vicarious trauma and secondary traumatic stress affect helpers; supervision, peer support, workload management, and self-care are protective.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "vicarious"
+      ]
+    },
+    {
+      "id": "emo-278",
+      "text": "Adverse Childhood Experiences (ACEs) studies show graded relationships between childhood adversity and adult mental and physical health outcomes.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "aces"
+      ]
+    },
+    {
+      "id": "emo-279",
+      "text": "Intergenerational trauma describes the transmission of trauma effects across generations through psychological, behavioral, social, and biological (epigenetic) mechanisms.",
+      "confidence": 0.92,
+      "tags": [
+        "trauma-responses",
+        "intergenerational"
+      ]
+    },
+    {
+      "id": "emo-280",
+      "text": "Cycle of addiction includes preoccupation/anticipation, binge/intoxication, and withdrawal/negative affect stages, each associated with distinct neurocircuitry (Koob & Volkow).",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "cycle"
+      ]
+    },
+    {
+      "id": "emo-281",
+      "text": "Reward, motivation/drive, learning/memory, executive control, and stress systems are dysregulated across the addiction cycle.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "neurobiology"
+      ]
+    },
+    {
+      "id": "emo-282",
+      "text": "Tolerance is reduced effect of a substance with repeated use, requiring more for the same effect.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "tolerance"
+      ]
+    },
+    {
+      "id": "emo-283",
+      "text": "Withdrawal is a substance-specific syndrome that occurs upon reduction or cessation of use.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "withdrawal"
+      ]
+    },
+    {
+      "id": "emo-284",
+      "text": "Cravings are intense desires for a substance often triggered by stress, cues, or interoceptive states.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "cravings"
+      ]
+    },
+    {
+      "id": "emo-285",
+      "text": "Cue-induced craving demonstrates conditioned associations between contexts and substance use that trigger drug-seeking.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "cue-induced"
+      ]
+    },
+    {
+      "id": "emo-286",
+      "text": "Stress-induced relapse activates HPA axis and noradrenergic systems and is one of the most common precipitants of return to use.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "stress-induced"
+      ]
+    },
+    {
+      "id": "emo-287",
+      "text": "Drug-induced reinstatement occurs when use of a small amount of substance precipitates further use, sometimes called the priming effect.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "priming"
+      ]
+    },
+    {
+      "id": "emo-288",
+      "text": "Stages of change (Prochaska & DiClemente Transtheoretical Model): precontemplation, contemplation, preparation, action, maintenance, and (often) relapse.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "overview"
+      ]
+    },
+    {
+      "id": "emo-289",
+      "text": "Precontemplation: not considering change in next 6 months; intervention emphasizes information and consciousness raising.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "precontemplation"
+      ]
+    },
+    {
+      "id": "emo-290",
+      "text": "Contemplation: considering change in next 6 months but ambivalent; intervention explores ambivalence and decisional balance.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "contemplation"
+      ]
+    },
+    {
+      "id": "emo-291",
+      "text": "Preparation: planning to change in next 30 days with some initial steps; intervention assists planning and reducing barriers.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "preparation"
+      ]
+    },
+    {
+      "id": "emo-292",
+      "text": "Action: change for less than 6 months; intervention reinforces effort and addresses skill gaps and high-risk situations.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "action"
+      ]
+    },
+    {
+      "id": "emo-293",
+      "text": "Maintenance: change for more than 6 months; intervention addresses relapse prevention and lifestyle integration.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "emo-294",
+      "text": "Relapse is reframed as a learning opportunity rather than failure, with movement back to earlier stages followed by reentry.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "relapse"
+      ]
+    },
+    {
+      "id": "emo-295",
+      "text": "Processes of change in TTM include consciousness raising, dramatic relief, environmental reevaluation, self-reevaluation, social liberation, counter-conditioning, helping relationships, reinforcement management, self-liberation, and stimulus control.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "processes"
+      ]
+    },
+    {
+      "id": "emo-296",
+      "text": "Decisional balance weighs pros and cons of change and predicts movement across stages.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "decisional-balance"
+      ]
+    },
+    {
+      "id": "emo-297",
+      "text": "Self-efficacy (confidence in ability to change) increases across stages and predicts maintenance.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "ttm",
+        "self-efficacy"
+      ]
+    },
+    {
+      "id": "emo-298",
+      "text": "Motivational interviewing (Miller & Rollnick) is well-suited to early stages of change and elicits change talk through evocation, autonomy support, and reflective listening.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "mi"
+      ]
+    },
+    {
+      "id": "emo-299",
+      "text": "Relapse prevention (Marlatt) identifies high-risk situations, develops coping plans, and reframes lapses as learning opportunities.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "relapse-prevention"
+      ]
+    },
+    {
+      "id": "emo-300",
+      "text": "Mindfulness-based relapse prevention combines relapse prevention with mindfulness skills to reduce automaticity of substance use.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "mbrp"
+      ]
+    },
+    {
+      "id": "emo-301",
+      "text": "Contingency management uses tangible reinforcers for verified abstinence and is highly effective for stimulant and opioid use disorders.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "contingency-management"
+      ]
+    },
+    {
+      "id": "emo-302",
+      "text": "Twelve-step facilitation supports engagement with mutual-help groups (AA, NA) and has evidence for sustained abstinence in alcohol use disorder.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "12-step"
+      ]
+    },
+    {
+      "id": "emo-303",
+      "text": "Recovery capital includes personal, social, and community resources that support sustained recovery (Granfield & Cloud).",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "recovery-capital"
+      ]
+    },
+    {
+      "id": "emo-304",
+      "text": "Recovery is increasingly conceptualized as a process beyond abstinence, including health, home, purpose, and community (SAMHSA).",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "recovery"
+      ]
+    },
+    {
+      "id": "emo-305",
+      "text": "Co-occurring mental and substance use disorders are common; integrated treatment within a single program produces better outcomes than parallel or sequential approaches.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "co-occurring"
+      ]
+    },
+    {
+      "id": "emo-306",
+      "text": "Harm reduction approaches accept that some people will continue use and aim to reduce associated harm through education, naloxone, syringe services, and supervised consumption.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "harm-reduction"
+      ]
+    },
+    {
+      "id": "emo-307",
+      "text": "Functional analysis of substance use identifies antecedents, behavior, and consequences to identify targets for intervention.",
+      "confidence": 0.92,
+      "tags": [
+        "addiction-stages-of-change",
+        "functional-analysis"
+      ]
+    },
+    {
+      "id": "emo-308",
+      "text": "Thomas-Kilmann Conflict Mode Instrument identifies five conflict-handling styles based on assertiveness and cooperativeness dimensions.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "thomas-kilmann"
+      ]
+    },
+    {
+      "id": "emo-309",
+      "text": "Competing (high assertiveness, low cooperativeness) pursues one's own concerns at the other's expense, useful for quick decisions or against unpopular but necessary actions.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "competing"
+      ]
+    },
+    {
+      "id": "emo-310",
+      "text": "Avoiding (low assertiveness, low cooperativeness) sidesteps the conflict, useful when the issue is trivial, when more information is needed, or to allow cooling down.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "avoiding"
+      ]
+    },
+    {
+      "id": "emo-311",
+      "text": "Accommodating (low assertiveness, high cooperativeness) yields to the other's concerns, useful when the issue matters more to the other or to preserve harmony.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "accommodating"
+      ]
+    },
+    {
+      "id": "emo-312",
+      "text": "Compromising (moderate assertiveness and cooperativeness) seeks expedient mutually acceptable solutions, useful under time pressure or when goals are moderately important.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "compromising"
+      ]
+    },
+    {
+      "id": "emo-313",
+      "text": "Collaborating (high assertiveness, high cooperativeness) seeks integrative solutions meeting both parties' concerns, useful when both interests matter and time/trust permit.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "emo-314",
+      "text": "Style flexibility across conflicts based on situation predicts better long-term outcomes than rigid use of one style.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "emo-315",
+      "text": "Negotiation distinguishes positions (specific demands) from interests (underlying needs); focusing on interests increases integrative possibilities (Fisher & Ury).",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "emo-316",
+      "text": "BATNA (Best Alternative to a Negotiated Agreement) is the negotiator's fallback option and influences willingness to accept proposals.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "batna"
+      ]
+    },
+    {
+      "id": "emo-317",
+      "text": "Distributive (zero-sum) bargaining divides a fixed pie; integrative (win-win) bargaining seeks to expand the pie through trades on differently valued issues.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "distributive-integrative"
+      ]
+    },
+    {
+      "id": "emo-318",
+      "text": "Anchoring effects in negotiation make the first offer influential; reasoned anchors generally improve outcomes for the proposer.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "negotiation-anchoring"
+      ]
+    },
+    {
+      "id": "emo-319",
+      "text": "Conflict deescalation skills include active listening, validation, slowing pace, lowering voice, offering choices, and avoiding power struggles.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "deescalation"
+      ]
+    },
+    {
+      "id": "emo-320",
+      "text": "Apology, when sincere and specific, is one of the most powerful conflict resolution tools and includes acknowledgment, regret, responsibility, and reparation.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "apology"
+      ]
+    },
+    {
+      "id": "emo-321",
+      "text": "Forgiveness is a process and outcome that benefits the forgiver, distinct from condoning, excusing, or reconciling.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "forgiveness"
+      ]
+    },
+    {
+      "id": "emo-322",
+      "text": "Restorative practices in schools, workplaces, and justice contexts emphasize repairing harm and rebuilding relationships through structured dialogue.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "restorative"
+      ]
+    },
+    {
+      "id": "emo-323",
+      "text": "Mediation involves a neutral third party facilitating a voluntary process to help parties reach their own agreement.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "mediation"
+      ]
+    },
+    {
+      "id": "emo-324",
+      "text": "Arbitration involves a neutral third party making a binding (or non-binding) decision after hearing both sides.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "arbitration"
+      ]
+    },
+    {
+      "id": "emo-325",
+      "text": "Conflict can be functional (clarifying interests, sparking innovation) or dysfunctional (eroding trust, blocking work) depending on management.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "functional"
+      ]
+    },
+    {
+      "id": "emo-326",
+      "text": "Conflict styles are influenced by culture, gender socialization, and context; cross-cultural negotiation requires attention to these influences.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-327",
+      "text": "Power asymmetries shape conflict dynamics; effective intervention attends to dignity, voice, and procedural justice.",
+      "confidence": 0.92,
+      "tags": [
+        "conflict-styles",
+        "power"
+      ]
+    },
+    {
+      "id": "emo-328",
+      "text": "Microexpressions can be revealed in low-rate video by frame-by-frame review or in real time with extensive training.",
+      "confidence": 0.93,
+      "tags": [
+        "microexpressions",
+        "training"
+      ]
+    },
+    {
+      "id": "emo-329",
+      "text": "FACS-coded expressions of disgust commonly include AU9 (nose wrinkler) and AU10 (upper lip raiser).",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "disgust"
+      ]
+    },
+    {
+      "id": "emo-330",
+      "text": "FACS-coded expressions of anger commonly include AU4 (brow lowerer), AU5 (upper lid raiser), AU7 (lid tightener), and AU23 (lip tightener).",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "anger"
+      ]
+    },
+    {
+      "id": "emo-331",
+      "text": "FACS-coded expressions of sadness commonly include AU1 (inner brow raiser), AU4 (brow lowerer), and AU15 (lip corner depressor).",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "sadness"
+      ]
+    },
+    {
+      "id": "emo-332",
+      "text": "FACS-coded expressions of fear commonly include AU1, AU2, AU4, AU5, AU7, AU20 (lip stretcher), and AU26 (jaw drop).",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "fear"
+      ]
+    },
+    {
+      "id": "emo-333",
+      "text": "FACS-coded expressions of surprise commonly include AU1, AU2, AU5, and AU26 (jaw drop).",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "surprise"
+      ]
+    },
+    {
+      "id": "emo-334",
+      "text": "FACS-coded expressions of contempt are uniquely asymmetric, often involving unilateral AU14 (dimpler) or AU12 (lip corner puller).",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "contempt"
+      ]
+    },
+    {
+      "id": "emo-335",
+      "text": "FACS-coded Duchenne smile features AU6 (cheek raiser, crow's feet) plus AU12 (lip corner puller) and is associated with genuine enjoyment.",
+      "confidence": 0.93,
+      "tags": [
+        "facs",
+        "duchenne"
+      ]
+    },
+    {
+      "id": "emo-336",
+      "text": "Disappointment combines elements of sadness with thwarted expectation and is distinct from regret which involves self-blame for choices.",
+      "confidence": 0.93,
+      "tags": [
+        "component",
+        "disappointment"
+      ]
+    },
+    {
+      "id": "emo-337",
+      "text": "Regret involves counterfactual comparison to better outcomes that could have been chosen and motivates future caution.",
+      "confidence": 0.93,
+      "tags": [
+        "component",
+        "regret"
+      ]
+    },
+    {
+      "id": "emo-338",
+      "text": "Relief follows reduction or removal of negative stimulation and is associated with parasympathetic rebound.",
+      "confidence": 0.93,
+      "tags": [
+        "component",
+        "relief"
+      ]
+    },
+    {
+      "id": "emo-339",
+      "text": "Awe is associated with reduced sense of self size, increased prosocial behavior, and altered time perception.",
+      "confidence": 0.93,
+      "tags": [
+        "component",
+        "awe"
+      ]
+    },
+    {
+      "id": "emo-340",
+      "text": "Elevation arises from witnessing moral excellence and motivates prosocial action (Haidt).",
+      "confidence": 0.93,
+      "tags": [
+        "component",
+        "elevation"
+      ]
+    },
+    {
+      "id": "emo-341",
+      "text": "Confusion is a knowledge emotion arising from cognitive disequilibrium and motivates effortful problem-solving.",
+      "confidence": 0.93,
+      "tags": [
+        "component",
+        "confusion"
+      ]
+    },
+    {
+      "id": "emo-342",
+      "text": "Cognitive reappraisal is associated with greater positive emotion, better interpersonal functioning, and lower depression than habitual suppression.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "reappraisal-outcomes"
+      ]
+    },
+    {
+      "id": "emo-343",
+      "text": "Expressive suppression reduces visible emotional expression but often does not reduce subjective experience and may increase autonomic load.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "suppression-effects"
+      ]
+    },
+    {
+      "id": "emo-344",
+      "text": "Acceptance-based regulation reduces avoidance and rumination and is central to ACT, DBT, and mindfulness-based interventions.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "acceptance"
+      ]
+    },
+    {
+      "id": "emo-345",
+      "text": "Self-distancing language (using one's own name or third-person pronouns in self-talk) reduces emotional reactivity in stress contexts.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "self-distancing"
+      ]
+    },
+    {
+      "id": "emo-346",
+      "text": "Affect labeling—putting feelings into words—reduces amygdala activity in fMRI studies and promotes emotion regulation.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "labeling"
+      ]
+    },
+    {
+      "id": "emo-347",
+      "text": "Awareness of physiological arousal (interoception) is foundational to emotion regulation; interoceptive deficits are seen across many psychiatric conditions.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "interoception"
+      ]
+    },
+    {
+      "id": "emo-348",
+      "text": "Vagal tone, indexed by heart rate variability, is associated with emotional flexibility and resilience.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "vagal-tone"
+      ]
+    },
+    {
+      "id": "emo-349",
+      "text": "Slow paced breathing at 5-6 breaths/minute increases parasympathetic activity and reduces felt anxiety.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "breathing"
+      ]
+    },
+    {
+      "id": "emo-350",
+      "text": "Naming emotion granularly (e.g., distinguishing irritation, frustration, resentment) supports more nuanced regulation.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "granularity"
+      ]
+    },
+    {
+      "id": "emo-351",
+      "text": "Secure attachment in adulthood predicts higher relationship satisfaction, lower conflict escalation, and better stress recovery.",
+      "confidence": 0.93,
+      "tags": [
+        "attachment",
+        "secure-adult"
+      ]
+    },
+    {
+      "id": "emo-352",
+      "text": "Anxious attachment (preoccupied) adults often engage in protest behaviors when relational security is threatened (criticism, monitoring, demands).",
+      "confidence": 0.93,
+      "tags": [
+        "attachment",
+        "anxious-protest"
+      ]
+    },
+    {
+      "id": "emo-353",
+      "text": "Avoidant (dismissing) adults often engage in deactivating strategies under stress (suppression, withdrawal, downplaying needs).",
+      "confidence": 0.93,
+      "tags": [
+        "attachment",
+        "avoidant-deactivation"
+      ]
+    },
+    {
+      "id": "emo-354",
+      "text": "Earned secure attachment can develop through reflective work, supportive relationships, and therapy in those with insecure childhood histories.",
+      "confidence": 0.93,
+      "tags": [
+        "attachment",
+        "earned"
+      ]
+    },
+    {
+      "id": "emo-355",
+      "text": "Adult attachment styles are partly stable and partly responsive to current relational experiences over time.",
+      "confidence": 0.93,
+      "tags": [
+        "attachment",
+        "stability-change"
+      ]
+    },
+    {
+      "id": "emo-356",
+      "text": "Emotionally Focused Therapy (Johnson) for couples works directly with attachment injuries and bonding cycles with strong outcome evidence.",
+      "confidence": 0.93,
+      "tags": [
+        "attachment",
+        "eft-couple"
+      ]
+    },
+    {
+      "id": "emo-357",
+      "text": "Defense mechanism flexibility, context-appropriateness, and reality-orientation distinguish adaptive from maladaptive use; the same defense can be adaptive or maladaptive depending on context.",
+      "confidence": 0.93,
+      "tags": [
+        "defense",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "emo-358",
+      "text": "Sublimation channels unacceptable impulses into socially valued activities and is associated with the highest level of psychological maturity in Vaillant's hierarchy.",
+      "confidence": 0.93,
+      "tags": [
+        "defense",
+        "sublimation"
+      ]
+    },
+    {
+      "id": "emo-359",
+      "text": "Splitting represents people, situations, or self as all-good or all-bad and is associated with primitive defenses common in BPD.",
+      "confidence": 0.93,
+      "tags": [
+        "defense",
+        "splitting"
+      ]
+    },
+    {
+      "id": "emo-360",
+      "text": "Projective identification involves projecting aspects of self onto another and then engaging the other in ways that elicit those aspects, common in dyadic interactions in psychotherapy.",
+      "confidence": 0.93,
+      "tags": [
+        "defense",
+        "projective-identification"
+      ]
+    },
+    {
+      "id": "emo-361",
+      "text": "Active constructive responding to a partner's good news (engagement, enthusiasm) predicts relationship satisfaction more than supportive responses to bad news (Gable).",
+      "confidence": 0.93,
+      "tags": [
+        "communication",
+        "acr"
+      ]
+    },
+    {
+      "id": "emo-362",
+      "text": "Validation involves acknowledging another's experience as understandable in their context, distinct from agreement.",
+      "confidence": 0.93,
+      "tags": [
+        "communication",
+        "validation"
+      ]
+    },
+    {
+      "id": "emo-363",
+      "text": "Defensive listening (preparing rebuttal while the other speaks) reduces understanding and escalates conflict.",
+      "confidence": 0.93,
+      "tags": [
+        "communication",
+        "defensive-listening"
+      ]
+    },
+    {
+      "id": "emo-364",
+      "text": "Repair attempts in conversation include verbal and nonverbal moves that try to deescalate tension; success depends on willingness to receive them.",
+      "confidence": 0.93,
+      "tags": [
+        "communication",
+        "repair"
+      ]
+    },
+    {
+      "id": "emo-365",
+      "text": "Couples in stable relationships show higher ratios of positive to negative interactions during conflict (~5:1 in Gottman's research).",
+      "confidence": 0.93,
+      "tags": [
+        "relationships",
+        "ratio"
+      ]
+    },
+    {
+      "id": "emo-366",
+      "text": "Active constructive support of partner's goals (responding with engagement and shared excitement) predicts relationship vitality.",
+      "confidence": 0.93,
+      "tags": [
+        "relationships",
+        "support-types"
+      ]
+    },
+    {
+      "id": "emo-367",
+      "text": "Bids for connection range from small bids (a glance, a question) to large bids; turning toward bids strengthens the relationship over time.",
+      "confidence": 0.93,
+      "tags": [
+        "relationships",
+        "bids"
+      ]
+    },
+    {
+      "id": "emo-368",
+      "text": "Co-rumination—repeated discussion of problems with friends—can strengthen friendships but increases depression and anxiety.",
+      "confidence": 0.93,
+      "tags": [
+        "relationships",
+        "co-rumination"
+      ]
+    },
+    {
+      "id": "emo-369",
+      "text": "Rejection sensitivity (Downey) is anxious anticipation, ready perception, and intense reactions to rejection cues in relationships.",
+      "confidence": 0.93,
+      "tags": [
+        "relationships",
+        "rejection-sensitivity"
+      ]
+    },
+    {
+      "id": "emo-370",
+      "text": "Differentiation of self balances autonomy with connection and predicts mental health and relationship resilience (Bowen).",
+      "confidence": 0.93,
+      "tags": [
+        "family",
+        "differentiation"
+      ]
+    },
+    {
+      "id": "emo-371",
+      "text": "Fusion is loss of self in close relationships, often producing reactive distance or anxious dependency.",
+      "confidence": 0.93,
+      "tags": [
+        "family",
+        "fusion"
+      ]
+    },
+    {
+      "id": "emo-372",
+      "text": "Triangles stabilize two-person relational tension by drawing in a third party (person, issue, or substance).",
+      "confidence": 0.93,
+      "tags": [
+        "family",
+        "triangles"
+      ]
+    },
+    {
+      "id": "emo-373",
+      "text": "Multigenerational family patterns include sibling position effects, anniversary reactions, and inherited emotional roles.",
+      "confidence": 0.93,
+      "tags": [
+        "family",
+        "multigenerational"
+      ]
+    },
+    {
+      "id": "emo-374",
+      "text": "Devil's advocate role assigned in group decision-making can reduce groupthink by surfacing dissenting perspectives.",
+      "confidence": 0.93,
+      "tags": [
+        "group",
+        "devils-advocate"
+      ]
+    },
+    {
+      "id": "emo-375",
+      "text": "Brainstorming alone (nominal group technique) before group discussion often produces more and better ideas than group brainstorming due to production blocking and evaluation apprehension.",
+      "confidence": 0.93,
+      "tags": [
+        "group",
+        "brainstorming"
+      ]
+    },
+    {
+      "id": "emo-376",
+      "text": "Psychological safety (Edmondson) in teams predicts innovation, error reporting, and learning behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "group",
+        "psychological-safety"
+      ]
+    },
+    {
+      "id": "emo-377",
+      "text": "Highly cohesive groups produce both positive (commitment, satisfaction) and negative (groupthink) outcomes depending on diversity and norms.",
+      "confidence": 0.93,
+      "tags": [
+        "group",
+        "cohesion"
+      ]
+    },
+    {
+      "id": "emo-378",
+      "text": "In-group/out-group bias intensifies under threat and can be reduced through superordinate goals, intergroup contact, and recategorization.",
+      "confidence": 0.93,
+      "tags": [
+        "group",
+        "intergroup"
+      ]
+    },
+    {
+      "id": "emo-379",
+      "text": "Window of tolerance interventions include grounding to bring hyperaroused into the window and activating to bring hypoaroused into the window.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma",
+        "window-of-tolerance"
+      ]
+    },
+    {
+      "id": "emo-380",
+      "text": "Polyvagal-informed interventions include vocalization, prosody, eye contact, breath, and movement to engage social engagement system.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma",
+        "polyvagal-interventions"
+      ]
+    },
+    {
+      "id": "emo-381",
+      "text": "Emotional flashbacks (Walker) are sudden returns to overwhelming feeling states from past trauma without visual imagery, common in C-PTSD.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma",
+        "emotional-flashbacks"
+      ]
+    },
+    {
+      "id": "emo-382",
+      "text": "Trauma-related triggers may be intrasensory (pain, hunger), interpersonal (criticism, abandonment), or contextual (places, anniversaries).",
+      "confidence": 0.93,
+      "tags": [
+        "trauma",
+        "triggers"
+      ]
+    },
+    {
+      "id": "emo-383",
+      "text": "Self-injury can serve emotion regulation, communication, anti-dissociation, and self-punishment functions; functional analysis informs intervention.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma",
+        "self-injury"
+      ]
+    },
+    {
+      "id": "emo-384",
+      "text": "HALT (Hungry, Angry, Lonely, Tired) is a self-monitoring acronym used in recovery to identify common relapse vulnerabilities.",
+      "confidence": 0.93,
+      "tags": [
+        "addiction",
+        "halt"
+      ]
+    },
+    {
+      "id": "emo-385",
+      "text": "Cravings typically peak and pass within 15-30 minutes; urge surfing teaches mindful observation of cravings without acting on them.",
+      "confidence": 0.93,
+      "tags": [
+        "addiction",
+        "urge-surfing"
+      ]
+    },
+    {
+      "id": "emo-386",
+      "text": "Behavioral activation, sober social networks, and meaningful structured activity reduce relapse risk in sustained recovery.",
+      "confidence": 0.93,
+      "tags": [
+        "addiction",
+        "sober-life"
+      ]
+    },
+    {
+      "id": "emo-387",
+      "text": "Twelve-step facilitation and mutual-help groups (AA, NA, SMART Recovery) provide community support; outcomes vary by engagement level and matched values.",
+      "confidence": 0.93,
+      "tags": [
+        "addiction",
+        "mutual-help"
+      ]
+    },
+    {
+      "id": "emo-388",
+      "text": "Style flexibility across conflict types (rather than rigid use of one style) predicts better long-term outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "conflict",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "emo-389",
+      "text": "Cultural background shapes preferred conflict styles and interpretation of others' styles; cross-cultural competence supports effective negotiation.",
+      "confidence": 0.93,
+      "tags": [
+        "conflict",
+        "cultural"
+      ]
+    },
+    {
+      "id": "emo-390",
+      "text": "Power asymmetries shape conflict dynamics; voice, dignity, and procedural justice support fair resolution.",
+      "confidence": 0.93,
+      "tags": [
+        "conflict",
+        "power"
+      ]
+    },
+    {
+      "id": "emo-391",
+      "text": "Apology that includes acknowledgment, regret, responsibility, and reparation is the strongest type for repair.",
+      "confidence": 0.93,
+      "tags": [
+        "conflict",
+        "apology"
+      ]
+    },
+    {
+      "id": "emo-392",
+      "text": "Restorative practices in schools and workplaces emphasize repairing harm and rebuilding relationships through structured dialogue.",
+      "confidence": 0.93,
+      "tags": [
+        "conflict",
+        "restorative"
+      ]
+    },
+    {
+      "id": "emo-393",
+      "text": "Co-regulation in adult relationships involves attuning to each other's affective states and helping return to baseline; partners' nervous systems influence each other.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "co-regulation"
+      ]
+    },
+    {
+      "id": "emo-394",
+      "text": "Emotional labor describes the management of one's emotional expression as part of work, particularly in service roles, and is associated with burnout when unsupported.",
+      "confidence": 0.93,
+      "tags": [
+        "regulation",
+        "emotional-labor"
+      ]
+    },
+    {
+      "id": "emo-395",
+      "text": "Cultural variation in emotion display rules influences expression of grief, anger, and joy across contexts.",
+      "confidence": 0.93,
+      "tags": [
+        "culture",
+        "display-rules"
+      ]
+    },
+    {
+      "id": "emo-396",
+      "text": "Loneliness intervention research suggests addressing maladaptive social cognition (e.g., expecting rejection) is more effective than only increasing contact frequency.",
+      "confidence": 0.93,
+      "tags": [
+        "loneliness",
+        "intervention"
+      ]
+    }
+  ]
+}

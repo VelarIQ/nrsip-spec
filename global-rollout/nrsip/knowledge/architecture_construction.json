@@ -1,0 +1,4293 @@
+{
+  "domain": "architecture",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "arch-001",
+      "text": "Ancient Egyptian architecture (c. 3000 BCE-30 BCE) is characterized by massive stone construction, post-and-lintel systems, and monumental scale, exemplified by pyramids, mastabas, and hypostyle temples.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "ancient-egypt",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-002",
+      "text": "The Great Pyramid of Giza, built around 2560 BCE for Pharaoh Khufu, originally stood 146.6 meters tall and remained the world's tallest structure for nearly 3,800 years.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "ancient-egypt",
+        "pyramids"
+      ]
+    },
+    {
+      "id": "arch-003",
+      "text": "Egyptian temples such as Karnak used hypostyle halls with closely spaced columns supporting stone lintels because true arches were rarely used in load-bearing roles.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "ancient-egypt",
+        "hypostyle"
+      ]
+    },
+    {
+      "id": "arch-004",
+      "text": "Mesopotamian architecture introduced the ziggurat, a stepped temple platform built of mud brick, with the Great Ziggurat of Ur being a notable surviving example.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "mesopotamia",
+        "ziggurat"
+      ]
+    },
+    {
+      "id": "arch-005",
+      "text": "Ancient Greek architecture developed three classical orders distinguished primarily by their column capitals: Doric, Ionic, and Corinthian.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "greek",
+        "orders"
+      ]
+    },
+    {
+      "id": "arch-006",
+      "text": "The Doric order is the oldest and simplest Greek order, characterized by fluted columns with no base and a plain, cushion-shaped capital.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "greek",
+        "doric"
+      ]
+    },
+    {
+      "id": "arch-007",
+      "text": "The Ionic order features a column with a scrolled volute capital, a base, and a more slender proportion than the Doric.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "greek",
+        "ionic"
+      ]
+    },
+    {
+      "id": "arch-008",
+      "text": "The Corinthian order is the most ornate Greek order, distinguished by a capital decorated with stylized acanthus leaves.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "greek",
+        "corinthian"
+      ]
+    },
+    {
+      "id": "arch-009",
+      "text": "The Parthenon in Athens, completed in 438 BCE under Iktinos and Kallikrates, exemplifies Doric order refinements such as entasis and curvature corrections to counter optical illusions.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "greek",
+        "parthenon"
+      ]
+    },
+    {
+      "id": "arch-010",
+      "text": "Roman architecture mastered the use of concrete (opus caementicium), the true arch, the barrel vault, the groin vault, and the dome, enabling much larger interior spaces than Greek post-and-lintel construction.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "roman",
+        "concrete"
+      ]
+    },
+    {
+      "id": "arch-011",
+      "text": "The Pantheon in Rome, completed around 128 CE under Hadrian, has an unreinforced concrete dome 43.3 meters in diameter that remains the largest of its kind.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "roman",
+        "pantheon"
+      ]
+    },
+    {
+      "id": "arch-012",
+      "text": "The Roman Colosseum (Flavian Amphitheatre), completed in 80 CE, used a system of stacked Doric, Ionic, and Corinthian engaged columns and could seat an estimated 50,000-80,000 spectators.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "roman",
+        "colosseum"
+      ]
+    },
+    {
+      "id": "arch-013",
+      "text": "Roman aqueducts such as the Pont du Gard in France used semicircular stone arches to maintain a gentle gradient over long distances and supply cities with water.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "roman",
+        "aqueduct"
+      ]
+    },
+    {
+      "id": "arch-014",
+      "text": "Romanesque architecture (c. 1000-1200 CE) is characterized by thick walls, round arches, sturdy piers, barrel vaults, and small windows, producing dim, fortress-like interiors.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "romanesque",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-015",
+      "text": "Speyer Cathedral in Germany and Durham Cathedral in England are major examples of Romanesque architecture, with Durham introducing early ribbed vaults.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "romanesque",
+        "examples"
+      ]
+    },
+    {
+      "id": "arch-016",
+      "text": "Gothic architecture (c. 1140-1500) introduced the pointed arch, ribbed vault, and flying buttress, allowing taller, lighter structures with vast stained-glass windows.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "gothic",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-017",
+      "text": "The Basilica of Saint-Denis near Paris, rebuilt under Abbot Suger from 1135, is widely considered the first true Gothic building.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "gothic",
+        "saint-denis"
+      ]
+    },
+    {
+      "id": "arch-018",
+      "text": "Notre-Dame de Paris, begun in 1163, exemplifies French High Gothic with its rose windows, ribbed vaults, and external flying buttresses.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "gothic",
+        "notre-dame"
+      ]
+    },
+    {
+      "id": "arch-019",
+      "text": "Chartres Cathedral, built mostly between 1194 and 1220, is renowned for its largely intact original stained glass and its early use of flying buttresses as integral structural elements.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "gothic",
+        "chartres"
+      ]
+    },
+    {
+      "id": "arch-020",
+      "text": "Renaissance architecture (c. 1400-1600) revived classical Roman forms emphasizing symmetry, proportion, geometry, and the use of orders, columns, pediments, and domes.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "renaissance",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-021",
+      "text": "Filippo Brunelleschi designed the dome of Florence Cathedral (Santa Maria del Fiore), completed in 1436, using a self-supporting double-shell structure without traditional centering.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "renaissance",
+        "brunelleschi"
+      ]
+    },
+    {
+      "id": "arch-022",
+      "text": "Leon Battista Alberti's treatise De re aedificatoria (1452) codified Renaissance architectural theory based on classical proportion and humanist ideals.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "renaissance",
+        "alberti"
+      ]
+    },
+    {
+      "id": "arch-023",
+      "text": "Andrea Palladio's villas in the Veneto and his treatise I Quattro Libri dell'Architettura (1570) profoundly influenced Western architecture, giving rise to the Palladian style.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "renaissance",
+        "palladio"
+      ]
+    },
+    {
+      "id": "arch-024",
+      "text": "Baroque architecture (c. 1600-1750) is characterized by dramatic use of light and shadow, curved forms, rich ornamentation, and theatrical spatial effects intended to evoke emotion.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "baroque",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-025",
+      "text": "Gian Lorenzo Bernini's colonnade for St. Peter's Square in Rome (1656-1667) frames the basilica with two sweeping curved arms of Tuscan columns.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "baroque",
+        "bernini"
+      ]
+    },
+    {
+      "id": "arch-026",
+      "text": "Francesco Borromini's San Carlo alle Quattro Fontane in Rome demonstrates Baroque inventiveness with an undulating facade and complex oval plan.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "baroque",
+        "borromini"
+      ]
+    },
+    {
+      "id": "arch-027",
+      "text": "Versailles, expanded under Louis XIV by architects Louis Le Vau and Jules Hardouin-Mansart, exemplifies French Baroque palatial architecture and formal garden design by André Le Nôtre.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "baroque",
+        "versailles"
+      ]
+    },
+    {
+      "id": "arch-028",
+      "text": "Rococo architecture (c. 1730-1770) developed from late Baroque with lighter, more playful ornament featuring shells, scrolls, and pastel colors, exemplified by Bavarian churches such as Wieskirche.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "rococo",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-029",
+      "text": "Neoclassical architecture (c. 1750-1850) revived Greek and Roman forms in reaction to Rococo excess, emphasizing simplicity, symmetry, and grandeur.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "neoclassical",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-030",
+      "text": "The U.S. Capitol, the White House, and the British Museum are major Neoclassical buildings inspired by ancient temples and Renaissance interpretations of the orders.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "neoclassical",
+        "examples"
+      ]
+    },
+    {
+      "id": "arch-031",
+      "text": "The Industrial Revolution introduced cast iron, wrought iron, and plate glass as architectural materials, exemplified by the Crystal Palace (Joseph Paxton, 1851) and the Eiffel Tower (Gustave Eiffel, 1889).",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "industrial",
+        "iron"
+      ]
+    },
+    {
+      "id": "arch-032",
+      "text": "Art Nouveau (c. 1890-1910) rejected historical styles in favor of organic, flowing lines inspired by plant forms, with major exponents including Victor Horta in Brussels and Hector Guimard in Paris.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "art-nouveau",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-033",
+      "text": "The Chicago School of architecture (1880s-1890s) pioneered the steel-framed skyscraper, with Louis Sullivan coining the dictum 'form follows function.'",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "chicago-school",
+        "skyscraper"
+      ]
+    },
+    {
+      "id": "arch-034",
+      "text": "The Bauhaus, founded by Walter Gropius in Weimar in 1919, unified fine art, craft, and industrial design and shaped the International Style of modern architecture.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "bauhaus",
+        "modernism"
+      ]
+    },
+    {
+      "id": "arch-035",
+      "text": "The International Style, codified by Henry-Russell Hitchcock and Philip Johnson in 1932, emphasized volume over mass, regularity, and the avoidance of applied ornament.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "international-style",
+        "modernism"
+      ]
+    },
+    {
+      "id": "arch-036",
+      "text": "Modernist architecture is characterized by rejection of historical reference, use of new materials (steel, reinforced concrete, glass), open plans, and the principle of functional honesty.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "modernism",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-037",
+      "text": "Brutalism (c. 1955-1975) is a modernist offshoot characterized by raw concrete (béton brut), monumental massing, and exposed structural elements, exemplified by Le Corbusier's Unité d'Habitation.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "brutalism",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-038",
+      "text": "Postmodern architecture (c. 1965-1990) reintroduced ornament, color, historical reference, and irony, rejecting the austerity of modernism, with Robert Venturi declaring 'less is a bore.'",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "postmodern",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-039",
+      "text": "Deconstructivist architecture (late 1980s onward) features fragmented forms, non-rectilinear shapes, and apparent structural instability, exemplified by works of Frank Gehry, Zaha Hadid, and Daniel Libeskind.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "deconstructivism",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-040",
+      "text": "High-tech architecture, also called structural expressionism, exposes mechanical systems and structure as design features, exemplified by the Centre Pompidou (Piano + Rogers, 1977) and the Lloyd's building (Rogers, 1986).",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "high-tech",
+        "era"
+      ]
+    },
+    {
+      "id": "arch-041",
+      "text": "Sustainable architecture seeks to minimize environmental impact through energy efficiency, renewable materials, passive design, and integration with site ecology.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainable",
+        "principle"
+      ]
+    },
+    {
+      "id": "arch-042",
+      "text": "Biophilic design integrates natural elements such as daylight, vegetation, water features, and natural materials to support human well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "biophilic",
+        "principle"
+      ]
+    },
+    {
+      "id": "arch-043",
+      "text": "Vernacular architecture refers to building traditions developed by local communities using locally available materials and adapted to climate and culture, without formal architects.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "vernacular",
+        "concept"
+      ]
+    },
+    {
+      "id": "arch-044",
+      "text": "Parametric architecture uses algorithmic and computational tools to generate complex geometries, often associated with the work of Zaha Hadid Architects and Patrik Schumacher.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "parametric",
+        "computational"
+      ]
+    },
+    {
+      "id": "arch-045",
+      "text": "Frank Lloyd Wright (1867-1959) was an American architect who developed Prairie Style and Usonian houses, designing Fallingwater (1935), the Guggenheim Museum (1959), and Taliesin.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "wright",
+        "american"
+      ]
+    },
+    {
+      "id": "arch-046",
+      "text": "Fallingwater, designed by Frank Lloyd Wright in 1935 in rural Pennsylvania, cantilevers reinforced concrete terraces directly over a waterfall on Bear Run.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "wright",
+        "fallingwater"
+      ]
+    },
+    {
+      "id": "arch-047",
+      "text": "The Solomon R. Guggenheim Museum in New York, designed by Frank Lloyd Wright and opened in 1959, features a continuous spiral ramp inside a cylindrical concrete shell.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "wright",
+        "guggenheim"
+      ]
+    },
+    {
+      "id": "arch-048",
+      "text": "Le Corbusier (Charles-Édouard Jeanneret, 1887-1965) was a Swiss-French modernist who articulated the 'Five Points of Architecture' and designed the Villa Savoye, the Unité d'Habitation in Marseille, and the chapel of Notre-Dame du Haut at Ronchamp.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "le-corbusier",
+        "modernist"
+      ]
+    },
+    {
+      "id": "arch-049",
+      "text": "Le Corbusier's Five Points of Architecture (1926) are: pilotis, free plan, free facade, horizontal ribbon windows, and roof garden.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "le-corbusier",
+        "five-points"
+      ]
+    },
+    {
+      "id": "arch-050",
+      "text": "Villa Savoye (Le Corbusier, completed 1931) at Poissy is the canonical built demonstration of the Five Points of Architecture.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "le-corbusier",
+        "villa-savoye"
+      ]
+    },
+    {
+      "id": "arch-051",
+      "text": "The Unité d'Habitation in Marseille (Le Corbusier, 1952) was an influential post-war housing block that introduced 'béton brut' concrete and inspired Brutalism.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "le-corbusier",
+        "unite"
+      ]
+    },
+    {
+      "id": "arch-052",
+      "text": "Ludwig Mies van der Rohe (1886-1969) was a German-American modernist whose maxim 'less is more' guided minimal steel-and-glass works such as the Barcelona Pavilion (1929), Farnsworth House (1951), and Seagram Building (1958).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "mies",
+        "modernist"
+      ]
+    },
+    {
+      "id": "arch-053",
+      "text": "The Seagram Building in New York (Mies van der Rohe with Philip Johnson, 1958) set the standard for the post-war glass-and-bronze corporate skyscraper.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "mies",
+        "seagram"
+      ]
+    },
+    {
+      "id": "arch-054",
+      "text": "Antoni Gaudí (1852-1926) was a Catalan architect whose work fused Gothic and Art Nouveau with biological forms; major works include the Sagrada Família, Park Güell, Casa Batlló, and Casa Milà (La Pedrera) in Barcelona.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "gaudi",
+        "catalan"
+      ]
+    },
+    {
+      "id": "arch-055",
+      "text": "La Sagrada Família in Barcelona, begun by Gaudí in 1882, uses hyperboloid, paraboloid, and helicoidal geometries and is projected to be completed in the 2030s.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "gaudi",
+        "sagrada-familia"
+      ]
+    },
+    {
+      "id": "arch-056",
+      "text": "Zaha Hadid (1950-2016) was an Iraqi-British architect, the first woman to win the Pritzker Prize (2004), known for fluid parametric forms in works such as the Heydar Aliyev Center in Baku and the London Aquatics Centre.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "hadid",
+        "parametric"
+      ]
+    },
+    {
+      "id": "arch-057",
+      "text": "Frank Gehry (b. 1929) is a Canadian-American deconstructivist architect known for sculptural metal-clad buildings such as the Guggenheim Museum Bilbao (1997) and the Walt Disney Concert Hall (2003).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "gehry",
+        "deconstructivism"
+      ]
+    },
+    {
+      "id": "arch-058",
+      "text": "The Guggenheim Museum Bilbao, designed by Frank Gehry and opened in 1997, is clad in titanium panels and is credited with sparking the 'Bilbao effect' of culture-led urban regeneration.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "gehry",
+        "bilbao"
+      ]
+    },
+    {
+      "id": "arch-059",
+      "text": "Norman Foster (b. 1935) is a British high-tech architect whose practice Foster + Partners designed 30 St Mary Axe (the 'Gherkin'), the HSBC Hong Kong headquarters, and the renovated Reichstag dome in Berlin.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "foster",
+        "high-tech"
+      ]
+    },
+    {
+      "id": "arch-060",
+      "text": "Renzo Piano (b. 1937) is an Italian architect who co-designed the Centre Pompidou with Richard Rogers and later designed The Shard in London (2012) and the Whitney Museum of American Art (2015).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "piano",
+        "high-tech"
+      ]
+    },
+    {
+      "id": "arch-061",
+      "text": "I. M. Pei (1917-2019) was a Chinese-American modernist who designed the East Building of the National Gallery of Art (Washington, 1978), the Louvre Pyramid (Paris, 1989), and the Bank of China Tower (Hong Kong, 1990).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "pei",
+        "modernist"
+      ]
+    },
+    {
+      "id": "arch-062",
+      "text": "Tadao Ando (b. 1941) is a self-taught Japanese architect known for minimalist exposed-concrete works including the Church of the Light (1989), the Pulitzer Arts Foundation, and the Naoshima Contemporary Art Museum.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "ando",
+        "minimalist"
+      ]
+    },
+    {
+      "id": "arch-063",
+      "text": "Bjarke Ingels (b. 1974) is a Danish architect and founder of BIG (Bjarke Ingels Group), known for projects such as 8 House in Copenhagen, VIA 57 West in New York, and the CopenHill waste-to-energy plant with a public ski slope.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "ingels",
+        "big"
+      ]
+    },
+    {
+      "id": "arch-064",
+      "text": "Louis Kahn (1901-1974) was an American architect known for monumental, materially honest works including the Salk Institute, the Kimbell Art Museum, and the National Assembly Building of Bangladesh.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "kahn",
+        "american"
+      ]
+    },
+    {
+      "id": "arch-065",
+      "text": "Alvar Aalto (1898-1976) was a Finnish architect and designer associated with humanist modernism, designing Villa Mairea, Paimio Sanatorium, and the Finlandia Hall in Helsinki.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "aalto",
+        "finnish"
+      ]
+    },
+    {
+      "id": "arch-066",
+      "text": "Oscar Niemeyer (1907-2012) was a Brazilian modernist who designed the principal civic buildings of Brasília, including the National Congress, Cathedral, and Palácio da Alvorada.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "niemeyer",
+        "brazilian"
+      ]
+    },
+    {
+      "id": "arch-067",
+      "text": "Kenzo Tange (1913-2005) was a Japanese architect who bridged modernism and Metabolism, designing the Hiroshima Peace Memorial Museum and Yoyogi National Gymnasium for the 1964 Tokyo Olympics.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "tange",
+        "japanese"
+      ]
+    },
+    {
+      "id": "arch-068",
+      "text": "Rem Koolhaas (b. 1944) is a Dutch architect and theorist, founder of OMA, who designed the CCTV Headquarters in Beijing and authored Delirious New York and S, M, L, XL.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "koolhaas",
+        "oma"
+      ]
+    },
+    {
+      "id": "arch-069",
+      "text": "Jean Nouvel (b. 1945) is a French architect who designed the Institut du Monde Arabe in Paris, the Torre Agbar in Barcelona, and the Louvre Abu Dhabi.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "nouvel",
+        "french"
+      ]
+    },
+    {
+      "id": "arch-070",
+      "text": "Santiago Calatrava (b. 1951) is a Spanish architect-engineer known for sculptural, skeletal white structures such as the City of Arts and Sciences in Valencia and the Oculus transit hub in New York.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "calatrava",
+        "engineer"
+      ]
+    },
+    {
+      "id": "arch-071",
+      "text": "SANAA, founded by Kazuyo Sejima and Ryue Nishizawa, won the Pritzker Prize in 2010 for ethereal, light-filled works including the 21st Century Museum of Contemporary Art in Kanazawa.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "sanaa",
+        "japanese"
+      ]
+    },
+    {
+      "id": "arch-072",
+      "text": "Herzog & de Meuron, the Swiss practice founded by Jacques Herzog and Pierre de Meuron, designed Tate Modern's conversion of Bankside Power Station and the 'Bird's Nest' Beijing National Stadium.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "herzog-de-meuron",
+        "swiss"
+      ]
+    },
+    {
+      "id": "arch-073",
+      "text": "Daniel Libeskind (b. 1946) is a Polish-American deconstructivist architect known for the Jewish Museum Berlin and the master plan for the World Trade Center site.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "libeskind",
+        "deconstructivism"
+      ]
+    },
+    {
+      "id": "arch-074",
+      "text": "Glenn Murcutt (b. 1936) is an Australian architect, sole-practitioner Pritzker laureate, known for low-impact, climate-responsive houses such as the Magney House.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "murcutt",
+        "australian"
+      ]
+    },
+    {
+      "id": "arch-075",
+      "text": "Peter Zumthor (b. 1943) is a Swiss architect renowned for sensorial, materially rigorous works including the Therme Vals and the Bruder Klaus Field Chapel.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "zumthor",
+        "swiss"
+      ]
+    },
+    {
+      "id": "arch-076",
+      "text": "Robert Venturi (1925-2018) and Denise Scott Brown were leading postmodern theorists, authors of Complexity and Contradiction in Architecture (1966) and Learning from Las Vegas (1972).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "venturi",
+        "postmodern"
+      ]
+    },
+    {
+      "id": "arch-077",
+      "text": "Philip Johnson (1906-2005) was an American architect whose Glass House (1949) embodied International Style ideals, and who later co-designed the AT&T Building in postmodern style.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "johnson",
+        "american"
+      ]
+    },
+    {
+      "id": "arch-078",
+      "text": "Toyo Ito (b. 1941) is a Japanese architect known for the Sendai Mediatheque (2001) with its tube-like 'seaweed' columns of welded steel plate.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "ito",
+        "japanese"
+      ]
+    },
+    {
+      "id": "arch-079",
+      "text": "Shigeru Ban (b. 1957) is a Japanese architect notable for paper-tube emergency structures and the Centre Pompidou-Metz (2010) with its woven timber roof.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "ban",
+        "japanese"
+      ]
+    },
+    {
+      "id": "arch-080",
+      "text": "Eero Saarinen (1910-1961) was a Finnish-American architect who designed the TWA Flight Center at JFK Airport, the Gateway Arch in St. Louis, and Dulles International Airport's main terminal.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "saarinen",
+        "modernist"
+      ]
+    },
+    {
+      "id": "arch-081",
+      "text": "Walter Gropius (1883-1969) founded the Bauhaus and emigrated to the United States, where he co-founded The Architects Collaborative and shaped Harvard's Graduate School of Design.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "gropius",
+        "bauhaus"
+      ]
+    },
+    {
+      "id": "arch-082",
+      "text": "Adolf Loos (1870-1933) was an Austrian architect whose essay 'Ornament and Crime' (1908) argued against decorative architecture and prefigured modernist austerity.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "loos",
+        "modernist"
+      ]
+    },
+    {
+      "id": "arch-083",
+      "text": "Charles Rennie Mackintosh (1868-1928) was a Scottish architect of the Glasgow School, known for the Glasgow School of Art building and a personal idiom blending Art Nouveau with Japanese influences.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "mackintosh",
+        "art-nouveau"
+      ]
+    },
+    {
+      "id": "arch-084",
+      "text": "Otto Wagner (1841-1918) was an Austrian architect of the Vienna Secession, known for the Kirche am Steinhof and the Postal Savings Bank in Vienna.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "wagner",
+        "secession"
+      ]
+    },
+    {
+      "id": "arch-085",
+      "text": "Antoni Gaudí died after being struck by a tram in Barcelona in 1926; his Sagrada Família, then far from complete, has continued construction with private donations.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "gaudi",
+        "biography"
+      ]
+    },
+    {
+      "id": "arch-086",
+      "text": "Richard Rogers (1933-2021) was a British high-tech architect who co-designed the Centre Pompidou and designed the Lloyd's building, where services such as elevators and ducts are placed on the exterior.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "rogers",
+        "high-tech"
+      ]
+    },
+    {
+      "id": "arch-087",
+      "text": "Cesar Pelli (1926-2019) was an Argentine-American architect who designed the Petronas Twin Towers in Kuala Lumpur and the World Financial Center in New York.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "pelli",
+        "skyscraper"
+      ]
+    },
+    {
+      "id": "arch-088",
+      "text": "Skidmore, Owings & Merrill (SOM) is an American firm responsible for many supertall skyscrapers including Willis (Sears) Tower, One World Trade Center, and the Burj Khalifa (Adrian Smith partner-in-charge).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "som",
+        "skyscraper"
+      ]
+    },
+    {
+      "id": "arch-089",
+      "text": "Adrian Smith, while at SOM, was the design partner for the Burj Khalifa, the world's tallest building, completed in 2010.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "smith",
+        "burj-khalifa"
+      ]
+    },
+    {
+      "id": "arch-090",
+      "text": "Kengo Kuma (b. 1954) is a Japanese architect who designs with traditional materials such as wood and stone, exemplified by the Japan National Stadium for the 2020 Tokyo Olympics.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "kuma",
+        "japanese"
+      ]
+    },
+    {
+      "id": "arch-091",
+      "text": "MAD Architects, founded by Ma Yansong, is a Chinese practice known for biomorphic forms such as the Absolute World Towers in Mississauga, Canada.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "architect",
+        "mad",
+        "chinese"
+      ]
+    },
+    {
+      "id": "arch-092",
+      "text": "The Burj Khalifa in Dubai, completed in 2010, stands at 828 meters and 163 floors, making it the world's tallest building since its opening.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "burj-khalifa",
+        "skyscraper",
+        "dubai"
+      ]
+    },
+    {
+      "id": "arch-093",
+      "text": "The Burj Khalifa uses a bundled-tube structural system in reinforced concrete with a buttressed core, designed by SOM with Adrian Smith as design partner.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "burj-khalifa",
+        "structure"
+      ]
+    },
+    {
+      "id": "arch-094",
+      "text": "The Empire State Building in New York City was completed in 1931, stands 381 meters tall (443 meters including antenna), and was the tallest building in the world for 40 years.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "empire-state",
+        "new-york"
+      ]
+    },
+    {
+      "id": "arch-095",
+      "text": "The Empire State Building was designed by Shreve, Lamb and Harmon and built in just 410 days during the Great Depression.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "empire-state",
+        "construction"
+      ]
+    },
+    {
+      "id": "arch-096",
+      "text": "The Petronas Twin Towers in Kuala Lumpur, completed in 1998 and designed by Cesar Pelli, were the tallest buildings in the world from 1998 to 2004 at 451.9 meters and are connected by a sky bridge at the 41st-42nd floors.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "petronas",
+        "skyscraper"
+      ]
+    },
+    {
+      "id": "arch-097",
+      "text": "The Sagrada Família basilica in Barcelona, designed by Antoni Gaudí, has 18 planned spires representing the 12 Apostles, the four Evangelists, the Virgin Mary, and Jesus Christ.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "sagrada-familia",
+        "spires"
+      ]
+    },
+    {
+      "id": "arch-098",
+      "text": "The Sydney Opera House, designed by Danish architect Jørn Utzon and completed in 1973, is famous for its sail-like concrete shell roofs and was designated a UNESCO World Heritage Site in 2007.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "sydney-opera-house",
+        "unesco"
+      ]
+    },
+    {
+      "id": "arch-099",
+      "text": "The Sheikh Zayed Grand Mosque in Abu Dhabi, completed in 2007, can accommodate over 40,000 worshippers and contains the world's largest hand-knotted carpet at about 5,627 square meters.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "sheikh-zayed",
+        "mosque"
+      ]
+    },
+    {
+      "id": "arch-100",
+      "text": "Hagia Sophia in Istanbul, completed in 537 CE under Emperor Justinian I, was the world's largest enclosed space for nearly a thousand years and pioneered the use of pendentives to support a circular dome over a square plan.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "hagia-sophia",
+        "byzantine"
+      ]
+    },
+    {
+      "id": "arch-101",
+      "text": "The Taj Mahal at Agra, India, was commissioned in 1632 by Mughal emperor Shah Jahan as a mausoleum for his wife Mumtaz Mahal and was completed around 1653 in white marble inlaid with semi-precious stones.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "taj-mahal",
+        "mughal"
+      ]
+    },
+    {
+      "id": "arch-102",
+      "text": "The Taj Mahal's main dome rises about 73 meters above ground and is flanked by four minarets that lean slightly outward to protect the central tomb in case of earthquake.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "taj-mahal",
+        "details"
+      ]
+    },
+    {
+      "id": "arch-103",
+      "text": "The Roman Colosseum could be flooded for naval mock battles (naumachiae) and used a retractable awning system called the velarium operated by sailors.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "colosseum",
+        "roman"
+      ]
+    },
+    {
+      "id": "arch-104",
+      "text": "The Eiffel Tower in Paris, designed by Gustave Eiffel and completed for the 1889 World's Fair, is 330 meters tall (with antennas) and was the world's tallest structure for 41 years.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "eiffel",
+        "paris"
+      ]
+    },
+    {
+      "id": "arch-105",
+      "text": "The Statue of Liberty (1886), designed by Frédéric Auguste Bartholdi with internal iron framework by Gustave Eiffel, is 93 meters tall from ground to torch tip and is clad in 2.4 millimeter copper sheets.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "statue-liberty",
+        "new-york"
+      ]
+    },
+    {
+      "id": "arch-106",
+      "text": "The Great Wall of China is over 21,000 kilometers long including all branches, with major surviving sections built during the Ming Dynasty (1368-1644).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "great-wall",
+        "china"
+      ]
+    },
+    {
+      "id": "arch-107",
+      "text": "The Forbidden City in Beijing, built between 1406 and 1420, contains 980 surviving buildings on a 72-hectare site and served as the imperial palace for the Ming and Qing dynasties.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "forbidden-city",
+        "china"
+      ]
+    },
+    {
+      "id": "arch-108",
+      "text": "Machu Picchu in Peru, an Inca citadel built around 1450 at 2,430 meters above sea level, uses ashlar masonry whose stones are fitted without mortar so precisely that a knife blade cannot pass between them.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "machu-picchu",
+        "inca"
+      ]
+    },
+    {
+      "id": "arch-109",
+      "text": "Angkor Wat in Cambodia, built in the early 12th century by King Suryavarman II, is the largest religious monument in the world by land area, covering about 162.6 hectares.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "angkor-wat",
+        "cambodia"
+      ]
+    },
+    {
+      "id": "arch-110",
+      "text": "Stonehenge in Wiltshire, England, was built in stages between roughly 3000 and 1500 BCE, with its largest sarsen stones weighing up to 30 tons.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "stonehenge",
+        "neolithic"
+      ]
+    },
+    {
+      "id": "arch-111",
+      "text": "The Chrysler Building in New York (1930), designed by William Van Alen, is an icon of Art Deco and held the world's tallest title for 11 months until the Empire State Building.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "chrysler",
+        "art-deco"
+      ]
+    },
+    {
+      "id": "arch-112",
+      "text": "One World Trade Center in New York, completed in 2014, rises to a symbolic 1,776 feet (541.3 meters) commemorating the year of U.S. independence.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "one-wtc",
+        "new-york"
+      ]
+    },
+    {
+      "id": "arch-113",
+      "text": "The Shanghai Tower, completed in 2015 at 632 meters, was designed by Gensler with a twisted form that reduces wind loads by about 24 percent and was the world's second-tallest building at completion.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "shanghai-tower",
+        "supertall"
+      ]
+    },
+    {
+      "id": "arch-114",
+      "text": "The Lotte World Tower in Seoul, completed in 2017 at 555 meters, was the first South Korean supertall building and uses a tapered conical form.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "lotte",
+        "seoul"
+      ]
+    },
+    {
+      "id": "arch-115",
+      "text": "The Shard in London, designed by Renzo Piano and completed in 2012, is 309.6 meters tall and was the tallest building in the European Union at completion.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "shard",
+        "london"
+      ]
+    },
+    {
+      "id": "arch-116",
+      "text": "Saint Peter's Basilica in Vatican City, designed in part by Bramante, Michelangelo, Maderno, and Bernini, has a dome 42 meters in interior diameter, designed by Michelangelo and completed by Giacomo della Porta.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "st-peters",
+        "vatican"
+      ]
+    },
+    {
+      "id": "arch-117",
+      "text": "Westminster Abbey in London, founded in 960 and rebuilt in Gothic style from 1245 by Henry III, has been the coronation church of English and British monarchs since 1066.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "westminster-abbey",
+        "gothic"
+      ]
+    },
+    {
+      "id": "arch-118",
+      "text": "Notre-Dame de Paris suffered a major fire on April 15, 2019 that destroyed its spire and most of its roof; reconstruction returned it to public use on December 7, 2024.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "notre-dame",
+        "fire"
+      ]
+    },
+    {
+      "id": "arch-119",
+      "text": "Saint Basil's Cathedral on Red Square in Moscow, completed in 1561 under Ivan the Terrible, is famed for its colorful onion-domed exterior.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "st-basils",
+        "russia"
+      ]
+    },
+    {
+      "id": "arch-120",
+      "text": "The Acropolis of Athens contains the Parthenon, the Erechtheion, the Temple of Athena Nike, and the Propylaea on a hilltop sacred to the goddess Athena.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "acropolis",
+        "greek"
+      ]
+    },
+    {
+      "id": "arch-121",
+      "text": "Borobudur in Central Java, Indonesia, is a 9th-century Mahayana Buddhist temple consisting of nine stacked platforms topped by a central dome, decorated with 2,672 relief panels.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "borobudur",
+        "buddhist"
+      ]
+    },
+    {
+      "id": "arch-122",
+      "text": "The Potala Palace in Lhasa, Tibet, rises 13 stories and contains over 1,000 rooms, serving as the winter palace of the Dalai Lamas from 1649 to 1959.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "potala",
+        "tibet"
+      ]
+    },
+    {
+      "id": "arch-123",
+      "text": "Petra in Jordan, the Nabataean capital carved into rose-red sandstone cliffs, includes the famous Al-Khazneh ('Treasury') facade roughly 40 meters tall.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "petra",
+        "nabataean"
+      ]
+    },
+    {
+      "id": "arch-124",
+      "text": "Chichen Itza in Mexico's Yucatán Peninsula contains the Pyramid of Kukulcán, on which an equinox sun produces a serpent-shaped shadow descending the staircase.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "chichen-itza",
+        "maya"
+      ]
+    },
+    {
+      "id": "arch-125",
+      "text": "The Hagia Sophia served as a Greek Orthodox cathedral, then a Roman Catholic cathedral, then an Ottoman mosque, then a museum (1934), and was reconverted to a mosque in 2020.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "hagia-sophia",
+        "history"
+      ]
+    },
+    {
+      "id": "arch-126",
+      "text": "Brunelleschi's dome of Florence Cathedral spans 45.5 meters and rises 114.5 meters from ground to lantern, the largest brick dome ever built.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "florence-cathedral",
+        "dome"
+      ]
+    },
+    {
+      "id": "arch-127",
+      "text": "The Louvre Pyramid in Paris, designed by I. M. Pei and inaugurated in 1989, is a 21.6-meter-tall steel-and-glass pyramid serving as the museum's main entrance.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "louvre-pyramid",
+        "paris"
+      ]
+    },
+    {
+      "id": "arch-128",
+      "text": "The Sydney Harbour Bridge, opened in 1932, is a steel through-arch bridge with a span of 503 meters, built by Dorman Long of Middlesbrough.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "sydney-harbour",
+        "bridge"
+      ]
+    },
+    {
+      "id": "arch-129",
+      "text": "Tower Bridge in London, completed in 1894, is a combined bascule and suspension bridge with two towers in Gothic Revival style.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "tower-bridge",
+        "london"
+      ]
+    },
+    {
+      "id": "arch-130",
+      "text": "Golden Gate Bridge in San Francisco, opened in 1937, has a main span of 1,280 meters, was the longest suspension bridge in the world for 27 years, and is painted 'International Orange' for visibility in fog.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "golden-gate",
+        "bridge"
+      ]
+    },
+    {
+      "id": "arch-131",
+      "text": "The Akashi Kaikyō Bridge in Japan, opened in 1998, has the world's second-longest suspension span at 1,991 meters.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "akashi",
+        "bridge"
+      ]
+    },
+    {
+      "id": "arch-132",
+      "text": "The Millau Viaduct in southern France, designed by Norman Foster and Michel Virlogeux and opened in 2004, is a cable-stayed road bridge whose tallest mast reaches 343 meters above the Tarn valley.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "millau",
+        "viaduct"
+      ]
+    },
+    {
+      "id": "arch-133",
+      "text": "The Marina Bay Sands resort in Singapore, designed by Moshe Safdie and opened in 2010, features a 340-meter SkyPark cantilevering across three 55-story hotel towers.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "marina-bay-sands",
+        "safdie"
+      ]
+    },
+    {
+      "id": "arch-134",
+      "text": "The Habitat 67 housing complex in Montreal, designed by Moshe Safdie for Expo 67, is composed of 354 prefabricated concrete modules stacked in irregular configurations.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "habitat-67",
+        "safdie"
+      ]
+    },
+    {
+      "id": "arch-135",
+      "text": "The Pompidou Centre in Paris (Renzo Piano and Richard Rogers, 1977) places its mechanical and circulation systems on the exterior, freeing the interior for flexible museum and library use.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "pompidou",
+        "high-tech"
+      ]
+    },
+    {
+      "id": "arch-136",
+      "text": "The Reichstag building in Berlin, originally completed in 1894, was rebuilt by Norman Foster after German reunification with a glass dome above the parliamentary chamber, opened in 1999.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "reichstag",
+        "berlin"
+      ]
+    },
+    {
+      "id": "arch-137",
+      "text": "The CN Tower in Toronto, completed in 1976, was the world's tallest free-standing structure for 32 years at 553.3 meters.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "cn-tower",
+        "toronto"
+      ]
+    },
+    {
+      "id": "arch-138",
+      "text": "The Tokyo Skytree, completed in 2012 at 634 meters, is the tallest tower in the world and uses a tube-in-tube structure inspired by traditional Japanese pagoda design.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "skytree",
+        "tokyo"
+      ]
+    },
+    {
+      "id": "arch-139",
+      "text": "The Lloyd's of London building (Richard Rogers, 1986) was the first Grade I-listed building in the UK to be listed less than 30 years after construction.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "lloyds",
+        "high-tech"
+      ]
+    },
+    {
+      "id": "arch-140",
+      "text": "The Heydar Aliyev Center in Baku, Azerbaijan (Zaha Hadid, 2012), is celebrated for its continuous fluid form with no sharp angles in the public-facing facade.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "heydar-aliyev",
+        "hadid"
+      ]
+    },
+    {
+      "id": "arch-141",
+      "text": "The Walt Disney Concert Hall in Los Angeles (Frank Gehry, 2003) is clad in stainless steel panels and houses the Los Angeles Philharmonic.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "disney-hall",
+        "gehry"
+      ]
+    },
+    {
+      "id": "arch-142",
+      "text": "The Beijing National Stadium, nicknamed the 'Bird's Nest' (Herzog & de Meuron with Ai Weiwei, 2008), uses an interlocking steel exoskeleton that disguises its load-bearing structure.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "birds-nest",
+        "beijing"
+      ]
+    },
+    {
+      "id": "arch-143",
+      "text": "The Beijing National Aquatics Center, the 'Water Cube' (PTW + Arup, 2008), uses an ETFE pillow facade based on the Weaire-Phelan foam structure.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "water-cube",
+        "beijing"
+      ]
+    },
+    {
+      "id": "arch-144",
+      "text": "Kuala Lumpur's Merdeka 118, completed in 2023 at 678.9 meters, is the world's second-tallest building.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "merdeka",
+        "kuala-lumpur"
+      ]
+    },
+    {
+      "id": "arch-145",
+      "text": "The Forth Bridge in Scotland, opened in 1890, is a cantilever railway bridge whose three diamond-shaped cantilever towers rise 110 meters above the Firth of Forth.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "forth-bridge",
+        "scotland"
+      ]
+    },
+    {
+      "id": "arch-146",
+      "text": "Brooklyn Bridge in New York, opened in 1883, was the first steel-wire suspension bridge and was the world's longest suspension span (486 meters) at the time.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "brooklyn-bridge",
+        "suspension"
+      ]
+    },
+    {
+      "id": "arch-147",
+      "text": "The Three Gorges Dam on the Yangtze River, completed in 2012, is the world's largest power station by installed capacity at 22,500 megawatts.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "three-gorges",
+        "dam"
+      ]
+    },
+    {
+      "id": "arch-148",
+      "text": "Hoover Dam on the Colorado River, completed in 1936, is a concrete arch-gravity dam 221 meters tall holding back Lake Mead.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "hoover-dam",
+        "colorado"
+      ]
+    },
+    {
+      "id": "arch-149",
+      "text": "The Channel Tunnel ('Chunnel') connecting England and France opened in 1994, has three parallel tubes, and runs 50.5 kilometers, with 37.9 kilometers under the English Channel.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "channel-tunnel",
+        "rail"
+      ]
+    },
+    {
+      "id": "arch-150",
+      "text": "The Burj Al Arab in Dubai, completed in 1999 by Tom Wright of Atkins, is a 321-meter sail-shaped luxury hotel built on an artificial island.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "burj-al-arab",
+        "dubai"
+      ]
+    },
+    {
+      "id": "arch-151",
+      "text": "The Capital Gate tower in Abu Dhabi (RMJM, 2011) leans 18 degrees westward and was certified by Guinness as 'the world's furthest leaning man-made tower.'",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "famous-building",
+        "capital-gate",
+        "abu-dhabi"
+      ]
+    },
+    {
+      "id": "arch-152",
+      "text": "Load-bearing wall systems carry vertical loads through the wall material itself, characteristic of masonry buildings before steel and reinforced concrete frames.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "load-bearing",
+        "wall"
+      ]
+    },
+    {
+      "id": "arch-153",
+      "text": "Post-and-lintel construction uses vertical posts to support a horizontal lintel, the simplest trabeated system and the basis of Greek temple architecture.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "post-lintel",
+        "trabeated"
+      ]
+    },
+    {
+      "id": "arch-154",
+      "text": "The arch transfers loads through compression along its curve to abutments, allowing larger openings than post-and-lintel without tensile-strong materials.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "arch",
+        "compression"
+      ]
+    },
+    {
+      "id": "arch-155",
+      "text": "A semicircular (Roman) arch generates significant horizontal thrust at its springing line that must be resisted by buttressing, abutments, or counter-arches.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "arch",
+        "roman"
+      ]
+    },
+    {
+      "id": "arch-156",
+      "text": "A pointed (Gothic) arch reduces lateral thrust compared to a semicircular arch of equal span and rise, enabling thinner walls and larger windows.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "arch",
+        "gothic"
+      ]
+    },
+    {
+      "id": "arch-157",
+      "text": "A barrel vault is a continuous semicircular vault essentially equivalent to an extruded arch, characteristic of Romanesque churches.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "vault",
+        "barrel"
+      ]
+    },
+    {
+      "id": "arch-158",
+      "text": "A groin vault is formed by the intersection of two barrel vaults at right angles, concentrating loads at four corner piers.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "vault",
+        "groin"
+      ]
+    },
+    {
+      "id": "arch-159",
+      "text": "A ribbed vault uses stone ribs as primary structural members infilled with thinner web panels, allowing variable bay shapes and characterizing Gothic construction.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "vault",
+        "ribbed"
+      ]
+    },
+    {
+      "id": "arch-160",
+      "text": "A flying buttress is an exterior arch that transfers lateral thrust from a vault over an aisle to a freestanding pier, allowing thinner walls and clerestory windows.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "buttress",
+        "gothic"
+      ]
+    },
+    {
+      "id": "arch-161",
+      "text": "A truss is a triangulated assembly of straight members carrying loads primarily in axial tension or compression, used in roof and bridge structures.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "truss",
+        "structural"
+      ]
+    },
+    {
+      "id": "arch-162",
+      "text": "Common bridge truss types include Pratt, Howe, Warren, K-truss, and Bowstring, differing in the orientation of diagonal members.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "truss",
+        "bridge"
+      ]
+    },
+    {
+      "id": "arch-163",
+      "text": "A space frame is a three-dimensional truss in which members form geometric patterns such as octet-truss, providing high stiffness with low weight.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "space-frame",
+        "structural"
+      ]
+    },
+    {
+      "id": "arch-164",
+      "text": "Skeleton-frame (rigid frame) structures resist gravity and lateral loads through moment-connected beams and columns of steel or reinforced concrete.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "frame",
+        "structural"
+      ]
+    },
+    {
+      "id": "arch-165",
+      "text": "Braced frames resist lateral loads using diagonal bracing such as X-bracing, K-bracing, or chevron bracing, more efficiently than moment frames.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "frame",
+        "braced"
+      ]
+    },
+    {
+      "id": "arch-166",
+      "text": "Shear walls are vertical structural panels resisting in-plane lateral loads from wind or earthquakes, typically of reinforced concrete or masonry.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "shear-wall",
+        "lateral"
+      ]
+    },
+    {
+      "id": "arch-167",
+      "text": "A core-and-outrigger system in tall buildings ties a central core to perimeter mega-columns through stiff outrigger trusses, increasing overturning resistance.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "outrigger",
+        "tall-building"
+      ]
+    },
+    {
+      "id": "arch-168",
+      "text": "Tube structures, pioneered by Fazlur Rahman Khan, treat a building's exterior as a perforated tube, used in the John Hancock Center, Sears (Willis) Tower (bundled tube), and the World Trade Center.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "tube",
+        "khan"
+      ]
+    },
+    {
+      "id": "arch-169",
+      "text": "Bundled tube structures, used in the Sears (Willis) Tower, group multiple tubes that step in at different heights to reduce wind loads.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "bundled-tube",
+        "willis"
+      ]
+    },
+    {
+      "id": "arch-170",
+      "text": "A diagrid system uses diagonally intersecting structural members on the building exterior, eliminating the need for many vertical columns, exemplified by 30 St Mary Axe ('the Gherkin').",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "diagrid",
+        "gherkin"
+      ]
+    },
+    {
+      "id": "arch-171",
+      "text": "Shell structures resist loads through membrane action in their curved surface, like reinforced-concrete hyperbolic paraboloids and the shells of the Sydney Opera House.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "shell",
+        "structural"
+      ]
+    },
+    {
+      "id": "arch-172",
+      "text": "Tensile (membrane) structures support loads in pure tension through fabric or cables, used in stadium roofs and the Munich Olympic Stadium (Frei Otto, 1972).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "tensile",
+        "fabric"
+      ]
+    },
+    {
+      "id": "arch-173",
+      "text": "Cable-stayed bridges support the deck via cables anchored to one or more towers, common in spans between 200 and 1,000 meters.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "cable-stayed",
+        "bridge"
+      ]
+    },
+    {
+      "id": "arch-174",
+      "text": "Suspension bridges use main cables draped over towers and anchored at the ends, with vertical hangers supporting the deck, suitable for the longest spans.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "suspension",
+        "bridge"
+      ]
+    },
+    {
+      "id": "arch-175",
+      "text": "A geodesic dome is a partial sphere composed of triangular elements that distribute stress evenly, popularized by R. Buckminster Fuller.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "geodesic",
+        "fuller"
+      ]
+    },
+    {
+      "id": "arch-176",
+      "text": "A pneumatic structure uses internal air pressure to support a fabric envelope, exemplified by inflatable stadium roofs and the U.S. Pavilion at Expo 70 (David Geiger).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "pneumatic",
+        "structural"
+      ]
+    },
+    {
+      "id": "arch-177",
+      "text": "Pile foundations transfer building loads through weak soils to deeper strong layers via end bearing, friction, or both.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "foundation",
+        "pile"
+      ]
+    },
+    {
+      "id": "arch-178",
+      "text": "Mat (raft) foundations spread loads over a large continuous slab, used where soil bearing is poor or for very heavy structures.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "foundation",
+        "mat"
+      ]
+    },
+    {
+      "id": "arch-179",
+      "text": "Caissons are large, deep foundation elements typically excavated and concreted in place, used for bridge piers and tall buildings.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "foundation",
+        "caisson"
+      ]
+    },
+    {
+      "id": "arch-180",
+      "text": "Base isolation decouples a building from ground motion using elastomeric or sliding bearings, reducing seismic forces transmitted to the structure.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "seismic",
+        "base-isolation"
+      ]
+    },
+    {
+      "id": "arch-181",
+      "text": "Tuned mass dampers, such as the 660-ton steel sphere in Taipei 101, reduce wind- and earthquake-induced sway by oscillating out of phase with the structure.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "structure",
+        "damper",
+        "taipei-101"
+      ]
+    },
+    {
+      "id": "arch-182",
+      "text": "Ordinary Portland cement (OPC) is produced by grinding clinker (calcined limestone and clay) with about 5 percent gypsum to control setting time.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "cement",
+        "portland"
+      ]
+    },
+    {
+      "id": "arch-183",
+      "text": "Concrete is a composite of cement paste binding aggregates (sand and gravel), with water-cement ratio governing strength and durability.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "concrete",
+        "composite"
+      ]
+    },
+    {
+      "id": "arch-184",
+      "text": "Reinforced concrete combines compressive concrete with embedded steel reinforcement (rebar) that resists tensile and shear stresses.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "concrete",
+        "reinforced"
+      ]
+    },
+    {
+      "id": "arch-185",
+      "text": "Prestressed concrete introduces internal compressive stresses by tensioning steel tendons before (pre-tensioned) or after (post-tensioned) concrete placement, allowing thinner and longer-spanning members.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "concrete",
+        "prestressed"
+      ]
+    },
+    {
+      "id": "arch-186",
+      "text": "Compressive strength of structural concrete typically ranges from 20 MPa for ordinary mixes to over 100 MPa for ultra-high-performance concrete (UHPC).",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "concrete",
+        "strength"
+      ]
+    },
+    {
+      "id": "arch-187",
+      "text": "The water-cement (w/c) ratio strongly controls concrete strength: lower w/c yields higher strength but reduces workability.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "concrete",
+        "wc-ratio"
+      ]
+    },
+    {
+      "id": "arch-188",
+      "text": "Fly ash, ground granulated blast-furnace slag (GGBS), and silica fume are common supplementary cementitious materials that reduce embodied carbon and improve durability.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "concrete",
+        "scm"
+      ]
+    },
+    {
+      "id": "arch-189",
+      "text": "Carbon steel structural shapes are designated by ASTM grades such as A36 (yield strength 250 MPa) and A992 for wide-flange sections (yield 345 MPa).",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "steel",
+        "grades"
+      ]
+    },
+    {
+      "id": "arch-190",
+      "text": "Reinforcing steel grades in the U.S. include Grade 60 (yield 414 MPa) and Grade 75 (yield 517 MPa).",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "steel",
+        "rebar"
+      ]
+    },
+    {
+      "id": "arch-191",
+      "text": "Stainless steel contains at least 10.5 percent chromium, forming a passive chromium-oxide layer that resists corrosion.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "steel",
+        "stainless"
+      ]
+    },
+    {
+      "id": "arch-192",
+      "text": "Weathering steel (e.g., COR-TEN) forms a stable rust-like patina that reduces the need for painting in exposed structures.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "steel",
+        "cor-ten"
+      ]
+    },
+    {
+      "id": "arch-193",
+      "text": "Glulam (glued laminated timber) is an engineered wood product made by bonding multiple layers of dimensional lumber with structural adhesives, used for long-span beams and arches.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "timber",
+        "glulam"
+      ]
+    },
+    {
+      "id": "arch-194",
+      "text": "Cross-laminated timber (CLT) consists of layers of lumber stacked at right angles and bonded with structural adhesive, enabling tall mass-timber buildings such as Mjøstårnet (Norway, 85.4 meters).",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "timber",
+        "clt"
+      ]
+    },
+    {
+      "id": "arch-195",
+      "text": "Laminated veneer lumber (LVL) is made from thin wood veneers bonded under heat and pressure with grain parallel, providing high uniform strength.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "timber",
+        "lvl"
+      ]
+    },
+    {
+      "id": "arch-196",
+      "text": "Mass timber refers collectively to engineered wood products (CLT, glulam, NLT, DLT) used for primary structural systems in mid-rise and tall wood buildings.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "timber",
+        "mass-timber"
+      ]
+    },
+    {
+      "id": "arch-197",
+      "text": "Brick masonry units in the U.S. typically have nominal dimensions of 4 x 2 2/3 x 8 inches (modular size), bonded by mortar in patterns such as running, English, or Flemish bond.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "masonry",
+        "brick"
+      ]
+    },
+    {
+      "id": "arch-198",
+      "text": "Concrete masonry units (CMUs) are typically 8 x 8 x 16 inches nominally and are reinforced with vertical rebar and grouted cells in load-bearing walls.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "masonry",
+        "cmu"
+      ]
+    },
+    {
+      "id": "arch-199",
+      "text": "Mortar types in U.S. masonry are designated M, S, N, O, and K in decreasing compressive strength, chosen by exposure and structural demand.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "masonry",
+        "mortar"
+      ]
+    },
+    {
+      "id": "arch-200",
+      "text": "A glass curtain wall is a non-load-bearing exterior cladding system suspended from the building's structural frame, typically with extruded aluminum mullions and infill of glazing or panels.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "curtain-wall",
+        "facade"
+      ]
+    },
+    {
+      "id": "arch-201",
+      "text": "Insulating glass units (IGUs) consist of two or more panes separated by a sealed air or argon-filled gap to reduce heat transfer.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "glass",
+        "igu"
+      ]
+    },
+    {
+      "id": "arch-202",
+      "text": "Low-emissivity (low-e) coatings on glass reflect long-wave infrared radiation while transmitting visible light, improving window thermal performance.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "glass",
+        "low-e"
+      ]
+    },
+    {
+      "id": "arch-203",
+      "text": "Aluminum extrusions used in curtain walls and storefronts are typically alloy 6063-T5 or 6061-T6, balancing extrudability with mechanical strength.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "aluminum",
+        "extrusion"
+      ]
+    },
+    {
+      "id": "arch-204",
+      "text": "ETFE (ethylene tetrafluoroethylene) is a transparent, lightweight fluoropolymer film used in pneumatic cushion roofs such as the Beijing Water Cube and the Eden Project biomes.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "etfe",
+        "membrane"
+      ]
+    },
+    {
+      "id": "arch-205",
+      "text": "Gypsum wallboard ('drywall') consists of a gypsum core sandwiched between paper facings; Type X provides enhanced fire resistance through additives such as glass fibers.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "gypsum",
+        "wallboard"
+      ]
+    },
+    {
+      "id": "arch-206",
+      "text": "Insulation R-value measures resistance to heat flow per unit thickness; common materials include fiberglass batts (~R-3 per inch) and closed-cell spray polyurethane foam (~R-6 to R-7 per inch).",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "insulation",
+        "r-value"
+      ]
+    },
+    {
+      "id": "arch-207",
+      "text": "Spray-applied fireproofing is used to protect structural steel by delaying temperature rise during a fire, preserving load capacity for evacuation and firefighting.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "fireproofing",
+        "steel"
+      ]
+    },
+    {
+      "id": "arch-208",
+      "text": "Engineered wood I-joists use OSB or plywood webs and lumber or LVL flanges to provide long, light, dimensionally stable floor joists.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "wood",
+        "i-joist"
+      ]
+    },
+    {
+      "id": "arch-209",
+      "text": "OSB (oriented strand board) is a structural panel made of compressed wood strands bonded with adhesives, often substituted for plywood as sheathing.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "wood",
+        "osb"
+      ]
+    },
+    {
+      "id": "arch-210",
+      "text": "Asphalt shingles are the most common residential roofing in North America, consisting of a fiberglass mat saturated with asphalt and topped with mineral granules.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "roofing",
+        "asphalt"
+      ]
+    },
+    {
+      "id": "arch-211",
+      "text": "Standing seam metal roofing uses interlocking vertical seams above the plane of the panel, providing a watertight, long-lived roof for metal-clad buildings.",
+      "confidence": 0.95,
+      "tags": [
+        "architecture",
+        "material",
+        "roofing",
+        "metal"
+      ]
+    },
+    {
+      "id": "arch-212",
+      "text": "The International Building Code (IBC), published by the International Code Council, is adopted by reference in most U.S. jurisdictions and updated on a three-year cycle.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "ibc"
+      ]
+    },
+    {
+      "id": "arch-213",
+      "text": "IBC occupancy classifications include A (assembly), B (business), E (educational), F (factory), H (high-hazard), I (institutional), M (mercantile), R (residential), S (storage), and U (utility).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "occupancy"
+      ]
+    },
+    {
+      "id": "arch-214",
+      "text": "IBC construction types I through V range from non-combustible (Types I and II) to combustible (Types III, IV, and V) materials, governing allowable height and area.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "construction-type"
+      ]
+    },
+    {
+      "id": "arch-215",
+      "text": "Type IV-HT 'heavy timber' construction historically required minimum dimensions for exposed wood members; the 2021 IBC introduced Types IV-A, IV-B, and IV-C for tall mass-timber buildings up to 18 stories.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "mass-timber"
+      ]
+    },
+    {
+      "id": "arch-216",
+      "text": "Means of egress in the IBC requires at least two independent exits for most spaces, with travel distance limits and minimum corridor widths based on occupant load.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "egress"
+      ]
+    },
+    {
+      "id": "arch-217",
+      "text": "The Americans with Disabilities Act (ADA), enacted in 1990, requires accessible design in places of public accommodation; the ADA Standards for Accessible Design (2010) prescribe technical requirements.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "ada"
+      ]
+    },
+    {
+      "id": "arch-218",
+      "text": "ADA accessible routes generally require a minimum 36-inch (915 mm) clear width and 48-inch (1,220 mm) at passing spaces.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "ada-route"
+      ]
+    },
+    {
+      "id": "arch-219",
+      "text": "ADA ramp slopes may not exceed 1:12 (8.33 percent), with cross slope no greater than 1:48 and 5-foot (1,525 mm) level landings at top, bottom, and at changes in direction.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "ramp"
+      ]
+    },
+    {
+      "id": "arch-220",
+      "text": "ADA door clear opening width must be at least 32 inches (815 mm) measured between the face of the door at 90 degrees open and the stop.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "door"
+      ]
+    },
+    {
+      "id": "arch-221",
+      "text": "Accessible toilet stalls under the ADA require minimum dimensions of 60 by 56 inches (1,525 by 1,420 mm) for wall-hung water closets and grab bars on the side and rear walls.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "code",
+        "toilet"
+      ]
+    },
+    {
+      "id": "arch-222",
+      "text": "Fire-resistance ratings express the time (in hours) a building element resists a standard fire (ASTM E119), with common ratings of 1, 2, 3, and 4 hours for structural members and assemblies.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "fire",
+        "rating"
+      ]
+    },
+    {
+      "id": "arch-223",
+      "text": "Fire separation walls and barriers are rated to limit fire spread between occupancies or compartments and must be supported by structural elements with at least equal rating.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "fire",
+        "separation"
+      ]
+    },
+    {
+      "id": "arch-224",
+      "text": "NFPA 13 governs the design and installation of automatic sprinkler systems for buildings; it categorizes occupancies as light, ordinary, or extra hazard based on combustible loading.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "fire",
+        "sprinkler"
+      ]
+    },
+    {
+      "id": "arch-225",
+      "text": "Standpipe systems (NFPA 14) provide water supply for firefighter hose connections in buildings, classified as Class I, II, or III by intended use.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "fire",
+        "standpipe"
+      ]
+    },
+    {
+      "id": "arch-226",
+      "text": "Smoke control systems in high-rise buildings use stair pressurization and zoned smoke evacuation to maintain tenable conditions on egress routes.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "fire",
+        "smoke-control"
+      ]
+    },
+    {
+      "id": "arch-227",
+      "text": "Seismic design in the U.S. follows ASCE 7 and the IBC, classifying sites by Seismic Design Category (SDC) A through F based on ground motion and risk category.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "seismic",
+        "asce7"
+      ]
+    },
+    {
+      "id": "arch-228",
+      "text": "Seismic design typically uses a response spectrum analysis or equivalent lateral force procedure to size members for forces reduced by a response modification coefficient (R).",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "seismic",
+        "design"
+      ]
+    },
+    {
+      "id": "arch-229",
+      "text": "Wind loads in the U.S. follow ASCE 7, using basic wind speeds mapped by region and importance, applied as static-equivalent pressures on building surfaces.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "wind",
+        "asce7"
+      ]
+    },
+    {
+      "id": "arch-230",
+      "text": "Snow loads on roofs are determined per ASCE 7 from ground snow load, exposure, thermal factor, importance, and roof slope, with drift surcharges where applicable.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "snow",
+        "load"
+      ]
+    },
+    {
+      "id": "arch-231",
+      "text": "Energy codes in the U.S. include ASHRAE 90.1 (commercial) and the IECC (residential and commercial), governing envelope, lighting, and mechanical efficiency.",
+      "confidence": 0.94,
+      "tags": [
+        "architecture",
+        "code",
+        "energy",
+        "code"
+      ]
+    },
+    {
+      "id": "arch-232",
+      "text": "LEED (Leadership in Energy and Environmental Design), administered by the U.S. Green Building Council, certifies buildings at Certified, Silver, Gold, and Platinum levels based on credit points.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "leed",
+        "certification"
+      ]
+    },
+    {
+      "id": "arch-233",
+      "text": "LEED v4.1 categories include Integrative Process, Location and Transportation, Sustainable Sites, Water Efficiency, Energy and Atmosphere, Materials and Resources, Indoor Environmental Quality, Innovation, and Regional Priority.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "leed",
+        "categories"
+      ]
+    },
+    {
+      "id": "arch-234",
+      "text": "BREEAM (Building Research Establishment Environmental Assessment Method), launched in the UK in 1990, was the first widely used green-building rating system.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "breeam",
+        "uk"
+      ]
+    },
+    {
+      "id": "arch-235",
+      "text": "The Living Building Challenge requires net-positive energy and water and uses a strict 'Red List' of prohibited materials, certified after 12 months of measured performance.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "lbc",
+        "certification"
+      ]
+    },
+    {
+      "id": "arch-236",
+      "text": "WELL Building Standard focuses on occupant health across categories including air, water, nourishment, light, fitness, comfort, and mind.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "well",
+        "health"
+      ]
+    },
+    {
+      "id": "arch-237",
+      "text": "Passive House (Passivhaus) is a rigorous voluntary standard requiring annual heating and cooling demand below 15 kWh/m²/year and airtightness below 0.6 ACH at 50 Pa.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "passive-house",
+        "energy"
+      ]
+    },
+    {
+      "id": "arch-238",
+      "text": "Net-zero energy buildings produce as much energy on-site annually as they consume, typically via photovoltaics combined with high-efficiency envelope and systems.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "net-zero",
+        "energy"
+      ]
+    },
+    {
+      "id": "arch-239",
+      "text": "Embodied carbon refers to greenhouse-gas emissions associated with material extraction, manufacture, transport, construction, maintenance, and end-of-life of a building, measured in kgCO₂e.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "embodied-carbon",
+        "lca"
+      ]
+    },
+    {
+      "id": "arch-240",
+      "text": "Operational carbon is the greenhouse-gas emissions from a building's energy use during its operating life, often dominated by heating, cooling, and lighting.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "operational-carbon",
+        "energy"
+      ]
+    },
+    {
+      "id": "arch-241",
+      "text": "Whole Building Life Cycle Assessment (WBLCA) quantifies environmental impact across raw material extraction (A1-A3), construction (A4-A5), use (B), and end-of-life (C) stages.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "lca",
+        "stage"
+      ]
+    },
+    {
+      "id": "arch-242",
+      "text": "The 2030 Challenge calls for new buildings to be carbon-neutral by 2030 through energy efficiency, electrification, and renewable supply.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "2030-challenge",
+        "policy"
+      ]
+    },
+    {
+      "id": "arch-243",
+      "text": "Cool roofs use highly reflective surfaces (high solar reflectance index) to reduce heat gain and the urban heat-island effect.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "cool-roof",
+        "uhi"
+      ]
+    },
+    {
+      "id": "arch-244",
+      "text": "Green roofs (extensive or intensive) provide stormwater retention, building insulation, biodiversity habitat, and amenity space.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "green-roof",
+        "stormwater"
+      ]
+    },
+    {
+      "id": "arch-245",
+      "text": "Daylighting strategies include light shelves, clerestory windows, atria, and tubular daylight devices to reduce dependence on electric lighting.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "daylight",
+        "design"
+      ]
+    },
+    {
+      "id": "arch-246",
+      "text": "Natural ventilation uses stack effect or cross-ventilation driven by buoyancy and wind to maintain comfort without mechanical cooling, suited to moderate climates.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "ventilation",
+        "passive"
+      ]
+    },
+    {
+      "id": "arch-247",
+      "text": "Passive solar design orients buildings, sizes apertures, and uses thermal mass to capture and store winter solar gains while shading summer sun.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "passive-solar",
+        "design"
+      ]
+    },
+    {
+      "id": "arch-248",
+      "text": "Trombe walls are south-facing thermal-mass walls behind glass that absorb solar radiation during the day and re-radiate to interiors at night.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "passive-solar",
+        "trombe"
+      ]
+    },
+    {
+      "id": "arch-249",
+      "text": "Greywater systems reuse water from sinks, showers, and laundry for non-potable uses such as toilet flushing and irrigation, subject to local code.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "water",
+        "greywater"
+      ]
+    },
+    {
+      "id": "arch-250",
+      "text": "Rainwater harvesting captures roof runoff into cisterns for irrigation, toilet flushing, or, with treatment, potable use.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "water",
+        "rainwater"
+      ]
+    },
+    {
+      "id": "arch-251",
+      "text": "Biophilic patterns codified by Kellert and Browning include visual connection with nature, dynamic and diffuse light, presence of water, and biomorphic forms.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "sustainability",
+        "biophilic",
+        "patterns"
+      ]
+    },
+    {
+      "id": "arch-252",
+      "text": "HVAC stands for heating, ventilation, and air conditioning, the systems that maintain thermal comfort and indoor air quality in buildings.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "mep",
+        "hvac"
+      ]
+    },
+    {
+      "id": "arch-253",
+      "text": "A typical commercial HVAC system uses a chilled-water plant with chillers, cooling towers, primary and secondary pumps, and air-handling units distributing conditioned air through ductwork.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "chilled-water"
+      ]
+    },
+    {
+      "id": "arch-254",
+      "text": "VAV (variable air volume) systems modulate the supply airflow to each zone to meet load while maintaining a constant supply-air temperature.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "vav"
+      ]
+    },
+    {
+      "id": "arch-255",
+      "text": "VRF (variable refrigerant flow) systems use a single condensing unit serving multiple indoor evaporators with refrigerant piping and electronic expansion valves.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "vrf"
+      ]
+    },
+    {
+      "id": "arch-256",
+      "text": "Heat pumps move heat from a low-temperature source to a higher-temperature sink using a vapor-compression cycle and provide both heating and cooling.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "heat-pump"
+      ]
+    },
+    {
+      "id": "arch-257",
+      "text": "Refrigerants are classified by GWP (global warming potential) and ODP (ozone-depleting potential); R-410A is being phased down in favor of lower-GWP options such as R-32 and R-454B.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "refrigerant"
+      ]
+    },
+    {
+      "id": "arch-258",
+      "text": "MERV (Minimum Efficiency Reporting Value) rates particulate filtration efficiency from MERV 1 to 16, with MERV 13+ commonly recommended for IAQ.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "filtration"
+      ]
+    },
+    {
+      "id": "arch-259",
+      "text": "Demand-controlled ventilation (DCV) modulates outside-air intake based on occupancy sensed via CO₂ concentration to save energy while maintaining IAQ.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "hvac",
+        "dcv"
+      ]
+    },
+    {
+      "id": "arch-260",
+      "text": "Domestic plumbing systems include potable water supply, sanitary waste, vent, and storm drainage, with code-mandated separation between potable and non-potable systems.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "mep",
+        "plumbing"
+      ]
+    },
+    {
+      "id": "arch-261",
+      "text": "Backflow prevention devices (e.g., RPZ, double-check valves, atmospheric vacuum breakers) protect potable water systems from contamination by cross-connections.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "plumbing",
+        "backflow"
+      ]
+    },
+    {
+      "id": "arch-262",
+      "text": "Vent piping in plumbing systems equalizes pressure to keep trap seals from being siphoned and to allow proper drainage.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "plumbing",
+        "vent"
+      ]
+    },
+    {
+      "id": "arch-263",
+      "text": "Common pipe materials in U.S. plumbing include copper (Type L, M), PEX cross-linked polyethylene, CPVC, PVC for drain-waste-vent, and cast iron for sanitary stacks.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "plumbing",
+        "materials"
+      ]
+    },
+    {
+      "id": "arch-264",
+      "text": "Sprinkler heads activate when a fusible link or glass bulb breaks at a temperature typically between 57 °C and 141 °C, releasing water on the fire below.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "fire",
+        "sprinkler-head"
+      ]
+    },
+    {
+      "id": "arch-265",
+      "text": "Electrical service for buildings in North America is typically 120/240 V single-phase residential and 208Y/120 V or 480Y/277 V three-phase commercial.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "mep",
+        "electrical"
+      ]
+    },
+    {
+      "id": "arch-266",
+      "text": "Conductors are sized using ampacity tables (NEC Article 310) considering insulation type, conduit fill, and ambient temperature corrections.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "electrical",
+        "ampacity"
+      ]
+    },
+    {
+      "id": "arch-267",
+      "text": "Ground-fault circuit interrupters (GFCIs) detect imbalance between hot and neutral currents and trip within milliseconds to protect against electric shock in wet locations.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "electrical",
+        "gfci"
+      ]
+    },
+    {
+      "id": "arch-268",
+      "text": "Arc-fault circuit interrupters (AFCIs) detect dangerous electrical arcs from damaged wiring and are required by NEC in most residential branch circuits.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "electrical",
+        "afci"
+      ]
+    },
+    {
+      "id": "arch-269",
+      "text": "Building automation systems (BAS) integrate HVAC, lighting, and other systems via protocols such as BACnet, Modbus, and KNX for centralized monitoring and control.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "mep",
+        "bas"
+      ]
+    },
+    {
+      "id": "arch-270",
+      "text": "Zoning codes regulate land use, density, height, setbacks, parking, and bulk to separate incompatible uses and shape urban form.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "zoning"
+      ]
+    },
+    {
+      "id": "arch-271",
+      "text": "Form-based codes regulate the physical form of buildings and public realm rather than land use, often using 'transect zones' from rural to urban core.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "form-based"
+      ]
+    },
+    {
+      "id": "arch-272",
+      "text": "Transit-oriented development (TOD) concentrates mixed-use, walkable density within roughly half a mile of high-quality transit stations.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "tod"
+      ]
+    },
+    {
+      "id": "arch-273",
+      "text": "The 15-minute city, popularized by Carlos Moreno, organizes urban areas so that residents can meet most daily needs within a 15-minute walk or bike ride from home.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "15-minute"
+      ]
+    },
+    {
+      "id": "arch-274",
+      "text": "Walkability is commonly assessed with metrics such as Walk Score, intersection density, and the presence of safe sidewalks, mixed uses, and active street frontages.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "walkability"
+      ]
+    },
+    {
+      "id": "arch-275",
+      "text": "Complete Streets policies require that streets be designed for safe use by pedestrians, cyclists, transit users, and motorists of all ages and abilities.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "complete-streets"
+      ]
+    },
+    {
+      "id": "arch-276",
+      "text": "Floor area ratio (FAR) is the ratio of a building's gross floor area to the area of its site, a key zoning control on density.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "far"
+      ]
+    },
+    {
+      "id": "arch-277",
+      "text": "New Urbanism, advanced by the Congress for the New Urbanism (1993), promotes walkable neighborhoods, mixed uses, and traditional town-planning patterns.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "new-urbanism"
+      ]
+    },
+    {
+      "id": "arch-278",
+      "text": "Smart growth principles include compact building design, mixed land uses, transportation choices, and preservation of open space and farmland.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "smart-growth"
+      ]
+    },
+    {
+      "id": "arch-279",
+      "text": "Stormwater best management practices (BMPs) include bioswales, rain gardens, permeable pavement, and detention basins to reduce runoff peaks and improve water quality.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "stormwater"
+      ]
+    },
+    {
+      "id": "arch-280",
+      "text": "Heat-island effect describes elevated urban temperatures caused by absorbed solar radiation in dark surfaces, reduced vegetation, and waste heat from buildings and vehicles.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "uhi"
+      ]
+    },
+    {
+      "id": "arch-281",
+      "text": "Mixed-use zoning combines residential, commercial, and sometimes industrial uses within the same district or building to support walkability and reduce vehicle trips.",
+      "confidence": 0.93,
+      "tags": [
+        "architecture",
+        "urban",
+        "mixed-use"
+      ]
+    },
+    {
+      "id": "arch-282",
+      "text": "Adobe construction uses sun-dried earth bricks and is one of the oldest building methods, well suited to hot, dry climates.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-283",
+      "text": "Rammed earth construction compacts moist subsoil between formwork in layers to form load-bearing walls with high thermal mass.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-284",
+      "text": "Cob is a monolithic earthen wall mixture of clay, sand, straw, and water built up by hand, common in vernacular British and American architecture.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-285",
+      "text": "Bamboo, with high tensile strength and rapid growth, is used as a primary structural material in tropical regions and in works by architects such as Simón Vélez.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-286",
+      "text": "The yurt (ger) is a portable, round tent of felt over a wooden lattice frame, the traditional dwelling of Central Asian steppe peoples.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-287",
+      "text": "Igloos are dome-shaped winter shelters built from blocks of compacted snow, used historically by Inuit hunters in the central Canadian Arctic.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-288",
+      "text": "Tipis are conical tents of stretched hides over wooden poles, traditional to many Plains Indigenous peoples in North America.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-289",
+      "text": "Stilt houses (palafitos) on water or unstable ground are common across Southeast Asia, the Amazon, and parts of Chile and Africa.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-290",
+      "text": "Vernacular Japanese houses use shoji screens, tatami mat modules, post-and-beam wooden frames, and engawa veranda spaces to mediate inside and outside.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-291",
+      "text": "Riad houses in Morocco are inward-focused dwellings around a central courtyard with a fountain, providing privacy and cooling.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-292",
+      "text": "Trulli are conical limestone dry-stone dwellings of Apulia, Italy, recognized by UNESCO as a World Heritage Site at Alberobello.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-293",
+      "text": "Tulou are large, fortified, multi-family circular or rectangular Hakka dwellings in Fujian, China, built of rammed earth.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-294",
+      "text": "Stave churches in Norway are wooden post-and-beam churches with steeply pitched roofs, the most famous being the Urnes Stave Church (c. 1130).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-295",
+      "text": "The Casa Batlló in Barcelona (Gaudí, 1906) renovated an existing building with an organic facade of broken-tile mosaic (trencadís) and bone-like balconies.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-296",
+      "text": "Casa Milà ('La Pedrera', Gaudí, 1912) features an undulating limestone facade with no straight lines and a sculptural rooftop of stair towers and chimneys.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-297",
+      "text": "The Robie House in Chicago (Frank Lloyd Wright, 1910) is the canonical Prairie Style dwelling, with low pitched roofs, deep overhangs, and horizontal brickwork.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-298",
+      "text": "Taliesin West, Frank Lloyd Wright's winter home and studio in Scottsdale, Arizona, was begun in 1937 and built using local desert masonry.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-299",
+      "text": "The Glass House by Philip Johnson (1949) in New Canaan, Connecticut, is a transparent rectangular pavilion of glass and steel, paired with the opaque Brick House.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-300",
+      "text": "Mies van der Rohe's Farnsworth House (1951) in Plano, Illinois, is a single-room glass-enclosed steel pavilion lifted above its riverside floodplain.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-301",
+      "text": "Fallingwater is built directly over a waterfall and uses cantilevered concrete trays anchored to the rock outcrop on which the building rests.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-302",
+      "text": "Carlo Scarpa (1906-1978) was an Italian architect renowned for sensitive interventions in historic buildings, such as the Castelvecchio Museum in Verona.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-303",
+      "text": "The Salk Institute in La Jolla (Louis Kahn, 1965) frames a long view of the Pacific along a travertine plaza split by a narrow water channel.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-304",
+      "text": "Kahn's Kimbell Art Museum (Fort Worth, 1972) uses a series of cycloid concrete vaults with reflectors that bring softened daylight to the galleries.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-305",
+      "text": "Le Corbusier's Notre-Dame du Haut at Ronchamp (1955) is a sculptural pilgrimage chapel with curving white walls and a thick, upturned dark roof.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-306",
+      "text": "Le Corbusier's Chandigarh Capitol Complex in India (1950s-1960s) includes the Palace of Assembly, High Court, and Secretariat with monumental brise-soleil.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-307",
+      "text": "Brasília, planned by Lúcio Costa and built in the late 1950s, was inscribed as a UNESCO World Heritage Site in 1987 as a major modernist urban ensemble.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-308",
+      "text": "Niemeyer's Cathedral of Brasília (1970) consists of 16 hyperboloid concrete columns curving upward from a circular nave to a slender ring beam.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-309",
+      "text": "Mies van der Rohe's Barcelona Pavilion (1929) introduced the use of fluid spatial planning with marble, onyx, glass, and chromed steel columns.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-310",
+      "text": "The Bauhaus Dessau building (Walter Gropius, 1926) is itself a manifesto of modernist design, with its glass-walled workshop wing and asymmetric pinwheel plan.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-311",
+      "text": "Mies van der Rohe's Lake Shore Drive Apartments (Chicago, 1951) introduced the steel-and-glass high-rise residential type.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-312",
+      "text": "Eero Saarinen's TWA Flight Center at New York's JFK (1962) features a sweeping reinforced-concrete shell evoking flight.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-313",
+      "text": "The Sears Tower (Willis Tower) in Chicago, designed by SOM and completed in 1973, was the world's tallest building for 25 years and uses a bundled-tube system devised by Fazlur Rahman Khan.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-314",
+      "text": "Norman Foster's Hongkong and Shanghai Bank headquarters (1986) suspends floor plates from external megastructures, exposing the building's structural logic.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-315",
+      "text": "30 St Mary Axe ('the Gherkin', Foster + Partners, 2003) uses a diagrid steel exoskeleton and aerodynamic form to reduce wind loads on the tower and ground level.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-316",
+      "text": "Renzo Piano's New York Times Building (2007) wraps the office tower in ceramic-rod sunshades to control heat gain while preserving views.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-317",
+      "text": "The Lloyd's of London building moves elevators, plumbing, and electrical risers to the exterior to maximize uninterrupted floor area inside.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-318",
+      "text": "The Pompidou's structural-truss exterior is color-coded: blue for HVAC, green for plumbing, yellow for electrical, and red for circulation.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-319",
+      "text": "Calatrava's Turning Torso in Malmö (2005) is a 190-meter residential tower whose form rotates 90 degrees from base to top.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-320",
+      "text": "Rafael Moneo (b. 1937) is a Spanish architect awarded the Pritzker in 1996, known for the Roman Art Museum in Mérida and the Kursaal in San Sebastián.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-321",
+      "text": "Pritzker Architecture Prize, founded in 1979 by the Pritzker family of Chicago, is regarded as architecture's highest honor and is announced annually.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-322",
+      "text": "Wang Shu (b. 1963) became the first mainland Chinese Pritzker laureate in 2012 for work that incorporates recycled materials and Chinese building traditions.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-323",
+      "text": "Diébédo Francis Kéré (b. 1965) of Burkina Faso won the Pritzker in 2022 for community-driven architecture using local materials such as compressed-earth blocks.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-324",
+      "text": "Lina Bo Bardi (1914-1992) was an Italian-Brazilian architect whose works include the São Paulo Museum of Art (MASP, 1968) cantilevered over a public plaza.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-325",
+      "text": "Toyo Ito's Sendai Mediatheque (2001) survived the 2011 Tōhoku earthquake intact, a notable test of its innovative tube-column structure.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-326",
+      "text": "The 'Fundamentals' Venice Biennale of 2014, curated by Rem Koolhaas, focused on '100 years of modernity' and elements of architecture.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-327",
+      "text": "Vitruvius's De architectura (c. 30-15 BCE) is the only major architectural treatise to survive from antiquity and codified the trio firmitas, utilitas, venustas (durability, utility, beauty).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-328",
+      "text": "Vitruvian proportions include the well-known relation of human anatomy to ideal building geometry, illustrated centuries later by Leonardo da Vinci's Vitruvian Man.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-329",
+      "text": "Frank Lloyd Wright's Hollyhock House in Los Angeles (1921) is the architect's first L.A. project and uses cast-concrete blocks with stylized hollyhock motifs.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-330",
+      "text": "Mies's New National Gallery in Berlin (1968) features a square steel coffered roof spanning a column-free hall with a glass perimeter wall.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-331",
+      "text": "I. M. Pei's East Building of the National Gallery of Art (1978) uses an isosceles-triangle plan to fit its trapezoidal Washington site.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-332",
+      "text": "The Bilbao Guggenheim's titanium cladding consists of approximately 33,000 panels, each cut to a unique shape using CATIA computer modeling.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-333",
+      "text": "Daniel Libeskind's Jewish Museum Berlin (2001) uses zigzag forms, voids, and slashed-window incisions to embody themes of absence and memory.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-334",
+      "text": "Norman Foster's Apple Park in Cupertino (2017) is a 4-story circular ring building 1.6 kilometers in circumference housing about 12,000 employees.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-335",
+      "text": "Bjarke Ingels Group's CopenHill in Copenhagen (2019) is a waste-to-energy plant with a public ski slope, hiking path, and climbing wall on its sloping roof.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-336",
+      "text": "Heatherwick Studio's Vessel at Hudson Yards in New York (2019) is a 16-story honeycomb of interconnected staircases with 80 landings.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-337",
+      "text": "The High Line in New York (Diller Scofidio + Renfro with James Corner Field Operations, 2009-2014) is an elevated linear park on a disused freight rail line.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-338",
+      "text": "Bosco Verticale ('Vertical Forest', Stefano Boeri, 2014) in Milan is a pair of residential towers planted with about 800 trees and thousands of shrubs.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-339",
+      "text": "The Bullitt Center in Seattle (Miller Hull, 2013) is a six-story office building certified under the Living Building Challenge with rooftop PV and rainwater-to-potable systems.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-340",
+      "text": "One Central Park in Sydney (Jean Nouvel with Patrick Blanc, 2014) features the world's tallest vertical garden, with a heliostat reflecting sunlight onto lower levels.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-341",
+      "text": "Tamedia Building in Zurich (Shigeru Ban, 2013) uses an entirely glue-free interlocking timber post-and-beam structure.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-342",
+      "text": "The Edge in Amsterdam (PLP Architecture, 2014) was rated as one of the most sustainable office buildings in the world, scoring 98.4 percent on BREEAM.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-343",
+      "text": "Crossrail Place at London's Canary Wharf (Foster + Partners, 2015) is enclosed by a wood-and-ETFE roof creating a sheltered rooftop garden.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-344",
+      "text": "The Apple Marina Bay Sands store in Singapore (2020) is a glass-and-steel sphere appearing to float on the water of Marina Bay.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-345",
+      "text": "Linked Hybrid in Beijing (Steven Holl, 2009) is a complex of eight residential towers connected by sky bridges containing public amenities.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-346",
+      "text": "Tadao Ando's Church of the Light (Ibaraki, Osaka, 1989) uses a cruciform slot in a concrete wall behind the altar to admit a glowing cross of natural light.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-347",
+      "text": "Ando's Naoshima art islands in Japan host the Chichu Art Museum (2004), buried in the hillside to preserve the seto-inland views.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-348",
+      "text": "The Marina One development in Singapore (Ingenhoven, 2017) features a 'Green Heart' atrium with terraced biophilic landscaping.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-349",
+      "text": "The Maggie's Centres are a series of small drop-in centers across the UK for cancer care, each designed by a leading architect including Frank Gehry, Zaha Hadid, and Norman Foster.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-350",
+      "text": "Mario Botta (b. 1943) is a Swiss-Ticinese architect known for monumental, geometric brick and stone forms such as the San Francisco Museum of Modern Art (1995).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-351",
+      "text": "Coop Himmelb(l)au's BMW Welt in Munich (2007) features a deconstructivist double-cone steel-and-glass form symbolizing dynamism.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-352",
+      "text": "Steven Holl Architects' Kiasma Museum in Helsinki (1998) curves to align with surrounding civic buildings and the natural light of high latitudes.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-353",
+      "text": "The Salk Institute uses Roman travertine for its plaza paving and unfinished concrete with a polished surface for monumentality.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-354",
+      "text": "Mies van der Rohe's Crown Hall at IIT (1956) is a 220-foot-long single-room studio with no interior columns, supported by exposed plate-girders on the roof.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-355",
+      "text": "The Royal Ontario Museum's 'Crystal' addition (Daniel Libeskind, 2007) inserts an angular steel-and-glass volume against the existing heritage building.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-356",
+      "text": "Studio Gang's Aqua Tower in Chicago (2009) uses gently undulating concrete balconies that vary in cantilever from floor to floor for views and sun control.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-357",
+      "text": "MVRDV's Markthal in Rotterdam (2014) places a horseshoe-shaped apartment block over a public food market with a colorful mural ceiling.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-358",
+      "text": "Snøhetta's Oslo Opera House (2008) features a sloped white marble roof that the public is invited to walk across.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-359",
+      "text": "Snøhetta's Bibliotheca Alexandrina (2002) revives the ancient library tradition with a sloping disc-shaped roof inscribed with text from many world scripts.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-360",
+      "text": "Foster + Partners' Hearst Tower (New York, 2006) sits atop a preserved 1928 base and uses a diagrid frame that saves about 20 percent of structural steel.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-361",
+      "text": "Bjarke Ingels Group's 8 House in Copenhagen (2010) is a 61,000-square-meter mixed-use figure-eight building with a continuous public bike path to the 10th floor.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-362",
+      "text": "The Gardens by the Bay 'Supertrees' in Singapore (Grant Associates, 2012) are vertical garden structures up to 50 meters tall functioning as cooling vents for adjacent conservatories.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-363",
+      "text": "The Apple Park ring building uses the world's largest single panes of curved glass for its facade, manufactured by Sedak in Germany.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-364",
+      "text": "Hospital design typically distinguishes 'on-stage' patient and visitor areas from 'off-stage' staff and service circulation to streamline operations and reduce exposure.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-365",
+      "text": "Healthcare construction follows FGI Guidelines for Design and Construction of Hospitals and Outpatient Facilities, which standardize program areas and clearances.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-366",
+      "text": "Universal Design, articulated by Ronald L. Mace, seeks usable design for the broadest range of users without need for adaptation.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-367",
+      "text": "The Curtain Wall System tested per AAMA 501 includes air infiltration, water penetration, and structural performance under simulated wind loads.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-368",
+      "text": "Cradle to Cradle (C2C) certification, devised by William McDonough and Michael Braungart, evaluates products across five categories including material health and reuse.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-369",
+      "text": "Modular construction prefabricates volumetric units in a factory and stacks them on site, used in housing and hotels for schedule and quality control.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-370",
+      "text": "Tilt-up concrete construction casts wall panels horizontally on the slab, then tilts them into place using cranes, common for warehouses and big-box stores.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-371",
+      "text": "Thin-shell concrete structures by Félix Candela in Mexico, such as Los Manantiales restaurant (1958), exploit hyperbolic-paraboloid geometry for thin, efficient roofs.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-372",
+      "text": "Pier Luigi Nervi (1891-1979) was an Italian engineer who pioneered ferro-cemento and ribbed concrete shells, exemplified by the Palazzetto dello Sport in Rome (1957).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-373",
+      "text": "Eduardo Torroja (1899-1961) was a Spanish engineer noted for thin reinforced-concrete shells such as the Madrid Hippodrome grandstand (1935).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-374",
+      "text": "Frei Otto (1925-2015) won the Pritzker in 2015 for tensile and lightweight structures including the Munich Olympic Stadium roof.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-375",
+      "text": "Heinz Isler (1926-2009) designed funicular concrete shell roofs for industrial buildings using physical form-finding with hanging fabric.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-376",
+      "text": "Buckminster Fuller's Dymaxion projects (1929-1946) explored mass-producible houses, vehicles, and maps, popularizing geodesic domes after WWII.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-377",
+      "text": "Christopher Alexander's A Pattern Language (1977) catalogs 253 design patterns for towns, buildings, and construction at varying scales.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-378",
+      "text": "Jane Jacobs's The Death and Life of Great American Cities (1961) critiqued mid-century urban renewal and championed mixed-use, fine-grained urbanism.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-379",
+      "text": "Kevin Lynch's The Image of the City (1960) introduced the concept of urban legibility through paths, edges, districts, nodes, and landmarks.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-380",
+      "text": "Edmund Bacon's Design of Cities (1967) traced civic design through history and influenced post-war urban planning practice.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-381",
+      "text": "Le Corbusier's Ville Radieuse (1935) proposed high-rise tower-in-the-park urbanism that influenced (and later was widely criticized in) post-war planning.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-382",
+      "text": "The CIAM Athens Charter (1933) called for the strict separation of urban functions: dwelling, work, recreation, and circulation.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-383",
+      "text": "Team 10, breaking from CIAM in the 1950s, introduced more humanist concerns of cluster, mat-building, and association.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-384",
+      "text": "The Smithsons' 'Streets in the Sky' at Robin Hood Gardens in London (1972) tried to recreate working-class street life in deck-access housing.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-385",
+      "text": "Kenneth Frampton's 'Towards a Critical Regionalism' (1983) argued for an architecture rooted in place, climate, and tectonics rather than universal style.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-386",
+      "text": "Reyner Banham's Theory and Design in the First Machine Age (1960) reframed early modernism around its embrace of industrial technology.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-387",
+      "text": "BIM (Building Information Modeling) integrates 3D geometry with metadata for use across design, construction, and operations, often based on IFC and COBie schemas.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-388",
+      "text": "Construction project delivery methods include design-bid-build, design-build, construction manager at risk (CMAR), and integrated project delivery (IPD).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-389",
+      "text": "Lean construction draws on Toyota Production System principles to reduce waste in design and construction processes via the Last Planner System and pull planning.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-390",
+      "text": "ASHRAE 62.1 sets minimum ventilation rates for acceptable indoor air quality (IAQ) in commercial buildings based on people, area, and activity.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-391",
+      "text": "ASHRAE 55 defines acceptable thermal comfort conditions in occupied spaces, using PMV-PPD or adaptive models depending on conditioning type.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-392",
+      "text": "U-value (W/m²·K) measures heat flow through a building element per unit area per degree temperature difference; lower is better for energy.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-393",
+      "text": "SHGC (solar heat gain coefficient) measures fraction of solar radiation transmitted through a glazing assembly into a building, typically targeted low in cooling-dominated climates.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-394",
+      "text": "An air barrier limits uncontrolled airflow through the envelope, while a vapor retarder limits diffusion of water vapor; both are essential for building durability and IAQ.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-395",
+      "text": "Continuous insulation across the exterior of structural framing reduces thermal bridging, increasingly required by modern energy codes in cold climates.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-396",
+      "text": "ASHRAE Climate Zones (1 hottest to 8 coldest, plus moisture suffixes A-C) drive energy code requirements across the U.S.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-397",
+      "text": "The Köppen climate classification, used in passive design, groups climates by temperature and precipitation patterns into five primary groups.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-398",
+      "text": "Smart glazing technologies such as electrochromic, thermochromic, and SPD glass dynamically modulate solar transmission to reduce cooling and lighting loads.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-399",
+      "text": "BIPV (building-integrated photovoltaics) replaces conventional cladding or glazing with PV-generating elements, integrating renewable generation into the envelope.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-400",
+      "text": "Soft cost typically includes design fees, financing, permits, and legal expenses, while hard cost covers labor, materials, and equipment for actual construction.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-401",
+      "text": "Construction loans typically convert to permanent financing on substantial completion, with draws disbursed against monthly schedules of values and lien waivers.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-402",
+      "text": "AIA Document A201 General Conditions of the Contract for Construction is the most widely used standard form contract in U.S. building construction.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-403",
+      "text": "Critical Path Method (CPM) scheduling identifies the longest sequence of dependent activities determining the minimum project duration.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-404",
+      "text": "Earned Value Management (EVM) compares planned value (PV), earned value (EV), and actual cost (AC) to monitor schedule and cost performance.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-405",
+      "text": "Punch lists at substantial completion enumerate remaining minor defects to be corrected before final payment.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-406",
+      "text": "Commissioning (Cx) verifies that building systems are designed, installed, and operating per the owner's project requirements.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-407",
+      "text": "Retro-commissioning revisits existing buildings to optimize operations, typically yielding 10-20 percent energy savings with payback under three years.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-408",
+      "text": "ASHRAE Level 2 audits include detailed energy-use breakdowns and identify capital improvements with cost and savings estimates.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-409",
+      "text": "Whole-building energy simulation tools such as EnergyPlus, eQUEST, and IES VE model annual building performance to support design decisions and code compliance.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-410",
+      "text": "Dynamic shading systems use motorized blinds, louvers, or kinetic facades responsive to solar angle and indoor conditions to balance daylight and glare.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-411",
+      "text": "Atria provide daylight, ventilation, and social amenity in deep-plan buildings but require fire and smoke control measures such as smoke exhaust fans and atrium glazing.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-412",
+      "text": "Acoustic design balances reverberation time, background noise (NC ratings), and speech intelligibility (STI) appropriate to room function.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-413",
+      "text": "STC (Sound Transmission Class) rates a partition's resistance to airborne sound transmission; common targets are 50+ for party walls between dwellings.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-414",
+      "text": "Vibration control uses isolation pads, springs, and inertia bases to limit transmission of mechanical equipment vibration into building structure.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-415",
+      "text": "Roof drainage is sized using rainfall intensity per ASPE/IPC, with primary and secondary (overflow) systems to prevent ponding and structural overload.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-416",
+      "text": "Lightning protection systems (NFPA 780, IEC 62305) intercept lightning via air terminals, route current via low-impedance down conductors, and dissipate it through grounding.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-417",
+      "text": "Soil bearing capacity guides foundation design and is determined through geotechnical investigations including borings, SPT, CPT, and laboratory tests.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-418",
+      "text": "Settlement of foundations may be elastic, primary consolidation (dissipation of pore water), or secondary creep, with limits depending on building tolerance.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-419",
+      "text": "Slope stability analyses use limit-equilibrium methods (Bishop's, Janbu's, Spencer's) to evaluate factors of safety for natural and engineered slopes.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-420",
+      "text": "Retaining walls include gravity, cantilever, counterfort, and MSE (mechanically stabilized earth) types, each suited to different heights and conditions.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-421",
+      "text": "Excavation support systems include soldier piles with lagging, sheet piles, secant or contiguous bored pile walls, and slurry walls (diaphragm walls).",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    },
+    {
+      "id": "arch-422",
+      "text": "Tower cranes include luffing-jib and hammerhead types, with capacity decreasing with radius; jump-form systems incrementally raise the crane with the structure.",
+      "confidence": 0.92,
+      "tags": [
+        "architecture",
+        "general"
+      ]
+    }
+  ]
+}

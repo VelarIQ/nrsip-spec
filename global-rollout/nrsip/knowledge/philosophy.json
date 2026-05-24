@@ -1,0 +1,2506 @@
+{
+  "domain": "philosophy",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "phil-001",
+      "text": "Classical utilitarianism in normative ethics evaluates actions chiefly by their consequences for aggregate welfare or happiness and is widely associated with Jeremy Bentham and John Stuart Mill, though interpreters dispute how to weigh intensity, duration, and numbers of people affected.",
+      "confidence": 0.93,
+      "tags": [
+        "ethics",
+        "utilitarianism",
+        "normative"
+      ]
+    },
+    {
+      "id": "phil-002",
+      "text": "Act utilitarianism compares the expected utility of particular actions directly, whereas rule utilitarianism tests moral rules by asking which rules would maximize utility if generally accepted, and debates persist about which formulation better matches everyday moral judgment.",
+      "confidence": 0.92,
+      "tags": [
+        "ethics",
+        "utilitarianism",
+        "rules"
+      ]
+    },
+    {
+      "id": "phil-003",
+      "text": "Preference utilitarianism interprets welfare in terms of satisfied preferences rather than hedonic tone alone, which matters for policy analysis but raises hard questions about adaptive preferences, misinformation, and how to compare preference strengths across persons.",
+      "confidence": 0.91,
+      "tags": [
+        "ethics",
+        "utilitarianism",
+        "welfare"
+      ]
+    },
+    {
+      "id": "phil-004",
+      "text": "Negative utilitarianism emphasizes minimizing suffering rather than maximizing pleasure, and critics argue it can generate demanding implications about preventing suffering even when doing so conflicts with common rights intuitions or creates controversial tradeoffs.",
+      "confidence": 0.9,
+      "tags": [
+        "ethics",
+        "utilitarianism",
+        "suffering"
+      ]
+    },
+    {
+      "id": "phil-005",
+      "text": "Deontological theories hold that certain features of actions, such as whether they treat persons merely as means, can make them wrong independently of whether they maximize good outcomes, and Immanuel Kant’s formulations of the categorical imperative are central historical examples.",
+      "confidence": 0.92,
+      "tags": [
+        "ethics",
+        "deontology",
+        "kant"
+      ]
+    },
+    {
+      "id": "phil-006",
+      "text": "Kant’s Formula of Universal Law tests whether an agent could rationally will the maxim of an action to become a universal law of nature, and commentators disagree about how much empirical detail must enter the maxim and how strict the contradiction tests should be.",
+      "confidence": 0.91,
+      "tags": [
+        "ethics",
+        "kant",
+        "universalizability"
+      ]
+    },
+    {
+      "id": "phil-007",
+      "text": "Kant’s Formula of Humanity demands treating humanity, whether in oneself or others, always as an end and never merely as a means, which underwrites strong protections for rational agency even when violating those protections might produce aggregate welfare gains.",
+      "confidence": 0.9,
+      "tags": [
+        "ethics",
+        "kant",
+        "dignity"
+      ]
+    },
+    {
+      "id": "phil-008",
+      "text": "W. D. Ross proposed plural prima facie duties such as fidelity, reparation, gratitude, justice, beneficence, self-improvement, and non-maleficence, and he argued that what one ought to do all things considered emerges from weighing competing prima facie reasons in particular cases.",
+      "confidence": 0.89,
+      "tags": [
+        "ethics",
+        "ross",
+        "prima-facie"
+      ]
+    },
+    {
+      "id": "phil-009",
+      "text": "Aristotelian virtue ethics centers character traits and practical wisdom, phronesis, guiding action toward eudaimonia, often translated as flourishing, rather than deriving right action solely from rules or outcome rankings applied case by case.",
+      "confidence": 0.92,
+      "tags": [
+        "ethics",
+        "virtue-ethics",
+        "aristotle"
+      ]
+    },
+    {
+      "id": "phil-010",
+      "text": "Virtue ethicists emphasize moral education, habituation, and exemplars because virtues like courage and temperance are dispositions cultivated over time, which shifts attention from single-act calculations toward lifelong moral formation and community practices.",
+      "confidence": 0.91,
+      "tags": [
+        "ethics",
+        "virtue-ethics",
+        "character"
+      ]
+    },
+    {
+      "id": "phil-011",
+      "text": "Descriptive moral relativism claims cultures differ widely in moral beliefs and practices, while normative relativism adds that moral truth is somehow relative to standards, and critics worry whether normative relativism can criticize oppression across cultures without smuggling in objective norms.",
+      "confidence": 0.88,
+      "tags": [
+        "ethics",
+        "relativism",
+        "anthropology"
+      ]
+    },
+    {
+      "id": "phil-012",
+      "text": "Moral relativism is often contrasted with moral realism, which holds some moral claims are objectively true, and intermediate views include constructivism, which ties moral truth to procedures of justification rather than to stance-independent facts.",
+      "confidence": 0.87,
+      "tags": [
+        "ethics",
+        "relativism",
+        "metaethics"
+      ]
+    },
+    {
+      "id": "phil-013",
+      "text": "Judith Jarvis Thomson and Philippa Foot used trolley-style cases to test whether moral permissibility tracks intended harm, deflection of existing threats, or distinctions between doing and allowing harm, and such cases reveal tensions between utilitarian aggregation and deontological constraints.",
+      "confidence": 0.9,
+      "tags": [
+        "ethics",
+        "trolley",
+        "thought-experiment"
+      ]
+    },
+    {
+      "id": "phil-014",
+      "text": "A common transplant variant asks whether it is permissible to kill one healthy person to distribute organs and save five, and many people treat this differently from diverting a trolley, suggesting moral judgment is sensitive to agency, rights, and the separateness of persons.",
+      "confidence": 0.89,
+      "tags": [
+        "ethics",
+        "trolley",
+        "transplant"
+      ]
+    },
+    {
+      "id": "phil-015",
+      "text": "Consequentialism says the moral status of an act depends on the value of its consequences, possibly including expected or actual outcomes, and it can be combined with different theories of value such as pleasure, preference satisfaction, or objective goods lists.",
+      "confidence": 0.91,
+      "tags": [
+        "ethics",
+        "consequentialism",
+        "structure"
+      ]
+    },
+    {
+      "id": "phil-016",
+      "text": "T. M. Scanlon’s contractualism analyzes wrongness in terms of principles that could not be reasonably rejected by others motivated to justify their conduct to one another, placing interpersonal justification rather than aggregate summing at the center of moral theory.",
+      "confidence": 0.9,
+      "tags": [
+        "ethics",
+        "contractualism",
+        "scanlon"
+      ]
+    },
+    {
+      "id": "phil-017",
+      "text": "John Rawls’s justice as fairness uses a hypothetical contract under a veil of ignorance to model fair terms of cooperation, aiming to secure equal basic liberties and fair equality of opportunity while regulating economic inequalities to benefit the least advantaged.",
+      "confidence": 0.93,
+      "tags": [
+        "ethics",
+        "rawls",
+        "justice"
+      ]
+    },
+    {
+      "id": "phil-018",
+      "text": "Rawls’s difference principle permits inequalities only if they improve the expectations of the least advantaged compared with alternative arrangements, and it functions as a distributive benchmark within a broader theory of basic structure justice rather than case-by-case charity.",
+      "confidence": 0.92,
+      "tags": [
+        "ethics",
+        "rawls",
+        "difference-principle"
+      ]
+    },
+    {
+      "id": "phil-019",
+      "text": "Applied ethics in medicine commonly balances autonomy, beneficence, non-maleficence, and justice, and these principles structure clinical ethics consultation even when they conflict, as in decisions about capacity, consent, surrogate judgment, and end-of-life care.",
+      "confidence": 0.9,
+      "tags": [
+        "ethics",
+        "bioethics",
+        "medicine"
+      ]
+    },
+    {
+      "id": "phil-020",
+      "text": "Respect for autonomy supports informed consent and refusal, yet autonomy is not mere preference satisfaction because it requires disclosure, understanding, voluntariness, and decision-making capacity, which can be compromised by pain, fear, coercion, or cognitive impairment.",
+      "confidence": 0.89,
+      "tags": [
+        "ethics",
+        "bioethics",
+        "autonomy"
+      ]
+    },
+    {
+      "id": "phil-021",
+      "text": "The doctrine of double effect distinguishes intended harms from merely foreseen side effects, often invoked in end-of-life analgesia and war ethics, though critics question whether intention can bear so much moral weight across complex institutional contexts.",
+      "confidence": 0.88,
+      "tags": [
+        "ethics",
+        "double-effect",
+        "intention"
+      ]
+    },
+    {
+      "id": "phil-022",
+      "text": "Care ethics highlights relationships, dependency, and responsiveness rather than abstract impartiality alone, and it criticizes theories that neglect caregiving labor and moral emotions central to sustaining vulnerable persons over time.",
+      "confidence": 0.87,
+      "tags": [
+        "ethics",
+        "care-ethics",
+        "relationships"
+      ]
+    },
+    {
+      "id": "phil-023",
+      "text": "Peter Singer’s animal ethics extends consideration via interests and suffering rather than species membership alone, arguing many nonhuman animals warrant serious moral weight in decisions about farming, experimentation, and habitat loss.",
+      "confidence": 0.92,
+      "tags": [
+        "ethics",
+        "singer",
+        "animals"
+      ]
+    },
+    {
+      "id": "phil-024",
+      "text": "Environmental ethics asks whether value resides in sentient beings, ecosystems, species, or future persons, and it connects to duties concerning climate harm, biodiversity loss, and intergenerational justice when benefits accrue now while risks fall on later generations.",
+      "confidence": 0.88,
+      "tags": [
+        "ethics",
+        "environment",
+        "future"
+      ]
+    },
+    {
+      "id": "phil-025",
+      "text": "Professional ethics uses role-specific duties and institutional codes, as in law, engineering, and medicine, because experts hold asymmetric knowledge and power, creating obligations of confidentiality, competence, loyalty limits, and whistleblowing norms when public safety conflicts with client demands.",
+      "confidence": 0.87,
+      "tags": [
+        "ethics",
+        "profession",
+        "codes"
+      ]
+    },
+    {
+      "id": "phil-026",
+      "text": "Metaethics distinguishes first-order moral claims from second-order questions about moral language, metaphysics, epistemology, and psychology, and it frames debates between realism, expressivism, error theory, and constructivism about what moral disagreement consists in.",
+      "confidence": 0.89,
+      "tags": [
+        "ethics",
+        "metaethics",
+        "normativity"
+      ]
+    },
+    {
+      "id": "phil-027",
+      "text": "Moral realism holds that some moral propositions are true in a stance-independent way, while opponents argue moral judgments track attitudes, institutions, or evolutionary pressures, and epistemologists ask whether moral beliefs can be justified if they are not perceptual in a simple sense.",
+      "confidence": 0.88,
+      "tags": [
+        "ethics",
+        "realism",
+        "objectivity"
+      ]
+    },
+    {
+      "id": "phil-028",
+      "text": "Expressivist theories analyze moral utterances as expressing attitudes or commitments rather than describing moral facts, aiming to explain disagreement and motivation while avoiding a heavy metaphysics of irreducible normative properties.",
+      "confidence": 0.87,
+      "tags": [
+        "ethics",
+        "expressivism",
+        "language"
+      ]
+    },
+    {
+      "id": "phil-029",
+      "text": "Acts beyond duty, such as heroic sacrifice, appear morally praiseworthy but not obligatory, and theories differ on whether consequentialism can make room for supererogation without collapsing everything into maximizing demands.",
+      "confidence": 0.88,
+      "tags": [
+        "ethics",
+        "supererogation",
+        "duty"
+      ]
+    },
+    {
+      "id": "phil-030",
+      "text": "Ethical egoism claims one ought to promote one’s own interests, distinct from psychological egoism which describes motives, and critics argue ethical egoism struggles to justify moral constraints on harming others when self-interest strongly favors defection.",
+      "confidence": 0.86,
+      "tags": [
+        "ethics",
+        "egoism",
+        "motivation"
+      ]
+    },
+    {
+      "id": "phil-031",
+      "text": "Rationalism emphasizes a priori justification through reason, while empiricism emphasizes sensory experience, and many contemporary views blend elements, treating some knowledge as partly a priori yet still dependent on conceptual schemes and background empirical assumptions.",
+      "confidence": 0.92,
+      "tags": [
+        "epistemology",
+        "rationalism",
+        "empiricism"
+      ]
+    },
+    {
+      "id": "phil-032",
+      "text": "Philosophical skepticism challenges whether knowledge of the external world, other minds, or induction is possible, and responses include foundationalism about basic beliefs, externalist accounts of knowledge, and pragmatic constraints on doubt in ordinary life.",
+      "confidence": 0.91,
+      "tags": [
+        "epistemology",
+        "skepticism",
+        "doubt"
+      ]
+    },
+    {
+      "id": "phil-033",
+      "text": "The traditional analysis of knowledge as justified true belief faced counterexamples where justified true belief seems accidental, motivating added conditions like safety, sensitivity, or proper functioning to capture non-accidental connection between belief and fact.",
+      "confidence": 0.9,
+      "tags": [
+        "epistemology",
+        "jtb",
+        "truth"
+      ]
+    },
+    {
+      "id": "phil-034",
+      "text": "Gettier cases involve justified true beliefs produced by epistemic luck rather than competence, and subsequent literature multiplies variants testing whether justification must be defeasible, causal, or virtuous to rule out knowledge-undermining luck.",
+      "confidence": 0.89,
+      "tags": [
+        "epistemology",
+        "gettier",
+        "luck"
+      ]
+    },
+    {
+      "id": "phil-035",
+      "text": "Coherentism holds that beliefs are justified by their coherence within a system rather than by an independent foundational layer, raising questions about isolation from reality and whether coherence alone can discriminate between equally coherent but incompatible worldviews.",
+      "confidence": 0.9,
+      "tags": [
+        "epistemology",
+        "coherentism",
+        "justification"
+      ]
+    },
+    {
+      "id": "phil-036",
+      "text": "Foundationalism posits basic beliefs that are justified non-inferentially, supporting the rest inferentially, and critics debate whether sensory seemings, intuitions, or memory can play this role without covert reliance on background assumptions.",
+      "confidence": 0.89,
+      "tags": [
+        "epistemology",
+        "foundationalism",
+        "structure"
+      ]
+    },
+    {
+      "id": "phil-037",
+      "text": "Reliabilism ties justification or knowledge to reliable cognitive processes, such as perception in normal conditions, and it externalizes part of epistemic status beyond conscious reasons, while internalists demand accessibility to factors that justify a belief.",
+      "confidence": 0.9,
+      "tags": [
+        "epistemology",
+        "reliabilism",
+        "externalism"
+      ]
+    },
+    {
+      "id": "phil-038",
+      "text": "Virtue epistemology models intellectual virtues like open-mindedness and intellectual courage as stable traits that promote acquiring true beliefs and avoiding false ones, paralleling virtue ethics’ emphasis on character rather than rule lists alone.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "virtue",
+        "intellectual"
+      ]
+    },
+    {
+      "id": "phil-039",
+      "text": "Social epistemology studies how knowledge depends on communities, institutions, and testimony, arguing that individuals rely extensively on others, which makes trust, expertise indicators, and credibility assessments central rather than peripheral to epistemology.",
+      "confidence": 0.89,
+      "tags": [
+        "epistemology",
+        "social",
+        "testimony"
+      ]
+    },
+    {
+      "id": "phil-040",
+      "text": "Feminist epistemology examines how power shapes what counts as evidence and who is heard, and standpoint theorists argue marginalized perspectives can reveal aspects of social reality obscured by dominant epistemic norms and default assumptions.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "feminist",
+        "standpoint"
+      ]
+    },
+    {
+      "id": "phil-041",
+      "text": "Bayesian epistemology models belief revision with degrees of confidence updating on evidence via conditionalization, and philosophers debate whether subjective probabilities capture rational requirements or need further constraints to avoid permissive relativism about evidence.",
+      "confidence": 0.87,
+      "tags": [
+        "epistemology",
+        "bayesian",
+        "belief"
+      ]
+    },
+    {
+      "id": "phil-042",
+      "text": "The epistemology of perception asks whether sensory experience provides immediate justification or must be conceptualized, and disjunctivists deny that veridical perception and hallucination share the same fundamental mental state in the way internalists often claim.",
+      "confidence": 0.9,
+      "tags": [
+        "epistemology",
+        "perception",
+        "justification"
+      ]
+    },
+    {
+      "id": "phil-043",
+      "text": "Memory knowledge raises issues of preservation versus generation of justification, since memory can be reconstructive and suggestible, yet much of what we claim to know depends on remembering facts we originally learned through testimony or perception.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "memory",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "phil-044",
+      "text": "Closure principles say knowing p and knowing p implies q can yield knowing q, yet closure interacts oddly with skepticism about the external world, since one might claim to know one has hands while denying one can know one is not a brain in a vat.",
+      "confidence": 0.89,
+      "tags": [
+        "epistemology",
+        "closure",
+        "skepticism"
+      ]
+    },
+    {
+      "id": "phil-045",
+      "text": "Epistemic contextualism suggests the word knows is sensitive to conversational standards, so skepticism and ordinary knowledge claims need not contradict because different contexts raise different thresholds for eliminating alternatives.",
+      "confidence": 0.87,
+      "tags": [
+        "epistemology",
+        "contextualism",
+        "standards"
+      ]
+    },
+    {
+      "id": "phil-046",
+      "text": "Pragmatic encroachment holds that practical stakes can affect whether a true belief counts as knowledge, since stronger evidence may be required when errors are costly, challenging the idea that purely truth-related factors fix epistemic status.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "pragmatic-encroachment",
+        "stakes"
+      ]
+    },
+    {
+      "id": "phil-047",
+      "text": "Naturalized epistemology often uses empirical psychology to study how humans actually form beliefs, while normative epistemology still asks how we ought to revise beliefs, so integration requires distinguishing descriptive models from evaluative standards.",
+      "confidence": 0.9,
+      "tags": [
+        "epistemology",
+        "naturalized",
+        "science"
+      ]
+    },
+    {
+      "id": "phil-048",
+      "text": "Some philosophers distinguish understanding from knowledge, arguing understanding requires grasping explanatory connections, whereas knowledge might be more piecemeal, though both face similar worries about luck and the role of abilities versus propositional states.",
+      "confidence": 0.87,
+      "tags": [
+        "epistemology",
+        "understanding",
+        "explanation"
+      ]
+    },
+    {
+      "id": "phil-049",
+      "text": "The epistemology of disagreement asks whether learning that an epistemic peer disagrees should reduce confidence, and views range from conciliationism, which often favors splitting differences, to steadfast views that allow reasonable asymmetry in evidence assessment.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "disagreement",
+        "peers"
+      ]
+    },
+    {
+      "id": "phil-050",
+      "text": "Debates about the a priori concern whether some justification is independent of experience, how it relates to necessity, and whether mathematical knowledge is explained by intuition, conceptual competence, or structural roles within scientific theories.",
+      "confidence": 0.89,
+      "tags": [
+        "epistemology",
+        "a priori",
+        "necessity"
+      ]
+    },
+    {
+      "id": "phil-051",
+      "text": "Developmental facts about learning language and culture through testimony show humans are essentially gullible in structured ways, which motivates both trust norms and vigilance heuristics, since testimony transmits both knowledge and systematic bias.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "testimony",
+        "children"
+      ]
+    },
+    {
+      "id": "phil-052",
+      "text": "Alvin Plantinga’s proper function theory analyzes warrant in terms of cognitive faculties functioning as designed in appropriate environments, aiming to reconcile externalism with the intuition that knowledge is not mere true belief produced by accident.",
+      "confidence": 0.87,
+      "tags": [
+        "epistemology",
+        "warrant",
+        "plantinga"
+      ]
+    },
+    {
+      "id": "phil-053",
+      "text": "Formal epistemology uses logical and probabilistic tools to model belief change, paradoxes of confirmation, and rational requirements, connecting philosophical questions about coherence to mathematical constraints on degrees of belief.",
+      "confidence": 0.88,
+      "tags": [
+        "epistemology",
+        "formal",
+        "logic"
+      ]
+    },
+    {
+      "id": "phil-054",
+      "text": "Agnotology studies the production and maintenance of ignorance, including misinformation ecosystems and manufactured doubt, showing epistemic evaluation must attend to institutional incentives and not only individual rationality.",
+      "confidence": 0.89,
+      "tags": [
+        "epistemology",
+        "ignorance",
+        "implicit"
+      ]
+    },
+    {
+      "id": "phil-055",
+      "text": "Epistemic holism claims beliefs face the tribunal of experience as a corporate body, so evidence underdetermines theory choice, which motivates pragmatic virtues like simplicity and fertility alongside empirical fit in scientific reasoning.",
+      "confidence": 0.9,
+      "tags": [
+        "epistemology",
+        "evidence",
+        "holism"
+      ]
+    },
+    {
+      "id": "phil-056",
+      "text": "Compatibilists argue free will can coexist with determinism if freedom means acting from one’s own desires and reasons without coercion, while incompatibilists claim determinism threatens moral responsibility unless indeterminacy enters in the right way at the right place.",
+      "confidence": 0.91,
+      "tags": [
+        "metaphysics",
+        "free-will",
+        "determinism"
+      ]
+    },
+    {
+      "id": "phil-057",
+      "text": "Libertarian free will theories insist agents can choose among genuinely open alternatives, often appealing to indeterminism, but critics worry randomness might undermine control unless reasons still guide undetermined choices in a responsibility-preserving manner.",
+      "confidence": 0.9,
+      "tags": [
+        "metaphysics",
+        "libertarianism",
+        "agency"
+      ]
+    },
+    {
+      "id": "phil-058",
+      "text": "Substance dualism claims minds are distinct substances from bodies, facing questions about interaction and causal closure in physics, while physicalism seeks to locate mental phenomena within neuroscientific descriptions without spooky causal gaps.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "mind-body",
+        "dualism"
+      ]
+    },
+    {
+      "id": "phil-059",
+      "text": "Physicalism about mind faces the hard problem of why conscious experience exists at all, since one can imagine zombies physically identical yet lacking qualia, though physicalists reply by questioning modal intuitions or analyzing consciousness functionally.",
+      "confidence": 0.9,
+      "tags": [
+        "metaphysics",
+        "physicalism",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "phil-060",
+      "text": "Personal identity theories ask whether survival is psychological continuity, bodily continuity, or a further fact, and thought experiments about fission and brain transplantation test whether identity must be one-one or can be a matter of degree.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "identity",
+        "personal"
+      ]
+    },
+    {
+      "id": "phil-061",
+      "text": "Hume influentially analyzed causation as constant conjunction plus mental habit, while contemporary accounts include counterfactual dependence, conserved quantities in physics, and interventionist models linking causes to difference-makers under manipulations.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "causation",
+        "hume"
+      ]
+    },
+    {
+      "id": "phil-062",
+      "text": "Substance is traditionally what bears properties and persists through change, but bundle theorists analyze objects as bundles of properties tied by a compresence relation, attempting to reduce substance to more ontologically parsimonious ingredients.",
+      "confidence": 0.9,
+      "tags": [
+        "metaphysics",
+        "substance",
+        "ontology"
+      ]
+    },
+    {
+      "id": "phil-063",
+      "text": "Realists about universals claim multiply instantiated properties exist in some sense, while nominalists seek to paraphrase talk of properties using resemblance classes, predicates, or linguistic devices without a realm of abstracta.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "universals",
+        "realism"
+      ]
+    },
+    {
+      "id": "phil-064",
+      "text": "Presentism says only the present exists, while eternalism treats past and future events as equally real in a four-dimensional block, with the philosophy of time debating how experience of passage fits relativistic physics and cosmology.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "time",
+        "tense"
+      ]
+    },
+    {
+      "id": "phil-065",
+      "text": "Possible worlds semantics analyzes necessity and possibility using sets of worlds accessible from a given world, though philosophers disagree whether worlds are abstract devices, concrete universes, or fictional shortcuts for systematic modal talk.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "modality",
+        "possible-worlds"
+      ]
+    },
+    {
+      "id": "phil-066",
+      "text": "Essentialism claims objects have some properties necessarily, such as origin or kind membership, and modal accounts tie essence to identity across worlds, while Aristotelian hylomorphism revives form-matter structure in contemporary metaphysics of science.",
+      "confidence": 0.9,
+      "tags": [
+        "metaphysics",
+        "essence",
+        "modality"
+      ]
+    },
+    {
+      "id": "phil-067",
+      "text": "Mereology studies part-whole relations, debating whether unrestricted composition yields strange fusions and whether ordinary objects are genuine unities or useful fictions built from simpler parts arranged certain ways.",
+      "confidence": 0.87,
+      "tags": [
+        "metaphysics",
+        "mereology",
+        "parts"
+      ]
+    },
+    {
+      "id": "phil-068",
+      "text": "Dispositional essentialism holds that properties are powers or tendencies, aiming to ground modality in nature itself, which connects to scientific modeling of forces, capacities, and tendencies rather than purely categorical bases.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "powers",
+        "dispositions"
+      ]
+    },
+    {
+      "id": "phil-069",
+      "text": "Emergence questions whether special sciences describe genuine higher-level patterns irreducible to microphysics or merely convenient summaries, with implications for mental causation, chemistry, and whether downward causation is coherent.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "emergence",
+        "levels"
+      ]
+    },
+    {
+      "id": "phil-070",
+      "text": "The special composition question asks when simples compose an object, and vague boundaries of ordinary things like mountains push some philosophers toward eliminativism about ordinary objects or toward ontic indeterminacy.",
+      "confidence": 0.87,
+      "tags": [
+        "metaphysics",
+        "composition",
+        "vagueness"
+      ]
+    },
+    {
+      "id": "phil-071",
+      "text": "Truthmaker theory asks what in reality makes true propositions true, motivating facts, tropes, or states of affairs, and it connects to debates about negative truths, general truths, and truths about the past.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "truthmakers",
+        "facts"
+      ]
+    },
+    {
+      "id": "phil-072",
+      "text": "Neo-Fregean and Quinean traditions disagree whether existence is a property of individuals or what quantifiers range over, influencing whether mathematical objects, possibilia, or fictional entities deserve ontological commitment.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "existence",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "phil-073",
+      "text": "Philosophy of science asks whether laws of nature are necessary relations between universals, summaries of regularities, or stable patterns in models, with implications for counterfactual support and scientific explanation.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "laws",
+        "necessity"
+      ]
+    },
+    {
+      "id": "phil-074",
+      "text": "Process metaphysics privileges events and activities over static substances, resonating with relativity’s emphasis on worldlines and fields, and it reframes persistence as patterns rather than enduring substrates.",
+      "confidence": 0.87,
+      "tags": [
+        "metaphysics",
+        "process",
+        "events"
+      ]
+    },
+    {
+      "id": "phil-075",
+      "text": "Grounding is a metaphysical dependence relation often claimed to be irreducible to causation, used to explain how moral, mental, or normative facts might depend on non-moral or physical facts without identity.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "grounding",
+        "dependence"
+      ]
+    },
+    {
+      "id": "phil-076",
+      "text": "Mathematical fictionalism treats mathematical discourse as useful fiction, aiming to avoid abstract ontology, while challenges include explaining applied mathematics’ reliability and the apparent objectivity of mathematical practice.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "fictionalism",
+        "mathematics"
+      ]
+    },
+    {
+      "id": "phil-077",
+      "text": "Panpsychism suggests consciousness is fundamental or ubiquitous in simple forms, aiming to integrate mind into nature, though combination problems ask how micro-experience aggregates into complex human consciousness without absurd aggregation.",
+      "confidence": 0.87,
+      "tags": [
+        "metaphysics",
+        "panpsychism",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "phil-078",
+      "text": "Laplacean determinism claims a total state plus laws fixes all future states, but chaos and quantum interpretations complicate naive pictures, and free will debates must distinguish unpredictability from metaphysical openness.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "determinism",
+        "science"
+      ]
+    },
+    {
+      "id": "phil-079",
+      "text": "Teleological explanation in biology uses functions and goals, and philosophers analyze whether natural selection grounds normative functions without positing conscious purposes, while still allowing robust talk of malfunction and design.",
+      "confidence": 0.89,
+      "tags": [
+        "metaphysics",
+        "teleology",
+        "functions"
+      ]
+    },
+    {
+      "id": "phil-080",
+      "text": "Sortal-relative identity claims counting and persistence questions require a kind concept, since whether a repaired ship is the same vessel can depend on which kind-term frames the inquiry and which changes matter for that kind.",
+      "confidence": 0.88,
+      "tags": [
+        "metaphysics",
+        "identity",
+        "sortals"
+      ]
+    },
+    {
+      "id": "phil-081",
+      "text": "Deductive validity means it is impossible for premises to be true while the conclusion is false, making truth preservation purely structural relative to logical form, which motivates formal languages that make form explicit and checkable.",
+      "confidence": 0.92,
+      "tags": [
+        "logic",
+        "deduction",
+        "validity"
+      ]
+    },
+    {
+      "id": "phil-082",
+      "text": "Inductive reasoning generalizes from samples to laws or predictions, and while not deductively valid, it can be assessed probabilistically, though the problem of induction asks why past regularities should support future expectations without circularity.",
+      "confidence": 0.9,
+      "tags": [
+        "logic",
+        "induction",
+        "probability"
+      ]
+    },
+    {
+      "id": "phil-083",
+      "text": "Aristotelian syllogistics studies categorical arguments like Barbara and Celarent, historically central to logic education, though modern predicate logic generalizes these patterns and handles relations and quantifier complexity more flexibly.",
+      "confidence": 0.91,
+      "tags": [
+        "logic",
+        "syllogism",
+        "aristotle"
+      ]
+    },
+    {
+      "id": "phil-084",
+      "text": "An ad hominem fallacy attacks the person rather than the argument, though not every personal remark is fallacious because credibility and conflicts of interest can be relevant to assessing testimony and expertise in practical reasoning.",
+      "confidence": 0.89,
+      "tags": [
+        "logic",
+        "fallacy",
+        "ad-hominem"
+      ]
+    },
+    {
+      "id": "phil-085",
+      "text": "The straw man fallacy misrepresents an opponent’s view to make it easier to defeat, and charitable interpretation norms aim to reconstruct the strongest version of a position before criticism, improving dialectical quality.",
+      "confidence": 0.9,
+      "tags": [
+        "logic",
+        "fallacy",
+        "straw-man"
+      ]
+    },
+    {
+      "id": "phil-086",
+      "text": "A false dilemma presents two options as exhaustive when more exist, pressuring audiences into hasty choices, and mapping the logical space of alternatives is a standard remedy in policy and scientific debates.",
+      "confidence": 0.88,
+      "tags": [
+        "logic",
+        "fallacy",
+        "false-dilemma"
+      ]
+    },
+    {
+      "id": "phil-087",
+      "text": "Slippery slope arguments claim a small step will lead to unacceptable outcomes via a chain of causes, and they are strong when mechanisms are specified but weak when probability and institutional brakes are ignored.",
+      "confidence": 0.89,
+      "tags": [
+        "logic",
+        "fallacy",
+        "slippery-slope"
+      ]
+    },
+    {
+      "id": "phil-088",
+      "text": "Formal logic supplies rigorous proof systems where derivability can be mechanically checked, separating syntactic proof from semantic consequence, and completeness theorems link the two for classical first-order logic under standard semantics.",
+      "confidence": 0.9,
+      "tags": [
+        "logic",
+        "formal",
+        "proof"
+      ]
+    },
+    {
+      "id": "phil-089",
+      "text": "Propositional logic analyzes connectives like conjunction, disjunction, negation, and conditional, using truth tables to test validity, though it cannot express internal structure of atomic statements or general quantified claims.",
+      "confidence": 0.91,
+      "tags": [
+        "logic",
+        "propositional",
+        "truth-tables"
+      ]
+    },
+    {
+      "id": "phil-090",
+      "text": "Predicate logic adds quantifiers and predicates to capture relations and generality, enabling formalization of mathematical and scientific theories, while undecidability results show there is no general algorithm for first-order validity.",
+      "confidence": 0.9,
+      "tags": [
+        "logic",
+        "predicate",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "phil-091",
+      "text": "Modal logics add operators for necessity and possibility with varying axioms like T, B, S4, and S5, used in metaphysics and computer science, though interpreting quantified modal logic raises issues about actualism and possibilia.",
+      "confidence": 0.88,
+      "tags": [
+        "logic",
+        "modal",
+        "necessity"
+      ]
+    },
+    {
+      "id": "phil-092",
+      "text": "Relevance logics restrict implication so that irrelevant premises do not entail arbitrary conclusions, addressing paradoxes of material implication, though they complicate proof theory and philosophical interpretation of conditional claims.",
+      "confidence": 0.87,
+      "tags": [
+        "logic",
+        "non-classical",
+        "relevance"
+      ]
+    },
+    {
+      "id": "phil-093",
+      "text": "Paraconsistent logics tolerate some contradictions without trivializing inference, discussed in philosophy of science for inconsistent theories and in AI for belief revision, though classical mathematicians typically prefer to isolate contradictions quickly.",
+      "confidence": 0.89,
+      "tags": [
+        "logic",
+        "paraconsistent",
+        "contradiction"
+      ]
+    },
+    {
+      "id": "phil-094",
+      "text": "Bayesian confirmation theory uses conditionalization to update credences on evidence, clarifying how surprising evidence can strongly confirm hypotheses while avoiding naive popperian falsification stories that ignore prior probabilities.",
+      "confidence": 0.88,
+      "tags": [
+        "logic",
+        "bayes",
+        "confirmation"
+      ]
+    },
+    {
+      "id": "phil-095",
+      "text": "Soundness means every provable sentence is true in intended models, while completeness means every truth is provable, and Gödel’s incompleteness theorems show sufficiently strong arithmetic cannot prove all truths about the standard model.",
+      "confidence": 0.9,
+      "tags": [
+        "logic",
+        "soundness",
+        "completeness"
+      ]
+    },
+    {
+      "id": "phil-096",
+      "text": "Turing machines model effective computability, framing limits on decision procedures and linking logic to computer science, with the halting problem showing no general algorithm decides whether arbitrary programs halt.",
+      "confidence": 0.89,
+      "tags": [
+        "logic",
+        "computability",
+        "turing"
+      ]
+    },
+    {
+      "id": "phil-097",
+      "text": "The principle of charity interprets others so their beliefs come out coherent and reasonable, not because charity is politeness alone but because interpretation aims to maximize truth and rationality attributions under evidence.",
+      "confidence": 0.88,
+      "tags": [
+        "logic",
+        "argument",
+        "charity"
+      ]
+    },
+    {
+      "id": "phil-098",
+      "text": "Equivocation shifts meanings of a term across premises, creating apparent validity, and disambiguation often resolves philosophical puzzles, showing attention to logical form includes attention to lexical precision and scope.",
+      "confidence": 0.87,
+      "tags": [
+        "logic",
+        "ambiguity",
+        "equivocation"
+      ]
+    },
+    {
+      "id": "phil-099",
+      "text": "Analogical inference maps structural similarities between domains, common in science and law, and while not deductive, evaluating analogy strength requires articulating which similarities are causally or legally relevant rather than superficial.",
+      "confidence": 0.89,
+      "tags": [
+        "logic",
+        "analogy",
+        "inference"
+      ]
+    },
+    {
+      "id": "phil-100",
+      "text": "De Morgan laws relate conjunction and disjunction through negation, underpinning Boolean algebra used in circuit design and search queries, illustrating how small logical equivalences propagate through complex inferences and optimizations.",
+      "confidence": 0.9,
+      "tags": [
+        "logic",
+        "de-morgan",
+        "boolean"
+      ]
+    },
+    {
+      "id": "phil-101",
+      "text": "Socrates is portrayed as practicing elenchus, cross-examination revealing inconsistency in interlocutors’ beliefs, aiming at conceptual clarification rather than rhetorical victory, though the historical Socrates remains partly reconstructed through Plato and others.",
+      "confidence": 0.92,
+      "tags": [
+        "ancient",
+        "socrates",
+        "elenchus"
+      ]
+    },
+    {
+      "id": "phil-102",
+      "text": "Plato’s theory of Forms posits abstract perfect standards like Justice itself, explaining predication and knowledge as acquaintance with intelligible realities beyond changing particulars, though Third Man–style objections press worries about self-predication and regress.",
+      "confidence": 0.91,
+      "tags": [
+        "ancient",
+        "plato",
+        "forms"
+      ]
+    },
+    {
+      "id": "phil-103",
+      "text": "Plato’s Republic argues for justice as psychic harmony and explores the ideal city’s class structure, education, and philosopher-kings, while also raising worries about censorship, unity, and whether ideal theory maps onto political feasibility.",
+      "confidence": 0.9,
+      "tags": [
+        "ancient",
+        "plato",
+        "republic"
+      ]
+    },
+    {
+      "id": "phil-104",
+      "text": "The allegory of the cave illustrates education as turning the soul toward being and the Good, contrasting shadow opinion with intellectual insight, and it frames perennial questions about ideology, media, and the ethics of enlightenment.",
+      "confidence": 0.92,
+      "tags": [
+        "ancient",
+        "plato",
+        "cave"
+      ]
+    },
+    {
+      "id": "phil-105",
+      "text": "Aristotle’s Categories analyzes predicates and subjects, informing later logic and metaphysics about substance and accident, and it underlies hylomorphic thinking that combines form and matter in explanatory accounts of change.",
+      "confidence": 0.91,
+      "tags": [
+        "ancient",
+        "aristotle",
+        "categories"
+      ]
+    },
+    {
+      "id": "phil-106",
+      "text": "Aristotle’s Nicomachean Ethics develops virtue as a mean relative to us, guided by phronesis, and ties flourishing to rational activity in accordance with virtue across a complete life supported by external goods and political community.",
+      "confidence": 0.92,
+      "tags": [
+        "ancient",
+        "aristotle",
+        "ethics"
+      ]
+    },
+    {
+      "id": "phil-107",
+      "text": "Aristotle’s Politics treats humans as political animals whose flourishing requires the polis, analyzing constitutions, slavery critiques in tension with his era, and the mixed regime as a stabilizing arrangement among classes and institutions.",
+      "confidence": 0.9,
+      "tags": [
+        "ancient",
+        "aristotle",
+        "politics"
+      ]
+    },
+    {
+      "id": "phil-108",
+      "text": "Stoicism teaches virtue as the sole good and emphasizes distinguishing what is up to us from what is not, using cognitive therapy–like techniques reframing judgments to maintain tranquility without abandoning social duties.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "stoicism",
+        "epictetus"
+      ]
+    },
+    {
+      "id": "phil-109",
+      "text": "Marcus Aurelius’s Meditations exemplifies Stoic self-examination, reminding himself of impermanence and cosmopolitan duty, and it influenced later therapeutic and leadership literature on emotional regulation under stress.",
+      "confidence": 0.9,
+      "tags": [
+        "ancient",
+        "stoicism",
+        "marcus"
+      ]
+    },
+    {
+      "id": "phil-110",
+      "text": "Epicureanism seeks ataraxia through moderate pleasures and the removal of disturbance, arguing fear of death and gods is curable by atomistic physics, though popular caricatures often wrongly reduce it to mere indulgence.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "epicureanism",
+        "ataraxia"
+      ]
+    },
+    {
+      "id": "phil-111",
+      "text": "Epicurus elevated friendship as central to the pleasant life within a philosophical community, showing how a hedonistic school still prized trust, conversation, and mutual support rather than isolated consumption.",
+      "confidence": 0.87,
+      "tags": [
+        "ancient",
+        "epicurus",
+        "friendship"
+      ]
+    },
+    {
+      "id": "phil-112",
+      "text": "Cynics like Diogenes challenged social convention through ascetic performance and blunt speech, using shamelessness as critique to expose artificial prestige, though their radical autonomy can conflict with institutional reform strategies.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "cynicism",
+        "diogenes"
+      ]
+    },
+    {
+      "id": "phil-113",
+      "text": "Thales is traditionally credited with proposing water as an arche, an originating principle, inaugurating naturalistic explanation of the cosmos and shifting inquiry from purely mythic narratives toward general explanatory hypotheses.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "presocratics",
+        "thales"
+      ]
+    },
+    {
+      "id": "phil-114",
+      "text": "Parmenides argued change is illusory and what is must be ungenerated and continuous, posing paradoxes for common sense that later Atomists and Plato attempted to reconcile with plurality and motion.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "presocratics",
+        "parmenides"
+      ]
+    },
+    {
+      "id": "phil-115",
+      "text": "Heraclitus emphasized flux and logos as an ordering principle, suggesting stability arises from dynamic patterns rather than static substances, influencing later process metaphysics and interpretations of fire as symbolic of transformation.",
+      "confidence": 0.9,
+      "tags": [
+        "ancient",
+        "presocratics",
+        "heraclitus"
+      ]
+    },
+    {
+      "id": "phil-116",
+      "text": "Ancient atomism posited indivisible particles and void to explain change without violating Parmenidean constraints about being, foreshadowing physical reductionism while lacking empirical instruments to confirm discrete microstructure.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "atomism",
+        "democritus"
+      ]
+    },
+    {
+      "id": "phil-117",
+      "text": "Sophists were itinerant teachers of rhetoric and argument, sometimes associated with relativism about justice, and Plato’s criticisms helped shape philosophy’s self-image as truth-seeking dialectic distinct from mere persuasion.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "sophists",
+        "relativism"
+      ]
+    },
+    {
+      "id": "phil-118",
+      "text": "Plato’s Symposium explores eros as ascent from particular beauty to Beauty itself, linking love to philosophical desire and education, and it complicates simple pictures of Plato as hostile to emotion.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "plato",
+        "symposium"
+      ]
+    },
+    {
+      "id": "phil-119",
+      "text": "Meno raises whether virtue can be taught and introduces the paradox of inquiry, prompting Plato’s theory of recollection as a model of a priori learning, though scholars debate how literally to read innate knowledge claims.",
+      "confidence": 0.9,
+      "tags": [
+        "ancient",
+        "plato",
+        "meno"
+      ]
+    },
+    {
+      "id": "phil-120",
+      "text": "Aristotle’s Organon systematizes syllogistic and topics, becoming the backbone of medieval logic, and his work on modality and scientific demonstration shaped ideals of rigorous explanation for centuries.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "aristotle",
+        "logic"
+      ]
+    },
+    {
+      "id": "phil-121",
+      "text": "Plotinus’s emanation from the One through Intellect and Soul influenced Christian and Islamic philosophy, offering hierarchical metaphysics where multiplicity derives from unity without temporal creation in a crude literal sense.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "neoplatonism",
+        "plotinus"
+      ]
+    },
+    {
+      "id": "phil-122",
+      "text": "Pyrrhonian skepticism suspends judgment to achieve tranquility, using equipollence between arguments, while Academic skeptics sometimes allowed probable views, shaping later debates about science and ordinary belief.",
+      "confidence": 0.87,
+      "tags": [
+        "ancient",
+        "skepticism",
+        "pyrrho"
+      ]
+    },
+    {
+      "id": "phil-123",
+      "text": "Aristotle analyzes soul as the form of a living body, differing across plants, animals, and rational animals, aiming to integrate biology and psychology without a Cartesian immaterial substance yet leaving questions about intellect’s immortality.",
+      "confidence": 0.89,
+      "tags": [
+        "ancient",
+        "aristotle",
+        "soul"
+      ]
+    },
+    {
+      "id": "phil-124",
+      "text": "Plato’s Phædrus examines rhetoric’s ethics and the soul as charioteer with horses representing appetite and spirit, offering a mythic psychology that informs later tripartite soul readings in the Republic.",
+      "confidence": 0.88,
+      "tags": [
+        "ancient",
+        "plato",
+        "phædrus"
+      ]
+    },
+    {
+      "id": "phil-125",
+      "text": "Epicurus’s Garden was an early philosophical community modeling shared inquiry and mutual aid, showing how schools combined lifestyle, physics, and ethics as integrated practices rather than purely academic specialization.",
+      "confidence": 0.9,
+      "tags": [
+        "ancient",
+        "hellenistic",
+        "garden"
+      ]
+    },
+    {
+      "id": "phil-126",
+      "text": "René Descartes sought foundations by methodic doubt, concluding cogito ergo sum, then argued for distinct mental and physical substances, setting early modern debates about mind-body interaction and the reliability of clear and distinct ideas.",
+      "confidence": 0.92,
+      "tags": [
+        "modern",
+        "descartes",
+        "skepticism"
+      ]
+    },
+    {
+      "id": "phil-127",
+      "text": "Descartes’s rules for the direction of the mind emphasize analysis, order, and complete enumeration, influencing ideals of systematic philosophy and the mathematization of nature even where later physics rejected his specific metaphysics.",
+      "confidence": 0.91,
+      "tags": [
+        "modern",
+        "descartes",
+        "method"
+      ]
+    },
+    {
+      "id": "phil-128",
+      "text": "David Hume argued impressions and ideas ground thought, criticized necessary connection as projected habit, and questioned induction’s justification, motivating Kant and later empiricist and naturalist responses about causation and moral sentiment.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "hume",
+        "empiricism"
+      ]
+    },
+    {
+      "id": "phil-129",
+      "text": "Hume’s is-ought gap warns against inferring normative conclusions from purely descriptive premises without hidden evaluative content, shaping metaethics and debates about deriving obligations from facts alone.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "hume",
+        "is-ought"
+      ]
+    },
+    {
+      "id": "phil-130",
+      "text": "Immanuel Kant’s Critique of Pure Reason investigates how sensibility and understanding structure experience, arguing space and time are forms of intuition and categories organize objects, aiming to reconcile rationalism and empiricism while limiting metaphysical speculation.",
+      "confidence": 0.93,
+      "tags": [
+        "modern",
+        "kant",
+        "critique"
+      ]
+    },
+    {
+      "id": "phil-131",
+      "text": "Kant’s Groundwork develops autonomy, the good will, and duty done from respect for law, claiming moral worth lies in maxims compatible with universal legislation and rational nature as an end in itself.",
+      "confidence": 0.92,
+      "tags": [
+        "modern",
+        "kant",
+        "ethics"
+      ]
+    },
+    {
+      "id": "phil-132",
+      "text": "G. W. F. Hegel’s dialectical method interprets history and concepts as developing through contradiction and Aufhebung, influencing social philosophy and critiques of abstract individualism, though interpreters differ on Hegel’s metaphysical commitments.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "hegel",
+        "dialectic"
+      ]
+    },
+    {
+      "id": "phil-133",
+      "text": "Hegel’s account of recognition in the Phenomenology of Spirit links self-consciousness to social struggle and mutual acknowledgment, later inspiring theories of identity, politics, and intersubjectivity in continental philosophy.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "hegel",
+        "recognition"
+      ]
+    },
+    {
+      "id": "phil-134",
+      "text": "Friedrich Nietzsche’s genealogy traces moral concepts to power, resentment, and psychological drives, challenging Christian and Kantian morality while celebrating creativity, self-overcoming, and perspectival interpretation without simple relativism.",
+      "confidence": 0.91,
+      "tags": [
+        "modern",
+        "nietzsche",
+        "genealogy"
+      ]
+    },
+    {
+      "id": "phil-135",
+      "text": "Nietzsche diagnosed nihilism as the collapse of transcendent values and called for revaluation, influencing existentialism and poststructuralism, though critics debate whether his Übermensch ideal escapes elitism or cruelty.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "nietzsche",
+        "nihilism"
+      ]
+    },
+    {
+      "id": "phil-136",
+      "text": "Existentialists like Jean-Paul Sartre emphasized radical freedom and responsibility, claiming existence precedes essence for humans, while also confronting anxiety, bad faith, and the absence of prewritten cosmic meaning.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "existentialism",
+        "freedom"
+      ]
+    },
+    {
+      "id": "phil-137",
+      "text": "Søren Kierkegaard contrasted aesthetic, ethical, and religious stages, portraying faith as subjective passion beyond systematic philosophy, and he criticized Hegelian system-building as evading individual commitment and inwardness.",
+      "confidence": 0.88,
+      "tags": [
+        "modern",
+        "kierkegaard",
+        "faith"
+      ]
+    },
+    {
+      "id": "phil-138",
+      "text": "Edmund Husserl’s phenomenology brackets natural attitude assumptions to describe structures of intentionality and lived experience, aiming for rigorous first-person science and influencing existentialism, hermeneutics, and cognitive science indirectly.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "phenomenology",
+        "husserl"
+      ]
+    },
+    {
+      "id": "phil-139",
+      "text": "Martin Heidegger analyzed Dasein’s being-in-the-world, care, and temporality, shifting ontology toward practical engagement rather than substance dualism, while his political entanglements complicate reception of his critique of technology.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "heidegger",
+        "being"
+      ]
+    },
+    {
+      "id": "phil-140",
+      "text": "Maurice Merleau-Ponty emphasized embodied perception and the primacy of the lived body, challenging both intellectualism and behaviorism and anticipating embodied cognition themes in philosophy of mind and psychology.",
+      "confidence": 0.88,
+      "tags": [
+        "modern",
+        "merleau-ponty",
+        "embodiment"
+      ]
+    },
+    {
+      "id": "phil-141",
+      "text": "Charles Sanders Peirce tied meaning to practical consequences and inquiry as self-correcting community practice, influencing scientific realism debates and later pragmatists’ accounts of truth as what works in the long run.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "pragmatism",
+        "peirce"
+      ]
+    },
+    {
+      "id": "phil-142",
+      "text": "William James defended pragmatism as a theory of truth connected to verifiability and lived significance, while exploring radical empiricism and pluralism, and he influenced psychology and philosophy of religion through attention to experience.",
+      "confidence": 0.91,
+      "tags": [
+        "modern",
+        "pragmatism",
+        "james"
+      ]
+    },
+    {
+      "id": "phil-143",
+      "text": "John Dewey applied pragmatism to education and democracy, treating inquiry as experimental problem-solving in communities, and he criticized sharp fact-value divides in favor of reconstructive meliorism grounded in consequences.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "pragmatism",
+        "dewey"
+      ]
+    },
+    {
+      "id": "phil-144",
+      "text": "Baruch Spinoza identified God with Nature as one substance having infinitely many attributes, interpreting minds and bodies as parallel modes, inspiring pantheist readings and debates about determinism and blessedness through understanding.",
+      "confidence": 0.88,
+      "tags": [
+        "modern",
+        "spinoza",
+        "substance"
+      ]
+    },
+    {
+      "id": "phil-145",
+      "text": "Gottfried Wilhelm Leibniz’s monads are simple substances without parts, harmonized pre-established by God, offering a metaphysics of perception at every level while aiming to reconcile freedom with divine order.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "leibniz",
+        "monads"
+      ]
+    },
+    {
+      "id": "phil-146",
+      "text": "John Locke’s empiricism claims ideas derive from sensation and reflection, supporting a tabula rasa picture of the mind, and his political theory ties legitimate government to consent and protection of natural rights to life, liberty, and property.",
+      "confidence": 0.87,
+      "tags": [
+        "modern",
+        "locke",
+        "empiricism"
+      ]
+    },
+    {
+      "id": "phil-147",
+      "text": "George Berkeley’s idealism denies matter independent of perception, claiming esse est percipi, and he invokes God to secure stable order, prompting puzzles about solipsism and the status of unperceived objects.",
+      "confidence": 0.88,
+      "tags": [
+        "modern",
+        "berkeley",
+        "idealism"
+      ]
+    },
+    {
+      "id": "phil-148",
+      "text": "Rationalists such as Descartes, Spinoza, and Leibniz privileged a priori reasoning about necessary truths, contrasting with empiricist emphasis on experience, though each rationalist integrated empirical science differently.",
+      "confidence": 0.89,
+      "tags": [
+        "modern",
+        "rationalism",
+        "spinoza"
+      ]
+    },
+    {
+      "id": "phil-149",
+      "text": "Thomas Hobbes portrayed the state of nature as warlike and justified sovereign power as a solution to coordination, influencing social contract theory even if his absolutism differs from later liberal contracts.",
+      "confidence": 0.88,
+      "tags": [
+        "modern",
+        "hobbes",
+        "contract"
+      ]
+    },
+    {
+      "id": "phil-150",
+      "text": "Michel de Montaigne’s essays model skeptical inquiry and self-examination, influencing later philosophers with themes of custom, humility, and the plurality of human practices without abandoning moral seriousness.",
+      "confidence": 0.9,
+      "tags": [
+        "modern",
+        "montaigne",
+        "skepticism"
+      ]
+    },
+    {
+      "id": "phil-151",
+      "text": "The analytic versus continental divide is partly sociological and stylistic, yet it tracks differences in preferred texts, methods, and topics, while many contemporary philosophers borrow across traditions in ethics, aesthetics, and political theory.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "analytic",
+        "continental"
+      ]
+    },
+    {
+      "id": "phil-152",
+      "text": "Philosophy of language investigates meaning, reference, speech acts, and context, moving from descriptivist theories toward causal and use-based accounts, and it underpins debates about translation, metaphor, and linguistic relativity.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "philosophy-of-language",
+        "meaning"
+      ]
+    },
+    {
+      "id": "phil-153",
+      "text": "Wittgenstein’s Tractatus pictures language as picturing facts and draws limits to what can be said, leaving mysticism to silence, while his later work criticizes essentialist theories of meaning in favor of family resemblance and language games.",
+      "confidence": 0.92,
+      "tags": [
+        "contemporary",
+        "wittgenstein",
+        "tractatus"
+      ]
+    },
+    {
+      "id": "phil-154",
+      "text": "Wittgenstein’s private language argument questions whether words for sensations could obtain meaning without public criteria, influencing philosophy of mind and rejecting a purely inner ostensive definition of mental terms.",
+      "confidence": 0.91,
+      "tags": [
+        "contemporary",
+        "wittgenstein",
+        "private-language"
+      ]
+    },
+    {
+      "id": "phil-155",
+      "text": "Bertrand Russell’s theory of definite descriptions analyzes statements like the present king of France without positing nonexistent entities, shaping logical analysis and debates about existence, presupposition, and Strawson’s pragmatic replies.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "russell",
+        "descriptions"
+      ]
+    },
+    {
+      "id": "phil-156",
+      "text": "Willard Van Orman Quine attacked the analytic-synthetic distinction and advocated holistic confirmation, arguing ontology is relative to a conceptual scheme and scientific theory, influencing naturalism and skepticism about a priori philosophy.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "quine",
+        "analytic"
+      ]
+    },
+    {
+      "id": "phil-157",
+      "text": "John Rawls’s A Theory of Justice revived normative political philosophy with constructivist methods, principles chosen under fairness conditions, and public reason ideas later refined in Political Liberalism for plural societies.",
+      "confidence": 0.93,
+      "tags": [
+        "contemporary",
+        "rawls",
+        "justice"
+      ]
+    },
+    {
+      "id": "phil-158",
+      "text": "Peter Singer extends utilitarian reasoning to global poverty and animal suffering, arguing consistent moral consideration requires costly duties, provoking debates about demandingness, partiality to family, and practical institutional implementation.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "singer",
+        "utilitarianism"
+      ]
+    },
+    {
+      "id": "phil-159",
+      "text": "Functionalism analyzes mental states by causal roles relative to inputs, outputs, and other states, supporting multiple realizability across brains and machines, while critics raise absent and inverted qualia challenges for phenomenal consciousness.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "philosophy-of-mind",
+        "functionalism"
+      ]
+    },
+    {
+      "id": "phil-160",
+      "text": "Philosophy of AI asks whether machines can think, understand, or be conscious, separating behavioral performance from intentionality, and thought experiments like Chinese Room argue syntax alone need not suffice for semantics.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "ai",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "phil-161",
+      "text": "Daniel Dennett offers heterophenomenology and multiple drafts models of consciousness, resisting a single Cartesian theater and explaining experience via distributed processes, though critics argue this elides hard problem intuitions about qualia.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "dennett",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "phil-162",
+      "text": "David Chalmers distinguishes easy problems of cognitive function from the hard problem of why there is subjective experience, framing debates about whether physicalism can close the explanatory gap or needs new primitives.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "chalmers",
+        "hard-problem"
+      ]
+    },
+    {
+      "id": "phil-163",
+      "text": "Feminist ethics critiques impartialist ideals when care, dependency, and power are obscured, and intersectionality analyzes overlapping oppressions, reshaping political philosophy and epistemology about situated knowledge.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "feminism",
+        "ethics"
+      ]
+    },
+    {
+      "id": "phil-164",
+      "text": "Critical race theory examines how law entrenches racial hierarchy despite formal equality, using narrative and structural analysis, and it informs debates about colorblind policies, reparations, and discrimination’s evolving forms.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "critical-race",
+        "law"
+      ]
+    },
+    {
+      "id": "phil-165",
+      "text": "Amartya Sen and Martha Nussbaum’s capabilities approach evaluates justice by freedoms people actually have to be and do, challenging GDP-only metrics and informing human development frameworks beyond resource transfers alone.",
+      "confidence": 0.87,
+      "tags": [
+        "contemporary",
+        "capabilities",
+        "sen"
+      ]
+    },
+    {
+      "id": "phil-166",
+      "text": "Constructivist metaethics explains moral truths as constituted by procedures of endorsement under ideal conditions, attempting to secure objectivity without robust metaphysical moral properties floating beyond practice.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "metaethics",
+        "constructivism"
+      ]
+    },
+    {
+      "id": "phil-167",
+      "text": "Experimental philosophy surveys intuitions about cases, testing whether philosophical judgments vary culturally or demographically, prompting methodological debate about whether armchair cases track stable concepts or fragile performance.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "experimental",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "phil-168",
+      "text": "Contemporary formal epistemology models belief revision, paradoxes, and social networks, connecting philosophy to computer science and statistics while asking whether ideal rationality norms fit bounded human agents.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "formal",
+        "epistemology"
+      ]
+    },
+    {
+      "id": "phil-169",
+      "text": "Environmental ethics extends moral status questions to future generations, species, and ecosystems, debating anthropocentrism versus biocentrism and whether intrinsic value requires sentience or can attach to holistic systems.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "environmental",
+        "ethics"
+      ]
+    },
+    {
+      "id": "phil-170",
+      "text": "Philosophy of migration examines borders, refugees, and cosmopolitan duties, balancing state autonomy, human rights, and remedial responsibilities for colonial histories and trade regimes that shape migration pressures.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "global-justice",
+        "migration"
+      ]
+    },
+    {
+      "id": "phil-171",
+      "text": "Scientific realism claims mature successful theories approximately describe unobservables, while antirealists emphasize underdetermination and pessimistic meta-induction from past false theories, refining what success means.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "philosophy-of-science",
+        "realism"
+      ]
+    },
+    {
+      "id": "phil-172",
+      "text": "Philosophy of physics interprets quantum mechanics, spacetime, and cosmology, debating many-worlds, collapse, and relational approaches, since mathematical formalism alone underdetermines metaphysical pictures.",
+      "confidence": 0.9,
+      "tags": [
+        "contemporary",
+        "philosophy-of-physics",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "phil-173",
+      "text": "Emmanuel Levinas prioritized ethics as first philosophy, grounding responsibility in the face of the Other, influencing continental ethics and critiques of totality in political thought.",
+      "confidence": 0.87,
+      "tags": [
+        "contemporary",
+        "phenomenology",
+        "levinas"
+      ]
+    },
+    {
+      "id": "phil-174",
+      "text": "Jacques Derrida’s deconstruction interrogates binary oppositions and deferred meaning, impacting literary theory and law, while philosophers debate how far skeptical semantic claims extend to ethics and politics.",
+      "confidence": 0.88,
+      "tags": [
+        "contemporary",
+        "deconstruction",
+        "derrida"
+      ]
+    },
+    {
+      "id": "phil-175",
+      "text": "Contemporary analytic metaphysics revisits grounding, fundamentality, and modality with rigorous logic, yet critics question whether highly abstract disputes connect to empirical inquiry or merely multiply ontological posits.",
+      "confidence": 0.89,
+      "tags": [
+        "contemporary",
+        "analytic",
+        "metaphysics"
+      ]
+    },
+    {
+      "id": "phil-176",
+      "text": "Confucian ethics centers ren, often translated as benevolence or humaneness, li, ritual propriety, and filial piety, aiming at harmonious relationships and moral self-cultivation within family and state roles rather than abstract individual rights alone.",
+      "confidence": 0.91,
+      "tags": [
+        "eastern",
+        "confucianism",
+        "ren"
+      ]
+    },
+    {
+      "id": "phil-177",
+      "text": "The junzi is the exemplary person cultivated through study and ritual, embodying reliability and moral magnetism, while the Analects ties education to character formation and responsible governance by moral example.",
+      "confidence": 0.9,
+      "tags": [
+        "eastern",
+        "confucianism",
+        "junzi"
+      ]
+    },
+    {
+      "id": "phil-178",
+      "text": "Mencius argued human nature tends toward goodness like water flows downward, using child-saving thought experiments to support innate moral sprouts requiring cultivation, opposing Xunzi’s darker view of nature needing ritual restraint.",
+      "confidence": 0.89,
+      "tags": [
+        "eastern",
+        "mencius",
+        "human-nature"
+      ]
+    },
+    {
+      "id": "phil-179",
+      "text": "Xunzi held nature is chaotic and ritual yi, rightness, must be learned through teachers and institutions, offering a Confucian path that emphasizes culture’s role in shaping stable order.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "xunzi",
+        "ritual"
+      ]
+    },
+    {
+      "id": "phil-180",
+      "text": "Daoism in the Daodejing presents Dao as ineffable source and pattern of nature, advocating wu wei, non-forcing action, and simplicity to align with spontaneous processes rather than rigid control.",
+      "confidence": 0.9,
+      "tags": [
+        "eastern",
+        "taoism",
+        "dao"
+      ]
+    },
+    {
+      "id": "phil-181",
+      "text": "Zhuangzi uses parables and skepticism about fixed perspectives, celebrating skillful spontaneity and transformation, influencing aesthetics, ecology, and critiques of dogmatic certainty.",
+      "confidence": 0.89,
+      "tags": [
+        "eastern",
+        "taoism",
+        "zhuangzi"
+      ]
+    },
+    {
+      "id": "phil-182",
+      "text": "The Four Noble Truths diagnose suffering, identify craving’s role, proclaim cessation, and prescribe the Eightfold Path as training in wisdom, ethics, and concentration across diverse Buddhist traditions.",
+      "confidence": 0.92,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "four-noble-truths"
+      ]
+    },
+    {
+      "id": "phil-183",
+      "text": "The Eightfold Path includes right view, intention, speech, action, livelihood, effort, mindfulness, and concentration, interpreted as interdependent practices rather than isolated rules in many communities.",
+      "confidence": 0.91,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "eightfold-path"
+      ]
+    },
+    {
+      "id": "phil-184",
+      "text": "Anatta, non-self, denies a permanent unchanging soul in early Buddhist analysis, replacing substance views with dependently arisen aggregates, though later schools elaborate subtle continuity accounts for rebirth and awakening.",
+      "confidence": 0.9,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "anatta"
+      ]
+    },
+    {
+      "id": "phil-185",
+      "text": "Nāgārjuna’s Madhyamaka argues phenomena are empty of intrinsic nature because dependently originated, using tetralemma reasoning to dissolve metaphysical extremes while preserving conventional practice.",
+      "confidence": 0.89,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "nagarjuna"
+      ]
+    },
+    {
+      "id": "phil-186",
+      "text": "Advaita Vedanta, associated with Śaṅkara, interprets Upanishadic identity of Ātman and Brahman non-dually, while qualified non-dual and dualistic Vedānta schools offer competing theologies and devotional paths.",
+      "confidence": 0.9,
+      "tags": [
+        "eastern",
+        "hindu",
+        "vedanta"
+      ]
+    },
+    {
+      "id": "phil-187",
+      "text": "Classical Yoga as a darśana system, codified by Patañjali, aims at cessation of mental fluctuations through ethical precepts, posture, breath, and meditative absorption, distinct from modern globalized fitness yoga alone.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "hindu",
+        "yoga"
+      ]
+    },
+    {
+      "id": "phil-188",
+      "text": "Karma theories link actions to moral consequences across lives in many Hindu, Buddhist, and Jain frameworks, though interpretations differ on freedom, grace, and whether karma is ethical, ritual, or metaphysical causation.",
+      "confidence": 0.89,
+      "tags": [
+        "eastern",
+        "hindu",
+        "karma"
+      ]
+    },
+    {
+      "id": "phil-189",
+      "text": "Zen Buddhism emphasizes direct insight beyond words, seated meditation, and koan practice in some lineages, aiming at sudden or gradual awakening integrated with everyday activity in monastic and lay contexts.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "zen",
+        "meditation"
+      ]
+    },
+    {
+      "id": "phil-190",
+      "text": "Jainism radicalizes ahimsa toward all living beings, shaping diet, vocation, and ascetic discipline, with karma pictured as subtle matter binding the soul until purification through ethical and meditative practice.",
+      "confidence": 0.9,
+      "tags": [
+        "eastern",
+        "jainism",
+        "ahimsa"
+      ]
+    },
+    {
+      "id": "phil-191",
+      "text": "Jain epistemology’s anekāntavāda holds reality is multifaceted, motivating qualified assertions and non-one-sidedness, influencing intellectual tolerance debates while still maintaining rigorous ascetic commitments.",
+      "confidence": 0.87,
+      "tags": [
+        "eastern",
+        "jainism",
+        "anekantavada"
+      ]
+    },
+    {
+      "id": "phil-192",
+      "text": "Shinto traditions in Japan honor kami, spirits or sacred powers tied to places, ancestors, and natural phenomena, integrating ritual purity and festivals with later Buddhist and Confucian influences.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "shinto",
+        "kami"
+      ]
+    },
+    {
+      "id": "phil-193",
+      "text": "Korean Neo-Confucianism, exemplified by thinkers like Yi Hwang and Yi I, refined debates on principle and material force, shaping education, bureaucracy, and moral psychology in Chosŏn society.",
+      "confidence": 0.89,
+      "tags": [
+        "eastern",
+        "korean",
+        "neo-confucianism"
+      ]
+    },
+    {
+      "id": "phil-194",
+      "text": "Mahāyāna bodhisattva ideals postpone nirvana to liberate all beings, elevating compassion and skillful means, and diverse sutras expand cosmologies and devotional practices across East Asia.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "bodhisattva"
+      ]
+    },
+    {
+      "id": "phil-195",
+      "text": "Theravāda communities preserve Pāli canon emphasis on monastic discipline, insight meditation, and gradual path, while lay merit-making supports saṅgha and shapes Southeast Asian moral life.",
+      "confidence": 0.9,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "theravada"
+      ]
+    },
+    {
+      "id": "phil-196",
+      "text": "Bhakti movements emphasize loving devotion to deities accessible across castes and genders, influencing poetry, music, and social critique within Hindu traditions, sometimes challenging rigid ritualism.",
+      "confidence": 0.87,
+      "tags": [
+        "eastern",
+        "hindu",
+        "bhakti"
+      ]
+    },
+    {
+      "id": "phil-197",
+      "text": "Yin-yang complementarity models dynamic balance of opposites within change, used in traditional medicine, martial arts, and cosmology, though popular simplifications risk stereotyping gender or ethics.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "taoism",
+        "yin-yang"
+      ]
+    },
+    {
+      "id": "phil-198",
+      "text": "Mindfulness, sati, originally denotes remembering to attend to present experience within ethical frames, and contemporary clinical adaptations separate technique from full doctrinal contexts with debated consequences.",
+      "confidence": 0.89,
+      "tags": [
+        "eastern",
+        "buddhism",
+        "mindfulness"
+      ]
+    },
+    {
+      "id": "phil-199",
+      "text": "Chinese Legalism, associated with Han Fei, prioritized laws and punishments to maintain state power, contrasting with Confucian moral education, and historical dynasties often blended pragmatic Legalist tools with Confucian legitimation.",
+      "confidence": 0.88,
+      "tags": [
+        "eastern",
+        "confucianism",
+        "legalism"
+      ]
+    },
+    {
+      "id": "phil-200",
+      "text": "Mohandas Gandhi synthesized nonviolent satyagraha with spiritual discipline and political strategy against colonial rule, influencing global civil rights movements while sparking debate about purity tests and gender roles.",
+      "confidence": 0.87,
+      "tags": [
+        "eastern",
+        "gandhi",
+        "nonviolence"
+      ]
+    },
+    {
+      "id": "phil-201",
+      "text": "Hobbes’s social contract authorizes sovereign power to escape the war of all against all, prioritizing security and order, and later liberals reworked contracts to constrain sovereigns with rights and separation of powers.",
+      "confidence": 0.92,
+      "tags": [
+        "political",
+        "social-contract",
+        "hobbes"
+      ]
+    },
+    {
+      "id": "phil-202",
+      "text": "Locke ties legitimate government to consent and the protection of natural rights, with revolution justified when trust is broken, influencing constitutionalism though his property assumptions attract critical scrutiny.",
+      "confidence": 0.91,
+      "tags": [
+        "political",
+        "locke",
+        "consent"
+      ]
+    },
+    {
+      "id": "phil-203",
+      "text": "Rousseau’s general will aims at common good rather than mere majority preference, and he links freedom to obedience to laws one gives oneself as citizen, inspiring democratic theory and also authoritarian misreadings.",
+      "confidence": 0.9,
+      "tags": [
+        "political",
+        "rousseau",
+        "general-will"
+      ]
+    },
+    {
+      "id": "phil-204",
+      "text": "John Stuart Mill’s harm principle limits coercion to preventing harm to others, defending experiments in living and free speech as essential to discovering truth and individuality within liberal societies.",
+      "confidence": 0.93,
+      "tags": [
+        "political",
+        "liberty",
+        "mill"
+      ]
+    },
+    {
+      "id": "phil-205",
+      "text": "Representative democracy combines elections, rights, and institutions balancing majority rule with minority protections, while democratic theory debates deliberation, inclusion, epistocracy worries, and the role of money in politics.",
+      "confidence": 0.9,
+      "tags": [
+        "political",
+        "democracy",
+        "representation"
+      ]
+    },
+    {
+      "id": "phil-206",
+      "text": "Karl Marx analyzed capitalism through class struggle, exploitation of labor, and ideology masking structural domination, informing critiques of alienation and later traditions from analytical Marxism to critical theory.",
+      "confidence": 0.89,
+      "tags": [
+        "political",
+        "marx",
+        "capitalism"
+      ]
+    },
+    {
+      "id": "phil-207",
+      "text": "Anarchist thinkers question hierarchical authority, advocating federated cooperation and mutual aid, differing on violence, markets, and technology while sharing skepticism about state legitimacy.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "anarchism",
+        "authority"
+      ]
+    },
+    {
+      "id": "phil-208",
+      "text": "Libertarianism emphasizes strong property rights and minimal state functions, often deriving obligations from self-ownership, while critics argue markets produce coercion and dependency absent background justice.",
+      "confidence": 0.9,
+      "tags": [
+        "political",
+        "libertarianism",
+        "rights"
+      ]
+    },
+    {
+      "id": "phil-209",
+      "text": "Feminist political philosophy critiques patriarchy in law, work, and the private sphere, advocating equality of opportunity and outcome measures, care justice, and reproductive autonomy against coercive control.",
+      "confidence": 0.89,
+      "tags": [
+        "political",
+        "feminism",
+        "equality"
+      ]
+    },
+    {
+      "id": "phil-210",
+      "text": "Neo-republican freedom as non-domination contrasts with mere non-interference, since a benevolent master still dominates, influencing theories of law, workplace governance, and civic virtue.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "republicanism",
+        "freedom"
+      ]
+    },
+    {
+      "id": "phil-211",
+      "text": "Multicultural political theory asks how states recognize cultural practices without oppressing individuals within groups, balancing group rights against gender equality and liberal protections.",
+      "confidence": 0.9,
+      "tags": [
+        "political",
+        "multiculturalism",
+        "recognition"
+      ]
+    },
+    {
+      "id": "phil-212",
+      "text": "Cosmopolitanism extends moral concern globally, questioning strong nationalism, and debates what global institutions or duties follow regarding poverty, climate, and migration under partial compliance.",
+      "confidence": 0.87,
+      "tags": [
+        "political",
+        "cosmopolitanism",
+        "justice"
+      ]
+    },
+    {
+      "id": "phil-213",
+      "text": "Philosophers analyze nationalism as civic versus ethnic, evaluating self-determination claims, secession, and cultural preservation, while warning how myths of purity fuel exclusion and conflict.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "nationalism",
+        "identity"
+      ]
+    },
+    {
+      "id": "phil-214",
+      "text": "Justifications of punishment divide retributive, deterrence, incapacitation, and restorative models, with tensions between desert and social costs, and debates about mass incarceration’s legitimacy.",
+      "confidence": 0.89,
+      "tags": [
+        "political",
+        "punishment",
+        "retribution"
+      ]
+    },
+    {
+      "id": "phil-215",
+      "text": "Civil disobedience in liberal theory may be justified when protesting serious injustice publicly and non-violently with willingness to accept legal consequences, though activists debate purity of those constraints.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "civil-disobedience",
+        "rawls"
+      ]
+    },
+    {
+      "id": "phil-216",
+      "text": "Public reason approaches seek terms of cooperation acceptable to reasonable citizens holding diverse doctrines, motivating restraint in justifications for coercive laws in plural societies.",
+      "confidence": 0.9,
+      "tags": [
+        "political",
+        "public-reason",
+        "pluralism"
+      ]
+    },
+    {
+      "id": "phil-217",
+      "text": "Development-focused political philosophy links freedom to substantive opportunities in health, education, and political voice, critiquing narrow GDP growth metrics that hide deprivation and unfreedom.",
+      "confidence": 0.87,
+      "tags": [
+        "political",
+        "capabilities",
+        "development"
+      ]
+    },
+    {
+      "id": "phil-218",
+      "text": "Lockean labor-mixing accounts of property face challenges about spoilage limits, enough and as good provisos, and whether initial acquisition can be fair under historical conquest and enclosure.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "property",
+        "locke"
+      ]
+    },
+    {
+      "id": "phil-219",
+      "text": "Thomas Pogge argues affluent states collaborate in unjust global institutions harming the poor, generating remedial duties beyond charity, though critics debate causal attributions and feasibility.",
+      "confidence": 0.89,
+      "tags": [
+        "political",
+        "global-justice",
+        "pogge"
+      ]
+    },
+    {
+      "id": "phil-220",
+      "text": "Climate ethics raises intergenerational justice because emissions harm future people who cannot vote now, challenging discounting future welfare and coordinating mitigation across nations with unequal histories.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "climate",
+        "intergenerational"
+      ]
+    },
+    {
+      "id": "phil-221",
+      "text": "Philosophical accounts of workplace democracy and exploitation analyze wage labor, bargaining power, and meaningful work, asking whether markets can secure fair terms without worker voice and unions.",
+      "confidence": 0.9,
+      "tags": [
+        "political",
+        "work",
+        "exploitation"
+      ]
+    },
+    {
+      "id": "phil-222",
+      "text": "Self-determination arguments for closed borders stress cultural continuity and collective goods, while open border advocates emphasize freedom of movement and refugee duties, seeking middle paths via visas and regional compacts.",
+      "confidence": 0.87,
+      "tags": [
+        "political",
+        "border",
+        "self-determination"
+      ]
+    },
+    {
+      "id": "phil-223",
+      "text": "Deliberative democracy idealizes reason-giving among equals to transform preferences, requiring inclusive forums and media environments that counter misinformation and inequality of voice.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "deliberative",
+        "democracy"
+      ]
+    },
+    {
+      "id": "phil-224",
+      "text": "Political secularism varies from strict separation to equitable pluralism, debating religious exemptions, public reasons, and whether neutrality is possible or itself a substantive doctrine.",
+      "confidence": 0.89,
+      "tags": [
+        "political",
+        "secularism",
+        "religion"
+      ]
+    },
+    {
+      "id": "phil-225",
+      "text": "Rights to resist tyranny appear in natural law traditions and international law cautiously, balancing stability against oppression, and philosophers argue about when violence is last resort and proportionate.",
+      "confidence": 0.88,
+      "tags": [
+        "political",
+        "revolution",
+        "rights"
+      ]
+    },
+    {
+      "id": "phil-226",
+      "text": "Philosophical accounts of beauty range from formal harmony to disinterested pleasure, yet cross-cultural variation and historical change complicate universal standards, pushing theories toward plural beauties or family resemblances.",
+      "confidence": 0.9,
+      "tags": [
+        "aesthetics",
+        "beauty",
+        "judgment"
+      ]
+    },
+    {
+      "id": "phil-227",
+      "text": "Burke contrasted the beautiful with the sublime as awe mixed with terror in vast or powerful objects, influencing Romanticism and later phenomenologies of overwhelming scale in nature and art.",
+      "confidence": 0.89,
+      "tags": [
+        "aesthetics",
+        "sublime",
+        "burke"
+      ]
+    },
+    {
+      "id": "phil-228",
+      "text": "Kant’s Critique of Judgment analyzes judgments of beauty as subjective yet claiming universal agreement without concepts, and the sublime as formless magnitude or might straining imagination yet elevating reason.",
+      "confidence": 0.92,
+      "tags": [
+        "aesthetics",
+        "kant",
+        "judgment"
+      ]
+    },
+    {
+      "id": "phil-229",
+      "text": "The definition of art resists necessary and sufficient conditions for many theorists, leading to institutional or historical narratives about artworld practices rather than a single essence shared by all works.",
+      "confidence": 0.9,
+      "tags": [
+        "aesthetics",
+        "art",
+        "definition"
+      ]
+    },
+    {
+      "id": "phil-230",
+      "text": "Mimesis theories explain art as imitation, yet abstract art presses accounts toward expression, form, or institutional status, and photography once challenged purity of handmade representation.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "representation",
+        "mimesis"
+      ]
+    },
+    {
+      "id": "phil-231",
+      "text": "R. G. Collingwood and expression theorists tie art to clarifying emotion in a medium, distinguishing art from craft or mere entertainment, though critics question how strictly emotion maps onto interpretation.",
+      "confidence": 0.89,
+      "tags": [
+        "aesthetics",
+        "expression",
+        "collingwood"
+      ]
+    },
+    {
+      "id": "phil-232",
+      "text": "Modernist formalism emphasized medium-specific features like flatness in painting, shaping criticism but later facing critiques for ignoring politics, identity, and institutional contexts of display.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "formalism",
+        "greenberg"
+      ]
+    },
+    {
+      "id": "phil-233",
+      "text": "Postmodern art practices use appropriation, pastiche, and irony, questioning originality and authorship, and philosophers debate whether subversion recycles commodification or opens critical space.",
+      "confidence": 0.87,
+      "tags": [
+        "aesthetics",
+        "postmodernism",
+        "appropriation"
+      ]
+    },
+    {
+      "id": "phil-234",
+      "text": "Hume’s Of the Standard of Taste sought qualified critics whose refined sensibilities calibrate judgment, combining subjective response with intersubjective correction through comparison and practice.",
+      "confidence": 0.9,
+      "tags": [
+        "aesthetics",
+        "taste",
+        "hume"
+      ]
+    },
+    {
+      "id": "phil-235",
+      "text": "Environmental aesthetics asks whether natural beauty is frame-independent or culturally situated, and whether preservation should prioritize sublime vistas or everyday ecosystems and multisensory immersion.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "environmental",
+        "nature"
+      ]
+    },
+    {
+      "id": "phil-236",
+      "text": "Philosophy of music debates whether works are scores, performances, or abstract sound structures, with implications for authenticity, improvisation, and digital reproduction ethics.",
+      "confidence": 0.89,
+      "tags": [
+        "aesthetics",
+        "music",
+        "ontology"
+      ]
+    },
+    {
+      "id": "phil-237",
+      "text": "The paradox of fiction asks how we emotionally respond to known fictions without belief, prompting theories of make-believe, quasi-emotion, or imaginative engagement distinct from ordinary assertion.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "fiction",
+        "emotion"
+      ]
+    },
+    {
+      "id": "phil-238",
+      "text": "Aristotle’s catharsis suggests tragedy purges pity and fear through structured mimesis, though translators debate whether purification, clarification, or education better captures the effect.",
+      "confidence": 0.9,
+      "tags": [
+        "aesthetics",
+        "tragedy",
+        "catharsis"
+      ]
+    },
+    {
+      "id": "phil-239",
+      "text": "Incongruity theories explain humor as violated expectations resolved benignly, while superiority and relief theories add social dominance and tension release, suggesting plural mechanisms.",
+      "confidence": 0.87,
+      "tags": [
+        "aesthetics",
+        "comedy",
+        "incongruity"
+      ]
+    },
+    {
+      "id": "phil-240",
+      "text": "Arthur Danto argued art status depends on interpretive theory within an artworld, using indiscernible Brillo boxes to show perception alone cannot distinguish artworks from ordinary objects.",
+      "confidence": 0.89,
+      "tags": [
+        "aesthetics",
+        "danto",
+        "artworld"
+      ]
+    },
+    {
+      "id": "phil-241",
+      "text": "Nelson Goodman’s languages of art analyze notation, exemplification, and metaphor in symbol systems, treating artworks as cognitively dense constructions rather than mere pleasure devices.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "goodman",
+        "worldmaking"
+      ]
+    },
+    {
+      "id": "phil-242",
+      "text": "Ideology critique examines how images reinforce power, from colonial depictions to advertising beauty norms, linking aesthetics to politics in museum curation, monuments, and public space design.",
+      "confidence": 0.9,
+      "tags": [
+        "aesthetics",
+        "politics",
+        "ideology"
+      ]
+    },
+    {
+      "id": "phil-243",
+      "text": "Kant tied artistic genius to giving rules to art through exemplary originality, distinguishing talent from mere aping, while still requiring training and tradition for communicable form.",
+      "confidence": 0.87,
+      "tags": [
+        "aesthetics",
+        "kant",
+        "genius"
+      ]
+    },
+    {
+      "id": "phil-244",
+      "text": "Hegel narrated art’s historical roles culminating in philosophy and religion for absolute spirit, suggesting art’s sensuous form eventually proves inadequate for highest truth, a claim contested by later modernisms.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "hegel",
+        "art-religion"
+      ]
+    },
+    {
+      "id": "phil-245",
+      "text": "Schopenhauer interpreted aesthetic contemplation as temporary escape from the blind will driving suffering, elevating music as direct objectification of will, influencing Wagner and existential themes.",
+      "confidence": 0.89,
+      "tags": [
+        "aesthetics",
+        "schopenhauer",
+        "will"
+      ]
+    },
+    {
+      "id": "phil-246",
+      "text": "Nietzsche’s Birth of Tragedy contrasted Apollonian form with Dionysian ecstasy, diagnosing Socratic rationalism’s damage to tragic wisdom, though early work’s historicity and Wagnerism remain debated.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "nietzsche",
+        "tragedy"
+      ]
+    },
+    {
+      "id": "phil-247",
+      "text": "Everyday aesthetics expands beyond fine art to food, design, and atmosphere, asking how minor aesthetic failures aggregate into quality of life and environmental justice in urban spaces.",
+      "confidence": 0.9,
+      "tags": [
+        "aesthetics",
+        "everyday",
+        "beauty"
+      ]
+    },
+    {
+      "id": "phil-248",
+      "text": "Forgery puzzles question whether indiscernible duplicates differ aesthetically or only historically, with implications for aura, provenance markets, and whether knowledge changes aesthetic experience.",
+      "confidence": 0.87,
+      "tags": [
+        "aesthetics",
+        "forgery",
+        "authenticity"
+      ]
+    },
+    {
+      "id": "phil-249",
+      "text": "Critical pluralism allows multiple coherent interpretations of artworks without thinking all are equally good, using evidence from structure, history, and artist intentions as defeasible constraints.",
+      "confidence": 0.88,
+      "tags": [
+        "aesthetics",
+        "criticism",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "phil-250",
+      "text": "Somaesthetics examines embodied perception and cultivation, bridging pragmatism and phenomenology to understand how habits of movement and sensation shape aesthetic life and ethical sensitivity.",
+      "confidence": 0.89,
+      "tags": [
+        "aesthetics",
+        "somaesthetics",
+        "body"
+      ]
+    }
+  ]
+}

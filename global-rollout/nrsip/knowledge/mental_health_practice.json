@@ -1,0 +1,3784 @@
+{
+  "domain": "mental_health_practice",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "mhp-001",
+      "text": "This pack contains practical clinical mental-health content for educational reference; it is informational and not a substitute for assessment, diagnosis, or treatment by a qualified clinician.",
+      "confidence": 0.94,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "mhp-002",
+      "text": "If you or someone you know is in immediate danger from self-harm or suicide, contact local emergency services or a crisis line such as 988 in the United States, 111 in the United Kingdom, 13 11 14 in Australia, 1737 in New Zealand, or 1-833-456-4566 in Canada.",
+      "confidence": 0.94,
+      "tags": [
+        "intro",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhp-003",
+      "text": "Trauma-informed, person-centered, culturally responsive, and recovery-oriented care are foundational to ethical mental health practice.",
+      "confidence": 0.94,
+      "tags": [
+        "intro",
+        "framing"
+      ]
+    },
+    {
+      "id": "mhp-004",
+      "text": "988 Suicide and Crisis Lifeline in the United States provides 24/7 free and confidential support for people in distress and resources for loved ones; calls and texts to 988 connect to trained counselors.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "crisis-line",
+        "critical-resource"
+      ]
+    },
+    {
+      "id": "mhp-005",
+      "text": "Suicide prevention should be approached as a clinical and public health issue requiring screening, risk reduction, means restriction, treatment of underlying conditions, and ongoing safety monitoring.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "overview"
+      ]
+    },
+    {
+      "id": "mhp-006",
+      "text": "Universal screening for suicide risk is recommended in primary care, emergency, and behavioral health settings using validated tools (PHQ-9 item 9, Ask Suicide-Screening Questions, C-SSRS).",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "screening"
+      ]
+    },
+    {
+      "id": "mhp-007",
+      "text": "Columbia Suicide Severity Rating Scale (C-SSRS) is a widely used clinician-administered tool that assesses ideation severity, intensity, and behavior across the past month and lifetime.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "screening",
+        "c-ssrs"
+      ]
+    },
+    {
+      "id": "mhp-008",
+      "text": "Ask Suicide-Screening Questions (ASQ) is a 4-item validated suicide risk screen for emergency and inpatient settings, including pediatric populations.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "screening",
+        "asq"
+      ]
+    },
+    {
+      "id": "mhp-009",
+      "text": "Suicidal ideation is classified as passive (wishing one were dead) and active (thoughts of taking action) and exists on a spectrum from fleeting to persistent with intent and plan.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "concepts"
+      ]
+    },
+    {
+      "id": "mhp-010",
+      "text": "Suicide risk assessment includes ideation, plan, intent, means access, prior attempts, recent stressors, modifiable risk factors, and protective factors, plus clinical judgment of imminence.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "assessment"
+      ]
+    },
+    {
+      "id": "mhp-011",
+      "text": "Static (historical) risk factors for suicide include prior attempt(s), family history of suicide, history of trauma, chronic illness, and demographic factors.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "risk-factors",
+        "static"
+      ]
+    },
+    {
+      "id": "mhp-012",
+      "text": "Dynamic (modifiable) risk factors include current depression, anxiety, hopelessness, substance use, agitation, sleep disturbance, recent loss, and access to lethal means.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "risk-factors",
+        "dynamic"
+      ]
+    },
+    {
+      "id": "mhp-013",
+      "text": "Protective factors against suicide include reasons for living, social support, religious or moral objections to suicide, engagement in care, future-oriented thinking, and responsibility for others (e.g., children, pets).",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "protective"
+      ]
+    },
+    {
+      "id": "mhp-014",
+      "text": "Warning signs include talking about wanting to die, looking for means, feeling hopeless or trapped, increased substance use, withdrawal, sleep changes, mood changes, and giving away possessions.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "warning-signs"
+      ]
+    },
+    {
+      "id": "mhp-015",
+      "text": "Acute warning signs warranting urgent action include explicit threats, seeking access to lethal means, and dramatic mood change with calm after agitation (which may indicate decision to act).",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "warning-signs",
+        "acute"
+      ]
+    },
+    {
+      "id": "mhp-016",
+      "text": "SAD PERSONS scale is a historical mnemonic (Sex, Age, Depression, Previous attempt, Ethanol use, Rational thinking loss, Social supports lacking, Organized plan, No spouse, Sickness) with limited modern predictive validity.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "mnemonics",
+        "historical"
+      ]
+    },
+    {
+      "id": "mhp-017",
+      "text": "Modified SAD PERSONS adds Stated future intent and Negative self-image but is similarly limited; current guidelines emphasize comprehensive evaluation over a single scale.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "mnemonics",
+        "historical"
+      ]
+    },
+    {
+      "id": "mhp-018",
+      "text": "Means restriction—reducing access to firearms, lethal medications, and other methods—is one of the most effective population-level suicide prevention interventions.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "intervention",
+        "means-restriction"
+      ]
+    },
+    {
+      "id": "mhp-019",
+      "text": "Counseling on Access to Lethal Means (CALM) trains clinicians and others to discuss and reduce access to lethal means with at-risk individuals.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "intervention",
+        "calm"
+      ]
+    },
+    {
+      "id": "mhp-020",
+      "text": "Safety planning intervention (Stanley & Brown) is a brief evidence-based intervention identifying warning signs, internal coping, social distractions, people for support, professionals/agencies, and means restriction.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "intervention",
+        "safety-planning"
+      ]
+    },
+    {
+      "id": "mhp-021",
+      "text": "Safety planning is more effective than no-suicide contracts, which are not recommended due to lack of evidence and potential to substitute for adequate care.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "intervention",
+        "safety-planning"
+      ]
+    },
+    {
+      "id": "mhp-022",
+      "text": "Brief intervention plus safety plan plus follow-up contact (caring contacts) reduces post-discharge suicide attempts in randomized trials.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "intervention",
+        "caring-contacts"
+      ]
+    },
+    {
+      "id": "mhp-023",
+      "text": "Lithium reduces suicide risk in mood disorders independent of its mood-stabilizing effects.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "pharmacology",
+        "lithium"
+      ]
+    },
+    {
+      "id": "mhp-024",
+      "text": "Clozapine is associated with reduced suicide risk in schizophrenia and is FDA-approved with this indication.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "pharmacology",
+        "clozapine"
+      ]
+    },
+    {
+      "id": "mhp-025",
+      "text": "Ketamine and esketamine produce rapid reduction in suicidal ideation in some patients with treatment-resistant depression, with esketamine FDA-approved for MDD with acute suicidal ideation under REMS.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "pharmacology",
+        "ketamine"
+      ]
+    },
+    {
+      "id": "mhp-026",
+      "text": "Cognitive Therapy for Suicide Prevention (CT-SP, Brown) and DBT reduce repeat attempts in randomized trials.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "psychotherapy",
+        "ct-sp"
+      ]
+    },
+    {
+      "id": "mhp-027",
+      "text": "Collaborative Assessment and Management of Suicidality (CAMS, Jobes) is a clinical framework focusing on the patient's drivers of suicidality with strong outcome evidence.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "intervention",
+        "cams"
+      ]
+    },
+    {
+      "id": "mhp-028",
+      "text": "Approximately half of people who die by suicide visited a primary care provider in the month before death, supporting universal screening in primary care.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "epidemiology"
+      ]
+    },
+    {
+      "id": "mhp-029",
+      "text": "In the United States, firearms are used in approximately 50% of suicide deaths and have a case fatality rate above 85%, highlighting the importance of firearm access counseling.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "epidemiology",
+        "firearms"
+      ]
+    },
+    {
+      "id": "mhp-030",
+      "text": "Suicide rates are highest in older men in many countries, often using highly lethal means; risk varies by age, sex, race/ethnicity, occupation, sexual orientation, and gender identity.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "epidemiology",
+        "demographics"
+      ]
+    },
+    {
+      "id": "mhp-031",
+      "text": "LGBTQ+ youth are at elevated risk of suicide attempts; family acceptance markedly reduces risk and supportive school and community environments are protective.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "lgbtq",
+        "protective"
+      ]
+    },
+    {
+      "id": "mhp-032",
+      "text": "Indigenous youth in many countries (e.g., U.S., Canada, Australia, New Zealand) experience markedly elevated suicide rates linked to historical and ongoing colonial harms.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "indigenous",
+        "equity"
+      ]
+    },
+    {
+      "id": "mhp-033",
+      "text": "Veterans are at elevated suicide risk; Veterans Crisis Line in the U.S. is reached by dialing 988 and pressing 1.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "veterans",
+        "crisis-line"
+      ]
+    },
+    {
+      "id": "mhp-034",
+      "text": "Decisions about voluntary vs. involuntary hospitalization for suicide risk balance least restrictive alternative principles with imminent safety, and are governed by jurisdiction-specific civil commitment criteria.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "disposition"
+      ]
+    },
+    {
+      "id": "mhp-035",
+      "text": "After a suicide attempt, the period immediately following discharge from an emergency department or inpatient unit is highest-risk; structured follow-up reduces repeat attempts.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "transitions"
+      ]
+    },
+    {
+      "id": "mhp-036",
+      "text": "Suicide contagion (Werther effect) describes elevated suicide risk in communities exposed to publicized suicide; safe-messaging guidelines reduce this risk in media reporting.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "contagion",
+        "safe-messaging"
+      ]
+    },
+    {
+      "id": "mhp-037",
+      "text": "Reporting on Suicide guidelines (reportingonsuicide.org) advise media to avoid sensational language, detailed methods, and prominent placement and to include resources for support.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "safe-messaging"
+      ]
+    },
+    {
+      "id": "mhp-038",
+      "text": "Postvention support for survivors after suicide loss reduces complicated grief and the risk of subsequent suicide in the bereaved community.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "postvention"
+      ]
+    },
+    {
+      "id": "mhp-039",
+      "text": "Suicide risk in adolescents is elevated by bullying, sexual identity stress, family conflict, untreated depression, substance use, and access to firearms in the home.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "adolescent"
+      ]
+    },
+    {
+      "id": "mhp-040",
+      "text": "Self-harm without suicidal intent (nonsuicidal self-injury, NSSI) is associated with elevated future suicide risk and warrants careful assessment, even when current intent is low.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "nssi"
+      ]
+    },
+    {
+      "id": "mhp-041",
+      "text": "Functional analysis of NSSI typically reveals affect regulation, communication of distress, anti-dissociation, and self-punishment as common functions.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "nssi",
+        "function"
+      ]
+    },
+    {
+      "id": "mhp-042",
+      "text": "Asking directly about suicide does not increase risk; clear and direct inquiry is recommended in clinical, school, and family settings.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "myth-busting"
+      ]
+    },
+    {
+      "id": "mhp-043",
+      "text": "Most people who survive a suicide attempt do not go on to die by suicide; survival itself is associated with reduced subsequent risk in many cases when followed by treatment.",
+      "confidence": 0.94,
+      "tags": [
+        "suicide",
+        "epidemiology"
+      ]
+    },
+    {
+      "id": "mhp-044",
+      "text": "SSRIs (selective serotonin reuptake inhibitors) inhibit the serotonin transporter, increasing synaptic serotonin; first-line for depression, anxiety, OCD, PTSD, and several other conditions.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri"
+      ]
+    },
+    {
+      "id": "mhp-045",
+      "text": "FDA-approved SSRIs include fluoxetine, sertraline, paroxetine, citalopram, escitalopram, fluvoxamine, and vilazodone (with partial 5-HT1A agonism).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "list"
+      ]
+    },
+    {
+      "id": "mhp-046",
+      "text": "Common SSRI side effects include nausea, headache, insomnia, sexual dysfunction, weight changes, and rarely SIADH/hyponatremia (especially in older adults).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "side-effects"
+      ]
+    },
+    {
+      "id": "mhp-047",
+      "text": "SSRIs carry FDA boxed warning for increased suicidal ideation in patients under 25 during initial treatment, despite reductions in completed suicide at the population level.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "boxed-warning"
+      ]
+    },
+    {
+      "id": "mhp-048",
+      "text": "SSRI discontinuation syndrome may include flu-like symptoms, dizziness, insomnia, vivid dreams, and electric-shock sensations; gradual taper minimizes risk, with paroxetine and venlafaxine particularly likely to cause it.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "discontinuation"
+      ]
+    },
+    {
+      "id": "mhp-049",
+      "text": "Citalopram has FDA dose ceiling of 40 mg/day (20 mg in patients over 60 or on inhibitors of CYP2C19) due to QT prolongation risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "citalopram"
+      ]
+    },
+    {
+      "id": "mhp-050",
+      "text": "Fluoxetine has the longest half-life among SSRIs (1-3 days; norfluoxetine 7-15 days), reducing discontinuation symptoms but extending wash-out before MAOI initiation to 5 weeks.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "fluoxetine"
+      ]
+    },
+    {
+      "id": "mhp-051",
+      "text": "Sertraline is generally considered safer in pregnancy and lactation among SSRIs based on cumulative reproductive safety data.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "sertraline"
+      ]
+    },
+    {
+      "id": "mhp-052",
+      "text": "Paroxetine has higher anticholinergic activity, weight gain, sexual dysfunction, and discontinuation symptoms than other SSRIs.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "paroxetine"
+      ]
+    },
+    {
+      "id": "mhp-053",
+      "text": "Fluoxetine is FDA-approved for pediatric depression and OCD; sertraline and fluvoxamine are FDA-approved for pediatric OCD.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "ssri",
+        "pediatric"
+      ]
+    },
+    {
+      "id": "mhp-054",
+      "text": "SNRIs (serotonin-norepinephrine reuptake inhibitors) include venlafaxine, desvenlafaxine, duloxetine, levomilnacipran, and milnacipran.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "snri"
+      ]
+    },
+    {
+      "id": "mhp-055",
+      "text": "SNRIs are first-line for depression and several anxiety disorders and are used for chronic pain conditions including diabetic peripheral neuropathy and fibromyalgia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "snri",
+        "indications"
+      ]
+    },
+    {
+      "id": "mhp-056",
+      "text": "Venlafaxine has dose-dependent norepinephrine activity, blood pressure elevation at higher doses, and notable discontinuation syndrome.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "snri",
+        "venlafaxine"
+      ]
+    },
+    {
+      "id": "mhp-057",
+      "text": "Duloxetine is FDA-approved for MDD, GAD, diabetic peripheral neuropathy, fibromyalgia, and chronic musculoskeletal pain.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "snri",
+        "duloxetine"
+      ]
+    },
+    {
+      "id": "mhp-058",
+      "text": "TCAs (tricyclic antidepressants) include amitriptyline, nortriptyline, imipramine, desipramine, doxepin, clomipramine, and others.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "tca"
+      ]
+    },
+    {
+      "id": "mhp-059",
+      "text": "TCAs block serotonin and norepinephrine reuptake plus muscarinic, histaminic, and alpha-1 adrenergic receptors, accounting for diverse side effects (anticholinergic, sedating, orthostatic).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "tca",
+        "mechanism"
+      ]
+    },
+    {
+      "id": "mhp-060",
+      "text": "TCAs are highly lethal in overdose due to cardiac sodium channel blockade producing widened QRS and arrhythmias; treated with sodium bicarbonate.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "tca",
+        "overdose"
+      ]
+    },
+    {
+      "id": "mhp-061",
+      "text": "Nortriptyline and desipramine are secondary amines with fewer side effects than tertiary amines (amitriptyline, imipramine) and are preferred when TCAs are needed.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "tca",
+        "secondary-amines"
+      ]
+    },
+    {
+      "id": "mhp-062",
+      "text": "Amitriptyline is widely used at low doses for chronic pain, neuropathic pain, and migraine prophylaxis at subantidepressant doses.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "tca",
+        "amitriptyline",
+        "pain"
+      ]
+    },
+    {
+      "id": "mhp-063",
+      "text": "Clomipramine has the strongest serotonergic activity among TCAs and is effective for OCD.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "tca",
+        "clomipramine",
+        "ocd"
+      ]
+    },
+    {
+      "id": "mhp-064",
+      "text": "MAOIs (monoamine oxidase inhibitors) include phenelzine, tranylcypromine, isocarboxazid (irreversible nonselective) and selegiline (selective MAO-B at low doses, also transdermal patch).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "maoi"
+      ]
+    },
+    {
+      "id": "mhp-065",
+      "text": "MAOIs require dietary tyramine restriction to prevent hypertensive crisis (avoiding aged cheeses, cured meats, fermented soy, draft beer, fava beans).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "maoi",
+        "tyramine"
+      ]
+    },
+    {
+      "id": "mhp-066",
+      "text": "Hypertensive crisis on MAOIs presents with severe headache, hypertension, tachycardia, and risk of stroke; treated with phentolamine.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "maoi",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhp-067",
+      "text": "MAOIs interact dangerously with serotonergic agents (SSRIs, SNRIs, TCAs, meperidine, tramadol, dextromethorphan, St. John's wort), risking serotonin syndrome.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "maoi",
+        "interactions"
+      ]
+    },
+    {
+      "id": "mhp-068",
+      "text": "Washout periods before/after MAOIs are typically 2 weeks for most antidepressants and 5 weeks after fluoxetine due to its long half-life.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "maoi",
+        "washout"
+      ]
+    },
+    {
+      "id": "mhp-069",
+      "text": "Selegiline transdermal at the 6 mg/24h dose does not require dietary tyramine restriction.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "maoi",
+        "selegiline-patch"
+      ]
+    },
+    {
+      "id": "mhp-070",
+      "text": "Atypical antidepressants include bupropion, mirtazapine, trazodone, nefazodone, and vortioxetine.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical"
+      ]
+    },
+    {
+      "id": "mhp-071",
+      "text": "Bupropion inhibits norepinephrine and dopamine reuptake; lacks sexual side effects and weight gain typical of SSRIs; lowers seizure threshold and is contraindicated in eating disorders and seizure disorders.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "bupropion"
+      ]
+    },
+    {
+      "id": "mhp-072",
+      "text": "Bupropion is FDA-approved for MDD, seasonal affective disorder, and smoking cessation.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "bupropion",
+        "indications"
+      ]
+    },
+    {
+      "id": "mhp-073",
+      "text": "Mirtazapine antagonizes alpha-2, 5-HT2, 5-HT3, and H1 receptors; promotes appetite, weight gain, and sleep; useful in patients with insomnia or weight loss.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "mirtazapine"
+      ]
+    },
+    {
+      "id": "mhp-074",
+      "text": "Trazodone at low doses (25-100 mg) is used off-label for insomnia; at antidepressant doses (300-600 mg) it is rarely used due to sedation and orthostasis.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "trazodone"
+      ]
+    },
+    {
+      "id": "mhp-075",
+      "text": "Trazodone risks include orthostasis, priapism (rare but emergent), and serotonin syndrome with serotonergic agents.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "trazodone",
+        "risks"
+      ]
+    },
+    {
+      "id": "mhp-076",
+      "text": "Nefazodone has been associated with rare hepatotoxicity and is rarely used.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "nefazodone"
+      ]
+    },
+    {
+      "id": "mhp-077",
+      "text": "Vortioxetine has multimodal serotonergic activity and may have less sexual dysfunction than SSRIs.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "vortioxetine"
+      ]
+    },
+    {
+      "id": "mhp-078",
+      "text": "Esketamine nasal spray (Spravato) is an NMDA receptor antagonist FDA-approved for treatment-resistant depression and MDD with acute suicidal ideation, administered with REMS monitoring due to dissociation and BP risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "esketamine"
+      ]
+    },
+    {
+      "id": "mhp-079",
+      "text": "IV ketamine produces rapid antidepressant effects in many patients but is administered off-label outside the esketamine REMS program.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "ketamine"
+      ]
+    },
+    {
+      "id": "mhp-080",
+      "text": "Brexanolone IV and zuranolone oral are positive allosteric modulators of GABA-A receptors approved for postpartum depression.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "atypical",
+        "brexanolone",
+        "zuranolone"
+      ]
+    },
+    {
+      "id": "mhp-081",
+      "text": "Antidepressant onset of action typically requires 2-4 weeks for substantial response and 6-8 weeks or longer for full effect.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "principles",
+        "onset"
+      ]
+    },
+    {
+      "id": "mhp-082",
+      "text": "Antidepressant trials should be at adequate dose for at least 4-6 weeks before judging non-response.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "principles",
+        "trial-duration"
+      ]
+    },
+    {
+      "id": "mhp-083",
+      "text": "Antidepressant maintenance is recommended for at least 4-9 months after symptomatic remission of a first episode and indefinitely for individuals with recurrent episodes.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "principles",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "mhp-084",
+      "text": "Switching antidepressants within or across classes is generally safe with appropriate washout, with caution about serotonin syndrome risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "principles",
+        "switching"
+      ]
+    },
+    {
+      "id": "mhp-085",
+      "text": "Augmentation strategies for partial response include lithium, T3, second-generation antipsychotics (aripiprazole, brexpiprazole, quetiapine XR, olanzapine-fluoxetine), and bupropion (added to SSRI/SNRI).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "principles",
+        "augmentation"
+      ]
+    },
+    {
+      "id": "mhp-086",
+      "text": "STAR*D trial (Rush et al.) demonstrated cumulative remission rates of about 67% across up to 4 sequenced steps in MDD.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antidepressants",
+        "evidence",
+        "star-d"
+      ]
+    },
+    {
+      "id": "mhp-087",
+      "text": "First-generation (typical) antipsychotics include haloperidol, chlorpromazine, fluphenazine, perphenazine, thiothixene, and others; primarily D2 antagonists.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "fga"
+      ]
+    },
+    {
+      "id": "mhp-088",
+      "text": "Typical antipsychotics carry higher risk of extrapyramidal symptoms (EPS), tardive dyskinesia, and hyperprolactinemia than most second-generation agents.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "fga",
+        "side-effects"
+      ]
+    },
+    {
+      "id": "mhp-089",
+      "text": "Haloperidol is a high-potency typical antipsychotic widely used IM/IV for acute agitation and PO for chronic management; long-acting injectable formulation available.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "fga",
+        "haloperidol"
+      ]
+    },
+    {
+      "id": "mhp-090",
+      "text": "Chlorpromazine is a low-potency typical antipsychotic with significant sedation, anticholinergic, alpha-blockade, and metabolic effects.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "fga",
+        "chlorpromazine"
+      ]
+    },
+    {
+      "id": "mhp-091",
+      "text": "Second-generation (atypical) antipsychotics generally have lower EPS risk and additional 5-HT2A antagonism in addition to D2 effects.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga"
+      ]
+    },
+    {
+      "id": "mhp-092",
+      "text": "Common atypicals include risperidone, paliperidone, olanzapine, quetiapine, aripiprazole, ziprasidone, lurasidone, asenapine, brexpiprazole, cariprazine, iloperidone, pimavanserin, and clozapine.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "list"
+      ]
+    },
+    {
+      "id": "mhp-093",
+      "text": "Risperidone has higher D2 occupancy among atypicals leading to more EPS and hyperprolactinemia at higher doses; available as oral, ODT, oral solution, and LAI.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "risperidone"
+      ]
+    },
+    {
+      "id": "mhp-094",
+      "text": "Paliperidone is the active metabolite of risperidone, available as oral and as monthly, every-3-month, and every-6-month LAI formulations.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "paliperidone"
+      ]
+    },
+    {
+      "id": "mhp-095",
+      "text": "Olanzapine has high efficacy but significant weight gain, metabolic syndrome risk, and sedation; available as oral, ODT, IM, and LAI.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "olanzapine"
+      ]
+    },
+    {
+      "id": "mhp-096",
+      "text": "Olanzapine LAI requires post-injection observation due to risk of post-injection delirium/sedation syndrome.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "olanzapine-lai"
+      ]
+    },
+    {
+      "id": "mhp-097",
+      "text": "Quetiapine has moderate efficacy with substantial sedation; commonly used at low doses (sometimes off-label) for sleep and anxiety, raising concerns about misuse and metabolic effects.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "quetiapine"
+      ]
+    },
+    {
+      "id": "mhp-098",
+      "text": "Quetiapine XR is FDA-approved for MDD adjunct, bipolar depression, schizophrenia, and bipolar mania.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "quetiapine-xr"
+      ]
+    },
+    {
+      "id": "mhp-099",
+      "text": "Aripiprazole is a partial D2 agonist with low metabolic and prolactin effects; akathisia is a common side effect; available as oral, IM, and LAI (monthly and every 2 months).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "aripiprazole"
+      ]
+    },
+    {
+      "id": "mhp-100",
+      "text": "Brexpiprazole is similar to aripiprazole with possibly less akathisia; FDA-approved for schizophrenia, MDD adjunct, and agitation associated with Alzheimer dementia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "brexpiprazole"
+      ]
+    },
+    {
+      "id": "mhp-101",
+      "text": "Cariprazine is a partial D2/D3 agonist FDA-approved for schizophrenia, bipolar mania, bipolar depression, and MDD adjunct.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "cariprazine"
+      ]
+    },
+    {
+      "id": "mhp-102",
+      "text": "Lurasidone has favorable metabolic profile; must be taken with at least 350 calories of food for absorption; FDA-approved for schizophrenia and bipolar depression.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "lurasidone"
+      ]
+    },
+    {
+      "id": "mhp-103",
+      "text": "Ziprasidone has favorable metabolic profile but QT prolongation risk; must be taken with food (≥500 calories) for absorption.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "ziprasidone"
+      ]
+    },
+    {
+      "id": "mhp-104",
+      "text": "Asenapine is sublingual; food and drink are avoided for 10 minutes after administration.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "asenapine"
+      ]
+    },
+    {
+      "id": "mhp-105",
+      "text": "Iloperidone requires titration over a week to minimize orthostatic hypotension.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "iloperidone"
+      ]
+    },
+    {
+      "id": "mhp-106",
+      "text": "Pimavanserin is a selective 5-HT2A inverse agonist FDA-approved for Parkinson's disease psychosis, with dementia-related psychosis warning.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "pimavanserin"
+      ]
+    },
+    {
+      "id": "mhp-107",
+      "text": "Clozapine is the most effective antipsychotic for treatment-resistant schizophrenia and is FDA-approved for reduction of suicidal behavior in schizophrenia/schizoaffective disorder.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "clozapine"
+      ]
+    },
+    {
+      "id": "mhp-108",
+      "text": "Clozapine carries boxed warnings for severe neutropenia, seizures, myocarditis, orthostatic hypotension, and increased mortality in elderly patients with dementia-related psychosis.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "clozapine",
+        "boxed-warnings"
+      ]
+    },
+    {
+      "id": "mhp-109",
+      "text": "Clozapine ANC monitoring frequency is weekly for first 6 months, biweekly for next 6 months, then monthly thereafter; with REMS program oversight in many jurisdictions.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "clozapine",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "mhp-110",
+      "text": "Clozapine cannot be initiated when ANC < 1500/μL (or < 1000 for benign ethnic neutropenia, BEN).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "clozapine",
+        "initiation-criteria"
+      ]
+    },
+    {
+      "id": "mhp-111",
+      "text": "Clozapine titration begins at 12.5 mg with slow upward titration to minimize orthostasis, sedation, and tachycardia; rapid titration risks cardiovascular complications.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "clozapine",
+        "titration"
+      ]
+    },
+    {
+      "id": "mhp-112",
+      "text": "Antipsychotic monitoring per APA/ADA guideline includes baseline and periodic weight/BMI, waist circumference, BP, fasting glucose or HbA1c, fasting lipids, and AIMS for tardive dyskinesia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "sga",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "mhp-113",
+      "text": "Extrapyramidal symptoms (EPS) include acute dystonia, akathisia, parkinsonism, and tardive dyskinesia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "eps"
+      ]
+    },
+    {
+      "id": "mhp-114",
+      "text": "Acute dystonia is treated with IM/IV diphenhydramine or benztropine; high-potency typicals are highest risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "eps",
+        "dystonia"
+      ]
+    },
+    {
+      "id": "mhp-115",
+      "text": "Akathisia is subjective restlessness with motor manifestations treated with dose reduction, propranolol (beta-blocker), benztropine, mirtazapine, or benzodiazepines.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "eps",
+        "akathisia"
+      ]
+    },
+    {
+      "id": "mhp-116",
+      "text": "Parkinsonism from antipsychotics is treated with dose reduction, switching to lower-EPS agent, or anticholinergic (benztropine, trihexyphenidyl), with caution about cognitive side effects.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "eps",
+        "parkinsonism"
+      ]
+    },
+    {
+      "id": "mhp-117",
+      "text": "Tardive dyskinesia (TD) is involuntary movement disorder developing after months to years of dopamine receptor blockade; FDA-approved treatments are valbenazine and deutetrabenazine.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "eps",
+        "td"
+      ]
+    },
+    {
+      "id": "mhp-118",
+      "text": "Neuroleptic malignant syndrome (NMS) features hyperthermia, muscle rigidity, autonomic instability, and altered mental status; treatment includes withdrawal of antipsychotic, supportive care, dantrolene, and bromocriptine in severe cases.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "nms"
+      ]
+    },
+    {
+      "id": "mhp-119",
+      "text": "Antipsychotics carry FDA boxed warning for increased mortality in elderly patients with dementia-related psychosis, primarily from cardiovascular events and infection.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "bbw",
+        "dementia"
+      ]
+    },
+    {
+      "id": "mhp-120",
+      "text": "Long-acting injectable antipsychotics improve adherence and reduce relapse rates in schizophrenia compared to oral antipsychotics in observational and some randomized studies.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "lai",
+        "outcomes"
+      ]
+    },
+    {
+      "id": "mhp-121",
+      "text": "Hyperprolactinemia from antipsychotics may produce galactorrhea, amenorrhea, sexual dysfunction, gynecomastia, and reduced bone mineral density.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "side-effects",
+        "prolactin"
+      ]
+    },
+    {
+      "id": "mhp-122",
+      "text": "Anticholinergic burden from antipsychotics and adjunctive medications increases risk of cognitive impairment and falls, particularly in older adults.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-antipsychotics",
+        "side-effects",
+        "anticholinergic"
+      ]
+    },
+    {
+      "id": "mhp-123",
+      "text": "Lithium is FDA-approved for acute mania and maintenance of bipolar I disorder and uniquely reduces suicide risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium"
+      ]
+    },
+    {
+      "id": "mhp-124",
+      "text": "Lithium therapeutic range for maintenance is approximately 0.6-1.0 mEq/L and 0.8-1.2 mEq/L for acute mania, drawn 12 hours after last dose.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "levels"
+      ]
+    },
+    {
+      "id": "mhp-125",
+      "text": "Lithium toxicity occurs above approximately 1.5 mEq/L with tremor, GI symptoms, ataxia, confusion, and at higher levels seizures, renal failure, and death.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "toxicity"
+      ]
+    },
+    {
+      "id": "mhp-126",
+      "text": "Lithium toxicity risk is increased by dehydration, NSAIDs, ACE inhibitors, ARBs, thiazide diuretics, and renal impairment.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "interactions"
+      ]
+    },
+    {
+      "id": "mhp-127",
+      "text": "Lithium baseline workup includes BMP, TSH, calcium, urinalysis, EKG (in patients over 40 or with cardiac risk), and pregnancy testing in patients who can become pregnant.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "baseline"
+      ]
+    },
+    {
+      "id": "mhp-128",
+      "text": "Lithium monitoring includes levels every 5-7 days during titration and every 3-6 months at maintenance, plus periodic renal and thyroid function.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "mhp-129",
+      "text": "Lithium long-term effects include thyroid dysfunction (hypothyroidism, less commonly hyperparathyroidism), nephrogenic diabetes insipidus, and chronic kidney disease.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "long-term"
+      ]
+    },
+    {
+      "id": "mhp-130",
+      "text": "Lithium in pregnancy increases risk of Ebstein's anomaly (cardiac malformation); risks/benefits require individualized assessment and informed consent.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lithium",
+        "pregnancy"
+      ]
+    },
+    {
+      "id": "mhp-131",
+      "text": "Valproate (divalproex sodium) is FDA-approved for acute mania, migraine prophylaxis, and seizure disorders, and is used off-label for bipolar maintenance.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "valproate"
+      ]
+    },
+    {
+      "id": "mhp-132",
+      "text": "Valproate target levels for bipolar are approximately 50-125 mcg/mL; baseline and periodic LFTs, CBC, ammonia (with symptoms) recommended.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "valproate",
+        "levels"
+      ]
+    },
+    {
+      "id": "mhp-133",
+      "text": "Valproate is highly teratogenic (neural tube defects, autism spectrum disorder, cognitive impairment) and is not recommended in patients who can become pregnant unless other options have failed.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "valproate",
+        "teratogenicity"
+      ]
+    },
+    {
+      "id": "mhp-134",
+      "text": "Valproate side effects include weight gain, GI upset, tremor, alopecia, thrombocytopenia, hyperammonemia, and rarely pancreatitis or hepatotoxicity.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "valproate",
+        "side-effects"
+      ]
+    },
+    {
+      "id": "mhp-135",
+      "text": "Lamotrigine is FDA-approved for maintenance treatment of bipolar I disorder and prevents bipolar depression more than mania.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lamotrigine"
+      ]
+    },
+    {
+      "id": "mhp-136",
+      "text": "Lamotrigine titration must be slow (typically 25 mg/day for 2 weeks, then 50 mg, then 100 mg, then 200 mg over 6 weeks) to minimize Stevens-Johnson syndrome risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lamotrigine",
+        "titration"
+      ]
+    },
+    {
+      "id": "mhp-137",
+      "text": "Lamotrigine dose is halved when combined with valproate (which inhibits glucuronidation) and doubled when combined with strong inducers (carbamazepine, phenytoin, oral contraceptives).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "lamotrigine",
+        "interactions"
+      ]
+    },
+    {
+      "id": "mhp-138",
+      "text": "Carbamazepine is FDA-approved for acute mania and seizure disorders and is used for trigeminal neuralgia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "carbamazepine"
+      ]
+    },
+    {
+      "id": "mhp-139",
+      "text": "Carbamazepine induces its own metabolism and many other CYP3A4 substrates, requiring dose adjustments over the first months.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "carbamazepine",
+        "autoinduction"
+      ]
+    },
+    {
+      "id": "mhp-140",
+      "text": "Carbamazepine carries risks of agranulocytosis, aplastic anemia, hyponatremia (SIADH), and Stevens-Johnson syndrome (HLA-B*1502 testing in patients of Asian ancestry).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "carbamazepine",
+        "risks"
+      ]
+    },
+    {
+      "id": "mhp-141",
+      "text": "Oxcarbazepine is similar to carbamazepine with reduced enzyme induction and bone marrow risk but more hyponatremia; off-label use in bipolar disorder.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "oxcarbazepine"
+      ]
+    },
+    {
+      "id": "mhp-142",
+      "text": "Topiramate is sometimes used adjunctively for bipolar disorder, especially with weight gain or comorbid alcohol use disorder, though monotherapy efficacy is limited.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "topiramate"
+      ]
+    },
+    {
+      "id": "mhp-143",
+      "text": "Mood stabilizer selection for bipolar maintenance considers prior response, episode polarity (mania vs. depression predominant), comorbid conditions, side effect profile, and reproductive plans.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-mood-stabilizers",
+        "principles"
+      ]
+    },
+    {
+      "id": "mhp-144",
+      "text": "Benzodiazepines (BZDs) potentiate GABA-A receptor activity at the benzodiazepine binding site, producing anxiolytic, sedative, anticonvulsant, and muscle relaxant effects.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "mechanism"
+      ]
+    },
+    {
+      "id": "mhp-145",
+      "text": "Common BZDs include alprazolam, lorazepam, clonazepam, diazepam, oxazepam, temazepam, midazolam, triazolam, and chlordiazepoxide.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "list"
+      ]
+    },
+    {
+      "id": "mhp-146",
+      "text": "BZDs differ in onset, peak, and half-life; short-acting (alprazolam, lorazepam) have higher dependence/withdrawal risk than long-acting (clonazepam, diazepam) at equivalent doses.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "pharmacokinetics"
+      ]
+    },
+    {
+      "id": "mhp-147",
+      "text": "Lorazepam, oxazepam, and temazepam undergo only conjugation (no oxidation) and are preferred in liver disease and older adults.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "liver"
+      ]
+    },
+    {
+      "id": "mhp-148",
+      "text": "BZDs in older adults are associated with falls, fractures, cognitive impairment, and delirium and are listed on the Beers Criteria as potentially inappropriate.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "geriatric"
+      ]
+    },
+    {
+      "id": "mhp-149",
+      "text": "Tolerance to anxiolytic effects of BZDs develops with chronic use; dependence and withdrawal occur with regular use beyond a few weeks.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "tolerance"
+      ]
+    },
+    {
+      "id": "mhp-150",
+      "text": "BZD withdrawal can be life-threatening with seizures and delirium; gradual taper or substitution with longer-acting agent (e.g., diazepam) is required.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "withdrawal"
+      ]
+    },
+    {
+      "id": "mhp-151",
+      "text": "BZDs in combination with opioids significantly increase respiratory depression and overdose mortality, prompting an FDA boxed warning.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "opioid-combination"
+      ]
+    },
+    {
+      "id": "mhp-152",
+      "text": "Flumazenil reverses benzodiazepine effects but can precipitate seizures in chronic users and is reserved for select acute situations.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "benzo",
+        "flumazenil"
+      ]
+    },
+    {
+      "id": "mhp-153",
+      "text": "Z-drugs (zolpidem, zaleplon, eszopiclone) act on GABA-A receptors at benzodiazepine binding sites with selectivity for the alpha-1 subunit and are used for insomnia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "z-drugs"
+      ]
+    },
+    {
+      "id": "mhp-154",
+      "text": "Z-drugs share dependence and tolerance risk with BZDs and may produce complex sleep behaviors (sleepwalking, sleep-driving), prompting an FDA boxed warning for eszopiclone, zaleplon, and zolpidem.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "z-drugs",
+        "risks"
+      ]
+    },
+    {
+      "id": "mhp-155",
+      "text": "Zolpidem has shorter half-life than eszopiclone; eszopiclone has longer half-life and helps with sleep maintenance but may cause morning sedation.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "z-drugs",
+        "comparison"
+      ]
+    },
+    {
+      "id": "mhp-156",
+      "text": "Ramelteon is a melatonin receptor agonist for sleep onset insomnia without dependence risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "sleep-aids",
+        "ramelteon"
+      ]
+    },
+    {
+      "id": "mhp-157",
+      "text": "Suvorexant, lemborexant, and daridorexant are dual orexin receptor antagonists for insomnia with both sleep onset and maintenance indications.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "sleep-aids",
+        "orexin"
+      ]
+    },
+    {
+      "id": "mhp-158",
+      "text": "Trazodone, mirtazapine, doxepin (low dose), and quetiapine are widely used off-label for sleep, with varying evidence and side effect concerns.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "sleep-aids",
+        "off-label"
+      ]
+    },
+    {
+      "id": "mhp-159",
+      "text": "Diphenhydramine and other first-generation antihistamines have anticholinergic burden and are not recommended as routine sleep aids in older adults.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-benzo-z",
+        "sleep-aids",
+        "antihistamine"
+      ]
+    },
+    {
+      "id": "mhp-160",
+      "text": "Stimulants are first-line pharmacotherapy for ADHD with response rates of approximately 70% per agent and 90% combined across methylphenidate and amphetamine classes.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "stimulants"
+      ]
+    },
+    {
+      "id": "mhp-161",
+      "text": "Methylphenidate-class formulations include immediate-release tablets, ER capsules and tablets (Concerta, Metadate, Ritalin LA), patch (Daytrana), and prodrug (serdexmethylphenidate).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "methylphenidate"
+      ]
+    },
+    {
+      "id": "mhp-162",
+      "text": "Amphetamine-class formulations include mixed amphetamine salts IR/XR (Adderall, Mydayis), lisdexamfetamine (Vyvanse, prodrug), and dexmethylphenidate (Focalin).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "amphetamines"
+      ]
+    },
+    {
+      "id": "mhp-163",
+      "text": "Lisdexamfetamine is a prodrug requiring enzymatic conversion in red blood cells, reducing potential for IV/intranasal misuse.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "lisdexamfetamine"
+      ]
+    },
+    {
+      "id": "mhp-164",
+      "text": "Stimulant common side effects include reduced appetite, insomnia, headache, increased heart rate and blood pressure, and irritability/jitteriness.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "stimulants",
+        "side-effects"
+      ]
+    },
+    {
+      "id": "mhp-165",
+      "text": "Stimulants carry FDA boxed warning for risk of misuse, dependence, and serious cardiovascular events with concomitant cardiac conditions.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "stimulants",
+        "bbw"
+      ]
+    },
+    {
+      "id": "mhp-166",
+      "text": "Cardiovascular screening before stimulant initiation includes history (syncope, chest pain, palpitations, family history of sudden death), exam (heart rate, blood pressure), with EKG only if indicated.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "stimulants",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "mhp-167",
+      "text": "Stimulants modestly suppress growth velocity in children; periodic monitoring of height and weight is recommended.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "stimulants",
+        "growth"
+      ]
+    },
+    {
+      "id": "mhp-168",
+      "text": "Atomoxetine is a selective norepinephrine reuptake inhibitor approved for ADHD; non-controlled with no abuse potential, response over 4-6 weeks; rare hepatotoxicity warning.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "non-stimulants",
+        "atomoxetine"
+      ]
+    },
+    {
+      "id": "mhp-169",
+      "text": "Atomoxetine carries FDA boxed warning for increased suicidal ideation in pediatric patients during initial treatment.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "non-stimulants",
+        "atomoxetine",
+        "bbw"
+      ]
+    },
+    {
+      "id": "mhp-170",
+      "text": "Viloxazine is an SNRI with 5-HT modulation FDA-approved for ADHD in children and adults.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "non-stimulants",
+        "viloxazine"
+      ]
+    },
+    {
+      "id": "mhp-171",
+      "text": "Guanfacine ER and clonidine ER are alpha-2A agonists FDA-approved for ADHD as monotherapy or adjunct to stimulants; common side effects include sedation, hypotension, and bradycardia.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "non-stimulants",
+        "alpha-agonists"
+      ]
+    },
+    {
+      "id": "mhp-172",
+      "text": "Bupropion is used off-label for ADHD, particularly when comorbid depression or smoking cessation is a goal.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "non-stimulants",
+        "bupropion"
+      ]
+    },
+    {
+      "id": "mhp-173",
+      "text": "Stimulant diversion and misuse risk are mitigated by lowest effective dose, ER formulations, lockable storage, and family/patient education.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-adhd",
+        "stimulants",
+        "diversion"
+      ]
+    },
+    {
+      "id": "mhp-174",
+      "text": "Medications for opioid use disorder (MOUD) substantially reduce mortality, illicit opioid use, criminal activity, and infectious disease transmission.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "moud",
+        "outcomes"
+      ]
+    },
+    {
+      "id": "mhp-175",
+      "text": "Methadone is a long-acting full mu-opioid agonist dispensed in the U.S. through licensed Opioid Treatment Programs (OTPs); typical effective dose 60-120 mg/day.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "methadone"
+      ]
+    },
+    {
+      "id": "mhp-176",
+      "text": "Methadone QT prolongation risk warrants baseline and periodic EKG, particularly at doses > 100 mg/day or with other QT-prolonging agents.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "methadone",
+        "qt"
+      ]
+    },
+    {
+      "id": "mhp-177",
+      "text": "Methadone induction begins at low dose (typically ≤ 30 mg/day) with slow upward titration to prevent overdose during accumulation.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "methadone",
+        "induction"
+      ]
+    },
+    {
+      "id": "mhp-178",
+      "text": "Buprenorphine is a partial mu-opioid agonist with ceiling effect on respiratory depression that contributes to its safety; typical effective dose 16-24 mg/day.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "buprenorphine"
+      ]
+    },
+    {
+      "id": "mhp-179",
+      "text": "Buprenorphine formulations include sublingual tablets/films, monthly extended-release injection (Sublocade), and previously implant (Probuphine, withdrawn in U.S.).",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "buprenorphine",
+        "formulations"
+      ]
+    },
+    {
+      "id": "mhp-180",
+      "text": "Buprenorphine induction is typically initiated when objective opioid withdrawal is moderate (COWS ≥ 8-12) to prevent precipitated withdrawal.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "buprenorphine",
+        "induction"
+      ]
+    },
+    {
+      "id": "mhp-181",
+      "text": "Microinduction (low-dose buprenorphine while patient continues full agonist) reduces risk of precipitated withdrawal in patients on high-potency synthetic opioids like fentanyl.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "buprenorphine",
+        "microinduction"
+      ]
+    },
+    {
+      "id": "mhp-182",
+      "text": "In the U.S., the X-waiver requirement to prescribe buprenorphine for OUD was eliminated by the MAT Act of 2022; any DEA-registered prescriber with Schedule III authority may prescribe.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "buprenorphine",
+        "regulatory"
+      ]
+    },
+    {
+      "id": "mhp-183",
+      "text": "Naltrexone is a mu-opioid antagonist available as oral and monthly extended-release IM injection (Vivitrol) for OUD and AUD.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "naltrexone"
+      ]
+    },
+    {
+      "id": "mhp-184",
+      "text": "Naltrexone for OUD requires complete opioid abstinence (typically 7-10 days) prior to induction to avoid precipitated withdrawal.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "naltrexone",
+        "induction"
+      ]
+    },
+    {
+      "id": "mhp-185",
+      "text": "Naltrexone reduces tolerance to opioids; opioid use after discontinuation carries elevated overdose risk due to lost tolerance.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "naltrexone",
+        "overdose-risk"
+      ]
+    },
+    {
+      "id": "mhp-186",
+      "text": "Naloxone is a short-acting opioid antagonist that reverses opioid overdose; available as nasal spray (Narcan, Kloxxado) and IM injection.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "naloxone"
+      ]
+    },
+    {
+      "id": "mhp-187",
+      "text": "Take-home naloxone distribution to people who use opioids and their networks reduces opioid overdose mortality in observational studies.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "naloxone",
+        "distribution"
+      ]
+    },
+    {
+      "id": "mhp-188",
+      "text": "Pregnant patients with OUD are typically managed with methadone or buprenorphine; abrupt withdrawal in pregnancy carries fetal risk.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "pregnancy"
+      ]
+    },
+    {
+      "id": "mhp-189",
+      "text": "Neonatal opioid withdrawal syndrome (NOWS) is managed with non-pharmacological supports (Eat, Sleep, Console) and pharmacotherapy as needed.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "nows"
+      ]
+    },
+    {
+      "id": "mhp-190",
+      "text": "Combination products of buprenorphine with naloxone (Suboxone, Zubsolv) reduce IV misuse since naloxone is poorly absorbed sublingually but precipitates withdrawal if injected.",
+      "confidence": 0.94,
+      "tags": [
+        "medications-oud",
+        "buprenorphine-naloxone"
+      ]
+    },
+    {
+      "id": "mhp-191",
+      "text": "Alcohol withdrawal symptoms appear 6-12 hours after last drink with tremor, anxiety, agitation, and autonomic hyperactivity.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "timeline"
+      ]
+    },
+    {
+      "id": "mhp-192",
+      "text": "Alcohol withdrawal seizures typically occur 12-48 hours after last drink and are usually generalized tonic-clonic.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "seizures"
+      ]
+    },
+    {
+      "id": "mhp-193",
+      "text": "Alcoholic hallucinosis (typically visual or auditory) occurs 12-24 hours after cessation with intact orientation, distinguishing it from delirium tremens.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "hallucinosis"
+      ]
+    },
+    {
+      "id": "mhp-194",
+      "text": "Delirium tremens occurs 48-96 hours after cessation with disorientation, hallucinations, autonomic instability, and 5-15% mortality if untreated.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "dt"
+      ]
+    },
+    {
+      "id": "mhp-195",
+      "text": "CIWA-Ar (Clinical Institute Withdrawal Assessment for Alcohol-revised) guides symptom-triggered benzodiazepine treatment; total scores ≥ 8-10 typically warrant medication.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "ciwa"
+      ]
+    },
+    {
+      "id": "mhp-196",
+      "text": "Benzodiazepines are first-line for alcohol withdrawal; long-acting agents (chlordiazepoxide, diazepam) provide self-tapering effect; lorazepam preferred in liver disease.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "treatment"
+      ]
+    },
+    {
+      "id": "mhp-197",
+      "text": "Thiamine 100 mg IV/IM should be administered before glucose in alcohol-using patients to prevent Wernicke encephalopathy.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "alcohol",
+        "thiamine"
+      ]
+    },
+    {
+      "id": "mhp-198",
+      "text": "Opioid withdrawal symptoms appear 8-24 hours after short-acting opioid cessation (24-48 hours for methadone) with rhinorrhea, lacrimation, yawning, dilated pupils, piloerection, GI upset, muscle aches, and dysphoria.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "opioid",
+        "timeline"
+      ]
+    },
+    {
+      "id": "mhp-199",
+      "text": "Opioid withdrawal is rarely life-threatening in healthy adults but extremely uncomfortable and a major driver of return to use.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "opioid",
+        "severity"
+      ]
+    },
+    {
+      "id": "mhp-200",
+      "text": "COWS (Clinical Opiate Withdrawal Scale) total scores: 5-12 mild, 13-24 moderate, 25-36 moderately severe, > 36 severe.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "opioid",
+        "cows"
+      ]
+    },
+    {
+      "id": "mhp-201",
+      "text": "Symptomatic opioid withdrawal management includes clonidine for autonomic symptoms, antiemetics, antidiarrheals (loperamide), NSAIDs, and benzodiazepines for anxiety as needed.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "opioid",
+        "symptomatic"
+      ]
+    },
+    {
+      "id": "mhp-202",
+      "text": "Benzodiazepine withdrawal symptoms appear 1-4 days after cessation of short-acting agents and 5-10 days for long-acting; can be life-threatening with seizures and delirium.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "benzo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "mhp-203",
+      "text": "Benzodiazepine withdrawal taper typically reduces dose by 5-10% per 1-2 weeks; faster tapers risk severe symptoms.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "benzo",
+        "taper"
+      ]
+    },
+    {
+      "id": "mhp-204",
+      "text": "Cannabis withdrawal appears within 1 week of cessation in heavy users with irritability, anxiety, sleep disturbance, decreased appetite, restlessness, and depressed mood lasting 1-2 weeks.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "cannabis"
+      ]
+    },
+    {
+      "id": "mhp-205",
+      "text": "Stimulant withdrawal (\"crash\") features dysphoria, fatigue, hypersomnia, increased appetite, vivid unpleasant dreams, and psychomotor changes peaking within days.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "stimulant"
+      ]
+    },
+    {
+      "id": "mhp-206",
+      "text": "Nicotine withdrawal includes irritability, anxiety, restlessness, increased appetite, depressed mood, insomnia, and cravings, typically peaking in the first week.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "nicotine"
+      ]
+    },
+    {
+      "id": "mhp-207",
+      "text": "Caffeine withdrawal headache typically begins 12-24 hours after cessation, peaks at 1-2 days, and resolves within 1 week.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "caffeine"
+      ]
+    },
+    {
+      "id": "mhp-208",
+      "text": "SSRI/SNRI discontinuation syndrome includes flu-like symptoms, dizziness, insomnia, vivid dreams, paresthesias, and electric-shock sensations, more pronounced with paroxetine and venlafaxine.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "ssri-snri"
+      ]
+    },
+    {
+      "id": "mhp-209",
+      "text": "SSRI/SNRI taper typically reduces dose by 25-50% per 1-2 weeks; hyperbolic taper reducing by smaller increments at lower doses may help with persistent withdrawal.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "ssri-snri",
+        "taper"
+      ]
+    },
+    {
+      "id": "mhp-210",
+      "text": "Antipsychotic discontinuation can produce cholinergic rebound, dyskinesias, and rebound psychosis; gradual taper recommended.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "antipsychotic"
+      ]
+    },
+    {
+      "id": "mhp-211",
+      "text": "Lithium discontinuation, particularly abrupt, increases risk of mood episode recurrence in bipolar disorder.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "lithium"
+      ]
+    },
+    {
+      "id": "mhp-212",
+      "text": "Hallucinogen withdrawal is not specifically defined in DSM-5-TR.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "hallucinogen"
+      ]
+    },
+    {
+      "id": "mhp-213",
+      "text": "Inhalant withdrawal is not specifically defined in DSM-5-TR.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "inhalant"
+      ]
+    },
+    {
+      "id": "mhp-214",
+      "text": "GHB and gabapentinoid withdrawal can include severe agitation, autonomic instability, and seizures; medical detoxification may be required.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "ghb-gabapentinoid"
+      ]
+    },
+    {
+      "id": "mhp-215",
+      "text": "Polysubstance withdrawal complicates assessment; alcohol and benzodiazepine withdrawal are typically prioritized due to life-threatening severity.",
+      "confidence": 0.94,
+      "tags": [
+        "withdrawal-syndromes",
+        "polysubstance"
+      ]
+    },
+    {
+      "id": "mhp-216",
+      "text": "Cognitive restructuring identifies maladaptive automatic thoughts, examines evidence for and against, and develops more balanced alternatives.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "cbt"
+      ]
+    },
+    {
+      "id": "mhp-217",
+      "text": "Common cognitive distortions include all-or-nothing thinking, overgeneralization, mental filter, disqualifying the positive, jumping to conclusions, magnification/minimization, emotional reasoning, should statements, labeling, and personalization.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "cbt",
+        "distortions"
+      ]
+    },
+    {
+      "id": "mhp-218",
+      "text": "Socratic questioning guides patients through structured inquiry to examine their own beliefs and reach insights collaboratively.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "cbt"
+      ]
+    },
+    {
+      "id": "mhp-219",
+      "text": "Behavioral experiments test specific predictions associated with maladaptive beliefs through real-world activities.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "cbt"
+      ]
+    },
+    {
+      "id": "mhp-220",
+      "text": "Behavioral activation schedules pleasant, mastery-related, or values-aligned activities to disrupt depressive withdrawal-and-mood cycles.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "cbt"
+      ]
+    },
+    {
+      "id": "mhp-221",
+      "text": "Activity monitoring records daily activities and associated mood/mastery to identify patterns and inform behavioral activation planning.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "cbt"
+      ]
+    },
+    {
+      "id": "mhp-222",
+      "text": "Exposure therapy for anxiety follows principles of fear hierarchy, repeated exposure, and prevention of escape until habituation or new learning occurs.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "exposure"
+      ]
+    },
+    {
+      "id": "mhp-223",
+      "text": "Inhibitory learning approach to exposure (Craske) emphasizes maximizing prediction error, varying contexts, removing safety behaviors, and consolidating new learning.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "exposure",
+        "inhibitory-learning"
+      ]
+    },
+    {
+      "id": "mhp-224",
+      "text": "In vivo exposure occurs in real-life settings; imaginal exposure uses vivid recall or scripts; interoceptive exposure targets feared body sensations; virtual reality exposure leverages simulated environments.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "exposure",
+        "types"
+      ]
+    },
+    {
+      "id": "mhp-225",
+      "text": "Exposure with Response Prevention (ERP) for OCD requires exposure to triggers while preventing compulsive responses (overt and mental).",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "erp",
+        "ocd"
+      ]
+    },
+    {
+      "id": "mhp-226",
+      "text": "Mindfulness practice cultivates non-judgmental, present-moment awareness through formal (e.g., body scan, sitting meditation) and informal (mindful eating, walking) practices.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "mindfulness"
+      ]
+    },
+    {
+      "id": "mhp-227",
+      "text": "DBT mindfulness skills include observing, describing, and participating (\"what\" skills) and doing one-mindfully, non-judgmentally, and effectively (\"how\" skills).",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "dbt",
+        "mindfulness"
+      ]
+    },
+    {
+      "id": "mhp-228",
+      "text": "DBT distress tolerance skills include TIPP (temperature, intense exercise, paced breathing, paired muscle relaxation), distract (ACCEPTS), self-soothe, IMPROVE the moment, and pros and cons.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "dbt",
+        "distress-tolerance"
+      ]
+    },
+    {
+      "id": "mhp-229",
+      "text": "DBT emotion regulation skills include identifying/labeling emotions, checking the facts, opposite action, problem-solving, accumulating positives, building mastery, coping ahead, and PLEASE (treat physical illness, balanced eating, avoid mood-altering drugs, balanced sleep, exercise).",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "dbt",
+        "emotion-regulation"
+      ]
+    },
+    {
+      "id": "mhp-230",
+      "text": "DBT interpersonal effectiveness skills include DEAR MAN (objective effectiveness), GIVE (relationship effectiveness), and FAST (self-respect effectiveness).",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "dbt",
+        "interpersonal"
+      ]
+    },
+    {
+      "id": "mhp-231",
+      "text": "Radical acceptance is fully accepting reality as it is without endorsement, reducing suffering tied to nonacceptance.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "dbt",
+        "radical-acceptance"
+      ]
+    },
+    {
+      "id": "mhp-232",
+      "text": "Wise mind is the integration of emotion mind and reasonable mind into a balanced state of intuitive knowing in DBT.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "dbt",
+        "wise-mind"
+      ]
+    },
+    {
+      "id": "mhp-233",
+      "text": "ACT psychological flexibility includes acceptance, cognitive defusion, present-moment awareness, self-as-context, values clarification, and committed action.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "act"
+      ]
+    },
+    {
+      "id": "mhp-234",
+      "text": "Cognitive defusion techniques (e.g., labeling thoughts, observing thoughts on leaves, repeating words to lose meaning) reduce literal believability of maladaptive thoughts.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "act",
+        "defusion"
+      ]
+    },
+    {
+      "id": "mhp-235",
+      "text": "Values clarification helps identify what matters most to the person across life domains (relationships, work, health, leisure, etc.) to guide committed action.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "act",
+        "values"
+      ]
+    },
+    {
+      "id": "mhp-236",
+      "text": "Behavioral skills training uses instruction, modeling, rehearsal, and feedback to teach new behaviors.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "skills-training"
+      ]
+    },
+    {
+      "id": "mhp-237",
+      "text": "Habit reversal training teaches awareness of habit, competing response, and social support to reduce tics, hair-pulling, and skin-picking.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "hrt"
+      ]
+    },
+    {
+      "id": "mhp-238",
+      "text": "Problem-solving therapy steps include problem orientation, problem definition, generating alternatives, decision-making, and solution implementation/verification.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "pst"
+      ]
+    },
+    {
+      "id": "mhp-239",
+      "text": "Trauma narrative work in TF-CBT and CPT helps process trauma memories with cognitive restructuring of stuck points.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "trauma"
+      ]
+    },
+    {
+      "id": "mhp-240",
+      "text": "Eye movement desensitization and reprocessing (EMDR) eight phases include history-taking, preparation, assessment, desensitization, installation, body scan, closure, and reevaluation.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "emdr"
+      ]
+    },
+    {
+      "id": "mhp-241",
+      "text": "Schema therapy modes include vulnerable child, angry child, dysfunctional coping, dysfunctional parent, and healthy adult, with mode work integrating cognitive, behavioral, and experiential techniques.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "schema"
+      ]
+    },
+    {
+      "id": "mhp-242",
+      "text": "IFS therapy approach identifies parts (managers, firefighters, exiles), develops self-leadership, and facilitates unburdening of parts carrying traumatic material.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "ifs"
+      ]
+    },
+    {
+      "id": "mhp-243",
+      "text": "Motivational interviewing OARS skills are open questions, affirmations, reflective listening, and summaries.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "mi"
+      ]
+    },
+    {
+      "id": "mhp-244",
+      "text": "MI processes are engaging, focusing, evoking, and planning, applied flexibly across stages of change.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "mi",
+        "processes"
+      ]
+    },
+    {
+      "id": "mhp-245",
+      "text": "Change talk in MI signals motivation toward change (DARN-CAT: desire, ability, reasons, need, commitment, activation, taking steps).",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "mi",
+        "change-talk"
+      ]
+    },
+    {
+      "id": "mhp-246",
+      "text": "Sustain talk in MI represents motivation against change; rolling with resistance and reflecting both sides supports balanced exploration.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "mi",
+        "sustain-talk"
+      ]
+    },
+    {
+      "id": "mhp-247",
+      "text": "Reflective listening levels include simple repetition, paraphrasing, and reflecting feelings/meanings (complex reflection).",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "reflective-listening"
+      ]
+    },
+    {
+      "id": "mhp-248",
+      "text": "Person-centered conditions of unconditional positive regard, empathic understanding, and congruence are necessary and (Rogers argued) sufficient for therapeutic change.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "person-centered"
+      ]
+    },
+    {
+      "id": "mhp-249",
+      "text": "Psychoeducation about a condition, treatment, and self-management is a core component of most evidence-based psychotherapies and improves engagement and outcomes.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "psychoeducation"
+      ]
+    },
+    {
+      "id": "mhp-250",
+      "text": "Relapse prevention identifies high-risk situations, develops coping plans, and reframes lapses as learning rather than failure.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "relapse-prevention"
+      ]
+    },
+    {
+      "id": "mhp-251",
+      "text": "Family-focused interventions in psychiatric care include psychoeducation, communication skills training, and problem-solving training.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "family"
+      ]
+    },
+    {
+      "id": "mhp-252",
+      "text": "Group therapy curative factors (Yalom) include universality, instillation of hope, altruism, interpersonal learning, and corrective emotional experience.",
+      "confidence": 0.94,
+      "tags": [
+        "psychotherapy-techniques",
+        "group"
+      ]
+    },
+    {
+      "id": "mhp-253",
+      "text": "Therapeutic alliance is one of the most consistent predictors of psychotherapy outcomes across modalities, accounting for substantial outcome variance.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance"
+      ]
+    },
+    {
+      "id": "mhp-254",
+      "text": "Bordin's alliance model includes agreement on goals, agreement on tasks, and emotional bond between therapist and client.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance",
+        "bordin"
+      ]
+    },
+    {
+      "id": "mhp-255",
+      "text": "Alliance ratings early in treatment (sessions 3-5) predict outcome more strongly than later ratings in many studies.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance",
+        "timing"
+      ]
+    },
+    {
+      "id": "mhp-256",
+      "text": "Alliance ruptures—tensions or breakdowns in collaboration—are common and provide opportunities for therapeutic growth when repaired.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance",
+        "rupture"
+      ]
+    },
+    {
+      "id": "mhp-257",
+      "text": "Repair of alliance ruptures involves attending to the rupture, exploring the patient's experience, validating, and collaboratively addressing underlying processes.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance",
+        "rupture-repair"
+      ]
+    },
+    {
+      "id": "mhp-258",
+      "text": "Therapist effects (variability between therapists) account for outcome differences comparable to or larger than differences between manualized treatments in many studies.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "therapist-effects"
+      ]
+    },
+    {
+      "id": "mhp-259",
+      "text": "Common factors hypothesis (Wampold) attributes much of psychotherapy effectiveness to factors shared across modalities including alliance, expectancy, and culturally embedded healing rituals.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "common-factors"
+      ]
+    },
+    {
+      "id": "mhp-260",
+      "text": "Outcome and Session Rating Scales (Miller & Duncan) provide brief patient-reported measures used to track alliance and outcomes session by session.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "measurement",
+        "ors-srs"
+      ]
+    },
+    {
+      "id": "mhp-261",
+      "text": "Cultural humility and responsiveness, including attention to power dynamics and intersecting identities, support stronger alliance with diverse clients.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance",
+        "cultural"
+      ]
+    },
+    {
+      "id": "mhp-262",
+      "text": "Negative process events—such as misunderstanding, perceived criticism, or feeling unheard—are common drivers of dropout when not addressed.",
+      "confidence": 0.94,
+      "tags": [
+        "therapeutic-alliance",
+        "alliance",
+        "dropout"
+      ]
+    },
+    {
+      "id": "mhp-263",
+      "text": "Mental health expressions, conceptualizations, and help-seeking patterns vary across cultures and require contextualized assessment.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "overview"
+      ]
+    },
+    {
+      "id": "mhp-264",
+      "text": "DSM-5-TR Cultural Formulation Interview (CFI) is a 16-item semi-structured interview to assess cultural identity, illness conceptualization, stressors, and clinician-patient relationship.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "cfi"
+      ]
+    },
+    {
+      "id": "mhp-265",
+      "text": "Cultural concepts of distress include cultural syndromes (e.g., ataque de nervios, susto, taijin kyofusho), idioms of distress (e.g., nervios, dhat), and cultural explanations of illness.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "concepts"
+      ]
+    },
+    {
+      "id": "mhp-266",
+      "text": "Idioms of distress are culturally specific ways of describing suffering that may not map onto biomedical diagnoses but are clinically important.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "idioms"
+      ]
+    },
+    {
+      "id": "mhp-267",
+      "text": "Language access including qualified medical interpreters (not family members) is essential for accurate assessment and treatment when patient and provider do not share fluency.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "language"
+      ]
+    },
+    {
+      "id": "mhp-268",
+      "text": "Cultural humility involves lifelong learning, recognition of power imbalance, and openness about limits of one's cultural knowledge, in contrast to a static \"cultural competence.\"",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "cultural-humility"
+      ]
+    },
+    {
+      "id": "mhp-269",
+      "text": "Stigma around mental illness varies by culture and context and influences disclosure, help-seeking, and treatment engagement.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhp-270",
+      "text": "Religious and spiritual frameworks shape illness understanding, coping, and recovery and should be respectfully assessed.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "spirituality"
+      ]
+    },
+    {
+      "id": "mhp-271",
+      "text": "Immigration and refugee experiences carry specific risks (trauma, loss, discrimination, acculturative stress) and may require trauma-informed and culturally adapted care.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "immigration"
+      ]
+    },
+    {
+      "id": "mhp-272",
+      "text": "Indigenous mental health frameworks (e.g., Te Whare Tapa Whā, Medicine Wheel) integrate physical, mental, spiritual, family, and land/community dimensions of well-being.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "indigenous"
+      ]
+    },
+    {
+      "id": "mhp-273",
+      "text": "Race-based stress and racial trauma describe psychological harm from individual and systemic racism and are important assessment and treatment considerations.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "racism"
+      ]
+    },
+    {
+      "id": "mhp-274",
+      "text": "LGBTQ+ affirming care requires up-to-date knowledge, use of correct names and pronouns, and recognition of minority stress and resilience factors.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "lgbtq"
+      ]
+    },
+    {
+      "id": "mhp-275",
+      "text": "Disability-affirming care attends to ableism, accessibility, and consultation with disability community knowledge in care planning.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "disability"
+      ]
+    },
+    {
+      "id": "mhp-276",
+      "text": "Intersectionality (Crenshaw) describes how multiple identities and structural oppressions interact to shape experience and risk.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "intersectionality"
+      ]
+    },
+    {
+      "id": "mhp-277",
+      "text": "Adapting evidence-based interventions for cultural relevance includes language, content, metaphors, and integrating cultural strengths while preserving active treatment ingredients.",
+      "confidence": 0.94,
+      "tags": [
+        "cultural-considerations",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "mhp-278",
+      "text": "Stigma comprises stereotypes (negative beliefs), prejudice (negative emotional reactions), and discrimination (negative behavior) toward people with mental illness.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "stigma",
+        "components"
+      ]
+    },
+    {
+      "id": "mhp-279",
+      "text": "Public stigma, self-stigma, and structural stigma operate at different levels and require distinct interventions.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "stigma",
+        "levels"
+      ]
+    },
+    {
+      "id": "mhp-280",
+      "text": "Self-stigma can produce reduced self-efficacy, worsened symptoms, treatment avoidance, and the why-try effect.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "stigma",
+        "self-stigma"
+      ]
+    },
+    {
+      "id": "mhp-281",
+      "text": "Person-first language (\"person with schizophrenia\") and identity-first language (\"autistic person\") have varying preferences across communities and individuals; following the person's preference is recommended.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "language"
+      ]
+    },
+    {
+      "id": "mhp-282",
+      "text": "Recovery model emphasizes hope, self-determination, meaningful roles, and personally defined wellness goals beyond symptom remission.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "recovery"
+      ]
+    },
+    {
+      "id": "mhp-283",
+      "text": "SAMHSA's four dimensions of recovery are health, home, purpose, and community.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "recovery",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mhp-284",
+      "text": "CHIME framework of recovery includes Connectedness, Hope, Identity, Meaning, and Empowerment.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "recovery",
+        "chime"
+      ]
+    },
+    {
+      "id": "mhp-285",
+      "text": "Peer support specialists with lived experience of mental illness provide modeling, advocacy, and engagement; integration into mental health teams improves outcomes in some studies.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "peer-support"
+      ]
+    },
+    {
+      "id": "mhp-286",
+      "text": "Recovery-oriented care reframes treatment goals around the person's values and aspirations rather than symptom checklists alone.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "recovery"
+      ]
+    },
+    {
+      "id": "mhp-287",
+      "text": "Lived experience leadership in research, education, and policy improves relevance and reduces structural stigma.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "lived-experience"
+      ]
+    },
+    {
+      "id": "mhp-288",
+      "text": "Anti-stigma interventions with the strongest evidence include contact-based education (testimony from people with lived experience) over information-only approaches.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "anti-stigma",
+        "contact"
+      ]
+    },
+    {
+      "id": "mhp-289",
+      "text": "Media depictions strongly influence public stigma; safe-messaging guidelines and consultation with people with lived experience improve responsible coverage.",
+      "confidence": 0.94,
+      "tags": [
+        "stigma-recovery",
+        "anti-stigma",
+        "media"
+      ]
+    },
+    {
+      "id": "mhp-290",
+      "text": "Trauma-informed care assumes that any client may have experienced trauma and seeks to avoid re-traumatization in all interactions.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "overview"
+      ]
+    },
+    {
+      "id": "mhp-291",
+      "text": "SAMHSA's six key principles of trauma-informed care are safety; trustworthiness and transparency; peer support; collaboration and mutuality; empowerment, voice, and choice; and cultural, historical, and gender issues.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "samhsa",
+        "principles"
+      ]
+    },
+    {
+      "id": "mhp-292",
+      "text": "Trauma-informed organizations integrate trauma awareness across policy, training, environment, and clinical practice.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "organizational"
+      ]
+    },
+    {
+      "id": "mhp-293",
+      "text": "Universal precautions in trauma-informed care include explaining procedures in advance, requesting consent for touch, and offering choices.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "universal-precautions"
+      ]
+    },
+    {
+      "id": "mhp-294",
+      "text": "Avoiding language that shames, blames, or pathologizes responses to adversity is central to trauma-informed care.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "language"
+      ]
+    },
+    {
+      "id": "mhp-295",
+      "text": "Adverse Childhood Experiences (ACE) studies show graded relationships between childhood adversity and adult mental and physical health outcomes.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "aces"
+      ]
+    },
+    {
+      "id": "mhp-296",
+      "text": "Original ACE study categories include physical, emotional, and sexual abuse; physical and emotional neglect; and household dysfunction (substance use, mental illness, incarceration, intimate partner violence, parental separation).",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "aces",
+        "categories"
+      ]
+    },
+    {
+      "id": "mhp-297",
+      "text": "Expanded ACE concepts include community violence, racism, poverty, and bullying as additional sources of childhood adversity.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "aces",
+        "expanded"
+      ]
+    },
+    {
+      "id": "mhp-298",
+      "text": "Trauma can produce dysregulation across attachment, biology, affect regulation, dissociation, behavioral control, cognition, and self-concept (van der Kolk).",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "impact"
+      ]
+    },
+    {
+      "id": "mhp-299",
+      "text": "Window of tolerance (Siegel) describes the range of arousal within which a person can effectively engage with experience; outside the window, hyperarousal or hypoarousal predominates.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "window-of-tolerance"
+      ]
+    },
+    {
+      "id": "mhp-300",
+      "text": "Phase-oriented trauma treatment progresses through safety/stabilization, processing of trauma, and reintegration/rehabilitation.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "phase-oriented"
+      ]
+    },
+    {
+      "id": "mhp-301",
+      "text": "Vicarious trauma, secondary traumatic stress, compassion fatigue, and burnout affect helpers; organizational supports and self-care are protective.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "secondary-trauma"
+      ]
+    },
+    {
+      "id": "mhp-302",
+      "text": "Trauma-informed approaches with children include consistent caregivers, predictable routines, and developmentally appropriate explanations.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "pediatric"
+      ]
+    },
+    {
+      "id": "mhp-303",
+      "text": "Restorative practices, conflict resolution, and trauma-informed schools reduce discipline disparities and support student well-being.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "schools"
+      ]
+    },
+    {
+      "id": "mhp-304",
+      "text": "Healing-centered engagement (Ginwright) extends trauma-informed care with explicit attention to culture, civic action, and collective healing.",
+      "confidence": 0.94,
+      "tags": [
+        "trauma-informed-care",
+        "healing-centered"
+      ]
+    },
+    {
+      "id": "mhp-305",
+      "text": "Mental Status Examination (MSE) is a structured assessment of current mental functioning at a single point in time and complements the patient's history.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "overview"
+      ]
+    },
+    {
+      "id": "mhp-306",
+      "text": "MSE components: Appearance, Behavior, Speech, Mood, Affect, Thought process, Thought content, Perception, Cognition, Insight, Judgment.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "components"
+      ]
+    },
+    {
+      "id": "mhp-307",
+      "text": "Appearance includes apparent age, grooming, hygiene, dress, posture, eye contact, and notable features.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "appearance"
+      ]
+    },
+    {
+      "id": "mhp-308",
+      "text": "Behavior includes psychomotor activity (retardation, agitation), cooperation, abnormal movements (tics, tremors, stereotypies, dyskinesias), and rapport.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "behavior"
+      ]
+    },
+    {
+      "id": "mhp-309",
+      "text": "Speech is described by rate (rapid, slow, pressured), volume, fluency, articulation, prosody, latency, and content (paucity, abundance).",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "speech"
+      ]
+    },
+    {
+      "id": "mhp-310",
+      "text": "Mood is the patient's subjective emotional state in their own words, while affect is the clinician's observation of expressed emotion.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "mood-affect"
+      ]
+    },
+    {
+      "id": "mhp-311",
+      "text": "Affect descriptors include range (full, restricted, blunted, flat), intensity, stability/lability, congruence with mood and content, and appropriateness.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "affect"
+      ]
+    },
+    {
+      "id": "mhp-312",
+      "text": "Thought process refers to the form and organization of thinking: logical/goal-directed, circumstantial, tangential, loose associations, flight of ideas, thought blocking, perseveration, neologisms, word salad.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "thought-process"
+      ]
+    },
+    {
+      "id": "mhp-313",
+      "text": "Thought content includes preoccupations, obsessions, compulsions, suicidal/homicidal ideation, delusions (persecutory, grandiose, somatic, religious, referential, thought broadcasting/insertion/withdrawal, control), ideas of reference, and overvalued ideas.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "thought-content"
+      ]
+    },
+    {
+      "id": "mhp-314",
+      "text": "Perception includes hallucinations (auditory, visual, olfactory, tactile, gustatory), illusions, depersonalization, and derealization.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "perception"
+      ]
+    },
+    {
+      "id": "mhp-315",
+      "text": "Cognition (in MSE) includes orientation (person, place, time, situation), attention/concentration, memory (immediate, recent, remote), abstract reasoning, fund of knowledge, and language.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "cognition"
+      ]
+    },
+    {
+      "id": "mhp-316",
+      "text": "Insight is the patient's awareness of their condition, ranging from absent to full, and impacts treatment engagement.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "insight"
+      ]
+    },
+    {
+      "id": "mhp-317",
+      "text": "Judgment is assessed by reasoning about hypothetical or real-life decisions, particularly regarding safety and treatment.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "judgment"
+      ]
+    },
+    {
+      "id": "mhp-318",
+      "text": "Common cognitive screens include the Mini-Mental State Examination (MMSE), Montreal Cognitive Assessment (MoCA), and Mini-Cog, with MoCA more sensitive for mild cognitive impairment.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "cognitive-screens"
+      ]
+    },
+    {
+      "id": "mhp-319",
+      "text": "Folstein MMSE total is 30; scores < 24 typically indicate cognitive impairment, with adjustment for age and education.",
+      "confidence": 0.94,
+      "tags": [
+        "mental-status-exam",
+        "mmse"
+      ]
+    },
+    {
+      "id": "mhp-320",
+      "text": "Informed consent for psychiatric treatment includes discussion of diagnosis, proposed treatment with rationale, alternatives including no treatment, expected benefits, and material risks.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "consent"
+      ]
+    },
+    {
+      "id": "mhp-321",
+      "text": "Decisional capacity for treatment requires understanding, appreciation, reasoning, and ability to communicate a choice.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "capacity"
+      ]
+    },
+    {
+      "id": "mhp-322",
+      "text": "Confidentiality has limits including imminent danger to self or others, abuse of children or vulnerable adults, court orders, and certain communicable diseases.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "confidentiality"
+      ]
+    },
+    {
+      "id": "mhp-323",
+      "text": "Tarasoff and similar duties may require clinicians to take protective action when a patient makes a credible threat against an identifiable victim, with jurisdiction-specific scope.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "tarasoff"
+      ]
+    },
+    {
+      "id": "mhp-324",
+      "text": "HIPAA in the U.S. governs protected health information with specific provisions for psychotherapy notes which receive heightened protection.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "hipaa"
+      ]
+    },
+    {
+      "id": "mhp-325",
+      "text": "Boundary crossings vs. boundary violations are distinguished by potential for harm; dual relationships require careful ethical analysis.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "boundaries"
+      ]
+    },
+    {
+      "id": "mhp-326",
+      "text": "Documentation should be accurate, contemporaneous, and minimum necessary, and should support clinical reasoning and treatment decisions.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "documentation"
+      ]
+    },
+    {
+      "id": "mhp-327",
+      "text": "Mandatory reporting laws for suspected child abuse or neglect, elder abuse, and domestic violence vary by jurisdiction; clinicians must know local requirements.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "mandatory-reporting"
+      ]
+    },
+    {
+      "id": "mhp-328",
+      "text": "Civil commitment criteria typically require mental illness plus danger to self, danger to others, or grave disability, with procedural protections.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "commitment"
+      ]
+    },
+    {
+      "id": "mhp-329",
+      "text": "Capacity differs from competence (a legal determination) and is decision- and time-specific.",
+      "confidence": 0.94,
+      "tags": [
+        "ethics",
+        "capacity-vs-competence"
+      ]
+    },
+    {
+      "id": "mhp-330",
+      "text": "Crisis Text Line in the United States is reached by texting HOME to 741741 for free 24/7 crisis support.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "crisis-line"
+      ]
+    },
+    {
+      "id": "mhp-331",
+      "text": "Trans Lifeline (1-877-565-8860) provides peer crisis support specifically for transgender people.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "trans-lifeline"
+      ]
+    },
+    {
+      "id": "mhp-332",
+      "text": "The Trevor Project provides crisis support for LGBTQ+ youth (1-866-488-7386, text START to 678-678).",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "trevor-project"
+      ]
+    },
+    {
+      "id": "mhp-333",
+      "text": "Veterans Crisis Line in the U.S. is reached by dialing 988 then pressing 1, or texting 838255.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "veterans"
+      ]
+    },
+    {
+      "id": "mhp-334",
+      "text": "Means safety counseling, sometimes called lethal means counseling, focuses on temporary or permanent reduction of access to lethal means during high-risk periods.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "means-safety"
+      ]
+    },
+    {
+      "id": "mhp-335",
+      "text": "Suicide attempt survivors benefit from caring contacts, brief safety planning, and warm handoffs to outpatient care after emergency or inpatient discharge.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "postvention-care"
+      ]
+    },
+    {
+      "id": "mhp-336",
+      "text": "Stanley-Brown Safety Plan template includes warning signs, internal coping strategies, social distractions, social supports, professionals/agencies, and means restriction.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "safety-plan"
+      ]
+    },
+    {
+      "id": "mhp-337",
+      "text": "Brief intervention plus follow-up phone contacts (Caring Contacts) reduces post-discharge suicide attempts in randomized trials.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "caring-contacts"
+      ]
+    },
+    {
+      "id": "mhp-338",
+      "text": "Mirtazapine increases appetite, weight, and sleep due to H1 antagonism and is useful in patients with insomnia, anorexia, or marked weight loss.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "mirtazapine"
+      ]
+    },
+    {
+      "id": "mhp-339",
+      "text": "Trazodone at antidepressant doses (300-600 mg) is rarely used due to sedation and orthostasis; low doses are used off-label for insomnia.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "trazodone"
+      ]
+    },
+    {
+      "id": "mhp-340",
+      "text": "Bupropion is contraindicated in eating disorders and seizure disorders due to elevated seizure risk.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "bupropion-contraindications"
+      ]
+    },
+    {
+      "id": "mhp-341",
+      "text": "Vortioxetine has multimodal serotonergic activity and may produce less sexual dysfunction than SSRIs.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "vortioxetine"
+      ]
+    },
+    {
+      "id": "mhp-342",
+      "text": "Esketamine nasal spray REMS requires monitoring for at least 2 hours after each dose due to sedation, dissociation, and BP elevation.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "esketamine-rems"
+      ]
+    },
+    {
+      "id": "mhp-343",
+      "text": "Clozapine REMS in the United States required prescriber, pharmacy, and patient enrollment with ANC monitoring; the REMS was discontinued by FDA in 2025 with monitoring still recommended clinically.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "clozapine-rems"
+      ]
+    },
+    {
+      "id": "mhp-344",
+      "text": "Lithium serum level should be drawn 12 hours after the last dose for accurate trough measurement.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "lithium-trough"
+      ]
+    },
+    {
+      "id": "mhp-345",
+      "text": "Valproate target levels in bipolar disorder are typically 50-125 mcg/mL with monitoring of CBC, LFTs, and ammonia (with symptoms).",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "valproate-monitoring"
+      ]
+    },
+    {
+      "id": "mhp-346",
+      "text": "Carbamazepine HLA-B*1502 testing is recommended in patients of Asian ancestry due to increased Stevens-Johnson syndrome risk.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "carbamazepine-hla"
+      ]
+    },
+    {
+      "id": "mhp-347",
+      "text": "Lamotrigine with valproate requires halved lamotrigine starting dose due to glucuronidation inhibition increasing lamotrigine levels.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "lamotrigine-valproate"
+      ]
+    },
+    {
+      "id": "mhp-348",
+      "text": "Stimulants in adults benefit from screening for substance misuse risk and structured prescribing including refill limits.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "stimulants-adult"
+      ]
+    },
+    {
+      "id": "mhp-349",
+      "text": "Atomoxetine response in ADHD typically takes 4-6 weeks at therapeutic dose to fully assess.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "atomoxetine-onset"
+      ]
+    },
+    {
+      "id": "mhp-350",
+      "text": "Buprenorphine doses above 24 mg/day rarely add benefit and may increase side effects without further opioid blockade.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "buprenorphine-ceiling"
+      ]
+    },
+    {
+      "id": "mhp-351",
+      "text": "Methadone for OUD induction begins at no more than 30 mg/day with slow titration to prevent overdose during accumulation.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "methadone-induction"
+      ]
+    },
+    {
+      "id": "mhp-352",
+      "text": "Naloxone reverses opioid overdose by competitive displacement; repeat dosing may be needed for long-acting or high-potency opioids.",
+      "confidence": 0.93,
+      "tags": [
+        "overdose",
+        "naloxone-pharm"
+      ]
+    },
+    {
+      "id": "mhp-353",
+      "text": "Flumazenil reverses benzodiazepine effects but can precipitate seizures in chronic users; reserved for select acute situations.",
+      "confidence": 0.93,
+      "tags": [
+        "overdose",
+        "flumazenil"
+      ]
+    },
+    {
+      "id": "mhp-354",
+      "text": "Activated charcoal can be considered for many oral psychiatric medication overdoses presenting within 1 hour with intact airway.",
+      "confidence": 0.93,
+      "tags": [
+        "overdose",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "mhp-355",
+      "text": "Behavioral chain analysis in DBT examines vulnerabilities, prompting events, links (thoughts, feelings, behaviors), problem behaviors, and consequences to identify intervention points.",
+      "confidence": 0.93,
+      "tags": [
+        "dbt",
+        "chain-analysis"
+      ]
+    },
+    {
+      "id": "mhp-356",
+      "text": "Diary cards in DBT track target behaviors, emotions, urges, and skills use across the week to support session focus and skill consolidation.",
+      "confidence": 0.93,
+      "tags": [
+        "dbt",
+        "diary-card"
+      ]
+    },
+    {
+      "id": "mhp-357",
+      "text": "Mindfulness-based interventions reduce relapse risk in recurrent depression, with strongest evidence for those with three or more prior episodes.",
+      "confidence": 0.93,
+      "tags": [
+        "mindfulness",
+        "mbct"
+      ]
+    },
+    {
+      "id": "mhp-358",
+      "text": "Single-session interventions delivered as web-based programs show modest but real benefits for adolescent depression in research trials.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "single-session"
+      ]
+    },
+    {
+      "id": "mhp-359",
+      "text": "Concrete vs. abstract thinking in MSE can be assessed by interpretation of proverbs or similarities tasks.",
+      "confidence": 0.93,
+      "tags": [
+        "mse",
+        "abstract"
+      ]
+    },
+    {
+      "id": "mhp-360",
+      "text": "Insight categories include intellectual insight, emotional insight, and absent/poor insight regarding illness and treatment.",
+      "confidence": 0.93,
+      "tags": [
+        "mse",
+        "insight-categories"
+      ]
+    },
+    {
+      "id": "mhp-361",
+      "text": "Judgment in MSE is informed by recent decision-making, current behavior, and answers to hypothetical scenarios with safety implications.",
+      "confidence": 0.93,
+      "tags": [
+        "mse",
+        "judgment"
+      ]
+    },
+    {
+      "id": "mhp-362",
+      "text": "Assertive Community Treatment teams provide multidisciplinary, intensive, community-based care for individuals with serious mental illness, reducing hospitalizations.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "act"
+      ]
+    },
+    {
+      "id": "mhp-363",
+      "text": "Crisis stabilization units, mobile crisis teams, and 23-hour observation programs reduce reliance on emergency department care for psychiatric crises.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "crisis-services"
+      ]
+    },
+    {
+      "id": "mhp-364",
+      "text": "Peer support specialists with lived experience improve engagement and self-management when integrated into mental health teams.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "peer-support"
+      ]
+    },
+    {
+      "id": "mhp-365",
+      "text": "Use of professional medical interpreters (not family) is best practice for clinical care across language differences and improves accuracy and confidentiality.",
+      "confidence": 0.93,
+      "tags": [
+        "cultural",
+        "interpreters"
+      ]
+    },
+    {
+      "id": "mhp-366",
+      "text": "Spiritual assessment frameworks (FICA: Faith, Importance, Community, Address) integrate spirituality respectfully into clinical care.",
+      "confidence": 0.93,
+      "tags": [
+        "spirituality",
+        "fica"
+      ]
+    },
+    {
+      "id": "mhp-367",
+      "text": "Disability cultural competence includes attending to access, autonomy, and disability identity rather than only deficit framing.",
+      "confidence": 0.93,
+      "tags": [
+        "disability",
+        "competence"
+      ]
+    },
+    {
+      "id": "mhp-368",
+      "text": "Person-first language (\"person with schizophrenia\") and identity-first language (\"autistic person\") preferences vary; following the individual's preference is best practice.",
+      "confidence": 0.93,
+      "tags": [
+        "stigma",
+        "language"
+      ]
+    },
+    {
+      "id": "mhp-369",
+      "text": "Anti-stigma interventions with strongest evidence are contact-based programs featuring testimony from people with lived experience.",
+      "confidence": 0.93,
+      "tags": [
+        "stigma",
+        "anti-stigma"
+      ]
+    },
+    {
+      "id": "mhp-370",
+      "text": "Clinician self-stigma awareness reduces transmission of stigmatizing attitudes in patient interactions.",
+      "confidence": 0.93,
+      "tags": [
+        "stigma",
+        "clinician"
+      ]
+    },
+    {
+      "id": "mhp-371",
+      "text": "Recovery model emphasizes hope, self-determination, meaningful roles, and personally defined wellness goals beyond symptom remission.",
+      "confidence": 0.93,
+      "tags": [
+        "recovery",
+        "model"
+      ]
+    },
+    {
+      "id": "mhp-372",
+      "text": "WRAP (Wellness Recovery Action Plan, Copeland) is a peer-developed self-management plan widely used in mental health recovery.",
+      "confidence": 0.93,
+      "tags": [
+        "recovery",
+        "wrap"
+      ]
+    },
+    {
+      "id": "mhp-373",
+      "text": "Universal precautions in trauma-informed care include explaining procedures in advance, offering choices, and avoiding unnecessary surprises.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma-informed",
+        "precautions"
+      ]
+    },
+    {
+      "id": "mhp-374",
+      "text": "Trauma-informed organizational change requires policy, training, environment, and clinical practice alignment, not just individual clinician training.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma-informed",
+        "organizational"
+      ]
+    },
+    {
+      "id": "mhp-375",
+      "text": "De-escalation principles for behavioral crisis include respecting personal space, non-confrontational stance, calm tone, single speaker, identifying needs, and offering choices.",
+      "confidence": 0.93,
+      "tags": [
+        "crisis",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "mhp-376",
+      "text": "Restraint and seclusion in psychiatric settings should be last-resort interventions with continuous monitoring and rapid debriefing.",
+      "confidence": 0.93,
+      "tags": [
+        "crisis",
+        "restraint"
+      ]
+    },
+    {
+      "id": "mhp-377",
+      "text": "Verbal de-escalation reduces use of physical restraints and improves safety in inpatient settings when staff are trained and supported.",
+      "confidence": 0.93,
+      "tags": [
+        "crisis",
+        "verbal-deescalation"
+      ]
+    },
+    {
+      "id": "mhp-378",
+      "text": "Psychiatric advance directives allow individuals to specify treatment preferences during periods when they may lack decisional capacity.",
+      "confidence": 0.93,
+      "tags": [
+        "ethics",
+        "psychiatric-advance-directive"
+      ]
+    },
+    {
+      "id": "mhp-379",
+      "text": "Open dialogue approach in early psychosis emphasizes immediate response, social network involvement, tolerance of uncertainty, and dialogic engagement; promising outcomes in some studies.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "open-dialogue"
+      ]
+    },
+    {
+      "id": "mhp-380",
+      "text": "Family psychoeducation in serious mental illness reduces relapse rates and family burden over usual care.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "family-psychoeducation"
+      ]
+    },
+    {
+      "id": "mhp-381",
+      "text": "Supported housing models (Housing First) place individuals in housing without preconditions and have evidence for retention and reduced acute care use.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "housing-first"
+      ]
+    },
+    {
+      "id": "mhp-382",
+      "text": "Forensic outpatient programs (Mental Health Court, drug court) offer treatment-based alternatives to incarceration for some offenses with mental health or substance use contributors.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "mental-health-courts"
+      ]
+    },
+    {
+      "id": "mhp-383",
+      "text": "Pediatric suicide assessment uses age-appropriate language and includes both parent and child interviews; ASQ is validated for ages 10-21.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "pediatric"
+      ]
+    },
+    {
+      "id": "mhp-384",
+      "text": "Older adult suicide assessment attends to ageist assumptions and to high lethality of attempts with firearms; primary care contact in the prior month is common.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "geriatric"
+      ]
+    },
+    {
+      "id": "mhp-385",
+      "text": "Mass shooting and other public-violence aftermath triggers contagion concerns; safe-messaging guidelines help reduce additional harm.",
+      "confidence": 0.93,
+      "tags": [
+        "suicide",
+        "contagion"
+      ]
+    },
+    {
+      "id": "mhp-386",
+      "text": "Buprenorphine cross-titration from full opioid agonists in fentanyl users may use microinduction (Bernese method) to avoid precipitated withdrawal.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "bernese-microinduction"
+      ]
+    },
+    {
+      "id": "mhp-387",
+      "text": "Naltrexone XR injection (Vivitrol) for OUD requires complete opioid abstinence (typically 7-10 days) prior to first dose to avoid precipitated withdrawal.",
+      "confidence": 0.93,
+      "tags": [
+        "pharmacology",
+        "naltrexone-induction"
+      ]
+    },
+    {
+      "id": "mhp-388",
+      "text": "Clinician self-care and burnout prevention include workload management, supervision, peer support, time off, and access to mental health care.",
+      "confidence": 0.93,
+      "tags": [
+        "ethics",
+        "self-care"
+      ]
+    },
+    {
+      "id": "mhp-389",
+      "text": "Compassion fatigue and vicarious trauma in clinicians warrant proactive organizational supports, not only individual responsibility.",
+      "confidence": 0.93,
+      "tags": [
+        "ethics",
+        "compassion-fatigue"
+      ]
+    },
+    {
+      "id": "mhp-390",
+      "text": "Shared decision-making integrates clinician expertise with patient values and preferences and is associated with improved adherence and outcomes.",
+      "confidence": 0.93,
+      "tags": [
+        "principles",
+        "shared-decision-making"
+      ]
+    },
+    {
+      "id": "mhp-391",
+      "text": "Treatment plans should specify diagnoses or working formulations, target symptoms/functions, modalities, frequency, duration, expected outcomes, and review schedule.",
+      "confidence": 0.93,
+      "tags": [
+        "principles",
+        "treatment-plan"
+      ]
+    },
+    {
+      "id": "mhp-392",
+      "text": "Termination in psychotherapy is a clinically meaningful phase that benefits from review of progress, consolidation of gains, addressing relapse prevention, and processing the relationship.",
+      "confidence": 0.93,
+      "tags": [
+        "principles",
+        "termination"
+      ]
+    },
+    {
+      "id": "mhp-393",
+      "text": "Consultation and supervision support clinical decision-making and ethical practice across career stages.",
+      "confidence": 0.93,
+      "tags": [
+        "principles",
+        "consultation"
+      ]
+    },
+    {
+      "id": "mhp-394",
+      "text": "Documentation should support clinical reasoning and treatment decisions while remaining minimum necessary, with attention to client access and potential harm of explicit content.",
+      "confidence": 0.93,
+      "tags": [
+        "principles",
+        "documentation"
+      ]
+    },
+    {
+      "id": "mhp-395",
+      "text": "Outcome monitoring with brief validated measures (PHQ-9, GAD-7, PCL-5) at each visit improves clinical outcomes versus untracked care.",
+      "confidence": 0.93,
+      "tags": [
+        "principles",
+        "outcome-monitoring"
+      ]
+    },
+    {
+      "id": "mhp-396",
+      "text": "Single-incident vs. cumulative trauma have different treatment profiles; cumulative trauma often requires longer phase-oriented care.",
+      "confidence": 0.93,
+      "tags": [
+        "trauma",
+        "cumulative"
+      ]
+    },
+    {
+      "id": "mhp-397",
+      "text": "Reproductive psychiatry attends to mental health across menstrual cycle, pregnancy, postpartum, lactation, perimenopause, and contraception decisions.",
+      "confidence": 0.93,
+      "tags": [
+        "specialty",
+        "reproductive"
+      ]
+    },
+    {
+      "id": "mhp-398",
+      "text": "Telepsychiatry has equivalent outcomes to in-person care for many psychiatric conditions and improves access especially in rural and underserved areas.",
+      "confidence": 0.93,
+      "tags": [
+        "service",
+        "telepsychiatry"
+      ]
+    }
+  ]
+}

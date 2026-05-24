@@ -1,0 +1,84 @@
+% NRS Paper — generic LaTeX skeleton
+% Switchable between NeurIPS-style, IEEE, and arXiv preamble.
+% The body is intended to be regenerated from paper.md; edit prose there.
+
+% ----- VENUE SWITCH -----
+% Uncomment ONE of:
+% \documentclass{article}                       % arXiv preprint (default)
+% \documentclass[10pt,conference]{IEEEtran}     % IEEE conference
+% \documentclass{neurips_2026}                  % NeurIPS (download year-specific .sty)
+\documentclass{article}
+
+% ----- COMMON PREAMBLE -----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{hyperref}
+\usepackage[capitalize]{cleveref}
+\usepackage{xcolor}
+\usepackage{natbib}
+
+% ----- META -----
+\title{NRSIP: A Verifiable Hop-Chain Transport for Reasoning Agents}
+\author{
+  Leighton Bingham <leighton@velariq.ai>\thanks{Corresponding author. See \texttt{coauthors.yaml} for the full list.}
+  \\ \texttt{<lead@example.org>}
+}
+\date{}
+
+% ----- THEOREM ENVS -----
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}{Definition}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% Sync from paper.md §Abstract. Strip [claim:CN] markers before camera-ready.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+\section{Background}
+\label{sec:background}
+
+\section{Method}
+\label{sec:method}
+
+\section{Experiments}
+\label{sec:experiments}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\section{Related Work}
+\label{sec:related}
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+\section*{Reproducibility Statement}
+% See paper.md.
+
+\section*{Ethics Statement}
+% See supplementary/dual-use-statement.md.
+
+\section*{Acknowledgements}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Proofs}
+\section{Extended Results}
+\section{Patent Cross-Reference}
+
+\end{document}

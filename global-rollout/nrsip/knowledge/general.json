@@ -1,0 +1,3506 @@
+{
+  "domain": "general",
+  "version": "2.0",
+  "facts": [
+    {
+      "id": "gen-001",
+      "text": "The United Nations estimates the world population reached about 8 billion in November 2022.",
+      "confidence": 0.86,
+      "tags": [
+        "population",
+        "demographics",
+        "un"
+      ]
+    },
+    {
+      "id": "gen-002",
+      "text": "English has the largest total number of speakers worldwide when native and second-language speakers are combined.",
+      "confidence": 0.87,
+      "tags": [
+        "language",
+        "english",
+        "global"
+      ]
+    },
+    {
+      "id": "gen-003",
+      "text": "Mandarin Chinese has the largest number of native speakers among world languages.",
+      "confidence": 0.88,
+      "tags": [
+        "language",
+        "china",
+        "demographics"
+      ]
+    },
+    {
+      "id": "gen-004",
+      "text": "Spanish is an official language in more than 20 countries, chiefly in Latin America and Spain.",
+      "confidence": 0.89,
+      "tags": [
+        "language",
+        "spanish",
+        "americas"
+      ]
+    },
+    {
+      "id": "gen-005",
+      "text": "Arabic is a widely used language across North Africa and the Middle East and is an official UN language.",
+      "confidence": 0.9,
+      "tags": [
+        "language",
+        "arabic",
+        "un"
+      ]
+    },
+    {
+      "id": "gen-006",
+      "text": "French is an official language in parts of Europe, Africa, the Americas, and Oceania due to colonial history.",
+      "confidence": 0.91,
+      "tags": [
+        "language",
+        "french",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-007",
+      "text": "Hindi and English are widely used in government and education across much of India.",
+      "confidence": 0.92,
+      "tags": [
+        "language",
+        "india",
+        "bilingual"
+      ]
+    },
+    {
+      "id": "gen-008",
+      "text": "Portuguese is the official language of Brazil, the largest country in South America by population and area.",
+      "confidence": 0.93,
+      "tags": [
+        "language",
+        "brazil",
+        "portuguese"
+      ]
+    },
+    {
+      "id": "gen-009",
+      "text": "Russian is widely spoken across Russia and parts of Eastern Europe and Central Asia.",
+      "confidence": 0.94,
+      "tags": [
+        "language",
+        "russia",
+        "eurasia"
+      ]
+    },
+    {
+      "id": "gen-010",
+      "text": "Bengali is spoken by tens of millions of people, concentrated in Bangladesh and the Indian state of West Bengal.",
+      "confidence": 0.95,
+      "tags": [
+        "language",
+        "bengali",
+        "south-asia"
+      ]
+    },
+    {
+      "id": "gen-011",
+      "text": "Swahili serves as a lingua franca for millions of people in East Africa.",
+      "confidence": 0.96,
+      "tags": [
+        "language",
+        "swahili",
+        "africa"
+      ]
+    },
+    {
+      "id": "gen-012",
+      "text": "UNESCO and linguists estimate there are thousands of living languages, many of which are endangered.",
+      "confidence": 0.97,
+      "tags": [
+        "language",
+        "unesco",
+        "diversity"
+      ]
+    },
+    {
+      "id": "gen-013",
+      "text": "The World Bank publishes widely cited measures of national income and poverty using comparable methods.",
+      "confidence": 0.98,
+      "tags": [
+        "economics",
+        "world-bank",
+        "data"
+      ]
+    },
+    {
+      "id": "gen-014",
+      "text": "The International Monetary Fund monitors global macroeconomic stability and provides lending to member countries.",
+      "confidence": 0.99,
+      "tags": [
+        "economics",
+        "imf",
+        "finance"
+      ]
+    },
+    {
+      "id": "gen-015",
+      "text": "The World Trade Organization sets rules for international trade among its member economies.",
+      "confidence": 0.85,
+      "tags": [
+        "economics",
+        "trade",
+        "wto"
+      ]
+    },
+    {
+      "id": "gen-016",
+      "text": "Gross domestic product sums the value of goods and services produced within a country in a period.",
+      "confidence": 0.86,
+      "tags": [
+        "economics",
+        "gdp",
+        "statistics"
+      ]
+    },
+    {
+      "id": "gen-017",
+      "text": "Life expectancy at birth is a common summary measure of population health used by WHO and national agencies.",
+      "confidence": 0.87,
+      "tags": [
+        "health",
+        "demographics",
+        "who"
+      ]
+    },
+    {
+      "id": "gen-018",
+      "text": "The World Health Organization is a specialized agency of the United Nations focused on global public health.",
+      "confidence": 0.88,
+      "tags": [
+        "who",
+        "un",
+        "health"
+      ]
+    },
+    {
+      "id": "gen-019",
+      "text": "UNICEF works on child protection, nutrition, and education in humanitarian and development contexts.",
+      "confidence": 0.89,
+      "tags": [
+        "un",
+        "children",
+        "unicef"
+      ]
+    },
+    {
+      "id": "gen-020",
+      "text": "The Food and Agriculture Organization of the UN focuses on food security and sustainable agriculture.",
+      "confidence": 0.9,
+      "tags": [
+        "un",
+        "food",
+        "fao"
+      ]
+    },
+    {
+      "id": "gen-021",
+      "text": "The UN Refugee Agency (UNHCR) leads international responses to refugee protection and displacement.",
+      "confidence": 0.91,
+      "tags": [
+        "un",
+        "refugees",
+        "unhcr"
+      ]
+    },
+    {
+      "id": "gen-022",
+      "text": "The Universal Postal Union coordinates international postal policies among member countries.",
+      "confidence": 0.92,
+      "tags": [
+        "un",
+        "postal",
+        "cooperation"
+      ]
+    },
+    {
+      "id": "gen-023",
+      "text": "The International Civil Aviation Organization sets global standards for aviation safety and navigation.",
+      "confidence": 0.93,
+      "tags": [
+        "un",
+        "aviation",
+        "icao"
+      ]
+    },
+    {
+      "id": "gen-024",
+      "text": "The World Meteorological Organization coordinates international weather and climate observation networks.",
+      "confidence": 0.94,
+      "tags": [
+        "climate",
+        "weather",
+        "wmo"
+      ]
+    },
+    {
+      "id": "gen-025",
+      "text": "The International Labour Organization develops labor standards and promotes decent work worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "labor",
+        "un",
+        "ilo"
+      ]
+    },
+    {
+      "id": "gen-026",
+      "text": "Association football (soccer) is the world's most popular sport by participation and viewership.",
+      "confidence": 0.96,
+      "tags": [
+        "sports",
+        "football",
+        "global"
+      ]
+    },
+    {
+      "id": "gen-027",
+      "text": "The modern Olympic Games bring together athletes from many nations in summer and winter editions.",
+      "confidence": 0.97,
+      "tags": [
+        "sports",
+        "olympics",
+        "international"
+      ]
+    },
+    {
+      "id": "gen-028",
+      "text": "Cricket has massive audiences especially in South Asia, Australia, England, and parts of the Caribbean.",
+      "confidence": 0.98,
+      "tags": [
+        "sports",
+        "cricket",
+        "commonwealth"
+      ]
+    },
+    {
+      "id": "gen-029",
+      "text": "Basketball, invented in the United States, is played professionally in leagues across multiple continents.",
+      "confidence": 0.99,
+      "tags": [
+        "sports",
+        "basketball",
+        "global"
+      ]
+    },
+    {
+      "id": "gen-030",
+      "text": "Tennis Grand Slam tournaments are held in Australia, France, the United Kingdom, and the United States.",
+      "confidence": 0.85,
+      "tags": [
+        "sports",
+        "tennis",
+        "grand-slam"
+      ]
+    },
+    {
+      "id": "gen-031",
+      "text": "The FIFA World Cup is one of the most watched sporting events worldwide when it occurs every four years.",
+      "confidence": 0.86,
+      "tags": [
+        "sports",
+        "football",
+        "fifa"
+      ]
+    },
+    {
+      "id": "gen-032",
+      "text": "Marathon running takes its name from the ancient Greek legend associated with the Battle of Marathon.",
+      "confidence": 0.87,
+      "tags": [
+        "sports",
+        "running",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-033",
+      "text": "Rugby union and rugby league are especially prominent in parts of Europe, Oceania, and southern Africa.",
+      "confidence": 0.88,
+      "tags": [
+        "sports",
+        "rugby",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-034",
+      "text": "Baseball is culturally central in the United States, Japan, and parts of Latin America and the Caribbean.",
+      "confidence": 0.89,
+      "tags": [
+        "sports",
+        "baseball",
+        "americas"
+      ]
+    },
+    {
+      "id": "gen-035",
+      "text": "The Tour de France is a famous multi-stage professional road cycling race held annually in France.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "cycling",
+        "france"
+      ]
+    },
+    {
+      "id": "gen-036",
+      "text": "Sushi, tempura, and ramen are internationally recognized elements of Japanese cuisine.",
+      "confidence": 0.91,
+      "tags": [
+        "food",
+        "japan",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-037",
+      "text": "Italian cuisine is known for regional pasta dishes, olive oil, and cheeses such as Parmigiano-Reggiano.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "italy",
+        "cuisine"
+      ]
+    },
+    {
+      "id": "gen-038",
+      "text": "Mexican cuisine features corn, beans, chiles, and dishes such as tacos and mole in many regional styles.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "mexico",
+        "cuisine"
+      ]
+    },
+    {
+      "id": "gen-039",
+      "text": "Indian cuisine uses a wide spice palette and diverse vegetarian and meat dishes across its regions.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "india",
+        "spices"
+      ]
+    },
+    {
+      "id": "gen-040",
+      "text": "French cuisine has strongly influenced restaurant traditions and formal culinary training worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "france",
+        "culinary"
+      ]
+    },
+    {
+      "id": "gen-041",
+      "text": "Chinese cuisine encompasses many regional traditions, including Cantonese, Sichuan, and Shandong styles.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "china",
+        "regional"
+      ]
+    },
+    {
+      "id": "gen-042",
+      "text": "Ethiopian cuisine often features injera bread and richly spiced stews called wats.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "ethiopia",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-043",
+      "text": "Thai cuisine balances sweet, sour, salty, bitter, and spicy flavors in dishes such as curries and salads.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "thailand",
+        "cuisine"
+      ]
+    },
+    {
+      "id": "gen-044",
+      "text": "Spanish tapas culture involves small shared plates eaten socially in bars and restaurants.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "spain",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-045",
+      "text": "Coffee is consumed worldwide and is a major internationally traded agricultural commodity.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "coffee",
+        "trade"
+      ]
+    },
+    {
+      "id": "gen-046",
+      "text": "Tea is one of the most widely consumed beverages globally, with major production in Asia and Africa.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "tea",
+        "beverage"
+      ]
+    },
+    {
+      "id": "gen-047",
+      "text": "Chocolate is made from cacao beans that originated in the Americas and spread globally after European contact.",
+      "confidence": 0.87,
+      "tags": [
+        "food",
+        "chocolate",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-048",
+      "text": "Wine production is economically important in regions such as France, Italy, Spain, and the Americas.",
+      "confidence": 0.88,
+      "tags": [
+        "food",
+        "wine",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "gen-049",
+      "text": "Bread wheat and rice are staple grains that underpin diets across many cultures.",
+      "confidence": 0.89,
+      "tags": [
+        "food",
+        "grains",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "gen-050",
+      "text": "Fermentation preserves foods and creates flavors in products such as yogurt, kimchi, and sauerkraut.",
+      "confidence": 0.9,
+      "tags": [
+        "food",
+        "fermentation",
+        "science"
+      ]
+    },
+    {
+      "id": "gen-051",
+      "text": "The International Space Station is a multinational orbital laboratory assembled in space across many missions.",
+      "confidence": 0.91,
+      "tags": [
+        "space",
+        "iss",
+        "cooperation"
+      ]
+    },
+    {
+      "id": "gen-052",
+      "text": "The Nobel Prize recognizes outstanding contributions in several fields including physics, chemistry, and medicine.",
+      "confidence": 0.92,
+      "tags": [
+        "awards",
+        "nobel",
+        "science"
+      ]
+    },
+    {
+      "id": "gen-053",
+      "text": "Penicillin's development helped launch the antibiotic era and transformed infectious disease treatment.",
+      "confidence": 0.93,
+      "tags": [
+        "medicine",
+        "antibiotics",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-054",
+      "text": "The transistor enabled modern electronics by amplifying and switching electrical signals in compact devices.",
+      "confidence": 0.94,
+      "tags": [
+        "inventions",
+        "electronics",
+        "technology"
+      ]
+    },
+    {
+      "id": "gen-055",
+      "text": "The World Wide Web was proposed by Tim Berners-Lee while at CERN to share information among researchers.",
+      "confidence": 0.95,
+      "tags": [
+        "internet",
+        "web",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-056",
+      "text": "The Eiffel Tower in Paris was built as an entrance arch for the 1889 Exposition Universelle.",
+      "confidence": 0.96,
+      "tags": [
+        "landmarks",
+        "paris",
+        "architecture"
+      ]
+    },
+    {
+      "id": "gen-057",
+      "text": "The Taj Mahal in Agra, India, is a renowned mausoleum built in the 17th century.",
+      "confidence": 0.97,
+      "tags": [
+        "landmarks",
+        "india",
+        "heritage"
+      ]
+    },
+    {
+      "id": "gen-058",
+      "text": "The Statue of Liberty in New York Harbor was a gift from France and has become a symbol of the United States.",
+      "confidence": 0.98,
+      "tags": [
+        "landmarks",
+        "usa",
+        "monument"
+      ]
+    },
+    {
+      "id": "gen-059",
+      "text": "The Great Wall of China consists of many fortification segments built and rebuilt over centuries.",
+      "confidence": 0.99,
+      "tags": [
+        "landmarks",
+        "china",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-060",
+      "text": "Machu Picchu is a famous Incan archaeological site high in the Peruvian Andes.",
+      "confidence": 0.85,
+      "tags": [
+        "landmarks",
+        "peru",
+        "heritage"
+      ]
+    },
+    {
+      "id": "gen-061",
+      "text": "The ancient city of Petra in Jordan is known for rock-cut architecture and water management.",
+      "confidence": 0.86,
+      "tags": [
+        "landmarks",
+        "jordan",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "gen-062",
+      "text": "The Colosseum in Rome is an iconic ancient amphitheater used for public spectacles.",
+      "confidence": 0.87,
+      "tags": [
+        "landmarks",
+        "rome",
+        "antiquity"
+      ]
+    },
+    {
+      "id": "gen-063",
+      "text": "The Sydney Opera House is a distinctive performing arts venue on Sydney Harbour in Australia.",
+      "confidence": 0.88,
+      "tags": [
+        "landmarks",
+        "australia",
+        "architecture"
+      ]
+    },
+    {
+      "id": "gen-064",
+      "text": "The Burj Khalifa in Dubai has been among the tallest buildings in the world by architectural height.",
+      "confidence": 0.89,
+      "tags": [
+        "landmarks",
+        "dubai",
+        "skyscraper"
+      ]
+    },
+    {
+      "id": "gen-065",
+      "text": "The Grand Canyon in Arizona showcases immense erosion by the Colorado River over geologic time.",
+      "confidence": 0.9,
+      "tags": [
+        "landmarks",
+        "usa",
+        "geology"
+      ]
+    },
+    {
+      "id": "gen-066",
+      "text": "Victoria Falls on the Zambezi River is one of the world's largest waterfalls by combined width and flow.",
+      "confidence": 0.91,
+      "tags": [
+        "landmarks",
+        "africa",
+        "waterfall"
+      ]
+    },
+    {
+      "id": "gen-067",
+      "text": "The Amazon rainforest is one of Earth’s most biodiverse terrestrial regions.",
+      "confidence": 0.92,
+      "tags": [
+        "nature",
+        "amazon",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "gen-068",
+      "text": "The Great Barrier Reef is the world’s largest coral reef system off the coast of Queensland, Australia.",
+      "confidence": 0.93,
+      "tags": [
+        "nature",
+        "reef",
+        "ocean"
+      ]
+    },
+    {
+      "id": "gen-069",
+      "text": "The Sahara is the largest hot desert, stretching across much of North Africa.",
+      "confidence": 0.94,
+      "tags": [
+        "geography",
+        "desert",
+        "africa"
+      ]
+    },
+    {
+      "id": "gen-070",
+      "text": "Antarctica holds most of Earth’s fresh water as ice, though much is saline ice near coasts.",
+      "confidence": 0.95,
+      "tags": [
+        "polar",
+        "antarctica",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-071",
+      "text": "The Pacific Ocean is the largest and deepest of Earth’s ocean basins.",
+      "confidence": 0.96,
+      "tags": [
+        "ocean",
+        "pacific",
+        "earth"
+      ]
+    },
+    {
+      "id": "gen-072",
+      "text": "The Atlantic Ocean separates the Americas from Europe and Africa and is a major shipping corridor.",
+      "confidence": 0.97,
+      "tags": [
+        "ocean",
+        "atlantic",
+        "trade"
+      ]
+    },
+    {
+      "id": "gen-073",
+      "text": "The Indian Ocean borders Africa, Asia, and Australia and is important for monsoon climates and trade routes.",
+      "confidence": 0.98,
+      "tags": [
+        "ocean",
+        "indian-ocean",
+        "asia"
+      ]
+    },
+    {
+      "id": "gen-074",
+      "text": "The Arctic Ocean surrounds the North Pole and is largely covered by sea ice, with seasonal variation.",
+      "confidence": 0.99,
+      "tags": [
+        "ocean",
+        "arctic",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-075",
+      "text": "The Southern Ocean is recognized by many authorities as the waters surrounding Antarctica.",
+      "confidence": 0.85,
+      "tags": [
+        "ocean",
+        "southern-ocean",
+        "antarctica"
+      ]
+    },
+    {
+      "id": "gen-076",
+      "text": "The human body is mostly water by mass, with exact proportions varying by age and tissue.",
+      "confidence": 0.86,
+      "tags": [
+        "biology",
+        "human",
+        "water"
+      ]
+    },
+    {
+      "id": "gen-077",
+      "text": "Light from the Sun reaches Earth in about eight minutes, depending slightly on Earth’s position.",
+      "confidence": 0.87,
+      "tags": [
+        "space",
+        "sun",
+        "speed"
+      ]
+    },
+    {
+      "id": "gen-078",
+      "text": "Sound travels through air far slower than light, which is why thunder arrives after lightning.",
+      "confidence": 0.88,
+      "tags": [
+        "physics",
+        "sound",
+        "weather"
+      ]
+    },
+    {
+      "id": "gen-079",
+      "text": "The speed of light in vacuum is about 299,792,458 meters per second, a defined physical constant.",
+      "confidence": 0.89,
+      "tags": [
+        "physics",
+        "light",
+        "constants"
+      ]
+    },
+    {
+      "id": "gen-080",
+      "text": "DNA carries hereditary information in cells and was famously modeled as a double helix in 1953.",
+      "confidence": 0.9,
+      "tags": [
+        "biology",
+        "dna",
+        "genetics"
+      ]
+    },
+    {
+      "id": "gen-081",
+      "text": "Vaccination trains the immune system using antigens without causing full disease in the way natural infection can.",
+      "confidence": 0.91,
+      "tags": [
+        "health",
+        "vaccines",
+        "immunity"
+      ]
+    },
+    {
+      "id": "gen-082",
+      "text": "Plate tectonics explains earthquakes, mountain building, and seafloor spreading on Earth.",
+      "confidence": 0.92,
+      "tags": [
+        "geology",
+        "tectonics",
+        "earth"
+      ]
+    },
+    {
+      "id": "gen-083",
+      "text": "Photosynthesis converts light energy into chemical energy in plants, algae, and some bacteria.",
+      "confidence": 0.93,
+      "tags": [
+        "biology",
+        "plants",
+        "energy"
+      ]
+    },
+    {
+      "id": "gen-084",
+      "text": "Greenhouse gases trap heat; rising concentrations are linked to long-term global warming.",
+      "confidence": 0.94,
+      "tags": [
+        "climate",
+        "atmosphere",
+        "science"
+      ]
+    },
+    {
+      "id": "gen-085",
+      "text": "Renewable electricity sources include hydroelectric, wind, solar photovoltaic, and geothermal generation.",
+      "confidence": 0.95,
+      "tags": [
+        "energy",
+        "renewables",
+        "electricity"
+      ]
+    },
+    {
+      "id": "gen-086",
+      "text": "The metric system uses SI units such as meters, kilograms, and seconds as scientific standards.",
+      "confidence": 0.96,
+      "tags": [
+        "measurement",
+        "si",
+        "science"
+      ]
+    },
+    {
+      "id": "gen-087",
+      "text": "UTC coordinates global timekeeping and is widely used in aviation, computing, and science.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "utc",
+        "standards"
+      ]
+    },
+    {
+      "id": "gen-088",
+      "text": "The prime meridian (0° longitude) passes near Greenwich, England, as a historical convention.",
+      "confidence": 0.98,
+      "tags": [
+        "geography",
+        "greenwich",
+        "navigation"
+      ]
+    },
+    {
+      "id": "gen-089",
+      "text": "The equator divides Earth into northern and southern hemispheres at 0° latitude.",
+      "confidence": 0.99,
+      "tags": [
+        "geography",
+        "equator",
+        "earth"
+      ]
+    },
+    {
+      "id": "gen-090",
+      "text": "A leap year adds February 29 to keep calendar years aligned with Earth’s orbital period.",
+      "confidence": 0.85,
+      "tags": [
+        "calendar",
+        "leap-year",
+        "time"
+      ]
+    },
+    {
+      "id": "gen-091",
+      "text": "The Gregorian calendar is the most widely used civil calendar internationally today.",
+      "confidence": 0.86,
+      "tags": [
+        "calendar",
+        "history",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-092",
+      "text": "Braille enables tactile reading for blind and visually impaired people using raised dot patterns.",
+      "confidence": 0.87,
+      "tags": [
+        "accessibility",
+        "braille",
+        "language"
+      ]
+    },
+    {
+      "id": "gen-093",
+      "text": "Sign languages are full natural languages with grammar distinct from spoken languages in the same region.",
+      "confidence": 0.88,
+      "tags": [
+        "language",
+        "sign-language",
+        "linguistics"
+      ]
+    },
+    {
+      "id": "gen-094",
+      "text": "Public service broadcasting models vary, with some countries funding strong national broadcasters.",
+      "confidence": 0.89,
+      "tags": [
+        "media",
+        "broadcasting",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-095",
+      "text": "Streaming platforms changed media distribution by enabling on-demand video and audio worldwide.",
+      "confidence": 0.9,
+      "tags": [
+        "media",
+        "streaming",
+        "technology"
+      ]
+    },
+    {
+      "id": "gen-096",
+      "text": "The Olympic motto 'Citius, Altius, Fortius' expresses ideals of faster, higher, stronger competition.",
+      "confidence": 0.91,
+      "tags": [
+        "sports",
+        "olympics",
+        "motto"
+      ]
+    },
+    {
+      "id": "gen-097",
+      "text": "The Paralympic Games showcase elite athletes with disabilities in parallel international competition.",
+      "confidence": 0.92,
+      "tags": [
+        "sports",
+        "paralympics",
+        "inclusion"
+      ]
+    },
+    {
+      "id": "gen-098",
+      "text": "The FIFA Women’s World Cup has grown into one of the most prominent tournaments in women’s football.",
+      "confidence": 0.93,
+      "tags": [
+        "sports",
+        "football",
+        "women"
+      ]
+    },
+    {
+      "id": "gen-099",
+      "text": "Chess engines using search and evaluation have surpassed top human play in standard time controls.",
+      "confidence": 0.94,
+      "tags": [
+        "games",
+        "chess",
+        "computing"
+      ]
+    },
+    {
+      "id": "gen-100",
+      "text": "Go is an ancient strategy game with extremely high branching complexity compared to chess.",
+      "confidence": 0.95,
+      "tags": [
+        "games",
+        "go",
+        "asia"
+      ]
+    },
+    {
+      "id": "gen-101",
+      "text": "Esports refers to organized competitive video gaming with professional teams and large audiences.",
+      "confidence": 0.96,
+      "tags": [
+        "games",
+        "esports",
+        "media"
+      ]
+    },
+    {
+      "id": "gen-102",
+      "text": "Public libraries provide free access to books and digital resources in many communities.",
+      "confidence": 0.97,
+      "tags": [
+        "education",
+        "libraries",
+        "access"
+      ]
+    },
+    {
+      "id": "gen-103",
+      "text": "Museums preserve cultural heritage and scientific collections for research and public education.",
+      "confidence": 0.98,
+      "tags": [
+        "culture",
+        "museums",
+        "heritage"
+      ]
+    },
+    {
+      "id": "gen-104",
+      "text": "Copyright law balances creators’ rights with public access, with details varying by country.",
+      "confidence": 0.99,
+      "tags": [
+        "media",
+        "law",
+        "copyright"
+      ]
+    },
+    {
+      "id": "gen-105",
+      "text": "The metric prefix 'kilo' means one thousand in the International System of Units.",
+      "confidence": 0.85,
+      "tags": [
+        "measurement",
+        "si",
+        "prefix"
+      ]
+    },
+    {
+      "id": "gen-106",
+      "text": "A nanometer is one billionth of a meter, a scale common in semiconductor manufacturing.",
+      "confidence": 0.86,
+      "tags": [
+        "measurement",
+        "nanotech",
+        "science"
+      ]
+    },
+    {
+      "id": "gen-107",
+      "text": "CRISPR-based tools allow targeted editing of DNA and have accelerated biological research.",
+      "confidence": 0.87,
+      "tags": [
+        "biology",
+        "genetics",
+        "technology"
+      ]
+    },
+    {
+      "id": "gen-108",
+      "text": "Lithium-ion batteries power many portable electronics and electric vehicles due to high energy density.",
+      "confidence": 0.88,
+      "tags": [
+        "technology",
+        "batteries",
+        "energy"
+      ]
+    },
+    {
+      "id": "gen-109",
+      "text": "Fiber-optic cables transmit data as light pulses and underpin long-distance internet backbones.",
+      "confidence": 0.89,
+      "tags": [
+        "technology",
+        "networks",
+        "communications"
+      ]
+    },
+    {
+      "id": "gen-110",
+      "text": "GPS satellites enable global positioning by broadcasting timing signals received by receivers on Earth.",
+      "confidence": 0.9,
+      "tags": [
+        "navigation",
+        "gps",
+        "space"
+      ]
+    },
+    {
+      "id": "gen-111",
+      "text": "Earth’s magnetic field shields the atmosphere from some solar wind effects and enables compass navigation.",
+      "confidence": 0.91,
+      "tags": [
+        "earth",
+        "magnetism",
+        "space-weather"
+      ]
+    },
+    {
+      "id": "gen-112",
+      "text": "Tides on Earth are primarily driven by the Moon’s gravity, with a smaller solar contribution.",
+      "confidence": 0.92,
+      "tags": [
+        "ocean",
+        "moon",
+        "gravity"
+      ]
+    },
+    {
+      "id": "gen-113",
+      "text": "Coral bleaching occurs when stressed corals expel symbiotic algae, often linked to heat stress.",
+      "confidence": 0.93,
+      "tags": [
+        "ocean",
+        "climate",
+        "reefs"
+      ]
+    },
+    {
+      "id": "gen-114",
+      "text": "Deforestation reduces biodiversity and can alter regional rainfall and carbon storage.",
+      "confidence": 0.94,
+      "tags": [
+        "environment",
+        "forests",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-115",
+      "text": "Wetlands filter water, reduce floods, and store carbon, yet many wetlands have been drained worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "environment",
+        "wetlands",
+        "ecology"
+      ]
+    },
+    {
+      "id": "gen-116",
+      "text": "Air pollution includes particulate matter and gases that harm human health, especially in dense cities.",
+      "confidence": 0.96,
+      "tags": [
+        "health",
+        "pollution",
+        "cities"
+      ]
+    },
+    {
+      "id": "gen-117",
+      "text": "Sanitation systems with safe drinking water and sewage treatment greatly reduced waterborne disease historically.",
+      "confidence": 0.97,
+      "tags": [
+        "health",
+        "water",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "gen-118",
+      "text": "Microplastics have been detected widely in oceans and even remote environments, raising research concerns.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "plastics",
+        "ocean"
+      ]
+    },
+    {
+      "id": "gen-119",
+      "text": "The ozone layer in the stratosphere absorbs much ultraviolet radiation; the Montreal Protocol phased out major ozone-depleting chemicals.",
+      "confidence": 0.99,
+      "tags": [
+        "atmosphere",
+        "ozone",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-120",
+      "text": "El Niño and La Niña describe recurring shifts in Pacific Ocean temperatures that affect global weather patterns.",
+      "confidence": 0.85,
+      "tags": [
+        "climate",
+        "pacific",
+        "weather"
+      ]
+    },
+    {
+      "id": "gen-121",
+      "text": "Monsoon seasons bring concentrated annual rainfall to large parts of South and Southeast Asia.",
+      "confidence": 0.86,
+      "tags": [
+        "climate",
+        "monsoon",
+        "asia"
+      ]
+    },
+    {
+      "id": "gen-122",
+      "text": "Hurricanes, typhoons, and cyclones are regional names for intense tropical cyclone systems.",
+      "confidence": 0.87,
+      "tags": [
+        "weather",
+        "storms",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-123",
+      "text": "Earthquakes occur when stress releases along faults; magnitude scales describe their relative energy release.",
+      "confidence": 0.88,
+      "tags": [
+        "geology",
+        "earthquakes",
+        "hazards"
+      ]
+    },
+    {
+      "id": "gen-124",
+      "text": "Volcanoes form at plate boundaries and hotspots, releasing magma, gases, and ash.",
+      "confidence": 0.89,
+      "tags": [
+        "geology",
+        "volcanoes",
+        "hazards"
+      ]
+    },
+    {
+      "id": "gen-125",
+      "text": "The water cycle moves water between oceans, atmosphere, land, and living organisms through evaporation and precipitation.",
+      "confidence": 0.9,
+      "tags": [
+        "earth",
+        "hydrology",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-126",
+      "text": "Soil formation depends on climate, organisms, topography, parent material, and time.",
+      "confidence": 0.91,
+      "tags": [
+        "agriculture",
+        "soil",
+        "ecology"
+      ]
+    },
+    {
+      "id": "gen-127",
+      "text": "Crop rotation can reduce pests and maintain soil fertility compared with monoculture alone.",
+      "confidence": 0.92,
+      "tags": [
+        "agriculture",
+        "farming",
+        "soil"
+      ]
+    },
+    {
+      "id": "gen-128",
+      "text": "Irrigation enabled dense populations in arid regions but can deplete aquifers if unmanaged.",
+      "confidence": 0.93,
+      "tags": [
+        "agriculture",
+        "water",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "gen-129",
+      "text": "Fisheries management aims to prevent overfishing using quotas, monitoring, and marine protected areas.",
+      "confidence": 0.94,
+      "tags": [
+        "ocean",
+        "fisheries",
+        "conservation"
+      ]
+    },
+    {
+      "id": "gen-130",
+      "text": "National parks protect ecosystems and cultural sites while enabling regulated public visitation in many countries.",
+      "confidence": 0.95,
+      "tags": [
+        "conservation",
+        "parks",
+        "tourism"
+      ]
+    },
+    {
+      "id": "gen-131",
+      "text": "Passports and visas regulate international travel; biometric chips are now common in many passports.",
+      "confidence": 0.96,
+      "tags": [
+        "travel",
+        "documents",
+        "security"
+      ]
+    },
+    {
+      "id": "gen-132",
+      "text": "Time zones divide Earth into longitudinal bands to standardize local civil times.",
+      "confidence": 0.97,
+      "tags": [
+        "time",
+        "geography",
+        "standards"
+      ]
+    },
+    {
+      "id": "gen-133",
+      "text": "The International Date Line roughly follows 180° longitude, where the calendar date changes.",
+      "confidence": 0.98,
+      "tags": [
+        "geography",
+        "time",
+        "navigation"
+      ]
+    },
+    {
+      "id": "gen-134",
+      "text": "Urbanization increased as economies industrialized, concentrating people in cities worldwide.",
+      "confidence": 0.99,
+      "tags": [
+        "cities",
+        "demographics",
+        "economics"
+      ]
+    },
+    {
+      "id": "gen-135",
+      "text": "Megacities with ten million or more residents face challenges in housing, transport, and services.",
+      "confidence": 0.85,
+      "tags": [
+        "cities",
+        "urban",
+        "demographics"
+      ]
+    },
+    {
+      "id": "gen-136",
+      "text": "Public transit systems such as metros and buses reduce congestion in large metropolitan areas.",
+      "confidence": 0.86,
+      "tags": [
+        "cities",
+        "transport",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "gen-137",
+      "text": "High-speed rail connects major cities quickly in countries including Japan, China, France, and Spain.",
+      "confidence": 0.87,
+      "tags": [
+        "transport",
+        "rail",
+        "technology"
+      ]
+    },
+    {
+      "id": "gen-138",
+      "text": "Commercial aviation shrank intercontinental travel times compared with ocean liners in the 20th century.",
+      "confidence": 0.88,
+      "tags": [
+        "transport",
+        "aviation",
+        "globalization"
+      ]
+    },
+    {
+      "id": "gen-139",
+      "text": "Container shipping standardized cargo movement and lowered international trade costs.",
+      "confidence": 0.89,
+      "tags": [
+        "trade",
+        "shipping",
+        "economics"
+      ]
+    },
+    {
+      "id": "gen-140",
+      "text": "The Suez and Panama canals shorten sea routes and are strategic chokepoints for maritime trade.",
+      "confidence": 0.9,
+      "tags": [
+        "trade",
+        "canals",
+        "shipping"
+      ]
+    },
+    {
+      "id": "gen-141",
+      "text": "Remittances are funds migrants send home and are economically significant for many countries.",
+      "confidence": 0.91,
+      "tags": [
+        "economics",
+        "migration",
+        "finance"
+      ]
+    },
+    {
+      "id": "gen-142",
+      "text": "Inflation measures broad increases in prices over time and is tracked by national statistics agencies.",
+      "confidence": 0.92,
+      "tags": [
+        "economics",
+        "inflation",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-143",
+      "text": "Central banks influence interest rates and money supply to pursue price stability and employment goals.",
+      "confidence": 0.93,
+      "tags": [
+        "economics",
+        "central-banks",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-144",
+      "text": "Stock exchanges match buyers and sellers of publicly listed company shares and other securities.",
+      "confidence": 0.94,
+      "tags": [
+        "finance",
+        "markets",
+        "economics"
+      ]
+    },
+    {
+      "id": "gen-145",
+      "text": "Cryptocurrencies use cryptographic techniques and distributed ledgers, with regulatory treatment varying widely.",
+      "confidence": 0.95,
+      "tags": [
+        "finance",
+        "crypto",
+        "technology"
+      ]
+    },
+    {
+      "id": "gen-146",
+      "text": "Microcredit provides small loans to low-income borrowers, associated with innovations in development finance.",
+      "confidence": 0.96,
+      "tags": [
+        "economics",
+        "development",
+        "finance"
+      ]
+    },
+    {
+      "id": "gen-147",
+      "text": "The Human Development Index combines health, education, and income indicators into a composite score.",
+      "confidence": 0.97,
+      "tags": [
+        "development",
+        "statistics",
+        "undp"
+      ]
+    },
+    {
+      "id": "gen-148",
+      "text": "Extreme poverty has declined globally by many measures since the late 20th century, though inequality persists.",
+      "confidence": 0.98,
+      "tags": [
+        "economics",
+        "poverty",
+        "development"
+      ]
+    },
+    {
+      "id": "gen-149",
+      "text": "Universal primary education is a widely adopted goal, though quality and access still vary.",
+      "confidence": 0.99,
+      "tags": [
+        "education",
+        "development",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-150",
+      "text": "Literacy rates measure the ability to read and write and correlate with many development outcomes.",
+      "confidence": 0.85,
+      "tags": [
+        "education",
+        "literacy",
+        "demographics"
+      ]
+    },
+    {
+      "id": "gen-151",
+      "text": "Women’s suffrage movements secured voting rights across countries mainly in the 19th and 20th centuries.",
+      "confidence": 0.86,
+      "tags": [
+        "rights",
+        "democracy",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-152",
+      "text": "Freedom of the press varies globally; independent journalism supports accountability in democratic systems.",
+      "confidence": 0.87,
+      "tags": [
+        "media",
+        "democracy",
+        "rights"
+      ]
+    },
+    {
+      "id": "gen-153",
+      "text": "Fact-checking organizations scrutinize claims in public discourse, especially during elections and crises.",
+      "confidence": 0.88,
+      "tags": [
+        "media",
+        "misinformation",
+        "journalism"
+      ]
+    },
+    {
+      "id": "gen-154",
+      "text": "Open-access publishing aims to make research articles freely readable, funded by institutions or author fees.",
+      "confidence": 0.89,
+      "tags": [
+        "science",
+        "publishing",
+        "access"
+      ]
+    },
+    {
+      "id": "gen-155",
+      "text": "Peer review is a core quality-control step in scholarly journals, though it is not infallible.",
+      "confidence": 0.9,
+      "tags": [
+        "science",
+        "research",
+        "methodology"
+      ]
+    },
+    {
+      "id": "gen-156",
+      "text": "Randomized controlled trials are a gold standard for estimating causal effects of interventions in medicine and social policy.",
+      "confidence": 0.91,
+      "tags": [
+        "science",
+        "methods",
+        "health"
+      ]
+    },
+    {
+      "id": "gen-157",
+      "text": "Double-blind experiments reduce bias by hiding treatment assignment from participants and experimenters when feasible.",
+      "confidence": 0.92,
+      "tags": [
+        "science",
+        "methods",
+        "bias"
+      ]
+    },
+    {
+      "id": "gen-158",
+      "text": "The scientific method emphasizes hypotheses, empirical testing, replication, and revision with evidence.",
+      "confidence": 0.93,
+      "tags": [
+        "science",
+        "method",
+        "epistemology"
+      ]
+    },
+    {
+      "id": "gen-159",
+      "text": "Nuclear power plants generate electricity using controlled fission reactions, with waste and safety considerations.",
+      "confidence": 0.94,
+      "tags": [
+        "energy",
+        "nuclear",
+        "electricity"
+      ]
+    },
+    {
+      "id": "gen-160",
+      "text": "Solar panels convert sunlight directly into electricity using semiconductor materials such as silicon.",
+      "confidence": 0.95,
+      "tags": [
+        "energy",
+        "solar",
+        "technology"
+      ]
+    },
+    {
+      "id": "gen-161",
+      "text": "Wind turbines convert kinetic energy from wind into electricity, with output varying by weather.",
+      "confidence": 0.96,
+      "tags": [
+        "energy",
+        "wind",
+        "renewables"
+      ]
+    },
+    {
+      "id": "gen-162",
+      "text": "Hydroelectric dams generate electricity from flowing water but can alter river ecosystems and displace communities.",
+      "confidence": 0.97,
+      "tags": [
+        "energy",
+        "hydro",
+        "environment"
+      ]
+    },
+    {
+      "id": "gen-163",
+      "text": "Geothermal energy taps Earth’s internal heat where suitable geology and water access exist.",
+      "confidence": 0.98,
+      "tags": [
+        "energy",
+        "geothermal",
+        "earth"
+      ]
+    },
+    {
+      "id": "gen-164",
+      "text": "Energy efficiency improvements reduce waste in buildings, industry, and transport.",
+      "confidence": 0.99,
+      "tags": [
+        "energy",
+        "efficiency",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-165",
+      "text": "Electric vehicles reduce tailpipe emissions locally, though lifecycle impacts depend on electricity sources.",
+      "confidence": 0.85,
+      "tags": [
+        "transport",
+        "ev",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-166",
+      "text": "Bicycles remain an efficient urban transport mode and improve health where safe infrastructure exists.",
+      "confidence": 0.86,
+      "tags": [
+        "transport",
+        "cities",
+        "health"
+      ]
+    },
+    {
+      "id": "gen-167",
+      "text": "Telemedicine expanded access to clinical consultations remotely, especially where broadband is available.",
+      "confidence": 0.87,
+      "tags": [
+        "health",
+        "technology",
+        "access"
+      ]
+    },
+    {
+      "id": "gen-168",
+      "text": "Antibiotics do not treat viral infections; misuse accelerates antimicrobial resistance.",
+      "confidence": 0.88,
+      "tags": [
+        "health",
+        "medicine",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-169",
+      "text": "Mental health care includes therapy, medication, and community support, with access gaps in many regions.",
+      "confidence": 0.89,
+      "tags": [
+        "health",
+        "mental-health",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-170",
+      "text": "Vaccine schedules for children prevent diseases such as measles, polio, and diphtheria where coverage is high.",
+      "confidence": 0.9,
+      "tags": [
+        "health",
+        "vaccines",
+        "children"
+      ]
+    },
+    {
+      "id": "gen-171",
+      "text": "Malaria is transmitted by Anopheles mosquitoes and remains a major disease burden in many tropical regions.",
+      "confidence": 0.91,
+      "tags": [
+        "health",
+        "malaria",
+        "tropical"
+      ]
+    },
+    {
+      "id": "gen-172",
+      "text": "Tuberculosis is a bacterial respiratory disease treated with multi-drug regimens; drug resistance is a global concern.",
+      "confidence": 0.92,
+      "tags": [
+        "health",
+        "tuberculosis",
+        "infection"
+      ]
+    },
+    {
+      "id": "gen-173",
+      "text": "HIV is managed with antiretroviral therapy, transforming outcomes compared with the early epidemic decades.",
+      "confidence": 0.93,
+      "tags": [
+        "health",
+        "hiv",
+        "medicine"
+      ]
+    },
+    {
+      "id": "gen-174",
+      "text": "Cardiovascular diseases are leading causes of death in many countries, linked to risk factors like hypertension.",
+      "confidence": 0.94,
+      "tags": [
+        "health",
+        "heart",
+        "epidemiology"
+      ]
+    },
+    {
+      "id": "gen-175",
+      "text": "Diabetes prevalence has risen globally, associated with diet, obesity, and aging populations.",
+      "confidence": 0.95,
+      "tags": [
+        "health",
+        "diabetes",
+        "epidemiology"
+      ]
+    },
+    {
+      "id": "gen-176",
+      "text": "Cancer treatment may combine surgery, radiation, chemotherapy, immunotherapy, and targeted drugs depending on type.",
+      "confidence": 0.96,
+      "tags": [
+        "health",
+        "cancer",
+        "oncology"
+      ]
+    },
+    {
+      "id": "gen-177",
+      "text": "Clean cooking reduces indoor air pollution from burning solid fuels in poorly ventilated homes.",
+      "confidence": 0.97,
+      "tags": [
+        "health",
+        "energy",
+        "development"
+      ]
+    },
+    {
+      "id": "gen-178",
+      "text": "Handwashing with soap reduces diarrheal and respiratory infections in community settings.",
+      "confidence": 0.98,
+      "tags": [
+        "health",
+        "hygiene",
+        "public-health"
+      ]
+    },
+    {
+      "id": "gen-179",
+      "text": "Fluoridation of drinking water reduces dental caries in populations where it is implemented.",
+      "confidence": 0.99,
+      "tags": [
+        "health",
+        "dentistry",
+        "water"
+      ]
+    },
+    {
+      "id": "gen-180",
+      "text": "Blood types such as A, B, AB, and O matter for safe transfusions and some medical compatibility.",
+      "confidence": 0.85,
+      "tags": [
+        "biology",
+        "blood",
+        "medicine"
+      ]
+    },
+    {
+      "id": "gen-181",
+      "text": "The Richter scale is a common earthquake magnitude scale, though moment magnitude is often used for large events.",
+      "confidence": 0.86,
+      "tags": [
+        "geology",
+        "earthquakes",
+        "measurement"
+      ]
+    },
+    {
+      "id": "gen-182",
+      "text": "The Mercalli intensity scale describes shaking effects at locations, unlike magnitude which summarizes source energy.",
+      "confidence": 0.87,
+      "tags": [
+        "geology",
+        "earthquakes",
+        "measurement"
+      ]
+    },
+    {
+      "id": "gen-183",
+      "text": "Tsunamis are ocean waves often triggered by undersea earthquakes, landslides, or volcanic eruptions.",
+      "confidence": 0.88,
+      "tags": [
+        "ocean",
+        "tsunami",
+        "hazards"
+      ]
+    },
+    {
+      "id": "gen-184",
+      "text": "Wildfire risk rises in drought, heat, and where fuels accumulate in fire-adapted ecosystems.",
+      "confidence": 0.89,
+      "tags": [
+        "environment",
+        "wildfire",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-185",
+      "text": "Permafrost thaw can destabilize ground and release greenhouse gases stored in frozen organic matter.",
+      "confidence": 0.9,
+      "tags": [
+        "climate",
+        "arctic",
+        "carbon"
+      ]
+    },
+    {
+      "id": "gen-186",
+      "text": "Sea level rise threatens coastal communities through inundation and saltwater intrusion into aquifers.",
+      "confidence": 0.91,
+      "tags": [
+        "climate",
+        "ocean",
+        "coasts"
+      ]
+    },
+    {
+      "id": "gen-187",
+      "text": "Coral reefs protect coastlines by dissipating wave energy and supporting fisheries tourism economies.",
+      "confidence": 0.92,
+      "tags": [
+        "ocean",
+        "reefs",
+        "economics"
+      ]
+    },
+    {
+      "id": "gen-188",
+      "text": "Biodiversity hotspots concentrate endemic species and face high habitat loss pressures.",
+      "confidence": 0.93,
+      "tags": [
+        "environment",
+        "biodiversity",
+        "conservation"
+      ]
+    },
+    {
+      "id": "gen-189",
+      "text": "Invasive species can outcompete natives when introduced to new ecosystems without natural controls.",
+      "confidence": 0.94,
+      "tags": [
+        "ecology",
+        "invasive",
+        "environment"
+      ]
+    },
+    {
+      "id": "gen-190",
+      "text": "Pollinator declines threaten many crops that depend on bees, butterflies, and other insects.",
+      "confidence": 0.95,
+      "tags": [
+        "agriculture",
+        "ecology",
+        "food"
+      ]
+    },
+    {
+      "id": "gen-191",
+      "text": "Soil salinization can reduce crop yields in irrigated drylands without careful water management.",
+      "confidence": 0.96,
+      "tags": [
+        "agriculture",
+        "soil",
+        "water"
+      ]
+    },
+    {
+      "id": "gen-192",
+      "text": "Desertification is land degradation in drylands often driven by climate shifts and land use.",
+      "confidence": 0.97,
+      "tags": [
+        "environment",
+        "desert",
+        "land-use"
+      ]
+    },
+    {
+      "id": "gen-193",
+      "text": "The hydrologic footprint of products includes water consumed in their supply chains.",
+      "confidence": 0.98,
+      "tags": [
+        "environment",
+        "water",
+        "economics"
+      ]
+    },
+    {
+      "id": "gen-194",
+      "text": "Carbon footprints estimate greenhouse gas emissions attributable to individuals, firms, or products.",
+      "confidence": 0.99,
+      "tags": [
+        "climate",
+        "emissions",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-195",
+      "text": "Life-cycle assessment compares environmental impacts across stages from raw materials to disposal.",
+      "confidence": 0.85,
+      "tags": [
+        "environment",
+        "lca",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "gen-196",
+      "text": "Recycling reduces landfill use and can save energy for materials like aluminum compared with virgin production.",
+      "confidence": 0.86,
+      "tags": [
+        "environment",
+        "recycling",
+        "materials"
+      ]
+    },
+    {
+      "id": "gen-197",
+      "text": "Composting organic waste returns nutrients to soil and reduces methane from landfills when done well.",
+      "confidence": 0.87,
+      "tags": [
+        "environment",
+        "waste",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "gen-198",
+      "text": "Single-use plastics contribute to waste streams; many jurisdictions restrict bags, straws, or utensils.",
+      "confidence": 0.88,
+      "tags": [
+        "environment",
+        "plastics",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-199",
+      "text": "Noise pollution in cities can harm sleep and cardiovascular health at sustained high levels.",
+      "confidence": 0.89,
+      "tags": [
+        "health",
+        "cities",
+        "pollution"
+      ]
+    },
+    {
+      "id": "gen-200",
+      "text": "Green spaces in cities improve mental well-being and reduce urban heat island effects modestly.",
+      "confidence": 0.9,
+      "tags": [
+        "cities",
+        "health",
+        "environment"
+      ]
+    },
+    {
+      "id": "gen-201",
+      "text": "Immanuel Kant’s deontology distinguishes duties that rational agents owe regardless of consequences, influencing modern ethics discussions about rights, respect for persons, and universalizable maxims in moral philosophy.",
+      "confidence": 0.85,
+      "tags": [
+        "philosophy",
+        "kant",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-202",
+      "text": "John Stuart Mill’s utilitarianism evaluates actions by their tendency to promote happiness for all affected, shaping policy debates about trade-offs between individual liberty and collective welfare.",
+      "confidence": 0.86,
+      "tags": [
+        "philosophy",
+        "utilitarianism",
+        "mill"
+      ]
+    },
+    {
+      "id": "gen-203",
+      "text": "Existentialist thinkers emphasize authenticity, freedom, and responsibility in a universe without guaranteed meaning, influencing literature and psychotherapy about choice under uncertainty.",
+      "confidence": 0.87,
+      "tags": [
+        "philosophy",
+        "existentialism",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-204",
+      "text": "John Rawls’s veil of thought experiment asks what principles of justice people would choose without knowing their place in society, informing debates on fairness and distributive justice.",
+      "confidence": 0.88,
+      "tags": [
+        "philosophy",
+        "rawls",
+        "justice"
+      ]
+    },
+    {
+      "id": "gen-205",
+      "text": "Virtue ethics focuses on character traits like courage and practical wisdom rather than only rules or outcomes, reviving Aristotelian ideas in contemporary moral education and professional ethics.",
+      "confidence": 0.89,
+      "tags": [
+        "philosophy",
+        "virtue-ethics",
+        "aristotle"
+      ]
+    },
+    {
+      "id": "gen-206",
+      "text": "Daniel Kahneman’s work on heuristics and biases shows people often rely on fast intuitive judgments that deviate from strict rationality, affecting economics, medicine, and legal decision-making.",
+      "confidence": 0.9,
+      "tags": [
+        "psychology",
+        "behavioral-economics",
+        "cognition"
+      ]
+    },
+    {
+      "id": "gen-207",
+      "text": "The Stanford prison experiment is widely taught as a cautionary tale about roles and authority, though methodological critiques have spurred improved ethics and replication standards in psychology.",
+      "confidence": 0.91,
+      "tags": [
+        "psychology",
+        "experiment",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-208",
+      "text": "Cognitive behavioral therapy targets thought patterns and behaviors to treat anxiety and depression, becoming one of the most evidence-supported psychotherapy frameworks worldwide.",
+      "confidence": 0.92,
+      "tags": [
+        "psychology",
+        "cbt",
+        "therapy"
+      ]
+    },
+    {
+      "id": "gen-209",
+      "text": "Attachment theory describes how early caregiver bonds shape later relational expectations, influencing child development research and clinical approaches to family systems.",
+      "confidence": 0.93,
+      "tags": [
+        "psychology",
+        "attachment",
+        "development"
+      ]
+    },
+    {
+      "id": "gen-210",
+      "text": "The Big Five personality model measures openness, conscientiousness, extraversion, agreeableness, and neuroticism, widely used in psychology research despite debates about cultural universality.",
+      "confidence": 0.94,
+      "tags": [
+        "psychology",
+        "personality",
+        "research"
+      ]
+    },
+    {
+      "id": "gen-211",
+      "text": "Phonology studies sound systems and patterns in languages, explaining why some consonant clusters are common in one language but difficult in another for learners.",
+      "confidence": 0.95,
+      "tags": [
+        "linguistics",
+        "phonology",
+        "language"
+      ]
+    },
+    {
+      "id": "gen-212",
+      "text": "Morphology analyzes how words are built from roots and affixes, clarifying why related words share structure across families such as English ‘un-’ or Spanish ‘-mente’ adverbs.",
+      "confidence": 0.96,
+      "tags": [
+        "linguistics",
+        "morphology",
+        "grammar"
+      ]
+    },
+    {
+      "id": "gen-213",
+      "text": "Syntax investigates how words combine into sentences, motivating theories about recursion, movement, and constraints that differ across languages like English and Japanese.",
+      "confidence": 0.97,
+      "tags": [
+        "linguistics",
+        "syntax",
+        "grammar"
+      ]
+    },
+    {
+      "id": "gen-214",
+      "text": "Semantics studies meaning in language, linking words and sentences to concepts while addressing ambiguity, metaphor, and context dependence in everyday communication.",
+      "confidence": 0.98,
+      "tags": [
+        "linguistics",
+        "semantics",
+        "meaning"
+      ]
+    },
+    {
+      "id": "gen-215",
+      "text": "Sociolinguistics examines how language varies by class, ethnicity, gender, and setting, explaining shifting registers between formal interviews and casual conversation.",
+      "confidence": 0.99,
+      "tags": [
+        "linguistics",
+        "sociolinguistics",
+        "identity"
+      ]
+    },
+    {
+      "id": "gen-216",
+      "text": "Historical linguistics reconstructs language families using sound change patterns, showing how Romance languages diverged from Latin through gradual regional evolution.",
+      "confidence": 0.85,
+      "tags": [
+        "linguistics",
+        "historical",
+        "change"
+      ]
+    },
+    {
+      "id": "gen-217",
+      "text": "The law of supply and demand predicts price adjustments when quantities desired and quantities offered shift, forming a baseline model in introductory economics despite real-world frictions.",
+      "confidence": 0.86,
+      "tags": [
+        "economics",
+        "markets",
+        "theory"
+      ]
+    },
+    {
+      "id": "gen-218",
+      "text": "Comparative advantage explains why trade can benefit countries even when one is more productive in every sector, because opportunity costs differ across goods and services.",
+      "confidence": 0.87,
+      "tags": [
+        "economics",
+        "trade",
+        "theory"
+      ]
+    },
+    {
+      "id": "gen-219",
+      "text": "Externalities occur when private decisions impose costs or benefits on others, motivating policies like carbon pricing, vaccination subsidies, or noise regulations.",
+      "confidence": 0.88,
+      "tags": [
+        "economics",
+        "externalities",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-220",
+      "text": "Monetary policy uses interest rates and other tools to influence inflation and employment, with central banks balancing price stability against growth objectives in practice.",
+      "confidence": 0.89,
+      "tags": [
+        "economics",
+        "monetary-policy",
+        "central-banks"
+      ]
+    },
+    {
+      "id": "gen-221",
+      "text": "Fiscal policy involves government spending and taxation choices that can stabilize demand during recessions, though political constraints and debt sustainability shape feasibility.",
+      "confidence": 0.9,
+      "tags": [
+        "economics",
+        "fiscal-policy",
+        "macro"
+      ]
+    },
+    {
+      "id": "gen-222",
+      "text": "Behavioral economics incorporates psychological realism into models of saving, consumption, and risk, informing ‘nudge’ designs and retirement defaults in public programs.",
+      "confidence": 0.91,
+      "tags": [
+        "economics",
+        "behavioral",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-223",
+      "text": "Max Weber linked Protestant ethics to capitalist development cautiously, arguing cultural orientations toward work and saving interacted with historical institutions rather than single-factor determinism.",
+      "confidence": 0.92,
+      "tags": [
+        "sociology",
+        "weber",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-224",
+      "text": "Émile Durkheim studied social facts as external constraints on individuals, analyzing suicide rates and collective rituals to show how solidarity varies across modern societies.",
+      "confidence": 0.93,
+      "tags": [
+        "sociology",
+        "durkheim",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "gen-225",
+      "text": "Social stratification research examines how class, race, gender, and education reproduce inequality through schools, labor markets, neighborhoods, and criminal justice interactions.",
+      "confidence": 0.94,
+      "tags": [
+        "sociology",
+        "inequality",
+        "stratification"
+      ]
+    },
+    {
+      "id": "gen-226",
+      "text": "Urban sociology explores how density, segregation, and infrastructure shape community life, informing debates on housing affordability, policing, and environmental justice in cities.",
+      "confidence": 0.95,
+      "tags": [
+        "sociology",
+        "cities",
+        "urban"
+      ]
+    },
+    {
+      "id": "gen-227",
+      "text": "Network analysis maps ties between people and organizations, revealing how job referrals, misinformation spread, and innovation diffusion depend on connection patterns.",
+      "confidence": 0.96,
+      "tags": [
+        "sociology",
+        "networks",
+        "methods"
+      ]
+    },
+    {
+      "id": "gen-228",
+      "text": "Renaissance perspective in painting used geometry to simulate depth on flat surfaces, influencing artists from Florence to Venice and changing how viewers experienced pictorial space.",
+      "confidence": 0.97,
+      "tags": [
+        "art",
+        "renaissance",
+        "perspective"
+      ]
+    },
+    {
+      "id": "gen-229",
+      "text": "Baroque art emphasized drama, movement, and emotional intensity in churches and courts, using chiaroscuro contrasts to guide viewers’ attention across large compositions.",
+      "confidence": 0.98,
+      "tags": [
+        "art",
+        "baroque",
+        "painting"
+      ]
+    },
+    {
+      "id": "gen-230",
+      "text": "Impressionists painted light’s fleeting effects with loose brushwork and outdoor scenes, challenging academic salons and expanding what counted as finished artwork in modern eyes.",
+      "confidence": 0.99,
+      "tags": [
+        "art",
+        "impressionism",
+        "france"
+      ]
+    },
+    {
+      "id": "gen-231",
+      "text": "Cubism fractured objects into faceted planes, influencing twentieth-century abstraction and design while prompting viewers to reconstruct form from multiple viewpoints at once.",
+      "confidence": 0.85,
+      "tags": [
+        "art",
+        "cubism",
+        "modernism"
+      ]
+    },
+    {
+      "id": "gen-232",
+      "text": "Public murals and street art can claim civic space for political messages, memory, and neighborhood identity, though legality and gentrification debates follow popular works.",
+      "confidence": 0.86,
+      "tags": [
+        "art",
+        "street-art",
+        "public-space"
+      ]
+    },
+    {
+      "id": "gen-233",
+      "text": "Western classical music’s common-practice tonality organizes harmony around major and minor scales, shaping expectations for tension and resolution across centuries of repertoire.",
+      "confidence": 0.87,
+      "tags": [
+        "music",
+        "classical",
+        "theory"
+      ]
+    },
+    {
+      "id": "gen-234",
+      "text": "Jazz improvisation blends harmonic structure with spontaneous melodic invention, producing styles from New Orleans polyphony to bebop’s complex chord substitutions.",
+      "confidence": 0.88,
+      "tags": [
+        "music",
+        "jazz",
+        "improvisation"
+      ]
+    },
+    {
+      "id": "gen-235",
+      "text": "The blues scale’s expressive bends and call-and-response phrasing influenced rock, soul, and hip-hop, embedding African American musical traditions in global popular music.",
+      "confidence": 0.89,
+      "tags": [
+        "music",
+        "blues",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-236",
+      "text": "Hip-hop culture combines rapping, DJing, breaking, and graffiti with regional scenes worldwide, while debates continue over sampling rights and commercialization.",
+      "confidence": 0.9,
+      "tags": [
+        "music",
+        "hip-hop",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-237",
+      "text": "Film scores use leitmotifs and orchestral color to guide emotional interpretation, while popular music licensing shapes marketing budgets and audience associations in trailers.",
+      "confidence": 0.91,
+      "tags": [
+        "music",
+        "film",
+        "media"
+      ]
+    },
+    {
+      "id": "gen-238",
+      "text": "Homer’s epics shaped Greek ideals of heroism and fate while providing later poets a shared mythic vocabulary, influencing translation and reception across millennia.",
+      "confidence": 0.92,
+      "tags": [
+        "literature",
+        "homer",
+        "classics"
+      ]
+    },
+    {
+      "id": "gen-239",
+      "text": "Shakespeare’s plays explore ambition, love, and political legitimacy in language that entered everyday English, sustaining theater repertoires and global adaptations.",
+      "confidence": 0.93,
+      "tags": [
+        "literature",
+        "shakespeare",
+        "drama"
+      ]
+    },
+    {
+      "id": "gen-240",
+      "text": "The novel’s rise in the eighteenth century linked private reading to emerging middle-class identities, with serialized narratives shaping suspense and domestic life themes.",
+      "confidence": 0.94,
+      "tags": [
+        "literature",
+        "novel",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-241",
+      "text": "Magical realism in Latin American fiction blends ordinary life with fantastical events, challenging Eurocentric realism narratives while engaging colonial and postcolonial memory.",
+      "confidence": 0.95,
+      "tags": [
+        "literature",
+        "magical-realism",
+        "americas"
+      ]
+    },
+    {
+      "id": "gen-242",
+      "text": "Science fiction extrapolates technology and society to explore ethics, identity, and power, from Shelley’s Frankenstein to contemporary Afrofuturist worldbuilding. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.96,
+      "tags": [
+        "literature",
+        "science-fiction",
+        "genre"
+      ]
+    },
+    {
+      "id": "gen-243",
+      "text": "Fermentation transforms vegetables, dairy, and grains into flavors like kimchi, yogurt, and bread, preserving food and supporting microbiomes in diverse culinary traditions worldwide.",
+      "confidence": 0.97,
+      "tags": [
+        "food",
+        "fermentation",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-244",
+      "text": "French haute cuisine codified sauces and brigade kitchen organization, influencing restaurant training globally while regional bistros preserve simpler terroir-focused dishes.",
+      "confidence": 0.98,
+      "tags": [
+        "food",
+        "france",
+        "culinary"
+      ]
+    },
+    {
+      "id": "gen-245",
+      "text": "Japanese kaiseki sequences courses to highlight seasonal ingredients and presentation aesthetics, linking cuisine to tea ceremony ideals and local harvest calendars.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "japan",
+        "kaiseki"
+      ]
+    },
+    {
+      "id": "gen-246",
+      "text": "Mexican mole sauces combine chiles, spices, and sometimes chocolate in labor-intensive recipes tied to festivals, illustrating how cuisine encodes history and community identity.",
+      "confidence": 0.85,
+      "tags": [
+        "food",
+        "mexico",
+        "tradition"
+      ]
+    },
+    {
+      "id": "gen-247",
+      "text": "Mediterranean diet patterns emphasize olive oil, vegetables, legumes, and fish, often studied for cardiovascular associations though lifestyle context matters beyond single ingredients.",
+      "confidence": 0.86,
+      "tags": [
+        "food",
+        "mediterranean",
+        "health"
+      ]
+    },
+    {
+      "id": "gen-248",
+      "text": "Association football’s offside rule shapes spacing and defensive lines, making tactical systems like pressing and counterattacks central to modern professional play.",
+      "confidence": 0.87,
+      "tags": [
+        "sports",
+        "football",
+        "tactics"
+      ]
+    },
+    {
+      "id": "gen-249",
+      "text": "Basketball’s three-point line rewards perimeter shooting and spacing, transforming offenses toward pick-and-roll actions and analytics-driven shot selection in professional leagues.",
+      "confidence": 0.88,
+      "tags": [
+        "sports",
+        "basketball",
+        "analytics"
+      ]
+    },
+    {
+      "id": "gen-250",
+      "text": "Tennis surfaces like clay, grass, and hard courts change ball speed and bounce, influencing which playing styles thrive at Roland Garros versus Wimbledon.",
+      "confidence": 0.89,
+      "tags": [
+        "sports",
+        "tennis",
+        "surfaces"
+      ]
+    },
+    {
+      "id": "gen-251",
+      "text": "Olympic governance debates include doping controls, athlete mental health, and host city costs, reflecting tensions between spectacle, fairness, and sustainability.",
+      "confidence": 0.9,
+      "tags": [
+        "sports",
+        "olympics",
+        "governance"
+      ]
+    },
+    {
+      "id": "gen-252",
+      "text": "Title IX in the United States expanded educational access to women’s sports programs, reshaping collegiate athletics and professional talent pipelines over decades.",
+      "confidence": 0.91,
+      "tags": [
+        "sports",
+        "title-ix",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-253",
+      "text": "The rule of law ideal holds that laws should be public, stable, and applied equally, underpinning constitutionalism even as societies debate who interprets and enforces norms.",
+      "confidence": 0.92,
+      "tags": [
+        "law",
+        "rule-of-law",
+        "governance"
+      ]
+    },
+    {
+      "id": "gen-254",
+      "text": "Common law systems rely on precedent and adversarial procedure, while civil law systems often emphasize comprehensive codes and inquisitorial elements in varying degrees.",
+      "confidence": 0.93,
+      "tags": [
+        "law",
+        "jurisdictions",
+        "systems"
+      ]
+    },
+    {
+      "id": "gen-255",
+      "text": "International human rights treaties create monitoring bodies and reporting obligations, though compliance varies and enforcement often depends on political will and domestic courts.",
+      "confidence": 0.94,
+      "tags": [
+        "law",
+        "human-rights",
+        "international"
+      ]
+    },
+    {
+      "id": "gen-256",
+      "text": "Intellectual property law balances incentives for creators against public access, shaping patent thickets in tech and fair use debates in copyright for education and remix culture.",
+      "confidence": 0.95,
+      "tags": [
+        "law",
+        "intellectual-property",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-257",
+      "text": "Corporate governance structures separate boards, executives, and shareholders, aiming to align incentives while regulators address fraud, insider trading, and disclosure quality.",
+      "confidence": 0.96,
+      "tags": [
+        "business",
+        "governance",
+        "finance"
+      ]
+    },
+    {
+      "id": "gen-258",
+      "text": "Venture capital funds startups with staged financing and active oversight, accepting high failure rates in exchange for potential outsized returns in scalable technology markets.",
+      "confidence": 0.97,
+      "tags": [
+        "business",
+        "venture-capital",
+        "startups"
+      ]
+    },
+    {
+      "id": "gen-259",
+      "text": "Supply chain management coordinates sourcing, inventory, and logistics across borders, exposing firms to disruptions from pandemics, sanctions, and climate shocks.",
+      "confidence": 0.98,
+      "tags": [
+        "business",
+        "supply-chain",
+        "logistics"
+      ]
+    },
+    {
+      "id": "gen-260",
+      "text": "ESG investing evaluates environmental, social, and governance factors alongside financial metrics, prompting debates about measurement standards and greenwashing risks. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.99,
+      "tags": [
+        "business",
+        "esg",
+        "finance"
+      ]
+    },
+    {
+      "id": "gen-261",
+      "text": "Constructivist pedagogy emphasizes active learning and prior knowledge, influencing classroom designs that prioritize projects, discussion, and formative assessment over lecture-only models.",
+      "confidence": 0.85,
+      "tags": [
+        "education",
+        "pedagogy",
+        "learning"
+      ]
+    },
+    {
+      "id": "gen-262",
+      "text": "Standardized testing aims for comparability across schools but can narrow curricula and raise equity concerns when resources differ sharply between districts.",
+      "confidence": 0.86,
+      "tags": [
+        "education",
+        "testing",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-263",
+      "text": "Universal primary enrollment goals expanded access globally, though learning outcomes still depend on teacher training, language of instruction, and household economics.",
+      "confidence": 0.87,
+      "tags": [
+        "education",
+        "development",
+        "access"
+      ]
+    },
+    {
+      "id": "gen-264",
+      "text": "Digital learning platforms scaled during remote schooling periods, highlighting broadband gaps and screen-time trade-offs for younger learners in many countries.",
+      "confidence": 0.88,
+      "tags": [
+        "education",
+        "technology",
+        "access"
+      ]
+    },
+    {
+      "id": "gen-265",
+      "text": "Public service broadcasting models fund news and culture with license fees or taxes, aiming to inform citizens while resisting purely commercial programming pressures.",
+      "confidence": 0.89,
+      "tags": [
+        "media",
+        "broadcasting",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-266",
+      "text": "Social media algorithms prioritize engagement, amplifying both community organizing and misinformation risks, prompting platform moderation debates and regulatory proposals. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.9,
+      "tags": [
+        "media",
+        "social-media",
+        "governance"
+      ]
+    },
+    {
+      "id": "gen-267",
+      "text": "Investigative journalism exposes corruption and safety failures through document review and source protection, though economic pressures shrink newsroom capacity in many markets.",
+      "confidence": 0.91,
+      "tags": [
+        "media",
+        "journalism",
+        "democracy"
+      ]
+    },
+    {
+      "id": "gen-268",
+      "text": "Copyright and Creative Commons licenses shape how artists share remix culture online, balancing attribution, noncommercial use, and derivative work permissions.",
+      "confidence": 0.92,
+      "tags": [
+        "media",
+        "copyright",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-269",
+      "text": "The Five Pillars structure Muslim practice around faith, prayer, almsgiving, fasting, and pilgrimage, while jurisprudence schools interpret details across communities.",
+      "confidence": 0.93,
+      "tags": [
+        "religion",
+        "islam",
+        "practice"
+      ]
+    },
+    {
+      "id": "gen-270",
+      "text": "Buddhist traditions vary from Theravada monastic emphasis to Mahayana compassion ideals and Vajrayana ritual practices, all engaging suffering and liberation differently.",
+      "confidence": 0.94,
+      "tags": [
+        "religion",
+        "buddhism",
+        "traditions"
+      ]
+    },
+    {
+      "id": "gen-271",
+      "text": "Christian denominations differ on sacraments, authority, and liturgy, yet share narratives centered on Jesus’s life, death, and resurrection within diverse cultural expressions.",
+      "confidence": 0.95,
+      "tags": [
+        "religion",
+        "christianity",
+        "denominations"
+      ]
+    },
+    {
+      "id": "gen-272",
+      "text": "Hindu philosophies span dualist and non-dualist readings of reality, devotional movements, and caste-related social structures that reformers have contested historically.",
+      "confidence": 0.96,
+      "tags": [
+        "religion",
+        "hinduism",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "gen-273",
+      "text": "Jewish law and community life combine textual study, Sabbath rhythms, and diaspora histories, producing diverse movements from Orthodoxy to Reform across regions.",
+      "confidence": 0.97,
+      "tags": [
+        "religion",
+        "judaism",
+        "tradition"
+      ]
+    },
+    {
+      "id": "gen-274",
+      "text": "Streaming television shifted audiences toward binge viewing and serialized storytelling, changing writers’ room incentives and global distribution deals for genre series.",
+      "confidence": 0.98,
+      "tags": [
+        "popular-culture",
+        "television",
+        "streaming"
+      ]
+    },
+    {
+      "id": "gen-275",
+      "text": "Superhero franchises dominate box offices through interconnected cinematic universes, licensing merchandise while diversifying casting and grappling with fan expectations. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.99,
+      "tags": [
+        "popular-culture",
+        "film",
+        "franchises"
+      ]
+    },
+    {
+      "id": "gen-276",
+      "text": "Video games blend narrative design, interactive difficulty, and online communities, raising discussions about representation, addiction research, and esports labor rights.",
+      "confidence": 0.85,
+      "tags": [
+        "popular-culture",
+        "games",
+        "media"
+      ]
+    },
+    {
+      "id": "gen-277",
+      "text": "K-pop’s global fandoms coordinate streaming and social campaigns, illustrating how music industries blend training systems, aesthetics, and transnational digital marketing.",
+      "confidence": 0.86,
+      "tags": [
+        "popular-culture",
+        "music",
+        "globalization"
+      ]
+    },
+    {
+      "id": "gen-278",
+      "text": "Fashion weeks in Paris, Milan, New York, and London showcase seasonal trends while street style and fast fashion cycles accelerate environmental and labor critiques.",
+      "confidence": 0.87,
+      "tags": [
+        "popular-culture",
+        "fashion",
+        "industry"
+      ]
+    },
+    {
+      "id": "gen-279",
+      "text": "Memes remix images and phrases at internet speed, shaping political humor and identity signals while raising copyright and harassment concerns across platforms.",
+      "confidence": 0.88,
+      "tags": [
+        "popular-culture",
+        "internet",
+        "memes"
+      ]
+    },
+    {
+      "id": "gen-280",
+      "text": "Stoicism’s modern revival promotes emotional regulation through distinguishing control from acceptance, appearing in self-help literature and leadership coaching worldwide. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.89,
+      "tags": [
+        "philosophy",
+        "stoicism",
+        "psychology"
+      ]
+    },
+    {
+      "id": "gen-281",
+      "text": "Feminist philosophy critiques canonical ethics for gendered assumptions and expands notions of care, embodiment, and intersectionality in moral and political theory.",
+      "confidence": 0.9,
+      "tags": [
+        "philosophy",
+        "feminism",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-282",
+      "text": "Postcolonial theory examines how empire shapes knowledge production, language hierarchies, and cultural identities, influencing literature departments and international relations critiques.",
+      "confidence": 0.91,
+      "tags": [
+        "philosophy",
+        "postcolonial",
+        "theory"
+      ]
+    },
+    {
+      "id": "gen-283",
+      "text": "Developmental psychology tracks milestones in cognition and language while emphasizing cultural variation in parenting practices and what counts as normative timing.",
+      "confidence": 0.92,
+      "tags": [
+        "psychology",
+        "development",
+        "culture"
+      ]
+    },
+    {
+      "id": "gen-284",
+      "text": "Trauma-informed care emphasizes safety, trust, and empowerment in service settings, influencing schools, healthcare, and criminal justice responses to adverse experiences.",
+      "confidence": 0.93,
+      "tags": [
+        "psychology",
+        "trauma",
+        "care"
+      ]
+    },
+    {
+      "id": "gen-285",
+      "text": "Psychometrics designs tests for reliability and validity, yet debates persist about bias in college admissions metrics and workplace assessments across demographic groups.",
+      "confidence": 0.94,
+      "tags": [
+        "psychology",
+        "psychometrics",
+        "bias"
+      ]
+    },
+    {
+      "id": "gen-286",
+      "text": "Language acquisition research compares first- and second-language learning, informing bilingual education policies and theories about critical periods for phoneme perception.",
+      "confidence": 0.95,
+      "tags": [
+        "linguistics",
+        "acquisition",
+        "education"
+      ]
+    },
+    {
+      "id": "gen-287",
+      "text": "Endangered language documentation records oral traditions and grammars urgently, since speaker communities shrink and revitalization efforts require institutional support. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.96,
+      "tags": [
+        "linguistics",
+        "endangered",
+        "revitalization"
+      ]
+    },
+    {
+      "id": "gen-288",
+      "text": "Game theory models strategic interaction among rational players, clarifying outcomes in auctions, bargaining, and repeated cooperation versus defection dilemmas. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.97,
+      "tags": [
+        "economics",
+        "game-theory",
+        "strategy"
+      ]
+    },
+    {
+      "id": "gen-289",
+      "text": "Labor unions negotiate wages and conditions through collective bargaining, influencing inequality trends differently across countries with varying legal frameworks for strikes.",
+      "confidence": 0.98,
+      "tags": [
+        "economics",
+        "labor",
+        "unions"
+      ]
+    },
+    {
+      "id": "gen-290",
+      "text": "Housing markets reflect interest rates, zoning laws, and migration patterns, making affordability a central urban policy challenge in many high-demand metros.",
+      "confidence": 0.99,
+      "tags": [
+        "economics",
+        "housing",
+        "cities"
+      ]
+    },
+    {
+      "id": "gen-291",
+      "text": "Ethnomethodology studies how people sustain everyday social order through tacit rules and repair practices in conversation, influencing sociology of interaction.",
+      "confidence": 0.85,
+      "tags": [
+        "sociology",
+        "ethnomethodology",
+        "interaction"
+      ]
+    },
+    {
+      "id": "gen-292",
+      "text": "Public opinion polling uses sampling theory to estimate population attitudes, though nonresponse and question wording can bias results during polarized election cycles.",
+      "confidence": 0.86,
+      "tags": [
+        "sociology",
+        "polling",
+        "methods"
+      ]
+    },
+    {
+      "id": "gen-293",
+      "text": "Environmental sociology links social structures to ecological outcomes, analyzing how consumption patterns, corporate practices, and movements shape climate policy possibilities.",
+      "confidence": 0.87,
+      "tags": [
+        "sociology",
+        "environment",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-294",
+      "text": "Minimalism in visual art reduces form and color to essentials, inviting viewers to confront materiality and perception in galleries and museum installations.",
+      "confidence": 0.88,
+      "tags": [
+        "art",
+        "minimalism",
+        "modern"
+      ]
+    },
+    {
+      "id": "gen-295",
+      "text": "Photography’s realism claims intersect with staging and editing ethics, affecting journalism, advertising, and courtroom evidence standards in digital eras. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.89,
+      "tags": [
+        "art",
+        "photography",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-296",
+      "text": "Opera combines orchestral music, voice technique, and theatrical staging, sustaining repertoire houses while contemporary composers experiment with multimedia formats. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.9,
+      "tags": [
+        "music",
+        "opera",
+        "performance"
+      ]
+    },
+    {
+      "id": "gen-297",
+      "text": "Electronic dance music cultures organize festivals with sound systems and lighting design, raising public health discussions about crowd safety and substance use.",
+      "confidence": 0.91,
+      "tags": [
+        "music",
+        "edm",
+        "festivals"
+      ]
+    },
+    {
+      "id": "gen-298",
+      "text": "The sonnet’s fixed rhyme schemes constrain poets creatively, producing tension between formal rules and emotional expression in traditions from Petrarch to contemporary verse.",
+      "confidence": 0.92,
+      "tags": [
+        "literature",
+        "poetry",
+        "form"
+      ]
+    },
+    {
+      "id": "gen-299",
+      "text": "Graphic novels combine sequential art and narrative prose, gaining literary recognition while expanding literacy curricula and independent publishing channels. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.93,
+      "tags": [
+        "literature",
+        "comics",
+        "genre"
+      ]
+    },
+    {
+      "id": "gen-300",
+      "text": "Wine terroir arguments link flavor to soil, climate, and craft, shaping appellations and tourism while climate change threatens traditional grape-growing regions.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "wine",
+        "climate"
+      ]
+    },
+    {
+      "id": "gen-301",
+      "text": "Spice trade histories connect South Asia, the Middle East, and Europe through maritime routes, leaving culinary fusion and colonial plantation economies in their wake.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spices",
+        "history"
+      ]
+    },
+    {
+      "id": "gen-302",
+      "text": "Street food markets offer affordable variety and informal employment, though municipal regulators balance hygiene standards with vendors’ livelihoods in dense cities.",
+      "confidence": 0.96,
+      "tags": [
+        "food",
+        "street-food",
+        "cities"
+      ]
+    },
+    {
+      "id": "gen-303",
+      "text": "American football’s play-calling and specialization roles reflect stop-start strategy distinct from continuous-flow sports, influencing injury research and youth participation debates.",
+      "confidence": 0.97,
+      "tags": [
+        "sports",
+        "american-football",
+        "strategy"
+      ]
+    },
+    {
+      "id": "gen-304",
+      "text": "Marathon training emphasizes progressive mileage and recovery science, while major city races balance tourism revenue with road closures and environmental impacts.",
+      "confidence": 0.98,
+      "tags": [
+        "sports",
+        "running",
+        "events"
+      ]
+    },
+    {
+      "id": "gen-305",
+      "text": "Cricket formats from Test matches to T20 leagues illustrate adaptation to broadcast schedules and global franchise markets across Commonwealth countries.",
+      "confidence": 0.99,
+      "tags": [
+        "sports",
+        "cricket",
+        "media"
+      ]
+    },
+    {
+      "id": "gen-306",
+      "text": "Antitrust law targets cartels and monopolistic mergers, though defining relevant markets grows complex in digital platforms with network effects and data advantages.",
+      "confidence": 0.85,
+      "tags": [
+        "law",
+        "antitrust",
+        "tech"
+      ]
+    },
+    {
+      "id": "gen-307",
+      "text": "Criminal procedure protections against self-incrimination and unreasonable searches vary internationally, shaping investigative techniques and rights advocacy movements. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.86,
+      "tags": [
+        "law",
+        "criminal-procedure",
+        "rights"
+      ]
+    },
+    {
+      "id": "gen-308",
+      "text": "Restorative justice emphasizes repairing harm through dialogue between victims and offenders where appropriate, complementing punitive models in some juvenile systems.",
+      "confidence": 0.87,
+      "tags": [
+        "law",
+        "restorative-justice",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-309",
+      "text": "Multinational firms navigate transfer pricing rules to allocate profits across jurisdictions, prompting tax treaty negotiations and OECD coordination efforts. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.88,
+      "tags": [
+        "business",
+        "tax",
+        "global"
+      ]
+    },
+    {
+      "id": "gen-310",
+      "text": "Franchise business models scale brands through local owner-operators, standardizing quality while distributing risk and labor management to independent entrepreneurs. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.89,
+      "tags": [
+        "business",
+        "franchising",
+        "retail"
+      ]
+    },
+    {
+      "id": "gen-311",
+      "text": "Open educational resources aim to reduce textbook costs through Creative Commons licensing, though sustainability depends on authoring incentives and institutional adoption.",
+      "confidence": 0.9,
+      "tags": [
+        "education",
+        "oer",
+        "access"
+      ]
+    },
+    {
+      "id": "gen-312",
+      "text": "Montessori methods emphasize mixed-age classrooms and tactile materials, influencing early childhood programs worldwide with varying fidelity to original principles. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.91,
+      "tags": [
+        "education",
+        "montessori",
+        "pedagogy"
+      ]
+    },
+    {
+      "id": "gen-313",
+      "text": "Misinformation studies track how emotional content spreads faster than corrections, motivating fact-checking partnerships and media literacy curricula in schools. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "media",
+        "misinformation",
+        "literacy"
+      ]
+    },
+    {
+      "id": "gen-314",
+      "text": "Podcasting’s low entry barriers diversified voices in storytelling and analysis, while advertising markets and platform exclusivity deals reshape creator economics.",
+      "confidence": 0.93,
+      "tags": [
+        "media",
+        "podcasting",
+        "audio"
+      ]
+    },
+    {
+      "id": "gen-315",
+      "text": "Religious pluralism in secular states negotiates holidays, dress codes, and education curricula, testing equality commitments when communities interpret obligations differently.",
+      "confidence": 0.94,
+      "tags": [
+        "religion",
+        "pluralism",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-316",
+      "text": "Secularization debates ask whether religion declines with modernization or transforms into private spirituality, using survey trends that differ sharply by region.",
+      "confidence": 0.95,
+      "tags": [
+        "religion",
+        "secularization",
+        "sociology"
+      ]
+    },
+    {
+      "id": "gen-317",
+      "text": "Reality television blends documentary and game formats, raising ethical questions about consent, editing, and psychological stress for participants under competitive pressure.",
+      "confidence": 0.96,
+      "tags": [
+        "popular-culture",
+        "television",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-318",
+      "text": "Anime production pipelines outsource animation labor across Asia, linking Japanese studios to global fan communities and streaming subtitle networks. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.97,
+      "tags": [
+        "popular-culture",
+        "anime",
+        "globalization"
+      ]
+    },
+    {
+      "id": "gen-319",
+      "text": "Sneaker culture combines athletic performance branding with collectible resale markets, illustrating how scarcity drops and collaborations drive youth fashion economies.",
+      "confidence": 0.98,
+      "tags": [
+        "popular-culture",
+        "fashion",
+        "sneakers"
+      ]
+    },
+    {
+      "id": "gen-320",
+      "text": "Stand-up comedy negotiates taboo topics through timing and persona, reflecting changing social norms while raising questions about censorship and audience harm.",
+      "confidence": 0.99,
+      "tags": [
+        "popular-culture",
+        "comedy",
+        "media"
+      ]
+    },
+    {
+      "id": "gen-321",
+      "text": "Phenomenology studies structures of experience from a first-person perspective, influencing existential thought and qualitative research methods across disciplines. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.85,
+      "tags": [
+        "philosophy",
+        "phenomenology",
+        "experience"
+      ]
+    },
+    {
+      "id": "gen-322",
+      "text": "John Locke’s labor theory of property influenced liberal thought about consent and government, though later critics highlighted exclusions and colonial implications in practice.",
+      "confidence": 0.86,
+      "tags": [
+        "philosophy",
+        "locke",
+        "politics"
+      ]
+    },
+    {
+      "id": "gen-323",
+      "text": "Mary Wollstonecraft argued for women’s education as a matter of reason and citizenship, anchoring early feminist claims in Enlightenment debates about capability and dignity.",
+      "confidence": 0.87,
+      "tags": [
+        "philosophy",
+        "feminism",
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "gen-324",
+      "text": "Neuroplasticity research shows brains reorganize after injury and learning, informing rehabilitation therapies and cautioning against deterministic views of fixed intelligence.",
+      "confidence": 0.88,
+      "tags": [
+        "psychology",
+        "neuroscience",
+        "learning"
+      ]
+    },
+    {
+      "id": "gen-325",
+      "text": "Stereotype threat experiments suggest anxiety about confirming negative stereotypes can impair performance, motivating careful messaging in classrooms and workplaces. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.89,
+      "tags": [
+        "psychology",
+        "stereotype-threat",
+        "education"
+      ]
+    },
+    {
+      "id": "gen-326",
+      "text": "Pragmatics studies implied meaning and speech acts, explaining how ‘Could you pass the salt?’ functions as a request rather than a literal information question.",
+      "confidence": 0.9,
+      "tags": [
+        "linguistics",
+        "pragmatics",
+        "language"
+      ]
+    },
+    {
+      "id": "gen-327",
+      "text": "Corpus linguistics analyzes large text collections to study frequency and collocation, supporting dictionary compilation and natural language processing training data ethics.",
+      "confidence": 0.91,
+      "tags": [
+        "linguistics",
+        "corpus",
+        "computation"
+      ]
+    },
+    {
+      "id": "gen-328",
+      "text": "Keynesian economics emphasizes aggregate demand management during downturns through stimulus, influencing mid-twentieth-century policy debates and later New Keynesian models. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.92,
+      "tags": [
+        "economics",
+        "keynes",
+        "macro"
+      ]
+    },
+    {
+      "id": "gen-329",
+      "text": "The Gini coefficient summarizes income inequality on a zero-to-one scale, though it compresses information and must be interpreted alongside other distributional details.",
+      "confidence": 0.93,
+      "tags": [
+        "economics",
+        "inequality",
+        "metrics"
+      ]
+    },
+    {
+      "id": "gen-330",
+      "text": "Gentrification describes neighborhood upgrading that can displace long-term residents through rising rents, prompting community land trusts and inclusionary zoning responses.",
+      "confidence": 0.94,
+      "tags": [
+        "sociology",
+        "gentrification",
+        "cities"
+      ]
+    },
+    {
+      "id": "gen-331",
+      "text": "Intersectionality analyzes overlapping systems of oppression, influencing activism and policy analysis beyond single-axis frameworks of race-only or gender-only explanations. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.95,
+      "tags": [
+        "sociology",
+        "intersectionality",
+        "theory"
+      ]
+    },
+    {
+      "id": "gen-332",
+      "text": "Installation art transforms gallery spaces into immersive environments, inviting viewers to move through materials, sound, and light as part of the artwork’s meaning.",
+      "confidence": 0.96,
+      "tags": [
+        "art",
+        "installation",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "gen-333",
+      "text": "Hip-hop sampling ethics negotiate creativity and copyright, shaping court decisions and industry clearance practices for drum breaks and melodic loops.",
+      "confidence": 0.97,
+      "tags": [
+        "music",
+        "hip-hop",
+        "law"
+      ]
+    },
+    {
+      "id": "gen-334",
+      "text": "The Nobel Prize in Literature recognizes authors across languages, though translation quality and Eurocentric biases remain recurring topics in cultural commentary.",
+      "confidence": 0.98,
+      "tags": [
+        "literature",
+        "nobel",
+        "translation"
+      ]
+    },
+    {
+      "id": "gen-335",
+      "text": "Food sovereignty movements emphasize local control over agricultural systems, challenging export-oriented models and patent regimes affecting seed diversity. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.99,
+      "tags": [
+        "food",
+        "sovereignty",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "gen-336",
+      "text": "Paralympic sports showcase elite athleticism with classification systems designed to promote fair competition across impairment types, while media coverage still lags many Olympics.",
+      "confidence": 0.85,
+      "tags": [
+        "sports",
+        "paralympics",
+        "inclusion"
+      ]
+    },
+    {
+      "id": "gen-337",
+      "text": "Data privacy law like GDPR in Europe grants rights to access and delete personal data, influencing global corporate compliance and cookie consent banner norms.",
+      "confidence": 0.86,
+      "tags": [
+        "law",
+        "privacy",
+        "europe"
+      ]
+    },
+    {
+      "id": "gen-338",
+      "text": "Benefit corporations legally embed social missions alongside profit goals, reflecting investor interest in measurable impact beyond quarterly earnings alone. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.87,
+      "tags": [
+        "business",
+        "bcorp",
+        "social-impact"
+      ]
+    },
+    {
+      "id": "gen-339",
+      "text": "Apprenticeship programs combine paid work and instruction, supporting skilled trades pathways though stigma and funding vary widely across education systems.",
+      "confidence": 0.88,
+      "tags": [
+        "education",
+        "apprenticeship",
+        "workforce"
+      ]
+    },
+    {
+      "id": "gen-340",
+      "text": "Photojournalism ethics require minimizing harm while documenting crises, balancing public interest against victim dignity in conflict and disaster coverage. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.89,
+      "tags": [
+        "media",
+        "photojournalism",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-341",
+      "text": "Interfaith dialogue initiatives convene religious leaders on shared humanitarian goals, even when doctrinal differences remain unresolved in formal theological terms.",
+      "confidence": 0.9,
+      "tags": [
+        "religion",
+        "interfaith",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "gen-342",
+      "text": "Fan fiction communities reimagine canonical characters in new settings, navigating copyright gray zones while building participatory creative networks online. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.91,
+      "tags": [
+        "popular-culture",
+        "fan-fiction",
+        "internet"
+      ]
+    },
+    {
+      "id": "gen-343",
+      "text": "Aristotle’s Nicomachean Ethics links flourishing to practiced virtues within a polis, influencing virtue ethics revivals and debates about the role of community.",
+      "confidence": 0.92,
+      "tags": [
+        "philosophy",
+        "aristotle",
+        "ethics"
+      ]
+    },
+    {
+      "id": "gen-344",
+      "text": "Michel Foucault analyzed power through institutions like prisons and clinics, shifting social theory toward discourse, surveillance, and the construction of deviance categories.",
+      "confidence": 0.93,
+      "tags": [
+        "philosophy",
+        "foucault",
+        "power"
+      ]
+    },
+    {
+      "id": "gen-345",
+      "text": "Carl Rogers’s person-centered therapy emphasized unconditional positive regard and empathic listening, shaping humanistic counseling approaches worldwide. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.94,
+      "tags": [
+        "psychology",
+        "rogers",
+        "therapy"
+      ]
+    },
+    {
+      "id": "gen-346",
+      "text": "Bilingualism research shows cognitive trade-offs and advantages depending on task and context, informing education policies about heritage language maintenance. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.95,
+      "tags": [
+        "linguistics",
+        "bilingualism",
+        "education"
+      ]
+    },
+    {
+      "id": "gen-347",
+      "text": "Carbon pricing internalizes emission externalities through taxes or cap-and-trade markets, though distributional impacts on households require complementary rebates or investments.",
+      "confidence": 0.96,
+      "tags": [
+        "economics",
+        "climate",
+        "policy"
+      ]
+    },
+    {
+      "id": "gen-348",
+      "text": "Microfinance provides small loans to low-income borrowers, supporting entrepreneurship where traditional banking excludes clients, while repayment pressures remain debated. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.97,
+      "tags": [
+        "economics",
+        "microfinance",
+        "development"
+      ]
+    },
+    {
+      "id": "gen-349",
+      "text": "Symbolic interactionism studies how meanings emerge through social interaction, influencing research on labeling, stigma, and everyday identity performance. Researchers and critics continue to refine how these ideas apply across cultures and contexts.",
+      "confidence": 0.98,
+      "tags": [
+        "sociology",
+        "symbolic-interactionism",
+        "identity"
+      ]
+    },
+    {
+      "id": "gen-350",
+      "text": "Surrealism in art mined dreams and the unconscious to disrupt rational order, influencing film, advertising, and later digital collage aesthetics.",
+      "confidence": 0.99,
+      "tags": [
+        "art",
+        "surrealism",
+        "modernism"
+      ]
+    }
+  ]
+}

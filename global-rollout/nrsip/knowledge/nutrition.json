@@ -1,0 +1,2263 @@
+{
+  "domain": "nutrition",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "nut-001",
+      "text": "The three macronutrients are carbohydrates, proteins, and fats.",
+      "confidence": 0.99,
+      "tags": [
+        "macronutrient"
+      ]
+    },
+    {
+      "id": "nut-002",
+      "text": "Carbohydrates and proteins each provide approximately 4 kcal per gram.",
+      "confidence": 0.99,
+      "tags": [
+        "macronutrient",
+        "calorie"
+      ]
+    },
+    {
+      "id": "nut-003",
+      "text": "Dietary fat provides approximately 9 kcal per gram.",
+      "confidence": 0.99,
+      "tags": [
+        "macronutrient",
+        "fat",
+        "calorie"
+      ]
+    },
+    {
+      "id": "nut-004",
+      "text": "Alcohol provides approximately 7 kcal per gram.",
+      "confidence": 0.97,
+      "tags": [
+        "alcohol",
+        "calorie"
+      ]
+    },
+    {
+      "id": "nut-005",
+      "text": "Dietary fiber provides about 2 kcal per gram on average due to partial fermentation by gut bacteria.",
+      "confidence": 0.94,
+      "tags": [
+        "fiber",
+        "calorie"
+      ]
+    },
+    {
+      "id": "nut-006",
+      "text": "Recommended macronutrient distribution (AMDR) is 45-65% carbohydrates, 10-35% protein, and 20-35% fat for adults.",
+      "confidence": 0.96,
+      "tags": [
+        "macronutrient",
+        "amdr"
+      ]
+    },
+    {
+      "id": "nut-007",
+      "text": "Carbohydrates are classified as monosaccharides, disaccharides, and polysaccharides.",
+      "confidence": 0.99,
+      "tags": [
+        "carbohydrate"
+      ]
+    },
+    {
+      "id": "nut-008",
+      "text": "Simple carbohydrates include sugars; complex carbohydrates include starches and fiber.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate"
+      ]
+    },
+    {
+      "id": "nut-009",
+      "text": "Glucose is the primary energy substrate for the brain and red blood cells.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate",
+        "glucose"
+      ]
+    },
+    {
+      "id": "nut-010",
+      "text": "Fructose is found in fruit and honey and is metabolized primarily in the liver.",
+      "confidence": 0.97,
+      "tags": [
+        "carbohydrate",
+        "fructose"
+      ]
+    },
+    {
+      "id": "nut-011",
+      "text": "Lactose is the disaccharide of glucose and galactose found in milk.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate",
+        "lactose"
+      ]
+    },
+    {
+      "id": "nut-012",
+      "text": "Sucrose (table sugar) is composed of glucose and fructose.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate",
+        "sucrose"
+      ]
+    },
+    {
+      "id": "nut-013",
+      "text": "Starch is a polysaccharide of glucose units found in plants such as potatoes, rice, and grains.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate",
+        "starch"
+      ]
+    },
+    {
+      "id": "nut-014",
+      "text": "Glycogen is the storage form of glucose in animal liver and muscle.",
+      "confidence": 0.98,
+      "tags": [
+        "carbohydrate",
+        "glycogen"
+      ]
+    },
+    {
+      "id": "nut-015",
+      "text": "Dietary fiber includes soluble (e.g., oats, beans) and insoluble (e.g., wheat bran) types.",
+      "confidence": 0.97,
+      "tags": [
+        "fiber"
+      ]
+    },
+    {
+      "id": "nut-016",
+      "text": "Recommended fiber intake is ~25 g/day for women and ~38 g/day for men under 50.",
+      "confidence": 0.95,
+      "tags": [
+        "fiber",
+        "rda"
+      ]
+    },
+    {
+      "id": "nut-017",
+      "text": "The glycemic index ranks carbohydrates by their effect on blood glucose; lower is generally preferable.",
+      "confidence": 0.94,
+      "tags": [
+        "carbohydrate",
+        "glycemic-index"
+      ]
+    },
+    {
+      "id": "nut-018",
+      "text": "Proteins are composed of amino acids linked by peptide bonds.",
+      "confidence": 0.98,
+      "tags": [
+        "protein"
+      ]
+    },
+    {
+      "id": "nut-019",
+      "text": "There are 20 standard amino acids; 9 are essential in adults: histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine.",
+      "confidence": 0.97,
+      "tags": [
+        "protein",
+        "essential-amino-acid"
+      ]
+    },
+    {
+      "id": "nut-020",
+      "text": "Complete proteins contain all essential amino acids; animal proteins and soy are complete.",
+      "confidence": 0.96,
+      "tags": [
+        "protein",
+        "complete"
+      ]
+    },
+    {
+      "id": "nut-021",
+      "text": "Plant-based diets can provide all essential amino acids by combining complementary proteins (e.g., rice and beans).",
+      "confidence": 0.95,
+      "tags": [
+        "protein",
+        "plant-based"
+      ]
+    },
+    {
+      "id": "nut-022",
+      "text": "Recommended protein intake (RDA) is 0.8 g/kg body weight per day for adults; athletes may need 1.2-2.0 g/kg.",
+      "confidence": 0.95,
+      "tags": [
+        "protein",
+        "rda"
+      ]
+    },
+    {
+      "id": "nut-023",
+      "text": "Whey and casein are major proteins in milk; whey is rapidly absorbed, casein is slowly absorbed.",
+      "confidence": 0.95,
+      "tags": [
+        "protein",
+        "milk"
+      ]
+    },
+    {
+      "id": "nut-024",
+      "text": "Fats are classified as saturated, monounsaturated, polyunsaturated, and trans.",
+      "confidence": 0.98,
+      "tags": [
+        "fat",
+        "types"
+      ]
+    },
+    {
+      "id": "nut-025",
+      "text": "Saturated fats have no double bonds and are typically solid at room temperature.",
+      "confidence": 0.98,
+      "tags": [
+        "fat",
+        "saturated"
+      ]
+    },
+    {
+      "id": "nut-026",
+      "text": "Trans fats raise LDL and lower HDL; partially hydrogenated oils have been largely banned in the US.",
+      "confidence": 0.96,
+      "tags": [
+        "fat",
+        "trans"
+      ]
+    },
+    {
+      "id": "nut-027",
+      "text": "Monounsaturated fats (e.g., olive oil, avocados) are associated with cardiovascular benefits.",
+      "confidence": 0.96,
+      "tags": [
+        "fat",
+        "mufa"
+      ]
+    },
+    {
+      "id": "nut-028",
+      "text": "Polyunsaturated fats include omega-3 and omega-6 fatty acids.",
+      "confidence": 0.97,
+      "tags": [
+        "fat",
+        "pufa"
+      ]
+    },
+    {
+      "id": "nut-029",
+      "text": "Essential fatty acids are alpha-linolenic acid (omega-3) and linoleic acid (omega-6).",
+      "confidence": 0.97,
+      "tags": [
+        "fat",
+        "essential"
+      ]
+    },
+    {
+      "id": "nut-030",
+      "text": "Omega-3 fatty acids EPA and DHA are found in fatty fish and have anti-inflammatory properties.",
+      "confidence": 0.96,
+      "tags": [
+        "fat",
+        "omega-3"
+      ]
+    },
+    {
+      "id": "nut-031",
+      "text": "Cholesterol is a sterol; dietary cholesterol affects blood cholesterol less than saturated and trans fats.",
+      "confidence": 0.95,
+      "tags": [
+        "cholesterol"
+      ]
+    },
+    {
+      "id": "nut-032",
+      "text": "Saturated fat intake should be less than 10% of daily calories per dietary guidelines.",
+      "confidence": 0.95,
+      "tags": [
+        "fat",
+        "limit"
+      ]
+    },
+    {
+      "id": "nut-033",
+      "text": "Trans fat intake should be as low as possible.",
+      "confidence": 0.96,
+      "tags": [
+        "fat",
+        "trans"
+      ]
+    },
+    {
+      "id": "nut-034",
+      "text": "MCTs (medium-chain triglycerides) are absorbed directly into the portal circulation and provide quick energy.",
+      "confidence": 0.94,
+      "tags": [
+        "fat",
+        "mct"
+      ]
+    },
+    {
+      "id": "nut-035",
+      "text": "Water makes up ~50-60% of adult body weight.",
+      "confidence": 0.97,
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "nut-036",
+      "text": "Adequate intake of water is ~3.7 L/day for men and 2.7 L/day for women including beverages and food.",
+      "confidence": 0.94,
+      "tags": [
+        "water",
+        "ai"
+      ]
+    },
+    {
+      "id": "nut-037",
+      "text": "Hydration status is assessed by urine color, body weight changes, and thirst.",
+      "confidence": 0.94,
+      "tags": [
+        "water",
+        "hydration"
+      ]
+    },
+    {
+      "id": "nut-038",
+      "text": "Sodium AI is 1500 mg/day; the chronic disease risk reduction (CDRR) limit is 2300 mg/day for adults.",
+      "confidence": 0.94,
+      "tags": [
+        "sodium",
+        "ai"
+      ]
+    },
+    {
+      "id": "nut-039",
+      "text": "Most dietary sodium in the US comes from processed foods, not the salt shaker.",
+      "confidence": 0.95,
+      "tags": [
+        "sodium",
+        "sources"
+      ]
+    },
+    {
+      "id": "nut-040",
+      "text": "Potassium AI is 2600 mg/day for women and 3400 mg/day for men.",
+      "confidence": 0.94,
+      "tags": [
+        "potassium",
+        "ai"
+      ]
+    },
+    {
+      "id": "nut-041",
+      "text": "Calcium RDA is 1000 mg/day for most adults, 1200 mg/day for women >50 and men >70.",
+      "confidence": 0.95,
+      "tags": [
+        "calcium",
+        "rda"
+      ]
+    },
+    {
+      "id": "nut-042",
+      "text": "Vitamins are classified as fat-soluble (A, D, E, K) or water-soluble (B vitamins, C).",
+      "confidence": 0.98,
+      "tags": [
+        "vitamin",
+        "classification"
+      ]
+    },
+    {
+      "id": "nut-043",
+      "text": "Vitamin A (retinol) supports vision, immune function, and cellular differentiation; RDA 700-900 mcg.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "a"
+      ]
+    },
+    {
+      "id": "nut-044",
+      "text": "Vitamin A deficiency causes night blindness and xerophthalmia.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "a",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-045",
+      "text": "Beta-carotene is a provitamin A carotenoid found in orange and dark green vegetables.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "beta-carotene"
+      ]
+    },
+    {
+      "id": "nut-046",
+      "text": "Vitamin D is synthesized in skin from UVB exposure and obtained from fatty fish, fortified milk, and supplements; RDA 600-800 IU.",
+      "confidence": 0.95,
+      "tags": [
+        "vitamin",
+        "d"
+      ]
+    },
+    {
+      "id": "nut-047",
+      "text": "Vitamin D deficiency causes rickets in children and osteomalacia in adults.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "d",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-048",
+      "text": "Vitamin E (alpha-tocopherol) is an antioxidant; RDA 15 mg.",
+      "confidence": 0.95,
+      "tags": [
+        "vitamin",
+        "e"
+      ]
+    },
+    {
+      "id": "nut-049",
+      "text": "Vitamin K is required for synthesis of clotting factors II, VII, IX, X; AI 90-120 mcg/day.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "k"
+      ]
+    },
+    {
+      "id": "nut-050",
+      "text": "Vitamin K1 (phylloquinone) is found in green leafy vegetables; vitamin K2 (menaquinone) is produced by gut bacteria.",
+      "confidence": 0.94,
+      "tags": [
+        "vitamin",
+        "k"
+      ]
+    },
+    {
+      "id": "nut-051",
+      "text": "Newborns receive a vitamin K injection at birth to prevent hemorrhagic disease.",
+      "confidence": 0.95,
+      "tags": [
+        "vitamin",
+        "k",
+        "newborn"
+      ]
+    },
+    {
+      "id": "nut-052",
+      "text": "Thiamine (B1) is a cofactor in carbohydrate metabolism; deficiency causes beriberi and Wernicke-Korsakoff syndrome.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "b1"
+      ]
+    },
+    {
+      "id": "nut-053",
+      "text": "Riboflavin (B2) supports redox reactions; deficiency causes cheilosis and angular stomatitis.",
+      "confidence": 0.95,
+      "tags": [
+        "vitamin",
+        "b2"
+      ]
+    },
+    {
+      "id": "nut-054",
+      "text": "Niacin (B3) is part of NAD/NADP coenzymes; deficiency causes pellagra (4 D's: dermatitis, diarrhea, dementia, death).",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "b3"
+      ]
+    },
+    {
+      "id": "nut-055",
+      "text": "Pantothenic acid (B5) is part of coenzyme A; deficiency is rare.",
+      "confidence": 0.94,
+      "tags": [
+        "vitamin",
+        "b5"
+      ]
+    },
+    {
+      "id": "nut-056",
+      "text": "Pyridoxine (B6) is involved in amino acid metabolism; deficiency causes neuropathy and microcytic anemia.",
+      "confidence": 0.95,
+      "tags": [
+        "vitamin",
+        "b6"
+      ]
+    },
+    {
+      "id": "nut-057",
+      "text": "Biotin (B7) supports carboxylation reactions; raw egg whites contain avidin which can cause deficiency.",
+      "confidence": 0.94,
+      "tags": [
+        "vitamin",
+        "b7"
+      ]
+    },
+    {
+      "id": "nut-058",
+      "text": "Folate (B9) is essential for DNA synthesis; RDA 400 mcg/day for adults, 600 mcg in pregnancy.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "b9"
+      ]
+    },
+    {
+      "id": "nut-059",
+      "text": "Folate deficiency causes megaloblastic anemia and is linked to neural tube defects.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "folate",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-060",
+      "text": "Vitamin B12 (cobalamin) is found only in animal foods and fortified products; vegans need supplementation.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "b12"
+      ]
+    },
+    {
+      "id": "nut-061",
+      "text": "B12 deficiency causes megaloblastic anemia and irreversible neurological damage if untreated.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "b12",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-062",
+      "text": "B12 absorption requires intrinsic factor produced by gastric parietal cells.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "b12",
+        "intrinsic-factor"
+      ]
+    },
+    {
+      "id": "nut-063",
+      "text": "Vitamin C (ascorbic acid) is required for collagen synthesis and is an antioxidant; RDA 75-90 mg.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "c"
+      ]
+    },
+    {
+      "id": "nut-064",
+      "text": "Vitamin C deficiency causes scurvy with bleeding gums, poor wound healing, and corkscrew hairs.",
+      "confidence": 0.96,
+      "tags": [
+        "vitamin",
+        "c",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-065",
+      "text": "Smokers require ~35 mg/day more vitamin C than non-smokers.",
+      "confidence": 0.93,
+      "tags": [
+        "vitamin",
+        "c",
+        "smoker"
+      ]
+    },
+    {
+      "id": "nut-066",
+      "text": "Iron RDA is 8 mg/day for men, 18 mg/day for menstruating women, 27 mg/day in pregnancy.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "iron"
+      ]
+    },
+    {
+      "id": "nut-067",
+      "text": "Heme iron from animal sources is more bioavailable than non-heme iron from plants.",
+      "confidence": 0.96,
+      "tags": [
+        "mineral",
+        "iron"
+      ]
+    },
+    {
+      "id": "nut-068",
+      "text": "Vitamin C enhances non-heme iron absorption; calcium and tannins inhibit it.",
+      "confidence": 0.94,
+      "tags": [
+        "mineral",
+        "iron"
+      ]
+    },
+    {
+      "id": "nut-069",
+      "text": "Iron deficiency anemia is the most common nutritional deficiency worldwide.",
+      "confidence": 0.96,
+      "tags": [
+        "mineral",
+        "iron",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-070",
+      "text": "Zinc supports immune function, wound healing, and is a cofactor for many enzymes; RDA 8-11 mg.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "zinc"
+      ]
+    },
+    {
+      "id": "nut-071",
+      "text": "Zinc deficiency causes growth retardation, hypogonadism, and impaired immunity.",
+      "confidence": 0.94,
+      "tags": [
+        "mineral",
+        "zinc",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-072",
+      "text": "Magnesium is involved in >300 enzymatic reactions; RDA 310-420 mg.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "magnesium"
+      ]
+    },
+    {
+      "id": "nut-073",
+      "text": "Magnesium deficiency causes neuromuscular hyperexcitability, arrhythmias, and hypocalcemia.",
+      "confidence": 0.94,
+      "tags": [
+        "mineral",
+        "magnesium",
+        "deficiency"
+      ]
+    },
+    {
+      "id": "nut-074",
+      "text": "Phosphorus RDA is 700 mg/day for adults; widely available in foods.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "phosphorus"
+      ]
+    },
+    {
+      "id": "nut-075",
+      "text": "Iodine RDA is 150 mcg/day for adults; deficiency causes goiter and cretinism.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "iodine"
+      ]
+    },
+    {
+      "id": "nut-076",
+      "text": "Iodized salt is a major public health measure to prevent iodine deficiency.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "iodine"
+      ]
+    },
+    {
+      "id": "nut-077",
+      "text": "Selenium RDA is 55 mcg/day; deficiency causes Keshan disease (cardiomyopathy).",
+      "confidence": 0.94,
+      "tags": [
+        "mineral",
+        "selenium"
+      ]
+    },
+    {
+      "id": "nut-078",
+      "text": "Copper is a cofactor for ceruloplasmin and other enzymes; RDA 900 mcg.",
+      "confidence": 0.94,
+      "tags": [
+        "mineral",
+        "copper"
+      ]
+    },
+    {
+      "id": "nut-079",
+      "text": "Manganese is a cofactor for several enzymes; AI 1.8-2.3 mg.",
+      "confidence": 0.93,
+      "tags": [
+        "mineral",
+        "manganese"
+      ]
+    },
+    {
+      "id": "nut-080",
+      "text": "Chromium enhances insulin action; AI 20-35 mcg.",
+      "confidence": 0.92,
+      "tags": [
+        "mineral",
+        "chromium"
+      ]
+    },
+    {
+      "id": "nut-081",
+      "text": "Fluoride strengthens teeth and bones; AI 3-4 mg/day.",
+      "confidence": 0.94,
+      "tags": [
+        "mineral",
+        "fluoride"
+      ]
+    },
+    {
+      "id": "nut-082",
+      "text": "Calcium absorption requires vitamin D and is reduced by oxalates and phytates.",
+      "confidence": 0.95,
+      "tags": [
+        "mineral",
+        "calcium"
+      ]
+    },
+    {
+      "id": "nut-083",
+      "text": "White rice (cooked) provides ~130 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "rice"
+      ]
+    },
+    {
+      "id": "nut-084",
+      "text": "Brown rice (cooked) provides ~111 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "rice"
+      ]
+    },
+    {
+      "id": "nut-085",
+      "text": "Whole wheat bread provides ~247 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "bread"
+      ]
+    },
+    {
+      "id": "nut-086",
+      "text": "Oats (dry) provide ~389 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "oats"
+      ]
+    },
+    {
+      "id": "nut-087",
+      "text": "Pasta (cooked) provides ~131 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "pasta"
+      ]
+    },
+    {
+      "id": "nut-088",
+      "text": "Quinoa (cooked) provides ~120 kcal per 100 g and is a complete plant protein.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "quinoa"
+      ]
+    },
+    {
+      "id": "nut-089",
+      "text": "Banana provides ~89 kcal per 100 g and is a good source of potassium (~358 mg/100 g).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "banana"
+      ]
+    },
+    {
+      "id": "nut-090",
+      "text": "Apple provides ~52 kcal per 100 g.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "apple"
+      ]
+    },
+    {
+      "id": "nut-091",
+      "text": "Orange provides ~47 kcal per 100 g and is a good source of vitamin C.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "orange"
+      ]
+    },
+    {
+      "id": "nut-092",
+      "text": "Strawberries provide ~32 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "strawberry"
+      ]
+    },
+    {
+      "id": "nut-093",
+      "text": "Blueberries provide ~57 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "blueberry"
+      ]
+    },
+    {
+      "id": "nut-094",
+      "text": "Avocado provides ~160 kcal per 100 g, mostly from monounsaturated fat.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "avocado"
+      ]
+    },
+    {
+      "id": "nut-095",
+      "text": "Broccoli provides ~34 kcal per 100 g and is rich in vitamin C and K.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "broccoli"
+      ]
+    },
+    {
+      "id": "nut-096",
+      "text": "Spinach provides ~23 kcal per 100 g and is high in vitamin K, folate, and iron.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "spinach"
+      ]
+    },
+    {
+      "id": "nut-097",
+      "text": "Carrots provide ~41 kcal per 100 g and are rich in beta-carotene.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "carrot"
+      ]
+    },
+    {
+      "id": "nut-098",
+      "text": "Potato (baked, with skin) provides ~93 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "potato"
+      ]
+    },
+    {
+      "id": "nut-099",
+      "text": "Sweet potato provides ~86 kcal per 100 g and is rich in beta-carotene.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "sweet-potato"
+      ]
+    },
+    {
+      "id": "nut-100",
+      "text": "Tomato provides ~18 kcal per 100 g and is a source of lycopene.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "tomato"
+      ]
+    },
+    {
+      "id": "nut-101",
+      "text": "Cucumber provides ~16 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "cucumber"
+      ]
+    },
+    {
+      "id": "nut-102",
+      "text": "Lettuce (romaine) provides ~17 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "lettuce"
+      ]
+    },
+    {
+      "id": "nut-103",
+      "text": "Chicken breast (skinless, cooked) provides ~165 kcal per 100 g with ~31 g protein.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "chicken"
+      ]
+    },
+    {
+      "id": "nut-104",
+      "text": "Lean beef (cooked) provides ~250 kcal per 100 g.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "beef"
+      ]
+    },
+    {
+      "id": "nut-105",
+      "text": "Salmon (cooked) provides ~206 kcal per 100 g and is high in omega-3 fatty acids.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "salmon"
+      ]
+    },
+    {
+      "id": "nut-106",
+      "text": "Tuna (canned in water) provides ~116 kcal per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "tuna"
+      ]
+    },
+    {
+      "id": "nut-107",
+      "text": "Egg (large, ~50 g) provides ~72 kcal with ~6 g protein.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "egg"
+      ]
+    },
+    {
+      "id": "nut-108",
+      "text": "Whole milk provides ~61 kcal per 100 g; skim milk provides ~34 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "milk"
+      ]
+    },
+    {
+      "id": "nut-109",
+      "text": "Greek yogurt (plain, nonfat) provides ~59 kcal and ~10 g protein per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "yogurt"
+      ]
+    },
+    {
+      "id": "nut-110",
+      "text": "Cheddar cheese provides ~403 kcal per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "cheese"
+      ]
+    },
+    {
+      "id": "nut-111",
+      "text": "Almonds provide ~579 kcal per 100 g and are high in vitamin E.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "almond"
+      ]
+    },
+    {
+      "id": "nut-112",
+      "text": "Walnuts provide ~654 kcal per 100 g and contain ALA omega-3.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "walnut"
+      ]
+    },
+    {
+      "id": "nut-113",
+      "text": "Peanut butter provides ~588 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "peanut-butter"
+      ]
+    },
+    {
+      "id": "nut-114",
+      "text": "Lentils (cooked) provide ~116 kcal and ~9 g protein per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "lentil"
+      ]
+    },
+    {
+      "id": "nut-115",
+      "text": "Black beans (cooked) provide ~132 kcal and ~9 g protein per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "beans"
+      ]
+    },
+    {
+      "id": "nut-116",
+      "text": "Chickpeas (cooked) provide ~164 kcal and ~9 g protein per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "chickpea"
+      ]
+    },
+    {
+      "id": "nut-117",
+      "text": "Tofu (firm) provides ~144 kcal and ~17 g protein per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "tofu"
+      ]
+    },
+    {
+      "id": "nut-118",
+      "text": "Olive oil provides ~884 kcal per 100 g (~120 kcal per tablespoon).",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "nut-119",
+      "text": "Butter provides ~717 kcal per 100 g (~102 kcal per tablespoon).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "butter"
+      ]
+    },
+    {
+      "id": "nut-120",
+      "text": "Sugar (granulated) provides ~387 kcal per 100 g.",
+      "confidence": 0.95,
+      "tags": [
+        "food",
+        "sugar"
+      ]
+    },
+    {
+      "id": "nut-121",
+      "text": "Honey provides ~304 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "honey"
+      ]
+    },
+    {
+      "id": "nut-122",
+      "text": "Dark chocolate (70-85% cacao) provides ~598 kcal per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "chocolate"
+      ]
+    },
+    {
+      "id": "nut-123",
+      "text": "Beer (regular, 5% ABV) provides ~43 kcal per 100 g.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "beer"
+      ]
+    },
+    {
+      "id": "nut-124",
+      "text": "Red wine provides ~85 kcal per 100 g.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "wine"
+      ]
+    },
+    {
+      "id": "nut-125",
+      "text": "The Mediterranean diet emphasizes fruits, vegetables, whole grains, legumes, fish, olive oil, and moderate wine, with limited red meat.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "mediterranean"
+      ]
+    },
+    {
+      "id": "nut-126",
+      "text": "The Mediterranean diet is associated with reduced cardiovascular events (PREDIMED trial).",
+      "confidence": 0.95,
+      "tags": [
+        "diet",
+        "mediterranean",
+        "evidence"
+      ]
+    },
+    {
+      "id": "nut-127",
+      "text": "DASH (Dietary Approaches to Stop Hypertension) emphasizes fruits, vegetables, whole grains, lean protein, and low-fat dairy with reduced sodium.",
+      "confidence": 0.97,
+      "tags": [
+        "diet",
+        "dash"
+      ]
+    },
+    {
+      "id": "nut-128",
+      "text": "DASH diet has been shown to lower blood pressure within 2 weeks.",
+      "confidence": 0.95,
+      "tags": [
+        "diet",
+        "dash",
+        "evidence"
+      ]
+    },
+    {
+      "id": "nut-129",
+      "text": "Vegetarian diets exclude meat; lacto-ovo vegetarians include dairy and eggs; pescatarians include fish.",
+      "confidence": 0.96,
+      "tags": [
+        "diet",
+        "vegetarian"
+      ]
+    },
+    {
+      "id": "nut-130",
+      "text": "Vegan diets exclude all animal products and require attention to vitamin B12, iron, calcium, vitamin D, omega-3, and zinc.",
+      "confidence": 0.96,
+      "tags": [
+        "diet",
+        "vegan"
+      ]
+    },
+    {
+      "id": "nut-131",
+      "text": "The ketogenic diet is very low carbohydrate (<50 g/day), high fat, moderate protein, inducing ketosis.",
+      "confidence": 0.95,
+      "tags": [
+        "diet",
+        "keto"
+      ]
+    },
+    {
+      "id": "nut-132",
+      "text": "The original ketogenic diet was developed in the 1920s for refractory epilepsy in children.",
+      "confidence": 0.94,
+      "tags": [
+        "diet",
+        "keto",
+        "epilepsy"
+      ]
+    },
+    {
+      "id": "nut-133",
+      "text": "Paleo diet emphasizes meats, fish, eggs, vegetables, fruits, nuts, and seeds while excluding grains, legumes, and dairy.",
+      "confidence": 0.94,
+      "tags": [
+        "diet",
+        "paleo"
+      ]
+    },
+    {
+      "id": "nut-134",
+      "text": "Intermittent fasting includes time-restricted eating (e.g., 16:8) and alternate-day fasting.",
+      "confidence": 0.94,
+      "tags": [
+        "diet",
+        "fasting"
+      ]
+    },
+    {
+      "id": "nut-135",
+      "text": "Low-FODMAP diet restricts fermentable oligo-, di-, monosaccharides and polyols, often used for IBS.",
+      "confidence": 0.93,
+      "tags": [
+        "diet",
+        "low-fodmap"
+      ]
+    },
+    {
+      "id": "nut-136",
+      "text": "Gluten-free diet is required for celiac disease and may help non-celiac gluten sensitivity.",
+      "confidence": 0.95,
+      "tags": [
+        "diet",
+        "gluten-free"
+      ]
+    },
+    {
+      "id": "nut-137",
+      "text": "MIND diet combines Mediterranean and DASH elements and is associated with reduced cognitive decline.",
+      "confidence": 0.93,
+      "tags": [
+        "diet",
+        "mind"
+      ]
+    },
+    {
+      "id": "nut-138",
+      "text": "Plant-based diets generally have lower cardiovascular disease risk and improved metabolic markers.",
+      "confidence": 0.94,
+      "tags": [
+        "diet",
+        "plant-based"
+      ]
+    },
+    {
+      "id": "nut-139",
+      "text": "The 'Big 9' allergens recognized in US labeling are milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, and sesame.",
+      "confidence": 0.96,
+      "tags": [
+        "allergy",
+        "big-9"
+      ]
+    },
+    {
+      "id": "nut-140",
+      "text": "Cow's milk allergy is most common in infants and is often outgrown by age 3-5.",
+      "confidence": 0.95,
+      "tags": [
+        "allergy",
+        "milk"
+      ]
+    },
+    {
+      "id": "nut-141",
+      "text": "Egg allergy is common in childhood and often outgrown.",
+      "confidence": 0.94,
+      "tags": [
+        "allergy",
+        "egg"
+      ]
+    },
+    {
+      "id": "nut-142",
+      "text": "Peanut allergy is one of the most common causes of food-induced anaphylaxis.",
+      "confidence": 0.96,
+      "tags": [
+        "allergy",
+        "peanut"
+      ]
+    },
+    {
+      "id": "nut-143",
+      "text": "Tree nuts (e.g., almonds, walnuts, cashews) commonly cause persistent allergies.",
+      "confidence": 0.94,
+      "tags": [
+        "allergy",
+        "tree-nut"
+      ]
+    },
+    {
+      "id": "nut-144",
+      "text": "Shellfish allergy often persists into adulthood and is the most common adult-onset food allergy.",
+      "confidence": 0.95,
+      "tags": [
+        "allergy",
+        "shellfish"
+      ]
+    },
+    {
+      "id": "nut-145",
+      "text": "Wheat allergy differs from celiac disease (autoimmune) and non-celiac gluten sensitivity.",
+      "confidence": 0.95,
+      "tags": [
+        "allergy",
+        "wheat"
+      ]
+    },
+    {
+      "id": "nut-146",
+      "text": "Lactose intolerance is due to lactase deficiency causing GI symptoms after dairy; not an allergy.",
+      "confidence": 0.96,
+      "tags": [
+        "intolerance",
+        "lactose"
+      ]
+    },
+    {
+      "id": "nut-147",
+      "text": "Lactose intolerance prevalence is high in East Asian and West African adults; lactase persistence is common in Northern European adults.",
+      "confidence": 0.94,
+      "tags": [
+        "intolerance",
+        "lactose"
+      ]
+    },
+    {
+      "id": "nut-148",
+      "text": "Celiac disease is an autoimmune reaction to gluten in genetically susceptible individuals (HLA-DQ2/DQ8).",
+      "confidence": 0.96,
+      "tags": [
+        "autoimmune",
+        "celiac"
+      ]
+    },
+    {
+      "id": "nut-149",
+      "text": "Histamine intolerance presents with flushing, headache, and GI symptoms after histamine-rich foods (aged cheese, wine, fermented foods).",
+      "confidence": 0.91,
+      "tags": [
+        "intolerance",
+        "histamine"
+      ]
+    },
+    {
+      "id": "nut-150",
+      "text": "Sulfite sensitivity can trigger asthma and is regulated in the US for foods containing >=10 ppm.",
+      "confidence": 0.92,
+      "tags": [
+        "sensitivity",
+        "sulfite"
+      ]
+    },
+    {
+      "id": "nut-151",
+      "text": "Anaphylaxis treatment is intramuscular epinephrine; oral antihistamines and steroids are adjuncts.",
+      "confidence": 0.96,
+      "tags": [
+        "allergy",
+        "anaphylaxis"
+      ]
+    },
+    {
+      "id": "nut-152",
+      "text": "Total daily energy expenditure (TDEE) = basal metabolic rate (BMR) + thermic effect of food (TEF) + activity.",
+      "confidence": 0.96,
+      "tags": [
+        "energy",
+        "tdee"
+      ]
+    },
+    {
+      "id": "nut-153",
+      "text": "BMR accounts for ~60-75% of TDEE in sedentary adults.",
+      "confidence": 0.94,
+      "tags": [
+        "energy",
+        "bmr"
+      ]
+    },
+    {
+      "id": "nut-154",
+      "text": "TEF averages ~10% of total intake; protein has the highest thermic effect (~20-30%).",
+      "confidence": 0.93,
+      "tags": [
+        "energy",
+        "tef"
+      ]
+    },
+    {
+      "id": "nut-155",
+      "text": "A 3500-kcal deficit corresponds approximately to 1 lb of fat loss (~7700 kcal per kg).",
+      "confidence": 0.93,
+      "tags": [
+        "weight",
+        "deficit"
+      ]
+    },
+    {
+      "id": "nut-156",
+      "text": "BMI categories: underweight <18.5, normal 18.5-24.9, overweight 25-29.9, obesity >=30.",
+      "confidence": 0.97,
+      "tags": [
+        "bmi"
+      ]
+    },
+    {
+      "id": "nut-157",
+      "text": "Obesity is divided into class I (30-34.9), class II (35-39.9), and class III (>=40).",
+      "confidence": 0.95,
+      "tags": [
+        "obesity",
+        "class"
+      ]
+    },
+    {
+      "id": "nut-158",
+      "text": "Waist circumference >102 cm in men or >88 cm in women indicates increased cardiovascular risk.",
+      "confidence": 0.94,
+      "tags": [
+        "obesity",
+        "waist"
+      ]
+    },
+    {
+      "id": "nut-159",
+      "text": "Weight loss of 5-10% of body weight produces significant metabolic benefits in those with obesity.",
+      "confidence": 0.95,
+      "tags": [
+        "weight-loss"
+      ]
+    },
+    {
+      "id": "nut-160",
+      "text": "Infants under 6 months should be exclusively breastfed when possible.",
+      "confidence": 0.96,
+      "tags": [
+        "infant",
+        "breastfeeding"
+      ]
+    },
+    {
+      "id": "nut-161",
+      "text": "Iron-fortified cereals are commonly the first complementary food introduced around 6 months.",
+      "confidence": 0.93,
+      "tags": [
+        "infant",
+        "complementary-feeding"
+      ]
+    },
+    {
+      "id": "nut-162",
+      "text": "Whole cow's milk is not recommended before 12 months due to risk of GI bleeding and inadequate iron.",
+      "confidence": 0.94,
+      "tags": [
+        "infant",
+        "milk"
+      ]
+    },
+    {
+      "id": "nut-163",
+      "text": "Honey should not be given to children under 12 months due to risk of infant botulism.",
+      "confidence": 0.96,
+      "tags": [
+        "infant",
+        "honey",
+        "botulism"
+      ]
+    },
+    {
+      "id": "nut-164",
+      "text": "Pregnant women should avoid raw fish, undercooked meat, unpasteurized dairy, and high-mercury fish.",
+      "confidence": 0.95,
+      "tags": [
+        "pregnancy",
+        "food-safety"
+      ]
+    },
+    {
+      "id": "nut-165",
+      "text": "Folic acid 400-800 mcg daily before conception and during pregnancy reduces neural tube defects.",
+      "confidence": 0.96,
+      "tags": [
+        "pregnancy",
+        "folic-acid"
+      ]
+    },
+    {
+      "id": "nut-166",
+      "text": "Calorie needs increase by ~340 kcal/day in second trimester and ~452 kcal/day in third trimester.",
+      "confidence": 0.93,
+      "tags": [
+        "pregnancy",
+        "calories"
+      ]
+    },
+    {
+      "id": "nut-167",
+      "text": "Caffeine intake during pregnancy is generally limited to <200 mg/day.",
+      "confidence": 0.93,
+      "tags": [
+        "pregnancy",
+        "caffeine"
+      ]
+    },
+    {
+      "id": "nut-168",
+      "text": "Older adults often need more vitamin D, calcium, and B12 due to absorption changes and reduced sun exposure.",
+      "confidence": 0.94,
+      "tags": [
+        "elderly",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "nut-169",
+      "text": "Sarcopenia is age-related loss of muscle mass and strength; protein intake of 1.0-1.2 g/kg may help mitigate it.",
+      "confidence": 0.93,
+      "tags": [
+        "elderly",
+        "sarcopenia"
+      ]
+    },
+    {
+      "id": "nut-170",
+      "text": "The 'danger zone' for food temperatures is 40-140°F (4-60°C) where bacteria multiply rapidly.",
+      "confidence": 0.96,
+      "tags": [
+        "food-safety",
+        "temperature"
+      ]
+    },
+    {
+      "id": "nut-171",
+      "text": "Ground beef should be cooked to 160°F (71°C) internal temperature.",
+      "confidence": 0.95,
+      "tags": [
+        "food-safety",
+        "cooking"
+      ]
+    },
+    {
+      "id": "nut-172",
+      "text": "Poultry should be cooked to 165°F (74°C) internal temperature.",
+      "confidence": 0.96,
+      "tags": [
+        "food-safety",
+        "poultry"
+      ]
+    },
+    {
+      "id": "nut-173",
+      "text": "Whole cuts of beef, pork, and lamb should reach 145°F (63°C) with a 3-minute rest.",
+      "confidence": 0.94,
+      "tags": [
+        "food-safety",
+        "cooking"
+      ]
+    },
+    {
+      "id": "nut-174",
+      "text": "Refrigerator temperature should be at or below 40°F (4°C).",
+      "confidence": 0.95,
+      "tags": [
+        "food-safety",
+        "refrigerator"
+      ]
+    },
+    {
+      "id": "nut-175",
+      "text": "Common foodborne pathogens include Salmonella, Campylobacter, E. coli O157:H7, Listeria, and norovirus.",
+      "confidence": 0.96,
+      "tags": [
+        "food-safety",
+        "pathogen"
+      ]
+    },
+    {
+      "id": "nut-176",
+      "text": "High-mercury fish (shark, swordfish, king mackerel, tilefish) should be limited especially in pregnancy.",
+      "confidence": 0.95,
+      "tags": [
+        "food-safety",
+        "mercury"
+      ]
+    },
+    {
+      "id": "nut-177",
+      "text": "Listeria monocytogenes can grow at refrigerator temperatures and is dangerous in pregnancy.",
+      "confidence": 0.95,
+      "tags": [
+        "food-safety",
+        "listeria"
+      ]
+    },
+    {
+      "id": "nut-178",
+      "text": "BPA-free containers are preferred for food storage to limit potential endocrine-disrupting exposure.",
+      "confidence": 0.91,
+      "tags": [
+        "food-safety",
+        "bpa"
+      ]
+    },
+    {
+      "id": "nut-179",
+      "text": "Caffeine is generally safe up to ~400 mg/day for healthy adults (~4 cups of coffee).",
+      "confidence": 0.94,
+      "tags": [
+        "caffeine"
+      ]
+    },
+    {
+      "id": "nut-180",
+      "text": "Excess sugar intake is linked to obesity, type 2 diabetes, dental caries, and cardiovascular disease.",
+      "confidence": 0.96,
+      "tags": [
+        "sugar"
+      ]
+    },
+    {
+      "id": "nut-181",
+      "text": "Added sugar should be <10% of daily calories per WHO guidelines, ideally <5%.",
+      "confidence": 0.95,
+      "tags": [
+        "sugar",
+        "limit"
+      ]
+    },
+    {
+      "id": "nut-182",
+      "text": "Sugar-sweetened beverages are a leading source of added sugar in the US diet.",
+      "confidence": 0.95,
+      "tags": [
+        "sugar",
+        "ssb"
+      ]
+    },
+    {
+      "id": "nut-183",
+      "text": "Artificial sweeteners (aspartame, sucralose, stevia) provide little or no calories and may help reduce sugar intake.",
+      "confidence": 0.93,
+      "tags": [
+        "sweetener"
+      ]
+    },
+    {
+      "id": "nut-184",
+      "text": "Probiotics are live microorganisms (e.g., Lactobacillus, Bifidobacterium) that may benefit gut health.",
+      "confidence": 0.93,
+      "tags": [
+        "probiotic"
+      ]
+    },
+    {
+      "id": "nut-185",
+      "text": "Prebiotics are non-digestible fibers that feed beneficial gut bacteria.",
+      "confidence": 0.94,
+      "tags": [
+        "prebiotic"
+      ]
+    },
+    {
+      "id": "nut-186",
+      "text": "Antioxidants in food (vitamin C, E, polyphenols, carotenoids) may neutralize reactive oxygen species; supplements have mixed evidence.",
+      "confidence": 0.92,
+      "tags": [
+        "antioxidant"
+      ]
+    },
+    {
+      "id": "nut-187",
+      "text": "Trans fats are produced by partial hydrogenation of vegetable oils; the FDA banned partially hydrogenated oils in foods as of 2018.",
+      "confidence": 0.94,
+      "tags": [
+        "fat",
+        "trans"
+      ]
+    },
+    {
+      "id": "nut-188",
+      "text": "Whole grains contain bran, germ, and endosperm; refined grains have only the endosperm.",
+      "confidence": 0.96,
+      "tags": [
+        "grain",
+        "whole"
+      ]
+    },
+    {
+      "id": "nut-189",
+      "text": "MyPlate (USDA) recommends filling half the plate with fruits and vegetables.",
+      "confidence": 0.95,
+      "tags": [
+        "myplate"
+      ]
+    },
+    {
+      "id": "nut-190",
+      "text": "US Dietary Guidelines for Americans are updated every 5 years.",
+      "confidence": 0.94,
+      "tags": [
+        "guidelines",
+        "dga"
+      ]
+    },
+    {
+      "id": "nut-191",
+      "text": "Nutrition Facts label includes serving size, calories, macronutrients, vitamins, and minerals.",
+      "confidence": 0.95,
+      "tags": [
+        "label",
+        "nutrition-facts"
+      ]
+    },
+    {
+      "id": "nut-192",
+      "text": "Daily Value (DV) on labels is based on 2000-calorie reference intake.",
+      "confidence": 0.94,
+      "tags": [
+        "label",
+        "dv"
+      ]
+    },
+    {
+      "id": "nut-193",
+      "text": "Sodium intake reduction is one of the most cost-effective public health interventions.",
+      "confidence": 0.94,
+      "tags": [
+        "sodium",
+        "public-health"
+      ]
+    },
+    {
+      "id": "nut-194",
+      "text": "Dietary cholesterol limit was removed from the 2015-2020 US guidelines, but limiting saturated fat remains advised.",
+      "confidence": 0.92,
+      "tags": [
+        "cholesterol",
+        "guidelines"
+      ]
+    },
+    {
+      "id": "nut-195",
+      "text": "Omega-3 supplementation in moderate amounts (1 g EPA+DHA/day) is suggested for those with cardiovascular disease.",
+      "confidence": 0.92,
+      "tags": [
+        "omega-3",
+        "supplement"
+      ]
+    },
+    {
+      "id": "nut-196",
+      "text": "Calcium and vitamin D supplementation may benefit those at risk of osteoporosis.",
+      "confidence": 0.93,
+      "tags": [
+        "calcium",
+        "supplement"
+      ]
+    },
+    {
+      "id": "nut-197",
+      "text": "Iron supplementation should be guided by lab testing as excess iron can be harmful.",
+      "confidence": 0.93,
+      "tags": [
+        "iron",
+        "supplement"
+      ]
+    },
+    {
+      "id": "nut-198",
+      "text": "Folic acid fortification of grains in the US (since 1998) significantly reduced neural tube defects.",
+      "confidence": 0.95,
+      "tags": [
+        "folate",
+        "fortification"
+      ]
+    },
+    {
+      "id": "nut-199",
+      "text": "Iodized salt has dramatically reduced iodine deficiency disorders worldwide.",
+      "confidence": 0.95,
+      "tags": [
+        "iodine",
+        "fortification"
+      ]
+    },
+    {
+      "id": "nut-200",
+      "text": "Vitamin D fortification of milk has been a public health measure since the 1930s in the US.",
+      "confidence": 0.93,
+      "tags": [
+        "vitamin-d",
+        "fortification"
+      ]
+    },
+    {
+      "id": "nut-201",
+      "text": "Coconut oil is ~90% saturated fat (mostly lauric acid) and has ~862 kcal per 100 g.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "coconut-oil"
+      ]
+    },
+    {
+      "id": "nut-202",
+      "text": "Cashews provide ~553 kcal per 100 g and contain 18 g protein per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "cashew"
+      ]
+    },
+    {
+      "id": "nut-203",
+      "text": "Pistachios provide ~560 kcal per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "pistachio"
+      ]
+    },
+    {
+      "id": "nut-204",
+      "text": "Brazil nuts are exceptionally rich in selenium (~1900 mcg per 100 g).",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "brazil-nut",
+        "selenium"
+      ]
+    },
+    {
+      "id": "nut-205",
+      "text": "Chia seeds provide ~486 kcal per 100 g and are high in omega-3 ALA and fiber.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "chia"
+      ]
+    },
+    {
+      "id": "nut-206",
+      "text": "Flaxseed is a source of ALA omega-3 and lignans; ground flax improves absorption.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "flaxseed"
+      ]
+    },
+    {
+      "id": "nut-207",
+      "text": "Greek yogurt typically has more protein and less lactose than regular yogurt.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "greek-yogurt"
+      ]
+    },
+    {
+      "id": "nut-208",
+      "text": "Cottage cheese provides ~98 kcal and ~11 g protein per 100 g.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "cottage-cheese"
+      ]
+    },
+    {
+      "id": "nut-209",
+      "text": "Sardines provide ~208 kcal per 100 g and are high in calcium (when bones included), vitamin D, and omega-3.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "sardines"
+      ]
+    },
+    {
+      "id": "nut-210",
+      "text": "Liver (beef) is exceptionally rich in vitamin A, B12, iron, and folate.",
+      "confidence": 0.93,
+      "tags": [
+        "food",
+        "liver"
+      ]
+    },
+    {
+      "id": "nut-211",
+      "text": "Edamame (cooked) provide ~121 kcal and ~12 g protein per 100 g.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "edamame"
+      ]
+    },
+    {
+      "id": "nut-212",
+      "text": "Kale provides ~49 kcal per 100 g and is rich in vitamins A, C, and K.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "kale"
+      ]
+    },
+    {
+      "id": "nut-213",
+      "text": "Brussels sprouts provide ~43 kcal per 100 g and contain glucosinolates with potential cancer-protective effects.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "brussels-sprouts"
+      ]
+    },
+    {
+      "id": "nut-214",
+      "text": "Beetroot provides ~43 kcal per 100 g and is a source of dietary nitrates.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "beetroot"
+      ]
+    },
+    {
+      "id": "nut-215",
+      "text": "Mushrooms provide ~22 kcal per 100 g and can produce vitamin D when exposed to UV light.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "mushroom"
+      ]
+    },
+    {
+      "id": "nut-216",
+      "text": "Garlic contains allicin, formed when crushed, with potential cardiovascular benefits.",
+      "confidence": 0.92,
+      "tags": [
+        "food",
+        "garlic"
+      ]
+    },
+    {
+      "id": "nut-217",
+      "text": "Green tea contains catechins (e.g., EGCG) with antioxidant properties.",
+      "confidence": 0.93,
+      "tags": [
+        "beverage",
+        "green-tea"
+      ]
+    },
+    {
+      "id": "nut-218",
+      "text": "Coffee provides caffeine and chlorenogenic acids; moderate intake is associated with reduced risk of type 2 diabetes and cardiovascular disease.",
+      "confidence": 0.92,
+      "tags": [
+        "beverage",
+        "coffee"
+      ]
+    },
+    {
+      "id": "nut-219",
+      "text": "Choline is essential for membrane synthesis and acetylcholine production; AI 425-550 mg/day.",
+      "confidence": 0.94,
+      "tags": [
+        "nutrient",
+        "choline"
+      ]
+    },
+    {
+      "id": "nut-220",
+      "text": "Egg yolks are one of the richest dietary sources of choline.",
+      "confidence": 0.94,
+      "tags": [
+        "food",
+        "egg",
+        "choline"
+      ]
+    },
+    {
+      "id": "nut-221",
+      "text": "Lysine is the limiting amino acid in cereals; legumes are good sources.",
+      "confidence": 0.94,
+      "tags": [
+        "amino-acid",
+        "lysine"
+      ]
+    },
+    {
+      "id": "nut-222",
+      "text": "Methionine is the limiting amino acid in legumes; cereals are good sources.",
+      "confidence": 0.94,
+      "tags": [
+        "amino-acid",
+        "methionine"
+      ]
+    },
+    {
+      "id": "nut-223",
+      "text": "Branched-chain amino acids (BCAAs: leucine, isoleucine, valine) are popular among athletes; whole protein sources are equally effective.",
+      "confidence": 0.92,
+      "tags": [
+        "amino-acid",
+        "bcaa"
+      ]
+    },
+    {
+      "id": "nut-224",
+      "text": "Glutamine is the most abundant amino acid in plasma and is conditionally essential during stress.",
+      "confidence": 0.92,
+      "tags": [
+        "amino-acid",
+        "glutamine"
+      ]
+    },
+    {
+      "id": "nut-225",
+      "text": "Taurine is found in animal tissues and is conditionally essential in infants.",
+      "confidence": 0.91,
+      "tags": [
+        "amino-acid",
+        "taurine"
+      ]
+    },
+    {
+      "id": "nut-226",
+      "text": "Creatine supplementation (3-5 g/day) improves performance in short, high-intensity exercise.",
+      "confidence": 0.93,
+      "tags": [
+        "supplement",
+        "creatine"
+      ]
+    },
+    {
+      "id": "nut-227",
+      "text": "Glycemic load = glycemic index x carbohydrate amount per serving / 100; integrates quality and quantity.",
+      "confidence": 0.94,
+      "tags": [
+        "carbohydrate",
+        "glycemic-load"
+      ]
+    },
+    {
+      "id": "nut-228",
+      "text": "Resistant starch is a type of fiber that resists digestion and feeds gut bacteria.",
+      "confidence": 0.93,
+      "tags": [
+        "fiber",
+        "resistant-starch"
+      ]
+    },
+    {
+      "id": "nut-229",
+      "text": "Soluble fiber (e.g., oats, beans, psyllium) helps lower LDL cholesterol.",
+      "confidence": 0.94,
+      "tags": [
+        "fiber",
+        "soluble"
+      ]
+    },
+    {
+      "id": "nut-230",
+      "text": "Insoluble fiber (e.g., wheat bran, vegetables) adds bulk to stool and promotes regularity.",
+      "confidence": 0.94,
+      "tags": [
+        "fiber",
+        "insoluble"
+      ]
+    },
+    {
+      "id": "nut-231",
+      "text": "Inulin and FOS (fructooligosaccharides) are prebiotic fibers found in chicory root, onions, and garlic.",
+      "confidence": 0.92,
+      "tags": [
+        "fiber",
+        "prebiotic"
+      ]
+    },
+    {
+      "id": "nut-232",
+      "text": "AHA recommends limiting added sugar to <25 g/day for women and <36 g/day for men.",
+      "confidence": 0.93,
+      "tags": [
+        "sugar",
+        "aha"
+      ]
+    },
+    {
+      "id": "nut-233",
+      "text": "WHO sodium recommendation is <2000 mg/day (~5 g salt) for adults.",
+      "confidence": 0.94,
+      "tags": [
+        "sodium",
+        "who"
+      ]
+    },
+    {
+      "id": "nut-234",
+      "text": "Whole grains are associated with reduced risk of type 2 diabetes and cardiovascular disease.",
+      "confidence": 0.95,
+      "tags": [
+        "grain",
+        "health"
+      ]
+    },
+    {
+      "id": "nut-235",
+      "text": "Adequate hydration generally results in pale yellow urine.",
+      "confidence": 0.93,
+      "tags": [
+        "hydration"
+      ]
+    },
+    {
+      "id": "nut-236",
+      "text": "Sports drinks are useful for endurance exercise >60 minutes; water is sufficient for shorter sessions.",
+      "confidence": 0.92,
+      "tags": [
+        "sports",
+        "hydration"
+      ]
+    },
+    {
+      "id": "nut-237",
+      "text": "Electrolyte replacement (sodium ~500-700 mg/L, plus carbohydrates) supports prolonged exertion.",
+      "confidence": 0.91,
+      "tags": [
+        "sports",
+        "electrolyte"
+      ]
+    },
+    {
+      "id": "nut-238",
+      "text": "Carbohydrate loading (~10 g/kg/day) for 1-3 days before endurance events maximizes muscle glycogen.",
+      "confidence": 0.91,
+      "tags": [
+        "sports",
+        "carb-loading"
+      ]
+    },
+    {
+      "id": "nut-239",
+      "text": "Post-exercise recovery is supported by carbohydrate plus protein within ~30-60 minutes.",
+      "confidence": 0.91,
+      "tags": [
+        "sports",
+        "recovery"
+      ]
+    },
+    {
+      "id": "nut-240",
+      "text": "Vitamin A toxicity (hypervitaminosis A) can occur from excessive supplementation, causing liver damage and birth defects.",
+      "confidence": 0.94,
+      "tags": [
+        "vitamin",
+        "a",
+        "toxicity"
+      ]
+    },
+    {
+      "id": "nut-241",
+      "text": "Vitamin D toxicity causes hypercalcemia and is rare without supplementation.",
+      "confidence": 0.94,
+      "tags": [
+        "vitamin",
+        "d",
+        "toxicity"
+      ]
+    },
+    {
+      "id": "nut-242",
+      "text": "Vitamin B6 toxicity from chronic high-dose supplementation can cause sensory neuropathy.",
+      "confidence": 0.92,
+      "tags": [
+        "vitamin",
+        "b6",
+        "toxicity"
+      ]
+    },
+    {
+      "id": "nut-243",
+      "text": "Iron toxicity can cause GI symptoms acutely and organ damage chronically (hemochromatosis).",
+      "confidence": 0.93,
+      "tags": [
+        "mineral",
+        "iron",
+        "toxicity"
+      ]
+    },
+    {
+      "id": "nut-244",
+      "text": "Selenium toxicity (selenosis) presents with hair/nail loss and GI symptoms.",
+      "confidence": 0.91,
+      "tags": [
+        "mineral",
+        "selenium",
+        "toxicity"
+      ]
+    },
+    {
+      "id": "nut-245",
+      "text": "Zinc supplementation can cause copper deficiency at high doses.",
+      "confidence": 0.92,
+      "tags": [
+        "mineral",
+        "zinc",
+        "interaction"
+      ]
+    },
+    {
+      "id": "nut-246",
+      "text": "Bariatric surgery (e.g., Roux-en-Y, sleeve gastrectomy) is recommended for BMI >=40 or BMI >=35 with comorbidities.",
+      "confidence": 0.93,
+      "tags": [
+        "weight",
+        "bariatric"
+      ]
+    },
+    {
+      "id": "nut-247",
+      "text": "After bariatric surgery, lifelong vitamin and mineral supplementation is required.",
+      "confidence": 0.94,
+      "tags": [
+        "weight",
+        "bariatric",
+        "supplement"
+      ]
+    },
+    {
+      "id": "nut-248",
+      "text": "Body composition (lean mass vs fat mass) better reflects health than BMI alone.",
+      "confidence": 0.93,
+      "tags": [
+        "body-composition"
+      ]
+    },
+    {
+      "id": "nut-249",
+      "text": "Visceral adiposity is more strongly associated with metabolic disease than subcutaneous fat.",
+      "confidence": 0.93,
+      "tags": [
+        "obesity",
+        "visceral"
+      ]
+    },
+    {
+      "id": "nut-250",
+      "text": "Healthy eating patterns are more important than focusing on individual nutrients.",
+      "confidence": 0.94,
+      "tags": [
+        "diet",
+        "pattern"
+      ]
+    }
+  ]
+}

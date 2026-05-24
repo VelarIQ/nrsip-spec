@@ -1,0 +1,1367 @@
+{
+  "domain": "mental_health_resources",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "mhr-001",
+      "text": "988 Suicide and Crisis Lifeline (call/text 988) is the US national crisis hotline available 24/7, replacing the prior 1-800-273-TALK number in July 2022.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-002",
+      "text": "Crisis Text Line in the US: text HOME to 741741 for free 24/7 support from trained crisis counselors.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-003",
+      "text": "Veterans Crisis Line: dial 988 then press 1, or text 838255, available 24/7 for US veterans, service members, and families.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-004",
+      "text": "Trevor Project: 1-866-488-7386 or text START to 678-678 for LGBTQ+ youth crisis support 24/7.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-005",
+      "text": "Trans Lifeline: 1-877-565-8860 (US) and 1-877-330-6366 (Canada) staffed by trans-identified peers.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-006",
+      "text": "SAMHSA National Helpline: 1-800-662-HELP (4357) for substance use and mental health treatment referrals, free, 24/7.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-007",
+      "text": "RAINN National Sexual Assault Hotline: 1-800-656-HOPE (4673) for confidential support 24/7.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-008",
+      "text": "National Domestic Violence Hotline: 1-800-799-SAFE (7233) or text START to 88788, 24/7 confidential support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-009",
+      "text": "Postpartum Support International HelpLine: 1-800-944-4773 (text 'help' for English to 800-944-4773).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-010",
+      "text": "NAMI HelpLine (National Alliance on Mental Illness): 1-800-950-NAMI (6264) Monday-Friday for information/referrals.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-011",
+      "text": "Samaritans UK: 116 123 (free, 24/7) for anyone in emotional distress.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-012",
+      "text": "Lifeline Australia: 13 11 14 (24/7 crisis support) plus text 0477 13 11 14.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-013",
+      "text": "Beyond Blue (Australia): 1300 22 4636 for depression, anxiety support 24/7.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-014",
+      "text": "Kids Help Phone (Canada): 1-800-668-6868 or text CONNECT to 686868 for youth.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-015",
+      "text": "9-8-8 Suicide Crisis Helpline (Canada) available since November 2023, 24/7 by call or text.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-016",
+      "text": "Telefono Amico (Italy): 02 2327 2327 for emotional support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-017",
+      "text": "Telefonseelsorge (Germany): 0800 111 0 111 or 0800 111 0 222 free 24/7.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-018",
+      "text": "NHS 111 (UK) for non-emergency medical guidance including mental health.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-019",
+      "text": "SOS Amitié (France): 09 72 39 40 50 for emotional support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-020",
+      "text": "Telefono de la Esperanza (Spain): 717 003 717.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-021",
+      "text": "Lifeline International maintains directory of crisis lines globally; befrienders.org lists international helplines.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-022",
+      "text": "Mental Health Innovation Network (WHO mhGAP) provides resources for low-resource settings.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-023",
+      "text": "iCall (India): 9152987821 for psychosocial counseling Monday-Saturday.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-024",
+      "text": "Befrienders Worldwide network operates emotional support helplines in 32 countries.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-025",
+      "text": "TELL Lifeline (Japan): 03-5774-0992 for English-language support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-026",
+      "text": "Asian Mental Health Collective offers therapist directory for Asian community in US/Canada.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-027",
+      "text": "Therapy for Black Girls and Therapy for Black Men provide culturally informed therapist directories.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-028",
+      "text": "Open Counseling and Inclusive Therapists are searchable directories matching providers to identities.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-029",
+      "text": "988lifeline.org and crisistextline.org provide additional online resources.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-030",
+      "text": "Veterans Affairs Mobile Crisis Outreach available in many regions through VA system.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-031",
+      "text": "Self-care includes physical (sleep, nutrition, movement), emotional (regulation, expression), social (connection), spiritual, intellectual, occupational, and financial dimensions.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep",
+        "self-care"
+      ]
+    },
+    {
+      "id": "mhr-032",
+      "text": "Sleep is foundational to mental health; aim for 7-9 hours nightly with consistent schedule.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-033",
+      "text": "Regular physical activity (150 min moderate weekly per WHO) reduces depression and anxiety symptoms.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-034",
+      "text": "Nutrition including Mediterranean-style diet correlates with reduced depression risk.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-035",
+      "text": "Hydration affects mood and cognition; aim for adequate fluid intake throughout the day.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-036",
+      "text": "Limit alcohol and other substances which can worsen anxiety and depression over time.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-037",
+      "text": "Caffeine reduction (especially after midday) may improve sleep and reduce anxiety.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-038",
+      "text": "Sunlight exposure supports circadian rhythm and vitamin D; morning light especially beneficial.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-039",
+      "text": "Time in nature reduces stress, lowers cortisol, improves mood (forest bathing studies).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-040",
+      "text": "Social connection is among the strongest predictors of mental health and longevity.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-041",
+      "text": "Solitude in moderation supports reflection and recovery; isolation differs from solitude.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-042",
+      "text": "Mindfulness practice (5-20 min daily) reduces stress and improves emotional regulation.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-043",
+      "text": "Gratitude journaling (3 things daily) shows small-to-moderate well-being benefits.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-044",
+      "text": "Acts of kindness benefit both giver and receiver psychological well-being.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-045",
+      "text": "Boundaries protect well-being by clarifying limits in relationships and commitments.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-046",
+      "text": "Saying no to non-essential requests preserves capacity for what matters most.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-047",
+      "text": "Limiting news and social media reduces anxiety, especially during crises.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-048",
+      "text": "Hobbies and play support flow experiences and identity beyond work roles.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-049",
+      "text": "Pet companionship supports mental health for many; not for everyone given responsibility.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-050",
+      "text": "Creative expression (art, music, writing) supports emotional processing.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-051",
+      "text": "Spiritual or contemplative practice supports meaning-making for many people.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-052",
+      "text": "Sleep hygiene principle: maintain consistent sleep and wake times even on weekends.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-053",
+      "text": "Sleep hygiene principle: bedroom should be cool (65-68°F), dark, and quiet.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-054",
+      "text": "Sleep hygiene principle: use bed only for sleep and intimacy to strengthen mental association.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-055",
+      "text": "Sleep hygiene principle: avoid screens 1 hour before bed due to blue light and stimulation.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-056",
+      "text": "Sleep hygiene principle: avoid caffeine after midday given its 5-7 hour half-life.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-057",
+      "text": "Sleep hygiene principle: avoid alcohol within 3 hours of bed; it disrupts REM sleep.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-058",
+      "text": "Sleep hygiene principle: avoid large meals within 2-3 hours of bed.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-059",
+      "text": "Sleep hygiene principle: regular daytime exercise improves sleep but avoid intense exercise close to bed.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-060",
+      "text": "Sleep hygiene principle: limit naps to 20-30 minutes and avoid late afternoon.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-061",
+      "text": "Sleep hygiene principle: develop wind-down routine 30-60 minutes before bed.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-062",
+      "text": "Sleep hygiene principle: get out of bed if unable to sleep within 20 minutes; return when sleepy.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-063",
+      "text": "Sleep hygiene principle: morning sunlight exposure helps anchor circadian rhythm.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-064",
+      "text": "CBT-I (Cognitive Behavioral Therapy for Insomnia) is first-line treatment for chronic insomnia; superior to medications long-term.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-065",
+      "text": "Diaphragmatic (belly) breathing activates parasympathetic system reducing acute stress.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-066",
+      "text": "Box breathing (4-4-4-4 cycle) is a simple grounding technique used in military and clinical settings.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-067",
+      "text": "Progressive muscle relaxation tenses and releases muscle groups sequentially to reduce tension.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-068",
+      "text": "Body scan meditation systematically attends to body regions cultivating present-moment awareness.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-069",
+      "text": "5-4-3-2-1 grounding technique uses senses (5 see, 4 touch, 3 hear, 2 smell, 1 taste) to anchor in present.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-070",
+      "text": "Cold water on face or hands triggers dive reflex providing acute parasympathetic relief.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-071",
+      "text": "Brief intense exercise (e.g., jumping jacks) can metabolize stress hormones.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-072",
+      "text": "Vagal stimulation via humming, singing, or gargling may calm the nervous system.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-073",
+      "text": "Time outdoors, especially in nature, reduces cortisol and improves mood.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-074",
+      "text": "Social support seeking is generally adaptive coping; isolation worsens stress effects.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-075",
+      "text": "Cognitive reappraisal (reframing situations) reduces stress impact more than suppression.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-076",
+      "text": "Problem-focused coping (changing situation) preferred when stressor is controllable.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-077",
+      "text": "Emotion-focused coping (managing distress) preferred when stressor is uncontrollable.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-078",
+      "text": "Time management and planning reduce stress from feeling overwhelmed.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-079",
+      "text": "Saying no to non-essential commitments preserves capacity for important demands.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-080",
+      "text": "Mindfulness-based stress reduction (MBSR) is 8-week program with strong evidence for stress, pain, anxiety.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-081",
+      "text": "Yoga reduces stress markers and improves mood with effects comparable to other exercise.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stress-management"
+      ]
+    },
+    {
+      "id": "mhr-082",
+      "text": "Seek immediate help (911, 988, ER) for active suicidal intent with plan, severe self-harm, or danger to others.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-083",
+      "text": "Seek urgent help within days for new psychotic symptoms (hallucinations, delusions, severe disorganization).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-084",
+      "text": "Seek help for new depression or anxiety symptoms persisting more than 2 weeks affecting functioning.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-085",
+      "text": "Seek help for substance use causing problems or escalating despite efforts to cut down.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-086",
+      "text": "Seek help if functioning at work, school, or relationships is significantly impaired.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-087",
+      "text": "Seek help for sleep disturbance affecting daytime functioning persisting more than a month.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "mhr-088",
+      "text": "Seek help for trauma symptoms (flashbacks, hyperarousal, avoidance) lasting more than a month.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-089",
+      "text": "Seek help for eating patterns dominating thinking, restricted intake, or purging behaviors.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-090",
+      "text": "Seek help for relationship violence including controlling, isolating, or abusive patterns.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-091",
+      "text": "Seek help if family or friends express significant concern about your mental health.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-092",
+      "text": "Annual depression screening is recommended for adults by USPSTF; PHQ-2 and PHQ-9 are common tools.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-093",
+      "text": "Annual anxiety screening for adults is recommended by USPSTF (2023) using GAD-7 or similar.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-094",
+      "text": "Postpartum depression screening at well-child visits is recommended (EPDS, PHQ-9).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-095",
+      "text": "Adolescents should be screened for depression starting at age 12 per AAP and USPSTF.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-096",
+      "text": "Psychiatrist: medical doctor (MD/DO) trained to diagnose mental disorders and prescribe medications.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-097",
+      "text": "Psychologist (clinical/counseling): doctoral-level (PhD/PsyD) trained in assessment and psychotherapy; cannot prescribe in most US states (some exceptions: NM, LA, IL, IA, ID, CO).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-098",
+      "text": "Licensed Clinical Social Worker (LCSW/LICSW): master's-level (MSW) trained in psychotherapy and case management with biopsychosocial framework.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-099",
+      "text": "Licensed Professional Counselor (LPC/LMHC): master's-level trained in counseling and psychotherapy.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-100",
+      "text": "Licensed Marriage and Family Therapist (LMFT): master's-level specializing in relational and family systems therapy.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-101",
+      "text": "Psychiatric Nurse Practitioner (PMHNP): advanced practice nurse who can diagnose and prescribe in many states.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-102",
+      "text": "Physician Assistant (PA): can prescribe under physician supervision; some specialize in psychiatry.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-103",
+      "text": "Primary care providers can manage many mental health conditions including depression, anxiety, ADHD with referral when complex.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-104",
+      "text": "Peer support specialists: people with lived mental health experience providing recovery-oriented support, often state-certified.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-105",
+      "text": "Psychoanalyst: typically MD/PhD with additional analytic training; conducts long-term intensive analysis.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-106",
+      "text": "Pastoral counselor: clergy trained in counseling integrating spiritual perspective.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-107",
+      "text": "Recovery coach: peer-based support specifically for substance use recovery.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-108",
+      "text": "Differences in scope of practice, credentials, training, and prescribing authority should guide choice.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-109",
+      "text": "US Mental Health Parity and Addiction Equity Act (2008) requires insurance to cover mental health/SUD at parity with medical/surgical.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "access"
+      ]
+    },
+    {
+      "id": "mhr-110",
+      "text": "Affordable Care Act (2010) required mental health and substance use to be essential health benefits in most plans.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-111",
+      "text": "In-network vs out-of-network: in-network typically lower cost but limited to plan's contracted providers.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-112",
+      "text": "Sliding scale fees offered by some providers and clinics based on income.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-113",
+      "text": "Federally Qualified Health Centers (FQHC) provide care on sliding scale regardless of insurance.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "access"
+      ]
+    },
+    {
+      "id": "mhr-114",
+      "text": "Community Mental Health Centers serve low-income individuals often with sliding fees.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-115",
+      "text": "Open Path Collective: nonprofit network offering reduced-fee psychotherapy ($30-80/session) after one-time membership.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-116",
+      "text": "Therapist directories: Psychology Today, Inclusive Therapists, OpenCounseling, GoodTherapy, NAMI provider lookup.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "provider"
+      ]
+    },
+    {
+      "id": "mhr-117",
+      "text": "EAP (Employee Assistance Programs) offer free short-term counseling through employers.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-118",
+      "text": "Telehealth options expanded after COVID-19; many states still allow video/phone visits with insurance coverage.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "access"
+      ]
+    },
+    {
+      "id": "mhr-119",
+      "text": "Medicare covers psychiatric care including therapy; Part B covers outpatient mental health.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "access"
+      ]
+    },
+    {
+      "id": "mhr-120",
+      "text": "Medicaid mental health benefits vary by state; expanded under ACA in many states.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "access"
+      ]
+    },
+    {
+      "id": "mhr-121",
+      "text": "VA mental health services available to enrolled veterans, including specialized PTSD and MST programs.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-122",
+      "text": "TRICARE covers mental health for active duty, National Guard/Reserve, retirees, and families.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-123",
+      "text": "Indian Health Service (IHS) provides mental health services to American Indians and Alaska Natives.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-124",
+      "text": "Look for licensure verification through state licensing boards before starting with new provider.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-125",
+      "text": "Mental health conditions are common: ~1 in 5 US adults experience mental illness in any given year.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-126",
+      "text": "Mental illness is medical condition like other chronic illnesses; not weakness or personal failing.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-127",
+      "text": "Person-first language ('person with schizophrenia' not 'schizophrenic') reduces stigma.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-128",
+      "text": "Identity-first language is preferred by some communities (e.g., autistic person); follow individual preferences.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-129",
+      "text": "Public sharing of recovery stories reduces stigma and helps others recognize need for help.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-130",
+      "text": "Mental Health First Aid training teaches lay people to recognize and respond to mental health crises.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-131",
+      "text": "Workplace mental health initiatives reduce stigma and improve productivity.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-132",
+      "text": "Anti-stigma campaigns include Time to Change (UK), Bell Let's Talk (Canada), See Change (Ireland).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-133",
+      "text": "Avoid stigmatizing language: 'committed suicide' (now 'died by suicide'), 'addict' (now 'person with substance use disorder').",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-134",
+      "text": "Recovery is possible: most people with mental illness recover or significantly improve with treatment.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-135",
+      "text": "Family education and support reduce stigma and improve outcomes; NAMI Family-to-Family is evidence-based.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-136",
+      "text": "Children of parents with mental illness benefit from age-appropriate explanations and support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-137",
+      "text": "Cultural and religious frameworks for mental health vary; competent care respects cultural context.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-138",
+      "text": "Internalized stigma (self-stigma) impairs help-seeking and recovery; counter via education, peer support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-139",
+      "text": "Structural stigma in policies (insurance, housing, employment) requires advocacy beyond individual change.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "access",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-140",
+      "text": "MentalHealth.gov is US federal portal for mental health information, resources, and crisis support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-141",
+      "text": "NIMH (National Institute of Mental Health) provides research-based information at nimh.nih.gov.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-142",
+      "text": "WHO Mental Health resources at who.int/mental_health offer global information.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-143",
+      "text": "NAMI (National Alliance on Mental Illness) at nami.org offers education, support groups, advocacy.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-144",
+      "text": "MHA (Mental Health America) at mhanational.org offers screening tools and resources.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-145",
+      "text": "Psychology Today has searchable provider directory and educational articles.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-146",
+      "text": "DBSA (Depression and Bipolar Support Alliance) provides peer support and education.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-147",
+      "text": "ADAA (Anxiety and Depression Association of America) offers resources for anxiety, OCD, PTSD, depression.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-148",
+      "text": "OCD Foundation (iocdf.org) provides resources and provider directory specific to OCD.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-149",
+      "text": "Schizophrenia and Related Disorders Alliance of America (SARDAA) provides peer support.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-150",
+      "text": "International OCD Foundation has annual conference and resource library.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-151",
+      "text": "Postpartum Support International (postpartum.net) supports perinatal mental health globally.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "resources"
+      ]
+    },
+    {
+      "id": "mhr-152",
+      "text": "Active Minds focuses on young adult mental health and college campuses.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-153",
+      "text": "JED Foundation supports emotional health and suicide prevention for teens and young adults.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-154",
+      "text": "Headspace and Calm are popular meditation apps with mental health content.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-155",
+      "text": "Insight Timer offers free meditation library.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-156",
+      "text": "MoodGYM and Beating the Blues are evidence-based online CBT programs.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    },
+    {
+      "id": "mhr-157",
+      "text": "Woebot and Wysa are AI-based chatbots offering CBT-informed support (not crisis services).",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "crisis"
+      ]
+    },
+    {
+      "id": "mhr-158",
+      "text": "Bring Change to Mind is anti-stigma organization founded by Glenn Close.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health",
+        "stigma"
+      ]
+    },
+    {
+      "id": "mhr-159",
+      "text": "Active Listening principles: full attention, suspend judgment, paraphrase, ask open questions, reflect feelings.",
+      "confidence": 0.95,
+      "tags": [
+        "mental-health"
+      ]
+    }
+  ]
+}

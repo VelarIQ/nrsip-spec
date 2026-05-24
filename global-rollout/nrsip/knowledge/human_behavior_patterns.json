@@ -1,0 +1,2561 @@
+{
+  "domain": "human_behavior_patterns",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "hbp-001",
+      "text": "Habits form via cue-routine-reward loop (Charles Duhigg, 'The Power of Habit') with consistent cues triggering automatic responses.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-002",
+      "text": "Atomic Habits framework (James Clear): make it obvious, attractive, easy, satisfying to build habits; invert to break.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-003",
+      "text": "Habit stacking: linking new habit to existing habit ('after I [current habit], I will [new habit]').",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-004",
+      "text": "Two-minute rule: scale new habits down to under two minutes to overcome activation energy.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-005",
+      "text": "Implementation intentions (Gollwitzer): 'when X happens, I will do Y' format improves habit follow-through.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-006",
+      "text": "Habit formation duration estimate of 21 days is myth; research (Lally) shows median 66 days with wide variation (18-254).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-007",
+      "text": "Environment design supports habits more than willpower; remove friction for desired behaviors.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-008",
+      "text": "Cue saliency: prominent cues (visible water bottle) increase probability of associated behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-009",
+      "text": "Identity-based habit change ('I am a runner') outperforms outcome-based ('I want to run a marathon').",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-010",
+      "text": "Streak tracking provides visible reward and increases consistency.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-011",
+      "text": "Missing one day rarely undermines habit; two consecutive misses risk relapse.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-012",
+      "text": "Habit reversal training treats body-focused repetitive behaviors and tics.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-013",
+      "text": "Operant conditioning principles underlie habit formation: reinforcement strengthens behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-014",
+      "text": "Reward must follow behavior closely (within seconds) for strongest learning.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-015",
+      "text": "Variable reinforcement creates more persistent behavior than continuous reinforcement (gambling exploits this).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-016",
+      "text": "Bad habits often serve a function (stress relief, social belonging) that must be addressed for change.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-017",
+      "text": "Replacement strategy: substitute desired behavior for unwanted habit triggered by same cue.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-018",
+      "text": "Self-monitoring (tracking) increases awareness and supports change without other intervention.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-019",
+      "text": "Public commitment increases follow-through via social accountability.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-020",
+      "text": "Buddy systems and accountability partners improve habit formation success.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-021",
+      "text": "Procrastination is voluntary delay of intended action despite expected negative consequences.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-022",
+      "text": "Procrastination correlates with anxiety, perfectionism, low self-efficacy, and impulsivity.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-023",
+      "text": "Avoidance procrastination delays unpleasant tasks via distraction or other activities.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-024",
+      "text": "Arousal procrastination delays for thrill of last-minute deadline.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-025",
+      "text": "Decisional procrastination delays choosing between options.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-026",
+      "text": "Procrastination is emotion-regulation problem, not time management problem (Tice & Bratslavsky).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-027",
+      "text": "Negative emotions (boredom, frustration, anxiety) about task drive avoidance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-028",
+      "text": "Self-compassion reduces procrastination more than self-criticism.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-029",
+      "text": "Implementation intentions reduce procrastination by automating start.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-030",
+      "text": "Time-blocking and Pomodoro Technique (25-min focus + 5-min break) structure work.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-031",
+      "text": "Eat the frog (Mark Twain): tackle hardest task first to leverage morning willpower.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-032",
+      "text": "Five-minute rule: commit to just 5 minutes; momentum often carries through.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-033",
+      "text": "Task decomposition: break large tasks into smaller, less aversive steps.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-034",
+      "text": "Reward-bundling pairs aversive task with pleasant reward.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-035",
+      "text": "Temptation bundling: only do enjoyable activity while doing necessary one.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-036",
+      "text": "Deadline structure (especially external) reduces procrastination.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-037",
+      "text": "Future self-continuity: feeling connected to future self reduces procrastination.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-038",
+      "text": "Episodic future thinking: vividly imagining future improves present discipline.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-039",
+      "text": "Pre-commitment devices (e.g., Beeminder, StickK) leverage loss aversion against procrastination.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-040",
+      "text": "Procrastination predicts lower well-being and physical health long-term.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "procrastination"
+      ]
+    },
+    {
+      "id": "hbp-041",
+      "text": "Dual-process theory (Kahneman): System 1 (fast, automatic, emotional) and System 2 (slow, deliberate, logical).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-042",
+      "text": "System 1 dominates most decisions; System 2 engages when System 1 is uncertain or task is complex.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-043",
+      "text": "Heuristics (mental shortcuts) include availability, representativeness, anchoring, affect.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-044",
+      "text": "Bounded rationality (Simon): people satisfice rather than optimize given cognitive limits.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-045",
+      "text": "Recognition heuristic: choose the recognized option when one is unfamiliar.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-046",
+      "text": "Take-the-best heuristic: decide based on most discriminating cue.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-047",
+      "text": "Tally heuristic: count positive cues for each option, choose highest.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-048",
+      "text": "Fast-and-frugal heuristics (Gigerenzer) often perform comparably to complex algorithms.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-049",
+      "text": "Maximizing vs satisficing (Schwartz): maximizers seek best, satisficers settle for good enough; maximizers report less satisfaction.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-050",
+      "text": "Choice overload reduces decision quality and satisfaction (Iyengar jam study, replications mixed).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-051",
+      "text": "Decision fatigue: judgment quality declines with successive decisions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-052",
+      "text": "Pre-commitment to decision criteria reduces decision fatigue and bias.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-053",
+      "text": "Pros and cons lists are limited but help externalize trade-offs.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-054",
+      "text": "Decision matrices weight criteria for systematic comparison.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-055",
+      "text": "Expected value calculations require accurate probability and utility estimates.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-056",
+      "text": "Prospect theory (Kahneman & Tversky): people evaluate outcomes relative to reference point with loss aversion.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-057",
+      "text": "Mental accounting (Thaler): treating money differently based on subjective categories.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-058",
+      "text": "Sunk cost fallacy: continuing investment because of past costs rather than future expected value.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-059",
+      "text": "Regret aversion: avoiding decisions that could lead to anticipated regret.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-060",
+      "text": "Action-inaction asymmetry: regret stronger for actions than equivalent inactions short-term, reverses long-term.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-061",
+      "text": "Cialdini's 6 principles of persuasion: reciprocity, commitment/consistency, social proof, authority, liking, scarcity.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion",
+        "social",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-062",
+      "text": "Cialdini added unity (shared identity) as 7th principle in 2016 book Pre-Suasion.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-063",
+      "text": "Reciprocity: people repay favors and concessions; small gifts elicit larger returns.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-064",
+      "text": "Commitment and consistency: small initial agreements lead to larger ones (foot-in-the-door).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-065",
+      "text": "Social proof: people follow what others (especially similar others) are doing.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-066",
+      "text": "Authority: titles, uniforms, expertise increase compliance with requests.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-067",
+      "text": "Liking: people comply more with those they like (similarity, attractiveness, compliments).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-068",
+      "text": "Scarcity: limited availability or time increases perceived value.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-069",
+      "text": "Unity: shared identity (family, ethnicity, group) increases influence.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-070",
+      "text": "ELM (Petty & Cacioppo) model: central route (effortful processing) vs peripheral route (cues) of persuasion.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-071",
+      "text": "Central route requires motivation and ability; produces durable attitude change.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-072",
+      "text": "Peripheral route uses cues (source attractiveness, message length); produces less durable change.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-073",
+      "text": "Inoculation theory: exposure to weak counterarguments builds resistance to stronger persuasion.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-074",
+      "text": "Sleeper effect: persuasion impact may increase over time as source-message link weakens.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-075",
+      "text": "Two-sided messages with refutation more persuasive for educated audiences.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-076",
+      "text": "One-sided messages effective for already-favorable audiences.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-077",
+      "text": "Fear appeals work when paired with efficacy information about how to act.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-078",
+      "text": "Narrative transportation: getting absorbed in story reduces counterarguing.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-079",
+      "text": "Identity-protective cognition: people resist information threatening group identity.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-080",
+      "text": "Effective persuasion considers audience values and pre-existing beliefs.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-081",
+      "text": "BATNA (Best Alternative To Negotiated Agreement): your fallback if negotiation fails (Fisher & Ury).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-082",
+      "text": "Strong BATNA increases negotiation power; weak BATNA encourages settlement.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-083",
+      "text": "ZOPA (Zone Of Possible Agreement): range between parties' reservation prices where deal possible.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-084",
+      "text": "Anchoring in negotiation: first offer often anchors subsequent counteroffers.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-085",
+      "text": "Aggressive first offers can backfire if seen as unreasonable.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-086",
+      "text": "Reframing: changing how issue is described to find new solutions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-087",
+      "text": "Interest-based negotiation: focus on underlying interests not positions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-088",
+      "text": "Positional bargaining (haggling) often leaves value on table; integrative bargaining seeks mutual gains.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-089",
+      "text": "Expanding the pie: identifying multiple issues with different priorities enables trades.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-090",
+      "text": "Logrolling: trading concessions on lower-priority issues for gains on higher-priority ones.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-091",
+      "text": "Reservation price: walk-away point; should be set before negotiation.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-092",
+      "text": "Aspiration price: ambitious target; influences anchoring.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-093",
+      "text": "Silence after offer can pressure other party to fill space with concessions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-094",
+      "text": "Time pressure typically favors party with stronger BATNA.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-095",
+      "text": "Coalition building can shift power in multiparty negotiations.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-096",
+      "text": "Cultural variation in negotiation: directness, time orientation, hierarchy differ across contexts.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-097",
+      "text": "Emotional intelligence improves negotiation outcomes via empathy and self-regulation.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-098",
+      "text": "Tactical empathy (Voss, Never Split the Difference): labeling and mirroring create rapport.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-099",
+      "text": "Calibrated questions (open-ended starting with how/what) shift problem-solving to other party.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-100",
+      "text": "Black swans: hidden information that transforms negotiation when uncovered.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-101",
+      "text": "Gottman's Four Horsemen of relationship apocalypse: criticism, contempt, defensiveness, stonewalling.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-102",
+      "text": "Antidotes to Four Horsemen: gentle startup (vs criticism), culture of appreciation (vs contempt), responsibility (vs defensiveness), self-soothing (vs stonewalling).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-103",
+      "text": "Gottman ratio: 5:1 positive to negative interactions predict relationship stability.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-104",
+      "text": "Bids for connection (Gottman): turn toward, turn away, turn against; turning toward predicts satisfaction.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-105",
+      "text": "Active listening: full attention, paraphrasing, asking open questions, reflecting feelings.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-106",
+      "text": "Nonviolent Communication (Marshall Rosenberg): observation, feeling, need, request format.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-107",
+      "text": "I-statements vs you-statements: 'I feel frustrated when meetings start late' vs 'You always make us late'.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-108",
+      "text": "Validation acknowledges feelings without requiring agreement: 'I can see why that would be upsetting'.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-109",
+      "text": "Empathic listening focuses on understanding rather than responding or fixing.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-110",
+      "text": "Mirroring repeats key words/phrases inviting elaboration.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-111",
+      "text": "Open-ended questions (how, what, tell me more) elicit deeper responses than yes/no.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-112",
+      "text": "Silence and pausing allow others space to think and speak.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-113",
+      "text": "Body language (eye contact, posture, nodding) signals attention.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-114",
+      "text": "Tone often communicates more than words; mismatched tone undermines verbal message.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-115",
+      "text": "Mehrabian 7-38-55 (words/tone/body) is widely misapplied; specific to feeling-laden communication, not all messages.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-116",
+      "text": "Mismatched verbal and nonverbal cues create perceived insincerity.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-117",
+      "text": "Microexpressions can leak suppressed emotions but training has limited reliability.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-118",
+      "text": "Curiosity over judgment opens conversation; assumptions close it.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-119",
+      "text": "Acknowledging perspective differences without forced agreement supports productive dialogue.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-120",
+      "text": "Constructive feedback: specific, behavior-focused, timely, balanced (not just praise sandwich).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-121",
+      "text": "Thomas-Kilmann Conflict Mode Instrument identifies five styles: competing, collaborating, compromising, avoiding, accommodating.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-122",
+      "text": "Competing: assertive and uncooperative; useful in emergencies and unpopular decisions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-123",
+      "text": "Collaborating: assertive and cooperative; seeks win-win, requires time and trust.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-124",
+      "text": "Compromising: moderate assertiveness and cooperation; quick mutual concessions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-125",
+      "text": "Avoiding: unassertive and uncooperative; useful for trivial issues or when emotions are high.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-126",
+      "text": "Accommodating: unassertive and cooperative; useful when issue matters more to other party.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-127",
+      "text": "Effective conflict resolution requires matching style to situation.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-128",
+      "text": "Win-win negotiation requires understanding interests behind positions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "hbp-129",
+      "text": "De-escalation techniques: lower voice, slow speech, acknowledge feelings.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-130",
+      "text": "Time-outs in conflict allow physiological calming (Gottman flooding research).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-131",
+      "text": "Mediation involves neutral third party facilitating resolution; non-binding.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-132",
+      "text": "Arbitration involves neutral third party making binding decision.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-133",
+      "text": "Restorative justice focuses on harm repair and relationship restoration vs punishment.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-134",
+      "text": "Conflict can be productive when surfacing real differences and addressing them.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-135",
+      "text": "Workplace conflict often reflects role/role expectations rather than personality.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-136",
+      "text": "Cultural variation in conflict: high-context (indirect, face-saving) vs low-context (direct).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-137",
+      "text": "Transformational leadership (Burns, Bass): inspiring vision, individualized consideration, intellectual stimulation, idealized influence.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-138",
+      "text": "Transactional leadership: contingent reward and management by exception; effective for routine tasks.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-139",
+      "text": "Servant leadership (Greenleaf): leader as servant to followers and mission.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-140",
+      "text": "Situational leadership (Hersey-Blanchard): leader style varies with follower readiness (directing, coaching, supporting, delegating).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-141",
+      "text": "Authentic leadership: self-awareness, transparency, ethical decision-making, balanced processing.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-142",
+      "text": "Charismatic leadership: vision articulation and emotional connection; can be positive or negative.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-143",
+      "text": "Path-goal theory (House): leader clarifies path to goals based on follower needs and environment.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-144",
+      "text": "Contingency theory (Fiedler): leadership effectiveness depends on match between style and situation.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-145",
+      "text": "Distributed leadership shares leadership functions across team members.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-146",
+      "text": "Adaptive leadership (Heifetz): mobilizing people to tackle adaptive challenges.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-147",
+      "text": "Level 5 leadership (Collins): combines personal humility with professional will.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-148",
+      "text": "Theory X (workers dislike work, need control) vs Theory Y (workers self-motivated) by McGregor.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-149",
+      "text": "Leadership trait theories revived with Big Five research linking extraversion, conscientiousness, openness to leadership emergence.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-150",
+      "text": "Servant leaders prioritize follower growth, well-being, and community.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-151",
+      "text": "Toxic leadership: abusive supervision, narcissism, Machiavellianism harm followers and organizations.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-152",
+      "text": "Followership matters: effective followers think independently and engage actively.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-153",
+      "text": "Psychological safety (Edmondson): team climate of belief that interpersonal risk-taking is safe; predicts team performance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-154",
+      "text": "Tuckman's stages of group development: forming, storming, norming, performing, adjourning.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-155",
+      "text": "Forming: members get acquainted, polite, dependent on leader.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-156",
+      "text": "Storming: conflict over goals, roles, processes emerges.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-157",
+      "text": "Norming: roles and norms established, cohesion develops.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-158",
+      "text": "Performing: team works effectively toward goals.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-159",
+      "text": "Adjourning: team disbands; rituals support transition.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-160",
+      "text": "Belbin team roles: Plant (creative), Resource Investigator, Coordinator, Shaper, Monitor Evaluator, Teamworker, Implementer, Completer Finisher, Specialist.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-161",
+      "text": "Effective teams typically include diverse roles, not just task-focused ones.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-162",
+      "text": "Five Dysfunctions of a Team (Lencioni): absence of trust, fear of conflict, lack of commitment, avoidance of accountability, inattention to results.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-163",
+      "text": "Team size matters: 5-9 members often optimal for many tasks (Bezos two-pizza rule).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-164",
+      "text": "Diversity in teams improves innovation and decision quality but requires inclusive practices.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-165",
+      "text": "Cognitive diversity (different perspectives) drives team performance more than demographic diversity alone.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-166",
+      "text": "Psychological safety predicts team learning and performance (Google Aristotle project).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-167",
+      "text": "Common information bias: groups discuss shared information more than unique information (Stasser).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-168",
+      "text": "Hidden profiles: groups often miss superior decisions when key information is unshared.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-169",
+      "text": "Process losses (coordination, motivation) reduce group performance below sum of individuals (Steiner).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-170",
+      "text": "Process gains (synergy, social facilitation, error correction) can exceed individual contributions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-171",
+      "text": "Brainstorming groups underperform individual brainstorming due to production blocking.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-172",
+      "text": "Brainwriting (silent generation) outperforms verbal brainstorming for idea quantity.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-173",
+      "text": "Devil's advocate role reduces groupthink by ensuring dissent.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-174",
+      "text": "After-action reviews (military origin) systematize learning from team performance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "team-dynamics"
+      ]
+    },
+    {
+      "id": "hbp-175",
+      "text": "Social identity theory (Tajfel & Turner): self-concept derives from group memberships motivating in-group favoritism.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-176",
+      "text": "Minimal group paradigm: trivial group assignment produces in-group favoritism.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-177",
+      "text": "Realistic conflict theory: competition for resources causes intergroup hostility.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "conflict"
+      ]
+    },
+    {
+      "id": "hbp-178",
+      "text": "Common in-group identity model: superordinate identity reduces intergroup bias.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-179",
+      "text": "Contact hypothesis (Allport): intergroup contact under conditions of equal status, common goals, cooperation, support reduces prejudice.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-180",
+      "text": "Ultimate attribution error: in-group success attributed to disposition, failure to situation; reverse for out-group.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-181",
+      "text": "Out-group homogeneity: perception of out-group members as more similar than in-group.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-182",
+      "text": "Linguistic intergroup bias: in-group positive behaviors described abstractly, negative concretely; reverse for out-group.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-183",
+      "text": "Stereotype content model: warmth and competence dimensions categorize stereotypes (admired, envied, paternalized, contemptuous).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-184",
+      "text": "Status games shape much human behavior across cultures (Will Storr, The Status Game).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-185",
+      "text": "Dominance hierarchy (force, intimidation) vs prestige hierarchy (skill, freely conferred respect).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-186",
+      "text": "Conspicuous consumption (Veblen) signals status through expensive purchases.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-187",
+      "text": "Counter-signaling: very high-status may dress down to signal not needing to signal.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-188",
+      "text": "Status threats produce defensive behaviors including aggression, withdrawal, scapegoating.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-189",
+      "text": "Hierarchy can improve coordination but excessive can suppress dissent and learning.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-190",
+      "text": "Status mobility predicts well-being more than absolute status; rigid hierarchies harm.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-191",
+      "text": "Reciprocity norm is universal across cultures with variation in form and timing.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-192",
+      "text": "Negative reciprocity (revenge) is also widespread; restorative practices break cycles.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-193",
+      "text": "Generalized reciprocity: helping without expectation of direct return; relies on group identification.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-194",
+      "text": "Direct reciprocity: tit-for-tat between specific individuals.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-195",
+      "text": "Indirect reciprocity: helping based on observed reputation of other.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-196",
+      "text": "Reputation systems support large-scale cooperation in markets and online platforms.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-197",
+      "text": "Gift economies establish status and obligation in many traditional cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-198",
+      "text": "Bread-breaking, sharing meals build trust and reciprocity across cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-199",
+      "text": "Ritual exchanges (e.g., kula, potlatch) circulate goods and signal status historically.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-200",
+      "text": "Reciprocity exploited in marketing (free samples), fundraising (free gift in mail).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-201",
+      "text": "Edward Hall: monochronic cultures (one task at a time, schedule-focused) vs polychronic (multiple tasks, relationship-focused).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-202",
+      "text": "Hall: high-context (implicit, relational) vs low-context (explicit, direct) communication cultures.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-203",
+      "text": "Hofstede dimensions: power distance, individualism-collectivism, masculinity-femininity, uncertainty avoidance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-204",
+      "text": "Hofstede later added long-term vs short-term orientation, indulgence vs restraint.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-205",
+      "text": "Power distance: extent to which less powerful members accept unequal distribution of power.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-206",
+      "text": "Individualism-collectivism: priority of individual goals vs group goals.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-207",
+      "text": "Masculinity-femininity (Hofstede): assertiveness/competition vs cooperation/quality of life values.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-208",
+      "text": "Uncertainty avoidance: discomfort with ambiguity and preference for structure.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-209",
+      "text": "Long-term orientation: pragmatism, perseverance, thrift vs short-term tradition, fulfillment.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-210",
+      "text": "Indulgence vs restraint: free gratification vs strict social norms.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-211",
+      "text": "GLOBE study extended Hofstede with additional dimensions and 9 cultural dimensions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-212",
+      "text": "Trompenaars dimensions include universalism vs particularism, neutral vs emotional, achieved vs ascribed status.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-213",
+      "text": "Cultural metaphors and idioms reveal underlying values (e.g., American 'Time is money').",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-214",
+      "text": "Cultural intelligence (CQ) enables effective cross-cultural functioning across contexts.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-215",
+      "text": "Acculturation strategies (Berry): integration, assimilation, separation, marginalization.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-216",
+      "text": "Sunk cost effect drives continued investment in losing endeavors across personal, business, military domains.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-217",
+      "text": "Norm violations elicit punishment even when costly (altruistic punishment) supporting cooperation.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-218",
+      "text": "Social exclusion (Cyberball studies) produces measurable distress and behavioral effects.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-219",
+      "text": "Helping behavior depends on bystander count, ambiguity, time pressure, and similarity to victim.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-220",
+      "text": "Diffusion of responsibility reduces individual help-giving in groups.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-221",
+      "text": "Pluralistic ignorance maintains norms when individuals privately disagree but publicly conform.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-222",
+      "text": "Conformity (Asch): ~37% conform to obviously wrong group judgments on perception tasks.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-223",
+      "text": "Obedience (Milgram): ~65% administered apparent fatal shocks under authority pressure.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-224",
+      "text": "Bystander intervention training increases willingness to act in emergencies.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-225",
+      "text": "Mob behavior: deindividuation in crowds reduces self-awareness and accountability.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-226",
+      "text": "Bystander effect can be reduced by direct address ('You in the red shirt, call 911').",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-227",
+      "text": "Helpers appraise: notice event, interpret as emergency, assume responsibility, decide how to help, act.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-228",
+      "text": "Self-fulfilling prophecies operate in classrooms, workplaces, relationships.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-229",
+      "text": "Stereotype threat depresses performance when negative stereotype made salient.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-230",
+      "text": "Imposter phenomenon: feeling like a fraud despite competence; common across high-achievers.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-231",
+      "text": "Imposter feelings are addressed by recognizing universality, talking openly, attributing success appropriately.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-232",
+      "text": "Comparison with peers (especially upward) on social media correlates with reduced well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-233",
+      "text": "Social comparison: upward (motivating or demoralizing), downward (self-enhancing or empathic).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-234",
+      "text": "Peer influence is strongest in adolescence and decreases with age.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-235",
+      "text": "Conformity is higher in collectivist cultures and for in-group members.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-236",
+      "text": "Anonymity reduces conformity and may increase deviant behavior (online disinhibition).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-237",
+      "text": "Online disinhibition effect (Suler): toxic and benign forms; anonymity, asynchronicity, lack of cues contribute.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-238",
+      "text": "Echo chambers and filter bubbles reinforce beliefs through selective exposure.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-239",
+      "text": "Algorithmic personalization can amplify polarization through engagement-driven recommendations.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-240",
+      "text": "Dunbar's number (~150) is suggested limit of stable social relationships based on neocortex ratio.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-241",
+      "text": "Weak ties (Granovetter) provide novel information; strong ties provide social support.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-242",
+      "text": "Six degrees of separation: most people connected by short chains of acquaintances (Milgram).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-243",
+      "text": "Network effects: value of network increases with users (Metcalfe's law roughly).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-244",
+      "text": "Power-law distributions in networks: few highly connected hubs, many sparsely connected.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-245",
+      "text": "Status anxiety (de Botton) drives much consumer behavior in modern societies.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "status"
+      ]
+    },
+    {
+      "id": "hbp-246",
+      "text": "Hedonic adaptation reduces emotional impact of positive and negative changes over time.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-247",
+      "text": "Comparison effects often dominate absolute level effects in well-being.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-248",
+      "text": "Loss aversion: losses feel about 2x as intense as equivalent gains psychologically.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-249",
+      "text": "Endowment effect: ownership increases valuation; people demand more to give up than to acquire.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-250",
+      "text": "Reciprocity in evolution: tit-for-tat strategy successful in iterated prisoner's dilemma (Axelrod).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-251",
+      "text": "Generosity in dictator game (sharing without strategic incentive) reveals fairness norms.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-252",
+      "text": "Ultimatum game: low offers often rejected even at personal cost (fairness over wealth).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-253",
+      "text": "Trust game: trust and reciprocity emerge in anonymous interactions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "hbp-254",
+      "text": "Public goods games show conditional cooperation: people contribute when others do.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-255",
+      "text": "Free-rider problem: rational individuals under-contribute to public goods.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-256",
+      "text": "Tragedy of the commons: shared resources overused when individual incentives diverge from collective.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-257",
+      "text": "Prisoner's dilemma demonstrates how rational individual choice can produce suboptimal collective outcome.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-258",
+      "text": "Cooperative norms maintained by reputation, punishment of free-riders, communication.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication"
+      ]
+    },
+    {
+      "id": "hbp-259",
+      "text": "Cultural evolution selects practices that coordinate group behavior beyond genetic inheritance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-260",
+      "text": "Norm psychology: humans rapidly learn local norms and feel emotional response to violations.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-261",
+      "text": "Conformity bias in cultural learning: learn from majority because majority practice often successful.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-262",
+      "text": "Prestige bias in cultural learning: learn from prestigious individuals because their success suggests competence.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-263",
+      "text": "Self-deception may evolve to enhance persuasion of others (Trivers).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-264",
+      "text": "Costly signaling: costly displays (peacock tail, conspicuous consumption) signal underlying quality.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-265",
+      "text": "Handicap principle: only signals costly to fake are reliable indicators.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-266",
+      "text": "Reputation management drives much social behavior; even small audience effects increase prosocial behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-267",
+      "text": "Anonymity reduces prosocial behavior in many contexts; observed actions are more prosocial.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-268",
+      "text": "Maslow's hierarchy applied to motivation: physiological needs first, then safety, belonging, esteem, self-actualization.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-269",
+      "text": "Self-determination theory: autonomy, competence, relatedness as basic psychological needs (Deci & Ryan).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-270",
+      "text": "Goal-setting theory (Locke & Latham): specific challenging goals improve performance over 'do your best'.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "cross-cultural"
+      ]
+    },
+    {
+      "id": "hbp-271",
+      "text": "SMART goals: Specific, Measurable, Achievable, Relevant, Time-bound.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-272",
+      "text": "OKRs (Objectives and Key Results) used in companies for goal alignment and progress tracking.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-273",
+      "text": "WOOP: Wish, Outcome, Obstacle, Plan supports goal achievement (Oettingen).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-274",
+      "text": "Mental contrasting: vividly imagining outcome and obstacles outperforms positive fantasy alone.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-275",
+      "text": "Deliberate practice (Ericsson): focused effort on weak skills with feedback drives expert performance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-276",
+      "text": "10,000-hour rule (popularized by Gladwell) overstates Ericsson's findings; talent and other factors matter.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-277",
+      "text": "Growth mindset (Dweck) views abilities as malleable; fixed mindset views them as innate.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-278",
+      "text": "Mindset interventions show small effects on academic outcomes in meta-analyses.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-279",
+      "text": "Grit (Duckworth): passion and perseverance for long-term goals; conscientiousness explains much variance.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-280",
+      "text": "Self-control predicts life outcomes (Moffitt Dunedin study) including health, finances, criminal behavior.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-281",
+      "text": "Marshmallow test results vary substantially with socioeconomic factors (Watts replications).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-282",
+      "text": "Ego depletion (Baumeister) view of self-control as limited resource has failed major replications.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-283",
+      "text": "Habit-based view of self-control: structured environments and habits matter more than willpower (Galla & Duckworth).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "habits"
+      ]
+    },
+    {
+      "id": "hbp-284",
+      "text": "Pre-commitment devices reduce willpower demand by binding future self.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-285",
+      "text": "Default-setting policies (organ donation, retirement enrollment) influence behavior dramatically.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-286",
+      "text": "Choice architecture (Thaler & Sunstein): how options are presented shapes decisions.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-287",
+      "text": "Nudges are subtle changes to choice architecture that influence behavior without restricting choice.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "hbp-288",
+      "text": "Dark patterns exploit cognitive biases against users in apps and websites.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-289",
+      "text": "Manipulation vs persuasion: manipulation bypasses rational evaluation; persuasion engages it.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "persuasion"
+      ]
+    },
+    {
+      "id": "hbp-290",
+      "text": "Cult tactics: love bombing, isolation, information control, milieu control, demand for purity.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-291",
+      "text": "BITE model (Hassan): Behavior, Information, Thought, Emotional control characterize destructive cults.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-292",
+      "text": "Influence operations on social media leverage automation, microtargeting, and emotional content.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-293",
+      "text": "Misinformation spreads faster than truth on social media (Vosoughi MIT study).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "social"
+      ]
+    },
+    {
+      "id": "hbp-294",
+      "text": "Repetition increases perceived truthfulness (illusory truth effect) even for known falsehoods.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-295",
+      "text": "Source credibility shifts attitudes; sleeper effect can disconnect message from source over time.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "hbp-296",
+      "text": "Two-step flow: opinion leaders mediate mass communication to broader publics (Lazarsfeld).",
+      "confidence": 0.93,
+      "tags": [
+        "behavior",
+        "communication",
+        "leadership"
+      ]
+    },
+    {
+      "id": "hbp-297",
+      "text": "Diffusion of innovations (Rogers): innovators, early adopters, early majority, late majority, laggards.",
+      "confidence": 0.93,
+      "tags": [
+        "behavior"
+      ]
+    }
+  ]
+}

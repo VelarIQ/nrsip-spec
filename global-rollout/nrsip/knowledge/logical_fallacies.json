@@ -1,0 +1,1645 @@
+{
+  "domain": "logical_fallacies",
+  "version": "1.0",
+  "facts": [
+    {
+      "id": "fal-001",
+      "text": "Affirming the consequent: Formal fallacy of inferring P from 'If P then Q' and Q. Example: 'If it rained, the ground is wet. The ground is wet, therefore it rained.' (could also be sprinklers).",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "formal"
+      ]
+    },
+    {
+      "id": "fal-002",
+      "text": "Denying the antecedent: Formal fallacy of inferring not-Q from 'If P then Q' and not-P. Example: 'If it rained, the ground is wet. It did not rain, therefore the ground is not wet.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "formal"
+      ]
+    },
+    {
+      "id": "fal-003",
+      "text": "Undistributed middle: Formal fallacy where the middle term of a syllogism is not distributed in either premise. Example: 'All A are B. All C are B. Therefore all A are C.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "formal"
+      ]
+    },
+    {
+      "id": "fal-004",
+      "text": "Illicit major: Formal fallacy where the major term is distributed in conclusion but not in major premise.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "formal"
+      ]
+    },
+    {
+      "id": "fal-005",
+      "text": "Illicit minor: Formal fallacy where the minor term is distributed in conclusion but not in minor premise.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "formal"
+      ]
+    },
+    {
+      "id": "fal-006",
+      "text": "Existential fallacy: Drawing a conclusion about existence from premises that do not establish it.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-007",
+      "text": "Modal fallacy: Confusion of necessity and possibility, e.g., concluding necessity from contingent premises.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-008",
+      "text": "Ad hominem (abusive): Attacking the person's character rather than addressing their argument. Example: 'Don't listen to her on tax policy; she's been divorced twice.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "relevance"
+      ]
+    },
+    {
+      "id": "fal-009",
+      "text": "Ad hominem (circumstantial): Suggesting a person's argument is biased by their circumstances rather than addressing its content.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "relevance"
+      ]
+    },
+    {
+      "id": "fal-010",
+      "text": "Tu quoque: Deflecting criticism by pointing out the critic does the same thing. Example: 'You can't tell me to stop smoking; you smoke too.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-011",
+      "text": "Genetic fallacy: Judging an argument based on its origin rather than its merits. Example: 'That idea came from a tobacco company, so it must be wrong.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-012",
+      "text": "Straw man: Misrepresenting an opponent's argument to make it easier to attack. Example: opponent says 'we should regulate guns more'; reply: 'so you want to take all guns away.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "relevance"
+      ]
+    },
+    {
+      "id": "fal-013",
+      "text": "Steel man (anti-fallacy): Strengthening an opponent's argument before responding; the opposite of a strawman and a virtue.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "relevance"
+      ]
+    },
+    {
+      "id": "fal-014",
+      "text": "Red herring: Introducing irrelevant information to distract from the issue. Example: changing topic to job creation when asked about emissions.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-015",
+      "text": "Appeal to authority (ad verecundiam): Using an authority's opinion as evidence outside their domain or where consensus does not support claim.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-016",
+      "text": "Appeal to popularity (ad populum): Arguing that a claim is true because many people believe it. Example: 'Most people drink coffee, so it must be safe.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-017",
+      "text": "Appeal to nature: Arguing that something is good because it is natural or bad because it is unnatural.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-018",
+      "text": "Appeal to ignorance (ad ignorantiam): Claiming something is true because it has not been proven false, or vice versa.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-019",
+      "text": "Appeal to emotion (ad passiones): Manipulating emotions in place of valid reasoning.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-020",
+      "text": "Appeal to fear: Specific appeal to emotion using threats to win argument.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-021",
+      "text": "Appeal to pity (ad misericordiam): Using sympathy in place of evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-022",
+      "text": "Appeal to spite: Using contempt or anger to influence judgment.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-023",
+      "text": "Appeal to flattery: Using praise to win agreement.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-024",
+      "text": "Appeal to ridicule: Mocking a position to discredit it without addressing arguments.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-025",
+      "text": "Appeal to tradition (ad antiquitatem): Arguing something is correct because it has been done that way.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-026",
+      "text": "Appeal to novelty (ad novitatem): Arguing something is better because it is new.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-027",
+      "text": "Appeal to consequences (ad consequentiam): Judging truth by desirability of consequences. Example: 'God must exist because life would be meaningless otherwise.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-028",
+      "text": "Appeal to force (ad baculum): Threatening harm rather than offering reasons.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-029",
+      "text": "False dilemma (false dichotomy): Presenting only two options when others exist. Example: 'You're either with us or against us.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-030",
+      "text": "Slippery slope: Asserting a small step will lead to chain of related events without evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-031",
+      "text": "No true Scotsman: Modifying a definition ad hoc to exclude counterexamples. Example: 'No Scotsman puts sugar in porridge.' 'My uncle does.' 'No true Scotsman does.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-032",
+      "text": "Equivocation: Using a word with multiple meanings ambiguously across an argument.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-033",
+      "text": "Composition fallacy: Inferring properties of the whole from properties of parts. Example: 'Each player is excellent, so the team is excellent.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-034",
+      "text": "Division fallacy: Inferring properties of parts from properties of the whole.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-035",
+      "text": "Hasty generalization: Drawing broad conclusions from small samples. Example: 'I met two rude New Yorkers, so all New Yorkers are rude.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-036",
+      "text": "Cherry picking: Selecting only evidence that supports a position and ignoring contradicting evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-037",
+      "text": "Texas sharpshooter fallacy: Cherry-picking data to fit pattern, named after shooting wall then drawing target around bullets.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-038",
+      "text": "Gambler's fallacy: Believing past random events affect probabilities of future independent events.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-039",
+      "text": "Post hoc ergo propter hoc: Inferring causation from temporal sequence: 'after this, therefore because of this.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "causation"
+      ]
+    },
+    {
+      "id": "fal-040",
+      "text": "Cum hoc ergo propter hoc: Inferring causation from correlation: 'with this, therefore because of this.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "causation"
+      ]
+    },
+    {
+      "id": "fal-041",
+      "text": "Regression fallacy: Attributing causal explanation to phenomenon better explained by regression to the mean.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-042",
+      "text": "Base rate fallacy: Ignoring statistical base rates in favor of case-specific information.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-043",
+      "text": "Conjunction fallacy: Judging conjunction of events as more probable than constituent events.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-044",
+      "text": "Begging the question (petitio principii): Arguing in a way that assumes the conclusion (circular reasoning). Example: 'God exists because the Bible says so, and the Bible is true because it is God's word.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-045",
+      "text": "Circular reasoning: Conclusion is included as premise; argument is logically valid but uninformative.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-046",
+      "text": "Loaded question: Question containing controversial assumption. Example: 'Have you stopped beating your wife?'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-047",
+      "text": "Complex question: Question presupposing answer to another question.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-048",
+      "text": "False equivalence: Treating two things as comparable when they differ in significant ways. Example: equating climate scientists' consensus with fringe denial.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-049",
+      "text": "Moving the goalposts: Demanding higher evidence after initial demands are met.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-050",
+      "text": "Kafkatrap: Treating denial of accusation as evidence of guilt.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-051",
+      "text": "Motte-and-bailey fallacy: Defending a controversial claim by retreating to easily defended one when challenged, then resuming controversial position.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-052",
+      "text": "Gish gallop: Overwhelming opponent with rapid succession of weak arguments to prevent rebuttal.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-053",
+      "text": "Golden mean fallacy: Assuming truth lies between two extremes.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-054",
+      "text": "Naturalistic fallacy: Inferring 'ought' from 'is' or equating 'good' with natural property (Moore's open question).",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-055",
+      "text": "Is-ought fallacy (Hume's guillotine): Inferring normative conclusions from purely descriptive premises.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-056",
+      "text": "Moralistic fallacy: Inferring 'is' from 'ought': because something should be a certain way, it is.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-057",
+      "text": "Ad hoc rescue: Adding unfounded explanations to save theory from refutation.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-058",
+      "text": "Special pleading: Applying standards or principles to others while exempting self without justification.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-059",
+      "text": "Burden of proof shifting: Asking opponent to disprove a claim rather than supporting one's own assertion.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-060",
+      "text": "Personal incredulity: Dismissing claim because one cannot understand it. Example: 'I can't see how evolution works, so it must be false.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-061",
+      "text": "Argument from incredulity: Inferring falsity from inability to imagine truth.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-062",
+      "text": "Argument from analogy fallacy: Drawing conclusions from analogy where the comparison breaks down on relevant points.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-063",
+      "text": "False analogy: Comparing two things that differ in relevant respects.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-064",
+      "text": "Faulty generalization: Reaching conclusion from weak premises.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-065",
+      "text": "Anecdotal fallacy: Using personal anecdote in place of systematic evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-066",
+      "text": "Quote mining: Citing quotes out of context to misrepresent original meaning.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-067",
+      "text": "Argument from silence: Concluding something from absence of evidence rather than evidence of absence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-068",
+      "text": "Argument from final consequences: Determining cause based on perceived purpose or outcome.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-069",
+      "text": "Two wrongs make a right: Defending action by pointing out similar wrong by others.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-070",
+      "text": "Wishful thinking: Believing claim because one wants it to be true.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-071",
+      "text": "Bulverism: Assuming opponent's argument is wrong then explaining why they hold it.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-072",
+      "text": "Poisoning the well: Introducing prejudicial information about opponent before they speak.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-073",
+      "text": "Genetic fallacy in origins: Dismissing idea based on its source rather than content.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-074",
+      "text": "Argument from authority misapplied: Citing authority outside their expertise as evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-075",
+      "text": "Scientism: Inappropriately applying scientific methods to non-scientific questions.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-076",
+      "text": "Conflation: Combining two distinct concepts as if equivalent.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-077",
+      "text": "Reification: Treating abstract concept as concrete entity.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-078",
+      "text": "Equivocation across argument: Shifting word meaning during argument to reach desired conclusion.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-079",
+      "text": "Amphiboly: Ambiguous grammatical structure leading to misinterpretation.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-080",
+      "text": "Accent fallacy: Changing emphasis to alter meaning.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-081",
+      "text": "Continuum fallacy (sorites): Rejecting category because of fuzzy boundaries (heap paradox).",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-082",
+      "text": "False precision: Using overly precise numbers to imply accuracy not warranted.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-083",
+      "text": "McNamara fallacy: Reducing decisions to quantifiable factors and ignoring qualitative ones.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-084",
+      "text": "Nirvana fallacy: Comparing actual things with idealized alternatives.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-085",
+      "text": "Perfect solution fallacy: Rejecting solution because it does not solve problem completely.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-086",
+      "text": "Lump-of-labor fallacy: Belief that there is fixed amount of work in economy, leading to anti-immigration arguments.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-087",
+      "text": "Broken window fallacy (Bastiat): Assuming destruction stimulates economy by ignoring opportunity costs.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-088",
+      "text": "Sunk cost fallacy: Continuing course because of investment rather than expected future value.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-089",
+      "text": "Survivorship bias as fallacy: Drawing conclusions from successful examples without considering failures.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-090",
+      "text": "Base rate fallacy in medicine: Ignoring disease prevalence when interpreting test results.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-091",
+      "text": "Prosecutor's fallacy: Confusing P(evidence|innocent) with P(innocent|evidence), inflating apparent guilt.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-092",
+      "text": "Defendant's fallacy: Underestimating guilt probability given matching evidence in large reference class.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-093",
+      "text": "Multiple comparisons fallacy: Failing to adjust for testing many hypotheses, inflating false positives.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-094",
+      "text": "Ecological fallacy: Inferring individual properties from group-level statistics.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-095",
+      "text": "Atomistic fallacy: Inferring group properties from individual statistics.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-096",
+      "text": "Historian's fallacy: Assuming decision-makers had access to information available only retrospectively.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-097",
+      "text": "Presentism: Judging past actions by present moral standards.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-098",
+      "text": "Fallacy of relative privation: Dismissing concerns by pointing out worse problems exist.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-099",
+      "text": "Whataboutism: Deflecting criticism with counter-accusation rather than addressing original claim.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-100",
+      "text": "Galileo gambit: Claiming criticism proves correctness because Galileo was also criticized.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-101",
+      "text": "Conspiracy theory reasoning: Unfalsifiable explanation invoking hidden actors; treats absence of evidence as evidence of cover-up.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-102",
+      "text": "Argument from antiquity: Claiming idea is true because it is old.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-103",
+      "text": "Argument from novelty: Claiming idea is true because it is new.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-104",
+      "text": "Argument from final consequences: Inferring intent from outcome.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-105",
+      "text": "If-by-whiskey: Position that supports both sides of argument by exploiting connotations.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-106",
+      "text": "False cause: Concluding causation from correlation or sequence without evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "causation"
+      ]
+    },
+    {
+      "id": "fal-107",
+      "text": "Single cause fallacy: Assuming a single cause when multiple contributing factors exist.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-108",
+      "text": "Furtive fallacy: Attributing outcomes to malicious hidden actions of decision-makers.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-109",
+      "text": "Argumentum ad lapidem: Dismissing claim as absurd without evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-110",
+      "text": "Ipse dixit: Bare assertion without proof: 'because I said so.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-111",
+      "text": "Thought-terminating cliché: Stock phrase that ends discussion without engaging arguments. Example: 'It is what it is.'",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-112",
+      "text": "Ad hominem (poisoning the well): Presenting prejudicial information about opponent before they speak.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "relevance"
+      ]
+    },
+    {
+      "id": "fal-113",
+      "text": "Argument from authority alone: Citing authority as sole evidence; appropriate authority is necessary but not sufficient.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-114",
+      "text": "Argumentum verbosium: Overwhelming with verbose argument to prevent rebuttal.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-115",
+      "text": "Argumentum ad nauseam: Repeating claim until accepted, regardless of evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-116",
+      "text": "Irrelevant conclusion (ignoratio elenchi): Argument that may be valid but does not address point at issue.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-117",
+      "text": "Straw man (weak man): Attacking weakest version of opposing position.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "relevance"
+      ]
+    },
+    {
+      "id": "fal-118",
+      "text": "Hollow man: Attacking position not actually held by anyone.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-119",
+      "text": "Stolen concept: Using a concept while denying conditions that make it possible (Rand).",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-120",
+      "text": "Tone policing: Dismissing argument by criticizing how it is delivered rather than its content.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-121",
+      "text": "Galileo gambit: Asserting that being mocked or rejected proves correctness.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-122",
+      "text": "Argumentum ad crumenam: Believing wealth makes claims more credible.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-123",
+      "text": "Argumentum ad lazarum: Believing poverty makes claims more credible.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-124",
+      "text": "Argumentum ad metum: Appealing to fear to win argument.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-125",
+      "text": "Bandwagon fallacy: Arguing position is correct because many believe it.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-126",
+      "text": "Snob appeal: Arguing position is correct because elite or sophisticated people hold it.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-127",
+      "text": "Common practice fallacy: Justifying behavior because it is widespread.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-128",
+      "text": "Tradition fallacy: Justifying practice because it is traditional.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-129",
+      "text": "Continuum fallacy: Rejecting category boundary because of unclear transition cases.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-130",
+      "text": "Argument from inertia: Arguing change should not be made because effort has been invested in current path.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-131",
+      "text": "Spotlight fallacy: Generalizing from highly visible cases that may be unrepresentative.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-132",
+      "text": "Suppressed correlative: Redefining one of two mutually exclusive options to make the other seem to encompass everything.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-133",
+      "text": "Definist fallacy: Defining terms in self-serving way to win argument by definition.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-134",
+      "text": "Persuasive definition: Stipulative definition that biases the conclusion.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-135",
+      "text": "Loki's wager: Insisting that something cannot be defined and therefore cannot be discussed.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-136",
+      "text": "Etymological fallacy: Insisting words mean what their etymology suggests rather than current usage.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-137",
+      "text": "Style over substance: Privileging presentation over content of argument.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-138",
+      "text": "Argument from selective observation: Confirming evidence noticed; disconfirming ignored.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-139",
+      "text": "Magical thinking fallacy: Belief that thoughts or rituals influence external events.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-140",
+      "text": "False precision fallacy: Citing overly precise figures to imply unwarranted certainty.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-141",
+      "text": "Slothful induction: Refusing to draw warranted conclusion despite strong evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-142",
+      "text": "Statistical special pleading: Applying statistical reasoning selectively.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-143",
+      "text": "Moralistic fallacy: Inferring fact from moral premise.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-144",
+      "text": "Mind projection fallacy: Treating subjective interpretation as objective reality.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-145",
+      "text": "Reverse causation: Mistaking effect for cause.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "causation"
+      ]
+    },
+    {
+      "id": "fal-146",
+      "text": "Selection bias as fallacy: Drawing conclusions from non-random samples.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-147",
+      "text": "Illusion of moral superiority: Believing one's group is more ethical than others without evidence.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-148",
+      "text": "Argument from emotion: Treating strength of feeling as evidence of correctness.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-149",
+      "text": "Pious fraud: Justifying deception by appealing to higher moral cause.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-150",
+      "text": "Argument by emotive language: Using loaded language to bias judgment.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-151",
+      "text": "Innuendo: Implying without stating to avoid responsibility.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-152",
+      "text": "Loaded language: Using emotionally charged terms to influence judgment.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-153",
+      "text": "Ambiguity fallacy: Exploiting unclear language to support multiple interpretations.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-154",
+      "text": "Conflation of facts and values: Treating value judgments as factual claims or vice versa.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-155",
+      "text": "Fallacy of accident: Applying general rule to exceptional case where rule does not apply.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-156",
+      "text": "Converse accident (hasty generalization): Applying exceptional case as general rule.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-157",
+      "text": "Sweeping generalization: Applying broad rule without considering exceptions.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-158",
+      "text": "False precision (overprecision): Stating numbers with more precision than warranted.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-159",
+      "text": "Affirming the disjunct: Inferring negation of one disjunct from affirmation of the other in inclusive 'or'.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-160",
+      "text": "Denying a conjunct: Inferring affirmation of one conjunct from negation of the other in conjunction.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-161",
+      "text": "Misleading vividness: Drawing conclusion from vivid example despite contradictory statistics.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-162",
+      "text": "Magical thinking in causation: Attributing events to mystical or unprovable causes.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "causation"
+      ]
+    },
+    {
+      "id": "fal-163",
+      "text": "Denying counter-evidence: Refusing to consider evidence against position.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-164",
+      "text": "Misuse of statistics: Selecting or presenting data to mislead.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-165",
+      "text": "Correlation vs causation conflation: Treating statistical correlation as evidence of causal relationship.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "causation",
+        "statistical"
+      ]
+    },
+    {
+      "id": "fal-166",
+      "text": "Misleading averages: Using mean when distribution is skewed misrepresents typical value.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-167",
+      "text": "Gish gallop in debate: Rapidly listing many weak arguments to overwhelm rebuttal capacity.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-168",
+      "text": "Reductio ad absurdum (legitimate): Disproving claim by showing it leads to absurd conclusion; valid when properly applied.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-169",
+      "text": "Reductio ad Hitlerum: Comparing opponent or argument to Hitler/Nazis to discredit by association.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-170",
+      "text": "Godwin's law: As online discussion grows longer, probability of Hitler comparison approaches 1.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-171",
+      "text": "Fallacy fallacy (argumentum ad logicam): Concluding claim is false because argument for it is fallacious.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-172",
+      "text": "Two-wrongs fallacy: Justifying wrong by pointing out other wrongs.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-173",
+      "text": "Ought-is fallacy: Inferring fact from value claim.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-174",
+      "text": "Euphemistic fallacy: Softening language to obscure underlying issues.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-175",
+      "text": "Argumentum ad fastidium: Arguing by appeal to disgust.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal",
+        "appeal"
+      ]
+    },
+    {
+      "id": "fal-176",
+      "text": "Naturalistic fallacy in ethics: Equating natural with morally good.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-177",
+      "text": "Modal scope fallacy: Confusion about scope of modal operator (necessity/possibility).",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    },
+    {
+      "id": "fal-178",
+      "text": "Quantifier scope fallacy: Confusing scope of universal vs existential quantifiers.",
+      "confidence": 0.95,
+      "tags": [
+        "logical-fallacy",
+        "informal"
+      ]
+    }
+  ]
+}
