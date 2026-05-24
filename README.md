@@ -20,3 +20,4 @@ NRSIP is the protocol surface for interoperability across implementations.
 - Contributing: `CONTRIBUTING.md`
 - Compatibility policy: `COMPATIBILITY.md`
 - Security reporting: `SECURITY.md`
+- Day-one commercialization model: `BUSINESS_MODEL.md`

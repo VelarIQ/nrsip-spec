@@ -25,3 +25,15 @@ here.
   - `SUPPORT.md`
   - `ROADMAP.md`
   - `COMPATIBILITY.md`
+
+## [0.1.1] - 2026-05-24
+
+### Added
+
+- `BUSINESS_MODEL.md` documenting day-one commercialization aligned to ARR and
+  funding milestones.
+
+### Changed
+
+- Updated `README.md`, `SUPPORT.md`, and `ROADMAP.md` to reflect open-standard
+  plus paid certification/compliance services from launch.
